@@ -16,6 +16,7 @@
     "user Resume",
     "user Stop after takeover",
     "user hand back",
+    "turn ended",
     "computer executor exited ({0}); restarting",
     "SCRIPT_TIMEOUT: too little time was left before the request deadline to run the script; nothing ran",
     "ACTION_FAILED: the script runner failed: {0}",

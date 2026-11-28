@@ -757,6 +757,72 @@
       "scope": "sentence"
     },
     {
+      "id": "s153",
+      "pattern": "^Are you sure you want to delete <>\\? (?:Deleted environment variables cannot be recovered\\.|Deleted secrets cannot be recovered\\.)$",
+      "template": "您確定要刪除 <> 嗎？刪除後將無法復原。",
+      "sample": "Are you sure you want to delete <>? Deleted environment variables cannot be recovered.",
+      "scope": "sentence"
+    },
+    {
+      "id": "s154",
+      "pattern": "^No settings match “(.+?)”$",
+      "template": "沒有符合「{1}」的設定",
+      "sample": "No settings match “1”",
+      "scope": "sentence"
+    },
+    {
+      "id": "s155",
+      "pattern": "^Searching (.+?) loaded (?:message|messages) — older history available$",
+      "template": "正在搜尋 {1} 則已載入的訊息 — 尚有較早的歷史記錄",
+      "sample": "Searching 1 loaded message — older history available",
+      "scope": "sentence"
+    },
+    {
+      "id": "s156",
+      "pattern": "^No messages matching “(.+?)”(?: in loaded messages\\.|\\.)$",
+      "template": "找不到符合「{1}」的訊息。",
+      "sample": "No messages matching “1” in loaded messages.",
+      "scope": "sentence"
+    },
+    {
+      "id": "s162",
+      "pattern": "^Show all \\((.+?) hidden\\)$",
+      "template": "顯示全部（已隱藏 {1} 項）",
+      "sample": "Show all (1 hidden)",
+      "scope": "sentence"
+    },
+    {
+      "id": "s158",
+      "pattern": "^Restore (.+?) cleared$",
+      "template": "還原已清除的 {1} 項",
+      "sample": "Restore 1 cleared",
+      "scope": "sentence"
+    },
+    {
+      "id": "s159",
+      "pattern": "^(Worker) spawned from <>\\.$",
+      "template": "{1} 衍生自 <>。",
+      "sample": "Worker spawned from <>.",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_159_1"
+      }
+    },
+    {
+      "id": "s160",
+      "pattern": "^Reset \\((.+?) cleared\\)$",
+      "template": "重設（已清除 {1} 項）",
+      "sample": "Reset (1 cleared)",
+      "scope": "sentence"
+    },
+    {
+      "id": "s161",
+      "pattern": "^Hide non-admin \\((.+?)\\)$",
+      "template": "隱藏非管理員（{1}）",
+      "sample": "Hide non-admin (1)",
+      "scope": "sentence"
+    },
+    {
       "id": "greet1",
       "pattern": "^Hey (.+?), what should we build today\\?$",
       "template": "嗨，{1}，今天要做點什麼？",
@@ -920,6 +986,13 @@
         "1": "tokenSection"
       },
       "sample": "Rules: 848 tokens"
+    },
+    {
+      "id": "s163",
+      "pattern": "^Your plan: (.+?)$",
+      "template": "您的方案：{1}",
+      "sample": "Your plan: 1",
+      "scope": "sentence"
     },
     {
       "id": "ui235",
@@ -4010,6 +4083,418 @@
       "sample": "Open @worker-1"
     },
     {
+      "id": "ui1_",
+      "pattern": "^(.+?) — restore split view$",
+      "template": "{1} — 還原分割檢視",
+      "sample": "X — restore split view"
+    },
+    {
+      "id": "ui2_",
+      "pattern": "^(.+?) \\((.+?)\\), click to remove your reaction$",
+      "template": "{1}（{2}），按一下即可移除您的表情回應",
+      "sample": "X (X), click to remove your reaction"
+    },
+    {
+      "id": "ui3_",
+      "pattern": "^(.+?) needing your input$",
+      "template": "{1} 項需要您的輸入",
+      "sample": "X needing your input"
+    },
+    {
+      "id": "ui4_",
+      "pattern": "^(.+?) of (.+?) steps done$",
+      "template": "已完成 {1} / {2} 個步驟",
+      "sample": "X of X steps done"
+    },
+    {
+      "id": "ui19_",
+      "pattern": "^You reacted with (.+?)$",
+      "template": "您以 {1} 表情回應",
+      "sample": "You reacted with X"
+    },
+    {
+      "id": "ui5_",
+      "pattern": "^(.+?) reacted with (.+?)$",
+      "template": "{1} 以 {2} 表情回應",
+      "sample": "X reacted with X"
+    },
+    {
+      "id": "ui6_",
+      "pattern": "^(.+?)\\. Managed by your organization\\.$",
+      "template": "{1}。由您的組織管理。",
+      "sample": "X. Managed by your organization."
+    },
+    {
+      "id": "ui7_",
+      "pattern": "^(.+?)\\. Managed by your organization\\. Disabling the bundle turns off its plugins\\.$",
+      "template": "{1}。由您的組織管理。停用此套件組合將關閉其中的外掛程式。",
+      "sample": "X. Managed by your organization. Disabling the bundle turns off its plugins."
+    },
+    {
+      "id": "ui8_",
+      "pattern": "^Copied link to (.+?)$",
+      "template": "已複製 {1} 的連結",
+      "sample": "Copied link to X"
+    },
+    {
+      "id": "ui9_",
+      "pattern": "^Copy link to (.+?)$",
+      "template": "複製 {1} 的連結",
+      "sample": "Copy link to X"
+    },
+    {
+      "id": "ui10_",
+      "pattern": "^Couldn't load plugin configuration: (.+?)$",
+      "template": "無法載入外掛程式設定：{1}",
+      "sample": "Couldn't load plugin configuration: X"
+    },
+    {
+      "id": "ui11_",
+      "pattern": "^Create plugin, (.+?)$",
+      "template": "建立外掛程式，{1}",
+      "sample": "Create plugin, X"
+    },
+    {
+      "id": "ui12_",
+      "pattern": "^Remove (.+?) reaction$",
+      "template": "移除 {1} 表情回應",
+      "sample": "Remove X reaction"
+    },
+    {
+      "id": "ui13_",
+      "pattern": "^Reply in thread to (.+?)$",
+      "template": "在討論串中回覆 {1}",
+      "sample": "Reply in thread to X"
+    },
+    {
+      "id": "ui14_",
+      "pattern": "^Retry loading (.+?) configuration$",
+      "template": "重試載入 {1} 設定",
+      "sample": "Retry loading X configuration"
+    },
+    {
+      "id": "ui15_",
+      "pattern": "^Retry uploading (.+?)$",
+      "template": "重試上傳 {1}",
+      "sample": "Retry uploading X"
+    },
+    {
+      "id": "ui16_",
+      "pattern": "^Show in Sidebar \\((.+?)/(.+?)\\)$",
+      "template": "在側邊欄中顯示（{1}/{2}）",
+      "sample": "Show in Sidebar (X/X)"
+    },
+    {
+      "id": "ui17_",
+      "pattern": "^Upload failed for (.+?)$",
+      "template": "{1} 上傳失敗",
+      "sample": "Upload failed for X"
+    },
+    {
+      "id": "ui18_",
+      "pattern": "^View (.+?) full screen$",
+      "template": "以全螢幕檢視 {1}",
+      "sample": "View X full screen"
+    },
+    {
+      "id": "w1__",
+      "pattern": "^Scroll to Bottom \\((.+?) unread\\)$",
+      "template": "捲動至底部（{1} 則未讀）",
+      "sample": "Scroll to Bottom (X unread)"
+    },
+    {
+      "id": "w2__",
+      "pattern": "^Maximum (.+?) attachments reached$",
+      "template": "已達附件數量上限（{1} 個）",
+      "sample": "Maximum X attachments reached"
+    },
+    {
+      "id": "w5__",
+      "pattern": "^Open ([^a-z\\s].*?|\\S+?) preview ([^a-z\\s].*?|\\S+?) of ([^a-z\\s].*?|\\S+?)$",
+      "template": "開啟 {1} 預覽（第 {2} 個，共 {3} 個）",
+      "sample": "Open X preview X of X"
+    },
+    {
+      "id": "w6__",
+      "pattern": "^Environment variable \"(.+?)\" is reserved by the system and cannot be used\\. Choose a different key\\.$",
+      "template": "環境變數「{1}」為系統保留，無法使用。請改用其他索引鍵。",
+      "sample": "Environment variable \"X\" is reserved by the system and cannot be used. Choose a different key."
+    },
+    {
+      "id": "w7__",
+      "pattern": "^Environment variable \"(.+?)\" is reserved by the system and cannot be used\\. Choose a different name\\.$",
+      "template": "環境變數「{1}」為系統保留變數，無法使用。請選擇其他名稱。",
+      "sample": "Environment variable \"X\" is reserved by the system and cannot be used. Choose a different name."
+    },
+    {
+      "id": "w10__",
+      "pattern": "^Replace environment variable: (.+?)$",
+      "template": "取代環境變數：{1}",
+      "sample": "Replace environment variable: X"
+    },
+    {
+      "id": "w11__",
+      "pattern": "^Replace secret: (.+?)$",
+      "template": "取代密鑰：{1}",
+      "sample": "Replace secret: X"
+    },
+    {
+      "id": "w12__",
+      "pattern": "^No settings match ([^a-z\\s].*?|\\S+?)$",
+      "template": "沒有符合「{1}」的設定",
+      "sample": "No settings match X"
+    },
+    {
+      "id": "w18__",
+      "pattern": "^Your quota for ([^a-z\\s].*?|\\S+?) resets ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "您的 {1} 配額將於 {2} 重設。",
+      "sample": "Your quota for X resets X."
+    },
+    {
+      "id": "w19_",
+      "pattern": "^Your quota for (.+?) has been reached\\.$",
+      "template": "您的 {1} 配額已達上限。",
+      "sample": "Your quota for X has been reached."
+    },
+    {
+      "id": "w20_",
+      "pattern": "^Hid ([^a-z\\s].*?|\\S+?) from sidebar$",
+      "template": "已從側邊欄隱藏 {1}",
+      "sample": "Hid X from sidebar"
+    },
+    {
+      "id": "w22_",
+      "pattern": "^Screenshot for ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} 的螢幕擷取畫面",
+      "sample": "Screenshot for X"
+    },
+    {
+      "id": "w24_",
+      "pattern": "^Running “(.+?)” now$",
+      "template": "正在立即執行「{1}」",
+      "sample": "Running “X” now"
+    },
+    {
+      "id": "w25_",
+      "pattern": "^Run failed: (.+?)$",
+      "template": "執行失敗：{1}",
+      "sample": "Run failed: X"
+    },
+    {
+      "id": "w26_",
+      "pattern": "^Automation error: (.+?)$",
+      "template": "自動化錯誤：{1}",
+      "sample": "Automation error: X"
+    },
+    {
+      "id": "envVarUsedByKindLabel",
+      "pattern": "^Environment variable \"(.+?)\" is already used by (an Environment Variable|a Network Secret) \\(\"(.+?)\"\\) in this scope\\. Choose a different (key|name) or delete the existing credential\\.$",
+      "template": "此範圍內的{2}「{3}」已在使用環境變數「{1}」。請改用其他{4}，或刪除現有的憑證。",
+      "replace": {
+        "2": "credentialKind",
+        "4": "credentialField"
+      },
+      "sample": "Environment variable \"API_KEY\" is already used by a Network Secret (\"OpenAI\") in this scope. Choose a different key or delete the existing credential."
+    },
+    {
+      "id": "envVarUsedByKind",
+      "pattern": "^Environment variable \"(.+?)\" is already used by (an Environment Variable|a Network Secret) in this scope\\. Choose a different (key|name) or delete the existing credential\\.$",
+      "template": "此範圍內已有{2}在使用環境變數「{1}」。請改用其他{3}，或刪除現有的憑證。",
+      "replace": {
+        "2": "credentialKind",
+        "3": "credentialField"
+      },
+      "sample": "Environment variable \"API_KEY\" is already used by an Environment Variable in this scope. Choose a different name or delete the existing credential."
+    },
+    {
+      "id": "envVarUsedByLabel",
+      "pattern": "^Environment variable \"(.+?)\" is already used by \"(.+?)\" in this scope\\. Choose a different (key|name) or replace the existing credential\\.$",
+      "template": "此範圍內的「{2}」已在使用環境變數「{1}」。請改用其他{3}，或取代現有的憑證。",
+      "replace": {
+        "3": "credentialField"
+      },
+      "sample": "Environment variable \"API_KEY\" is already used by \"OpenAI\" in this scope. Choose a different key or replace the existing credential."
+    },
+    {
+      "id": "envVarUsedByOther",
+      "pattern": "^Environment variable \"(.+?)\" is already used by another credential in this scope\\. Choose a different (key|name) or replace the existing credential\\.$",
+      "template": "此範圍內已有其他憑證在使用環境變數「{1}」。請改用其他{2}，或取代現有的憑證。",
+      "replace": {
+        "2": "credentialField"
+      },
+      "sample": "Environment variable \"API_KEY\" is already used by another credential in this scope. Choose a different name or replace the existing credential."
+    },
+    {
+      "id": "agentsWorkingQuietly",
+      "pattern": "^(\\d+) agents? (?:is|are) working quietly in the background\\. Anything that needs your input will show up here\\.$",
+      "template": "有 {1} 個代理程式正在背景中執行。需要您處理的事項會顯示在這裡。",
+      "sample": "2 agents are working quietly in the background. Anything that needs your input will show up here."
+    },
+    {
+      "id": "ui1__",
+      "pattern": "^(.+?) \\(excluded by current filter\\)$",
+      "template": "{1}（已被目前篩選條件排除）",
+      "sample": "X (excluded by current filter)"
+    },
+    {
+      "id": "ui2__",
+      "pattern": "^(.+?) \\(incompatible with current filter\\)$",
+      "template": "{1}（與目前篩選條件不相容）",
+      "sample": "X (incompatible with current filter)"
+    },
+    {
+      "id": "ui3__",
+      "pattern": "^(.+?) waiting on you$",
+      "template": "{1} 項正在等待您處理",
+      "sample": "X waiting on you"
+    },
+    {
+      "id": "ui4__",
+      "pattern": "^All (.+?) will be revoked\\. The plugin will ask before doing this again\\.$",
+      "template": "這 {1} 項將全數撤銷。外掛程式再次執行此操作前會先詢問。",
+      "sample": "All X will be revoked. The plugin will ask before doing this again."
+    },
+    {
+      "id": "ui5__",
+      "pattern": "^Available AI credits: (.+?)$",
+      "template": "可用 AI 額度：{1}",
+      "sample": "Available AI credits: X"
+    },
+    {
+      "id": "ui6__",
+      "pattern": "^Move this conversation to \"(.+?)\"\\?$",
+      "template": "要將此對話移至「{1}」嗎？",
+      "sample": "Move this conversation to \"X\"?"
+    },
+    {
+      "id": "ui7__",
+      "pattern": "^Move to (.+?)$",
+      "template": "移至 {1}",
+      "sample": "Move to X"
+    },
+    {
+      "id": "ui8__",
+      "pattern": "^Remove from (.+?)$",
+      "template": "從 {1} 移除",
+      "sample": "Remove from X"
+    },
+    {
+      "id": "ui9__",
+      "pattern": "^Remove this conversation from its (.+?)\\?$",
+      "template": "要將此對話從所屬的 {1} 移除嗎？",
+      "sample": "Remove this conversation from its X?"
+    },
+    {
+      "id": "ui10__",
+      "pattern": "^Revoke all: (.+?)$",
+      "template": "全部撤銷：{1}",
+      "sample": "Revoke all: X"
+    },
+    {
+      "id": "ui11__",
+      "pattern": "^Waiting for approval to (.+?)(.+?)$",
+      "template": "等待核准進行 {1}{2}",
+      "sample": "Waiting for approval to XX"
+    },
+    {
+      "id": "w1___",
+      "pattern": "^Allowed in ([^a-z\\s].*?|\\S+?)$",
+      "template": "在 {1} 中允許",
+      "sample": "Allowed in X"
+    },
+    {
+      "id": "w2___",
+      "pattern": "^Error signing in to MCP server: (.+?)$",
+      "template": "登入 MCP 伺服器時發生錯誤：{1}",
+      "sample": "Error signing in to MCP server: X"
+    },
+    {
+      "id": "w3__",
+      "pattern": "^Error starting sign-in: (.+?)$",
+      "template": "啟動登入時發生錯誤：{1}",
+      "sample": "Error starting sign-in: X"
+    },
+    {
+      "id": "w4_",
+      "pattern": "^File exceeds 262144 bytes \\((.+?) bytes\\)$",
+      "template": "檔案超過 262144 位元組（{1} 位元組）",
+      "sample": "File exceeds 262144 bytes (X bytes)"
+    },
+    {
+      "id": "w5___",
+      "pattern": "^Selected event types \\((.+?)\\) share no compatible target field$",
+      "template": "所選事件類型（{1}）沒有共通的相容目標欄位",
+      "sample": "Selected event types (X) share no compatible target field"
+    },
+    {
+      "id": "w6___",
+      "pattern": "^Filter does not apply to (.+?) \\(supported on (.+?)\\)$",
+      "template": "篩選條件不適用於 {1}（支援 {2}）",
+      "sample": "Filter does not apply to X (supported on X)"
+    },
+    {
+      "id": "w7___",
+      "pattern": "^Filter only applies to ([^a-z\\s].*?|\\S+?)$",
+      "template": "篩選條件僅適用於 {1}",
+      "sample": "Filter only applies to X"
+    },
+    {
+      "id": "w8__",
+      "pattern": "^Matches ([^a-z\\s].*?|\\S+?) of ([^a-z\\s].*?|\\S+?) event types$",
+      "template": "符合 {1} / {2} 種事件類型",
+      "sample": "Matches X of X event types"
+    },
+    {
+      "id": "pluginAllowThis",
+      "pattern": "^Allow this plugin to (.+?)\\?$",
+      "template": "要允許此外掛程式執行「{1}」嗎？",
+      "sample": "Allow this plugin to read your files?"
+    },
+    {
+      "id": "pluginAllowNamed",
+      "pattern": "^Allow the (.+?) plugin to (.+?)\\?$",
+      "flags": "i",
+      "template": "要允許 {1} 外掛程式執行「{2}」嗎？",
+      "sample": "Allow the GitHub plugin to open pull requests?"
+    },
+    {
+      "id": "requiredToAction",
+      "pattern": "^Required to (save|create): (.+?)$",
+      "template": "{1}前需要：{2}",
+      "replace": {
+        "1": "requiredAction"
+      },
+      "sample": "Required to save: Name, Trigger"
+    },
+    {
+      "id": "s164",
+      "pattern": "^([^a-z\\s].*?|\\S+?) can now ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} 現在可以 {2}",
+      "sample": "1 can now 1",
+      "scope": "sentence"
+    },
+    {
+      "id": "s165",
+      "pattern": "^([^a-z\\s].*?|\\S+?) waiting$",
+      "template": "{1} 個等待中",
+      "sample": "1 waiting",
+      "scope": "sentence"
+    },
+    {
+      "id": "s167",
+      "pattern": "^Target([^A-Za-z].*?)$",
+      "template": "目標{1}",
+      "sample": "Target1",
+      "scope": "sentence"
+    },
+    {
+      "id": "s157",
+      "pattern": "^Show all \\((.+?)\\)$",
+      "template": "顯示全部（{1}）",
+      "sample": "Show all (1)",
+      "scope": "sentence"
+    },
+    {
       "id": "s11",
       "pattern": "^Clear(\\s*[^A-Za-z\\s].*?)$",
       "template": "清除{1}",
@@ -4412,6 +4897,21 @@
       "view.html is over 64 KB": "view.html 超過 64 KB",
       "no view.html yet": "尚無 view.html",
       "loading the narrator view": "正在載入旁白檢視"
+    },
+    "s_159_1": {
+      "worker": "工作者"
+    },
+    "credentialKind": {
+      "an Environment Variable": "環境變數",
+      "a Network Secret": "網路密鑰"
+    },
+    "credentialField": {
+      "key": "索引鍵",
+      "name": "名稱"
+    },
+    "requiredAction": {
+      "save": "儲存",
+      "create": "建立"
     }
   },
   "valueRules": {
@@ -8930,6 +9430,384 @@
     "Export graph replay as an animated GIF": "將關係圖重播匯出為動畫 GIF",
     "Close preview": "關閉預覽",
     "Exported swarm graph replay": "已匯出的 swarm 關係圖重播",
-    "Clear filters": "清除篩選器"
+    "Clear filters": "清除篩選器",
+    "— older history available": "— 尚有較早的歷史記錄",
+    ", not available, opens in your browser": "，無法使用，將在瀏覽器中開啟",
+    "(opens in your browser)": "（在瀏覽器中開啟）",
+    "+ Add secret": "+ 新增密鑰",
+    "+ Add variable": "+ 新增變數",
+    "1 reply": "1 則回覆",
+    "Add env secret": "新增環境密鑰",
+    "Add reaction": "新增表情回應",
+    "Add secret": "新增密鑰",
+    "Add your API key or configuration to use this plugin.": "請新增您的 API 金鑰或設定以使用此外掛程式。",
+    "Administrator access (UAC)": "系統管理員存取權（UAC）",
+    "Agents Options": "代理程式選項",
+    "Alert": "警示",
+    "API key for Arize AX": "Arize AX 的 API 金鑰",
+    "API key for Meshy 3D generation": "用於 Meshy 3D 生成的 API 金鑰",
+    "Approve & proceed": "核准並繼續",
+    "Approve & run": "核准並執行",
+    "Arize API Key": "Arize API 金鑰",
+    "Ask anything": "詢問任何問題",
+    "Ask for a follow-up…": "提出後續問題…",
+    "Attached": "已附加",
+    "Auth format": "驗證格式",
+    "Available directly inside your environment. Code running in the environment can read these values.": "直接在您的環境中提供。在環境中執行的程式碼可以讀取這些值。",
+    "Back to split view": "返回分割檢視",
+    "Bolt": "閃電",
+    "Bug": "錯誤",
+    "Canceling": "正在取消",
+    "Close details": "關閉詳細資料",
+    "Close search": "關閉搜尋",
+    "Close search (Esc)": "關閉搜尋（Esc）",
+    "Code in the environment can read this value directly. Use Network Secrets for API keys instead.": "環境中的程式碼可以直接讀取此值。請改用「網路密鑰」來儲存 API 金鑰。",
+    "Collapse panel": "收合面板",
+    "Comment on plan": "對計畫留言",
+    "Configuration saved.": "已儲存設定。",
+    "Configure global network secrets and environment variables for your remote environments.": "為您的遠端環境設定全域網路密鑰和環境變數。",
+    "Configure global network secrets for your remote environments.": "為您的遠端環境設定全域網路密鑰。",
+    "Conversation input": "對話輸入",
+    "Couldn't load plugin configuration.": "無法載入外掛程式設定。",
+    "Creates a git worktree of this repository, with a working copy of its own.": "建立此存放區的 Git 工作樹，並擁有獨立的工作複本。",
+    "Delete Environment Variable": "刪除環境變數",
+    "Delete Network Secret": "刪除網路密鑰",
+    "Deleted environment variables cannot be recovered.": "已刪除的環境變數無法復原。",
+    "Deleted secrets cannot be recovered.": "已刪除的密鑰無法復原。",
+    "Deliverable": "交付項目",
+    "Diff": "差異",
+    "Document": "文件",
+    "Enter value": "輸入值",
+    "Env var": "環境變數",
+    "Environment error": "環境錯誤",
+    "Environment paused": "環境已暫停",
+    "Environment URL": "環境 URL",
+    "Environment Variable": "環境變數",
+    "Environment variables": "環境變數",
+    "Everything here is handled. Switch back to All to see the rest of your stream.": "這裡的所有項目都已處理完畢。切換回「全部」即可檢視動態串流的其餘內容。",
+    "Expand full view": "展開完整檢視",
+    "Expand panel": "展開面板",
+    "Feeds": "動態",
+    "Filter feed": "篩選動態",
+    "Fork in Current Folder": "在目前資料夾中分出",
+    "Fork in New Git Worktree": "在新的 Git 工作樹中分出",
+    "Full screen": "全螢幕",
+    "Global (all projects)": "全域（所有專案）",
+    "Google Doc": "Google 文件",
+    "Grant one-time administrator access": "授予一次性系統管理員存取權",
+    "Grant permission": "授予權限",
+    "Hide from Sidebar": "從側邊欄隱藏",
+    "Hide link previews": "隱藏連結預覽",
+    "Hide matching messages list": "隱藏相符訊息清單",
+    "Hide non-admin (": "隱藏非管理員 (",
+    "Idea": "想法",
+    "in loaded messages.": "於已載入的訊息中。",
+    "In thread": "在討論串中",
+    "Input required": "需要輸入",
+    "Inspect": "檢視",
+    "Kept outside your environment and sent only on requests to allowed hosts.": "保留在您的環境之外，僅在向允許的主機發出請求時傳送。",
+    "Latest screenshot": "最新螢幕截圖",
+    "Link": "連結",
+    "Load older": "載入較舊內容",
+    "Loading more results…": "正在載入更多結果…",
+    "Looks good": "沒問題",
+    "Mark done": "標記為完成",
+    "Mention suggestions": "提及建議",
+    "Meshy API Key": "Meshy API 金鑰",
+    "Network Secret": "網路密鑰",
+    "Network secrets": "網路密鑰",
+    "New Personal Agent": "新增個人代理程式",
+    "New Team Agent": "新增團隊代理程式",
+    "New value": "新值",
+    "Next (newer) match (Enter)": "下一個（較新）相符結果（Enter）",
+    "No matches on this page.": "此頁面沒有相符結果。",
+    "No messages matching “": "沒有訊息符合“",
+    "No settings match “": "沒有設定符合“",
+    "Not available on your plan": "您的方案無法使用",
+    "Nothing in this view": "此檢視中沒有內容",
+    "Nothing needs your attention right now. New deliverables, docs, and agent updates will appear here.": "目前沒有需要您注意的事項。新的交付成果、文件與代理程式更新將會顯示在這裡。",
+    "Open conversation": "開啟對話",
+    "Open doc": "開啟文件",
+    "Open linked conversation": "開啟關聯的對話",
+    "Open parent": "開啟上層",
+    "Open parent conversation": "開啟父對話",
+    "Org recommended": "組織建議",
+    "Org required": "組織要求",
+    "Organization prepaid wallet is empty": "組織預付錢包已用盡",
+    "Package": "套件",
+    "parent conversation": "父對話",
+    "Parent thread": "上層討論串",
+    "Parse .env": "解析 .env",
+    "Paste .env": "貼上 .env",
+    "Paste .env entries": "貼上 .env 內容",
+    "Pick →": "選擇 →",
+    "Pick this back up…": "繼續此對話…",
+    "Platform Token": "平台 token",
+    "Previous (older) match (Shift+Enter)": "上一個（較舊）相符結果（Shift+Enter）",
+    "Ready for your review.": "已準備好供您審查。",
+    "Replace Secret": "取代密鑰",
+    "Replace Variable": "取代變數",
+    "Reply in thread": "在討論串中回覆",
+    "Reply in Thread": "在討論串中回覆",
+    "Reply, or approve with changes…": "回覆，或核准並附上變更…",
+    "Reset (": "重設 (",
+    "Resize details panel": "調整詳細資訊面板大小",
+    "Respond": "回應",
+    "Resume it to see its git changes.": "繼續執行以檢視其 Git 變更。",
+    "Review details": "檢視詳細資訊",
+    "Rocket": "火箭",
+    "Run error": "執行錯誤",
+    "Run now": "立即執行",
+    "Save Secret": "儲存密鑰",
+    "Save Variable": "儲存變數",
+    "Saved securely. Secret values are hidden after saving.": "已安全儲存。密鑰值在儲存後將會隱藏。",
+    "Screenshot": "螢幕截圖",
+    "Search by name or identity…": "依名稱或身分搜尋…",
+    "Search messages in this chat": "在此聊天中搜尋訊息",
+    "Search messages…": "搜尋訊息…",
+    "Search settings": "搜尋設定",
+    "Searching messages…": "正在搜尋訊息…",
+    "Sent as a quiet FYI (delivered on next turn without waking agent)": "以靜默參考訊息傳送（將於下一輪送達，不會喚醒代理程式）",
+    "Show all (": "顯示全部 (",
+    "Show link previews": "顯示連結預覽",
+    "Show matching messages list": "顯示相符訊息清單",
+    "spawned from": "衍生自",
+    "Steer while it works…": "在執行期間引導…",
+    "Subagent worker": "子代理程式工作者",
+    "Thread reply": "討論串回覆",
+    "Unread message": "未讀訊息",
+    "Value": "值",
+    "View plan": "檢視計畫",
+    "Worker": "工作者",
+    "You're all caught up": "您已處理完所有事項",
+    "Your Dynatrace environment URL": "您的 Dynatrace 環境 URL",
+    "Your organization has run out of Antigravity funds. Prompt generation is paused until your administrator adds funds.": "貴組織的 Antigravity 資金已用盡。在您的管理員儲值之前，提示生成將暫停。",
+    "Your quota for this model has been reached.": "您已達此模型的配額上限。",
+    "Plugins are unavailable until your organization's policy loads.": "在您的組織政策載入前，無法使用外掛程式。",
+    "Plugins are disabled by your organization.": "您的組織已停用外掛程式。",
+    "The plugin marketplace is disabled by your organization.": "您的組織已停用外掛程式市集。",
+    "Folders cannot be attached": "無法附加資料夾",
+    "Attachments are currently disabled": "目前已停用附件功能",
+    "Sending is currently disabled": "目前已停用傳送功能",
+    "Remove attachments before sending": "傳送前請先移除附件",
+    "Waiting for attachments to finish uploading…": "正在等待附件完成上傳…",
+    "Remove or retry failed attachments before sending": "傳送前請先移除或重試失敗的附件",
+    "Type a message to send": "輸入要傳送的訊息",
+    "Type a message or attach an image to send": "輸入訊息或附加圖片以傳送",
+    "Unable to load preview media.": "無法載入預覽媒體。",
+    "Loading Remote Control QR code…": "正在載入遠端控制 QR 碼…",
+    "Value is required.": "值為必填。",
+    "Key is required.": "索引鍵為必填。",
+    "Secret value is required.": "密鑰值為必填。",
+    "At least one allowed host is required.": "至少需要一個允許的主機。",
+    "Name is required.": "名稱為必填。",
+    "Add Environment Variable": "新增環境變數",
+    "Add Network Secret": "新增網路密鑰",
+    "New secret value": "新的密鑰值",
+    "Paste secret key (hidden after saving)": "貼上密鑰（儲存後隱藏）",
+    "Header prefix (optional)": "標頭前置詞（選填）",
+    "Env var (optional)": "環境變數（選填）",
+    "No environment variables saved for this project yet.": "此專案尚未儲存任何環境變數。",
+    "No global environment variables saved yet.": "尚未儲存任何全域環境變數。",
+    "No network secrets saved for this project yet.": "此專案尚未儲存任何網路密鑰。",
+    "No global network secrets saved yet.": "尚未儲存任何全域網路密鑰。",
+    "Required by your organization": "您的組織要求啟用",
+    "Settings search results": "設定搜尋結果",
+    "Group chat · Thread": "群組聊天 · 討論串",
+    "Link copied to clipboard": "連結已複製到剪貼簿",
+    "Load more results": "載入更多結果",
+    "Plugin installation is not available.": "無法安裝外掛程式。",
+    "Bundle installation is not available.": "無法安裝套件組合。",
+    "Bundle membership updates are not available.": "無法更新套件組合成員。",
+    "Plugin removal is not available.": "無法移除外掛程式。",
+    "You have exhausted your capacity on this model.": "您已用盡此模型的容量。",
+    "You have exhausted your quota on this model.": "您已用盡此模型的配額。",
+    "Our servers are experiencing high traffic right now, please try again in a minute.": "我們的伺服器目前流量過高，請稍候片刻再試。",
+    "Agent execution terminated due to error.": "代理程式因發生錯誤而終止執行。",
+    "Select model, current": "選取模型，目前為",
+    "Upgrade for access": "升級即可使用",
+    "Disabled by your organization": "已被您的組織停用",
+    "Needs permission to continue.": "需要權限才能繼續。",
+    "Ready to review": "可供審查",
+    "Ready for your review and sign-off.": "可供您審查並簽核。",
+    "Document created and ready to review.": "文件已建立，可供審查。",
+    "Published site ready to view.": "已發佈的網站可供檢視。",
+    "Deliverable ready to review.": "交付成果可供審查。",
+    "Scheduled run is waiting for your input.": "排程執行正在等待您的輸入。",
+    "Scheduled automation is running now.": "排程自動化目前正在執行中。",
+    "Scheduled run finished.": "排程執行已完成。",
+    "Cloud automation credentials expired — re-authorize to resume scheduled runs.": "雲端自動化憑證已過期 — 請重新授權以繼續排程執行。",
+    "Cloud automation credentials expire soon — renew to keep runs going.": "雲端自動化憑證即將到期 — 請更新憑證以維持排程執行。",
+    "Subagent is blocked and needs your decision.": "子代理程式已受阻，需要您的決定。",
+    "Subagent stopped with an error before finishing.": "子代理程式在完成前因錯誤而停止。",
+    "Side Question Conversation Log": "側邊提問對話記錄",
+    "Subagent needs approval": "子代理程式需要核准",
+    "Creating git worktree for the forked conversation...": "正在為分出的對話建立 Git 工作樹...",
+    "<> Saving...": "<> 正在儲存...",
+    "<> Loading...": "<> 正在載入...",
+    "Include Jetski default customizations": "包含 Jetski 預設自訂",
+    "Device name": "裝置名稱",
+    "Enable sounds for agent": "為代理程式啟用音效",
+    "Enable notifications for agent": "為代理程式啟用通知",
+    "Conversation steps": "對話步驟",
+    "Custom context menus": "自訂內容功能表",
+    "Screen reader mode": "螢幕閱讀器模式",
+    "Conversation width": "對話寬度",
+    "Terminal placement": "終端機位置",
+    "Markdown artifact width": "Markdown Artifact 寬度",
+    "Context and quota indicator": "上下文與配額指示器",
+    "Open links in": "連結開啟方式",
+    "Enable browser agent": "啟用瀏覽器代理程式",
+    "Browser JavaScript execution policy": "瀏覽器 JavaScript 執行政策",
+    "Prevent sleep": "防止休眠",
+    "Keep in menu bar": "保留在選單列",
+    "Automatic check for updates": "自動檢查更新",
+    "Delete all Remote Agents data": "刪除所有遠端代理程式資料",
+    "Marketing emails": "行銷電子郵件",
+    "Your plan": "您的方案",
+    "Google One referral": "Google One 推薦",
+    "Project required": "需要專案",
+    "License required": "需要授權",
+    "Notification settings": "通知設定",
+    "Browsing data": "瀏覽資料",
+    "Cookies the built-in browser stores for each site. Deleting a site's cookies usually signs you out of it. Other site data (local storage, IndexedDB, cache) is cleared only by Browsing data → Clear.": "內建瀏覽器為各網站儲存的 Cookie。刪除網站的 Cookie 通常會將您從該網站登出。其他網站資料（本機儲存空間、IndexedDB、快取）僅能透過「瀏覽資料」→「清除」來清除。",
+    "Browser actuation rules": "瀏覽器動作執行規則",
+    "Operating system": "作業系統",
+    "Host environment": "主機環境",
+    "User type": "使用者類型",
+    "Your plan:": "您的方案：",
+    "Enable AI credit overages": "允許 AI 額度超額使用",
+    "VS Code keyboard shortcuts": "VS Code 鍵盤快速鍵",
+    "Build With Google plugins": "使用 Google 外掛程式建構",
+    "Manage hooks": "管理掛鉤",
+    "Updating": "更新中",
+    "Manage permissions": "管理權限",
+    "#1 Primary": "#1 主要",
+    "Add target": "新增目標",
+    "Agent goal": "代理程式目標",
+    "Agent name": "代理程式名稱",
+    "Allowed by you": "由您允許",
+    "Answered in chat": "已在對話中回覆",
+    "Application Menu": "應用程式選單",
+    "Applied": "已套用",
+    "Auto-detect (browser defaults)": "自動偵測（瀏覽器預設值）",
+    "Automatically pin conversations when you send a message. Unpin as needed to keep your Pinned list focused.": "傳送訊息時自動固定對話。您可以視需要取消固定，讓「已固定」清單保持精簡。",
+    "Available dictation languages": "可用的聽寫語言",
+    "background work": "背景工作",
+    "can now": "現在可以",
+    "Changes plugins can make without asking.": "外掛程式無需詢問即可進行的變更。",
+    "Chosen": "已選取",
+    "Click items to multi-select · Drag or ‹/› pills to reorder": "按一下項目即可複選 · 拖曳或使用標籤上的 ‹/› 重新排序",
+    "Clone from Remote": "從遠端複製",
+    "Clone from This Computer": "從此電腦複製",
+    "Clone locally": "複製到本機",
+    "Cloning locally…": "正在複製到本機…",
+    "Cloud conversation": "雲端對話",
+    "Cloud Conversation": "雲端對話",
+    "Constrain voice dictation to selected languages in priority order. Leave empty to auto-detect.": "依優先順序將語音聽寫限制在所選語言。留空則自動偵測。",
+    "Continue as a new conversation": "以新對話繼續",
+    "Continue in Current Workspace": "在目前工作區中繼續",
+    "Continue in New Workspace": "在新工作區中繼續",
+    "Continue in Shared Workspace": "在共用工作區中繼續",
+    "Create Agent": "建立代理程式",
+    "Default (Gemini Pro)": "預設（Gemini Pro）",
+    "Default uses server-managed routing and Orchestrator quota. Custom pins specific models for orchestration and execution.": "「預設」會使用伺服器管理的路由與 Orchestrator 配額。「自訂」則會為協調與執行固定特定模型。",
+    "Dictation language options": "聽寫語言選項",
+    "Dictation languages": "聽寫語言",
+    "Dismissed": "已關閉",
+    "e.g., chromium/chromium/src": "例如 chromium/chromium/src",
+    "Failed": "失敗",
+    "from a plugin": "來自外掛程式",
+    "From a plugin": "來自外掛程式",
+    "Git-on-Borg repository used when creating a new Cog workspace from your initial prompt (e.g., chromium/chromium/src or android/platform/superproject).": "建立新 Cog 工作區時，會依據您的初始提示使用此 Git-on-Borg 存放庫（例如 chromium/chromium/src 或 android/platform/superproject）。",
+    "Inbox": "收件匣",
+    "Inbox Mode": "收件匣模式",
+    "Included with plugin": "隨外掛程式附帶",
+    "Keep running conversations in a separate Working section instead of in the Inbox.": "將執行中的對話保留在獨立的「處理中」區段，而非放在「收件匣」中。",
+    "Loading newer messages…": "正在載入較新的訊息…",
+    "Locked while grouped by Status": "依狀態分組時已鎖定",
+    "Matches this automation's active identity.": "符合此自動化目前使用的身分。",
+    "Model selection": "模型選擇",
+    "Move": "移動",
+    "Move Conversation": "移動對話",
+    "Move idle Inbox conversations to Resolved automatically after the selected time.": "在選取的時間後，自動將閒置的收件匣對話移至「已解決」。",
+    "Moved to Resolved.": "已移至「已解決」。",
+    "Name unavailable": "無法取得名稱",
+    "Never": "永不",
+    "New agent": "新增代理程式",
+    "New Agent": "新增代理程式",
+    "New Remote Project": "新增遠端專案",
+    "No agents": "沒有代理程式",
+    "No longer active": "已不再作用",
+    "Nothing is always allowed. You'll be asked before this plugin makes changes.": "目前沒有設為「永遠允許」的項目。此外掛程式進行變更前會先詢問您。",
+    "Open with": "開啟方式",
+    "Orchestrator model selection": "Orchestrator 模型選擇",
+    "Permission": "權限",
+    "Permission decision": "權限決定",
+    "Plugin permissions": "外掛程式權限",
+    "Provisioning": "佈建中",
+    "Reset to auto": "重設為自動",
+    "Resolve": "解決",
+    "Resolve conversation": "解決對話",
+    "Resolved": "已解決",
+    "Return to Inbox": "移回收件匣",
+    "Revoke all": "全部撤銷",
+    "Search by name or username": "依名稱或使用者名稱搜尋",
+    "Search Hosts…": "搜尋主機…",
+    "Search identities": "搜尋身分",
+    "Search languages to add (e.g. English, Spanish, 中文, yue)...": "搜尋要新增的語言（例如 English、Spanish、中文、yue）...",
+    "Search Repositories…": "搜尋存放庫…",
+    "Selected dictation languages": "已選取的聽寫語言",
+    "Self": "自己",
+    "Self-watch target presets": "自我監看目標預設項目",
+    "Show Automations": "顯示自動化",
+    "Show Plugins": "顯示外掛程式",
+    "Stalled": "已停滯",
+    "Subtitle": "副標題",
+    "Text viewer": "文字檢視器",
+    "These come with the plugin and can't be revoked.": "這些項目隨附於外掛程式，無法撤銷。",
+    "Toggle language list": "切換語言清單",
+    "Type your own answer": "輸入您自己的回答",
+    "Waiting for approval to grant administrator access": "等待核准授與系統管理員存取權限",
+    "What should this agent accomplish?": "您希望此代理程式完成什麼目標？",
+    "Working Section": "處理中區段",
+    "Error starting sign-in: this host can't start it": "啟動登入時發生錯誤：此主機無法啟動登入",
+    "Yes, allow in this conversation": "是，在此對話中允許",
+    "Yes, always allow in this project": "是，在此專案中一律允許",
+    "Yes, always allow": "是，一律允許",
+    "Yes, allow downloads from": "是，允許下載自",
+    "Yes, allow for this task": "是，在此任務中允許",
+    "Yes, save rule for '": "是，儲存規則：'",
+    "Yes, and always allow '": "是，且一律允許 '",
+    "Yes, always allow downloads from": "是，一律允許下載自",
+    "Switch to default text direction": "切換為預設文字方向",
+    "Switch to RTL text direction": "切換為 RTL 文字方向",
+    "Allowed in this conversation": "在此對話中允許",
+    "Always allowed in this project": "在此專案中一律允許",
+    "Returned conversation to Inbox": "已將對話移回收件匣",
+    "Permissions cannot be changed while the agent is running": "代理程式執行期間無法變更權限",
+    "Applies to /btw and messages sent after this turn": "適用於 /btw 及此回合後傳送的訊息",
+    "Applies to messages sent after this turn": "適用於此回合後傳送的訊息",
+    "Sends after background work finishes.": "背景工作完成後傳送。",
+    "Agent finished. Queued messages send after background work finishes.": "代理程式已完成。佇列中的訊息將於背景工作完成後傳送。",
+    "No MCP servers available.": "沒有可用的 MCP 伺服器。",
+    "Couldn't create the agent. Try again.": "無法建立代理程式。請再試一次。",
+    "Searching older messages": "正在搜尋更早的訊息",
+    "Loading newer messages": "正在載入較新的訊息",
+    "All caught up": "已全部處理完畢",
+    "Continue as a New Conversation": "以新對話繼續",
+    "Cannot continue as a new conversation during Battle Mode — end the battle first": "對戰模式期間無法以新對話繼續 — 請先結束對戰",
+    "Cannot continue a subagent's side question as a new conversation": "無法將子代理程式的側邊提問以新對話繼續",
+    "Cannot continue as a new conversation while side question is running": "側邊提問執行期間無法以新對話繼續",
+    "Incompatible event type": "不相容的事件類型",
+    "Missing required field": "缺少必填欄位",
+    "Combined filter clauses share no compatible event type": "組合的篩選條件沒有共通的相容事件類型",
+    "Command: <>": "指令：<>",
+    "<>Loading messages…": "<>正在載入訊息…",
+    "<>Loading newer messages…": "<>正在載入較新的訊息…",
+    "<>Required": "<>必填",
+    "Instructions<>": "指示<>",
+    "Trigger<>": "觸發條件<>",
+    "When should it run?<>": "應在何時執行？<>"
   }
 }

@@ -771,6 +771,72 @@
       }
     },
     {
+      "id": "s153",
+      "pattern": "^Are you sure you want to delete <>\\? (?:Deleted environment variables cannot be recovered\\.|Deleted secrets cannot be recovered\\.)$",
+      "template": "<> öğesini silmek istediğinizden emin misiniz? Silinen ortam değişkenleri kurtarılamaz.",
+      "sample": "Are you sure you want to delete <>? Deleted environment variables cannot be recovered.",
+      "scope": "sentence"
+    },
+    {
+      "id": "s154",
+      "pattern": "^No settings match “(.+?)”$",
+      "template": "“{1}” ile eşleşen ayar yok",
+      "sample": "No settings match “1”",
+      "scope": "sentence"
+    },
+    {
+      "id": "s155",
+      "pattern": "^Searching (.+?) loaded (?:message|messages) — older history available$",
+      "template": "Yüklenen {1} mesajda aranıyor — daha eski geçmiş mevcut",
+      "sample": "Searching 1 loaded message — older history available",
+      "scope": "sentence"
+    },
+    {
+      "id": "s156",
+      "pattern": "^No messages matching “(.+?)”(?: in loaded messages\\.|\\.)$",
+      "template": "Yüklenen mesajlarda “{1}” ile eşleşen mesaj yok.",
+      "sample": "No messages matching “1” in loaded messages.",
+      "scope": "sentence"
+    },
+    {
+      "id": "s162",
+      "pattern": "^Show all \\((.+?) hidden\\)$",
+      "template": "Tümünü göster ({1} gizli)",
+      "sample": "Show all (1 hidden)",
+      "scope": "sentence"
+    },
+    {
+      "id": "s158",
+      "pattern": "^Restore (.+?) cleared$",
+      "template": "Temizlenen {1} öğeyi geri yükle",
+      "sample": "Restore 1 cleared",
+      "scope": "sentence"
+    },
+    {
+      "id": "s159",
+      "pattern": "^(Worker) spawned from <>\\.$",
+      "template": "{1}, <> tarafından başlatıldı.",
+      "sample": "Worker spawned from <>.",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_159_1"
+      }
+    },
+    {
+      "id": "s160",
+      "pattern": "^Reset \\((.+?) cleared\\)$",
+      "template": "Sıfırla ({1} temizlendi)",
+      "sample": "Reset (1 cleared)",
+      "scope": "sentence"
+    },
+    {
+      "id": "s161",
+      "pattern": "^Hide non-admin \\((.+?)\\)$",
+      "template": "Yönetici olmayanları gizle ({1})",
+      "sample": "Hide non-admin (1)",
+      "scope": "sentence"
+    },
+    {
       "id": "greet1",
       "pattern": "^Hey (.+?), what should we build today\\?$",
       "template": "Merhaba {1}, bugün ne inşa edelim?",
@@ -4024,6 +4090,390 @@
       "sample": "Open @worker-1"
     },
     {
+      "id": "ui1_",
+      "pattern": "^(.+?) — restore split view$",
+      "template": "{1} — bölünmüş görünümü geri yükle",
+      "sample": "X — restore split view"
+    },
+    {
+      "id": "ui2_",
+      "pattern": "^(.+?) \\((.+?)\\), click to remove your reaction$",
+      "template": "{1} ({2}), tepkinizi kaldırmak için tıklayın",
+      "sample": "X (X), click to remove your reaction"
+    },
+    {
+      "id": "ui3_",
+      "pattern": "^(.+?) needing your input$",
+      "template": "Girdinizi bekleyen {1}",
+      "sample": "X needing your input"
+    },
+    {
+      "id": "ui4_",
+      "pattern": "^(.+?) of (.+?) steps done$",
+      "template": "{2} adımdan {1} tanesi tamamlandı",
+      "sample": "X of X steps done"
+    },
+    {
+      "id": "ui19_",
+      "pattern": "^You reacted with (.+?)$",
+      "template": "{1} ile tepki verdiniz",
+      "sample": "You reacted with X"
+    },
+    {
+      "id": "ui5_",
+      "pattern": "^(.+?) reacted with (.+?)$",
+      "template": "{1}, {2} ile tepki verdi",
+      "sample": "X reacted with X"
+    },
+    {
+      "id": "ui6_",
+      "pattern": "^(.+?)\\. Managed by your organization\\.$",
+      "template": "{1}. Kuruluşunuz tarafından yönetilir.",
+      "sample": "X. Managed by your organization."
+    },
+    {
+      "id": "ui7_",
+      "pattern": "^(.+?)\\. Managed by your organization\\. Disabling the bundle turns off its plugins\\.$",
+      "template": "{1}. Kuruluşunuz tarafından yönetilir. Paketi devre dışı bırakmak eklentilerini kapatır.",
+      "sample": "X. Managed by your organization. Disabling the bundle turns off its plugins."
+    },
+    {
+      "id": "ui8_",
+      "pattern": "^Copied link to (.+?)$",
+      "template": "{1} bağlantısı kopyalandı",
+      "sample": "Copied link to X"
+    },
+    {
+      "id": "ui9_",
+      "pattern": "^Copy link to (.+?)$",
+      "template": "{1} bağlantısını kopyala",
+      "sample": "Copy link to X"
+    },
+    {
+      "id": "ui10_",
+      "pattern": "^Couldn't load plugin configuration: (.+?)$",
+      "template": "Eklenti yapılandırması yüklenemedi: {1}",
+      "sample": "Couldn't load plugin configuration: X"
+    },
+    {
+      "id": "ui11_",
+      "pattern": "^Create plugin, (.+?)$",
+      "template": "Eklenti oluştur, {1}",
+      "sample": "Create plugin, X"
+    },
+    {
+      "id": "ui12_",
+      "pattern": "^Remove (.+?) reaction$",
+      "template": "{1} tepkisini kaldır",
+      "sample": "Remove X reaction"
+    },
+    {
+      "id": "ui13_",
+      "pattern": "^Reply in thread to (.+?)$",
+      "template": "Konu dizisinde {1} kişisine yanıt ver",
+      "sample": "Reply in thread to X"
+    },
+    {
+      "id": "ui14_",
+      "pattern": "^Retry loading (.+?) configuration$",
+      "template": "{1} yapılandırmasını yüklemeyi yeniden dene",
+      "sample": "Retry loading X configuration"
+    },
+    {
+      "id": "ui15_",
+      "pattern": "^Retry uploading (.+?)$",
+      "template": "{1} yüklemesini yeniden dene",
+      "sample": "Retry uploading X"
+    },
+    {
+      "id": "ui16_",
+      "pattern": "^Show in Sidebar \\((.+?)/(.+?)\\)$",
+      "template": "Kenar çubuğunda göster ({1}/{2})",
+      "sample": "Show in Sidebar (X/X)"
+    },
+    {
+      "id": "ui17_",
+      "pattern": "^Upload failed for (.+?)$",
+      "template": "{1} yüklenemedi",
+      "sample": "Upload failed for X"
+    },
+    {
+      "id": "ui18_",
+      "pattern": "^View (.+?) full screen$",
+      "template": "{1} öğesini tam ekranda görüntüle",
+      "sample": "View X full screen"
+    },
+    {
+      "id": "w1__",
+      "pattern": "^Scroll to Bottom \\((.+?) unread\\)$",
+      "template": "En alta kaydır ({1} okunmamış)",
+      "sample": "Scroll to Bottom (X unread)"
+    },
+    {
+      "id": "w2__",
+      "pattern": "^Maximum (.+?) attachments reached$",
+      "template": "En fazla {1} ek sınırına ulaşıldı",
+      "sample": "Maximum X attachments reached"
+    },
+    {
+      "id": "w5__",
+      "pattern": "^Open ([^a-z\\s].*?|\\S+?) preview ([^a-z\\s].*?|\\S+?) of ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} önizlemesini aç ({2} / {3})",
+      "sample": "Open X preview X of X"
+    },
+    {
+      "id": "w6__",
+      "pattern": "^Environment variable \"(.+?)\" is reserved by the system and cannot be used\\. Choose a different key\\.$",
+      "template": "\"{1}\" ortam değişkeni sistem tarafından ayrılmıştır ve kullanılamaz. Farklı bir anahtar seçin.",
+      "sample": "Environment variable \"X\" is reserved by the system and cannot be used. Choose a different key."
+    },
+    {
+      "id": "w7__",
+      "pattern": "^Environment variable \"(.+?)\" is reserved by the system and cannot be used\\. Choose a different name\\.$",
+      "template": "\"{1}\" ortam değişkeni sistem tarafından ayrılmıştır ve kullanılamaz. Farklı bir ad seçin.",
+      "sample": "Environment variable \"X\" is reserved by the system and cannot be used. Choose a different name."
+    },
+    {
+      "id": "w10__",
+      "pattern": "^Replace environment variable: (.+?)$",
+      "template": "Ortam değişkenini değiştir: {1}",
+      "sample": "Replace environment variable: X"
+    },
+    {
+      "id": "w11__",
+      "pattern": "^Replace secret: (.+?)$",
+      "template": "Gizli anahtarı değiştir: {1}",
+      "sample": "Replace secret: X"
+    },
+    {
+      "id": "w12__",
+      "pattern": "^No settings match ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} ile eşleşen ayar yok",
+      "sample": "No settings match X"
+    },
+    {
+      "id": "w18__",
+      "pattern": "^Your quota for ([^a-z\\s].*?|\\S+?) resets ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "{1} kotanız {2} sıfırlanır.",
+      "sample": "Your quota for X resets X."
+    },
+    {
+      "id": "w19_",
+      "pattern": "^Your quota for (.+?) has been reached\\.$",
+      "template": "{1} kotanıza ulaşıldı.",
+      "sample": "Your quota for X has been reached."
+    },
+    {
+      "id": "w20_",
+      "pattern": "^Hid ([^a-z\\s].*?|\\S+?) from sidebar$",
+      "template": "{1} kenar çubuğundan gizlendi",
+      "sample": "Hid X from sidebar"
+    },
+    {
+      "id": "w22_",
+      "pattern": "^Screenshot for ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} için ekran görüntüsü",
+      "sample": "Screenshot for X"
+    },
+    {
+      "id": "w24_",
+      "pattern": "^Running “(.+?)” now$",
+      "template": "“{1}” şimdi çalıştırılıyor",
+      "sample": "Running “X” now"
+    },
+    {
+      "id": "w25_",
+      "pattern": "^Run failed: (.+?)$",
+      "template": "Çalıştırma başarısız: {1}",
+      "sample": "Run failed: X"
+    },
+    {
+      "id": "w26_",
+      "pattern": "^Automation error: (.+?)$",
+      "template": "Otomasyon hatası: {1}",
+      "sample": "Automation error: X"
+    },
+    {
+      "id": "envVarUsedByKindLabel",
+      "pattern": "^Environment variable \"(.+?)\" is already used by (an Environment Variable|a Network Secret) \\(\"(.+?)\"\\) in this scope\\. Choose a different (key|name) or delete the existing credential\\.$",
+      "template": "\"{1}\" ortam değişkeni bu kapsamda {2} (\"{3}\") tarafından zaten kullanılıyor. Farklı bir {4} seçin veya mevcut kimlik bilgisini silin.",
+      "replace": {
+        "2": "credentialKind",
+        "4": "credentialField"
+      },
+      "sample": "Environment variable \"API_KEY\" is already used by a Network Secret (\"OpenAI\") in this scope. Choose a different key or delete the existing credential."
+    },
+    {
+      "id": "envVarUsedByKind",
+      "pattern": "^Environment variable \"(.+?)\" is already used by (an Environment Variable|a Network Secret) in this scope\\. Choose a different (key|name) or delete the existing credential\\.$",
+      "template": "\"{1}\" ortam değişkeni bu kapsamda {2} tarafından zaten kullanılıyor. Farklı bir {3} seçin veya mevcut kimlik bilgisini silin.",
+      "replace": {
+        "2": "credentialKind",
+        "3": "credentialField"
+      },
+      "sample": "Environment variable \"API_KEY\" is already used by an Environment Variable in this scope. Choose a different name or delete the existing credential."
+    },
+    {
+      "id": "envVarUsedByLabel",
+      "pattern": "^Environment variable \"(.+?)\" is already used by \"(.+?)\" in this scope\\. Choose a different (key|name) or replace the existing credential\\.$",
+      "template": "\"{1}\" ortam değişkeni bu kapsamda \"{2}\" tarafından zaten kullanılıyor. Farklı bir {3} seçin veya mevcut kimlik bilgisini değiştirin.",
+      "replace": {
+        "3": "credentialField"
+      },
+      "sample": "Environment variable \"API_KEY\" is already used by \"OpenAI\" in this scope. Choose a different key or replace the existing credential."
+    },
+    {
+      "id": "envVarUsedByOther",
+      "pattern": "^Environment variable \"(.+?)\" is already used by another credential in this scope\\. Choose a different (key|name) or replace the existing credential\\.$",
+      "template": "\"{1}\" ortam değişkeni bu kapsamda başka bir kimlik bilgisi tarafından zaten kullanılıyor. Farklı bir {2} seçin veya mevcut kimlik bilgisini değiştirin.",
+      "replace": {
+        "2": "credentialField"
+      },
+      "sample": "Environment variable \"API_KEY\" is already used by another credential in this scope. Choose a different name or replace the existing credential."
+    },
+    {
+      "id": "agentsWorkingQuietly",
+      "pattern": "^(\\d+) agents? (?:is|are) working quietly in the background\\. Anything that needs your input will show up here\\.$",
+      "template": "{1} ajan arka planda sessizce çalışıyor. Girdinizi gerektiren her şey burada görünecektir.",
+      "sample": "2 agents are working quietly in the background. Anything that needs your input will show up here."
+    },
+    {
+      "id": "ui1__",
+      "pattern": "^(.+?) \\(excluded by current filter\\)$",
+      "template": "{1} (geçerli filtre tarafından hariç tutuldu)",
+      "sample": "X (excluded by current filter)"
+    },
+    {
+      "id": "ui2__",
+      "pattern": "^(.+?) \\(incompatible with current filter\\)$",
+      "template": "{1} (geçerli filtreyle uyumsuz)",
+      "sample": "X (incompatible with current filter)"
+    },
+    {
+      "id": "ui3__",
+      "pattern": "^(.+?) waiting on you$",
+      "template": "{1} sizden yanıt bekliyor",
+      "sample": "X waiting on you"
+    },
+    {
+      "id": "ui4__",
+      "pattern": "^All (.+?) will be revoked\\. The plugin will ask before doing this again\\.$",
+      "template": "Tüm {1} iptal edilecek. Eklenti bunu tekrar yapmadan önce soracaktır.",
+      "sample": "All X will be revoked. The plugin will ask before doing this again."
+    },
+    {
+      "id": "ui5__",
+      "pattern": "^Available AI credits: (.+?)$",
+      "template": "Kullanılabilir AI kredisi: {1}",
+      "sample": "Available AI credits: X"
+    },
+    {
+      "id": "ui6__",
+      "pattern": "^Move this conversation to \"(.+?)\"\\?$",
+      "template": "Bu konuşma \"{1}\" konumuna taşınsın mı?",
+      "sample": "Move this conversation to \"X\"?"
+    },
+    {
+      "id": "ui7__",
+      "pattern": "^Move to (.+?)$",
+      "template": "{1} konumuna taşı",
+      "sample": "Move to X"
+    },
+    {
+      "id": "ui8__",
+      "pattern": "^Remove from (.+?)$",
+      "template": "{1} içinden kaldır",
+      "sample": "Remove from X"
+    },
+    {
+      "id": "ui9__",
+      "pattern": "^Remove this conversation from its (.+?)\\?$",
+      "template": "Bu konuşma bağlı olduğu {1} içinden kaldırılsın mı?",
+      "sample": "Remove this conversation from its X?"
+    },
+    {
+      "id": "ui10__",
+      "pattern": "^Revoke all: (.+?)$",
+      "template": "Tümünü iptal et: {1}",
+      "sample": "Revoke all: X"
+    },
+    {
+      "id": "ui11__",
+      "pattern": "^Waiting for approval to (.+?)(.+?)$",
+      "template": "{1}{2} için onay bekleniyor",
+      "sample": "Waiting for approval to XX"
+    },
+    {
+      "id": "w1___",
+      "pattern": "^Allowed in ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} içinde izin verildi",
+      "sample": "Allowed in X"
+    },
+    {
+      "id": "w2___",
+      "pattern": "^Error signing in to MCP server: (.+?)$",
+      "template": "MCP sunucusunda oturum açma hatası: {1}",
+      "sample": "Error signing in to MCP server: X"
+    },
+    {
+      "id": "w3__",
+      "pattern": "^Error starting sign-in: (.+?)$",
+      "template": "Oturum açma başlatılırken hata oluştu: {1}",
+      "sample": "Error starting sign-in: X"
+    },
+    {
+      "id": "w4_",
+      "pattern": "^File exceeds 262144 bytes \\((.+?) bytes\\)$",
+      "template": "Dosya 262144 baytı aşıyor ({1} bayt)",
+      "sample": "File exceeds 262144 bytes (X bytes)"
+    },
+    {
+      "id": "w5___",
+      "pattern": "^Selected event types \\((.+?)\\) share no compatible target field$",
+      "template": "Seçili olay türleri ({1}) uyumlu ortak bir hedef alan paylaşmıyor",
+      "sample": "Selected event types (X) share no compatible target field"
+    },
+    {
+      "id": "w6___",
+      "pattern": "^Filter does not apply to (.+?) \\(supported on (.+?)\\)$",
+      "template": "Filtre {1} için geçerli değil ({2} üzerinde desteklenir)",
+      "sample": "Filter does not apply to X (supported on X)"
+    },
+    {
+      "id": "w7___",
+      "pattern": "^Filter only applies to ([^a-z\\s].*?|\\S+?)$",
+      "template": "Filtre yalnızca {1} için geçerlidir",
+      "sample": "Filter only applies to X"
+    },
+    {
+      "id": "w8__",
+      "pattern": "^Matches ([^a-z\\s].*?|\\S+?) of ([^a-z\\s].*?|\\S+?) event types$",
+      "template": "{2} olay türünden {1} tanesiyle eşleşiyor",
+      "sample": "Matches X of X event types"
+    },
+    {
+      "id": "pluginAllowThis",
+      "pattern": "^Allow this plugin to (.+?)\\?$",
+      "template": "Bu eklentinin şu işlemi yapmasına izin verilsin mi: {1}?",
+      "sample": "Allow this plugin to read your files?"
+    },
+    {
+      "id": "pluginAllowNamed",
+      "pattern": "^Allow the (.+?) plugin to (.+?)\\?$",
+      "flags": "i",
+      "template": "{1} eklentisinin şu işlemi yapmasına izin verilsin mi: {2}?",
+      "sample": "Allow the GitHub plugin to open pull requests?"
+    },
+    {
+      "id": "requiredToAction",
+      "pattern": "^Required to (save|create): (.+?)$",
+      "template": "{1} için gerekli: {2}",
+      "replace": {
+        "1": "requiredAction"
+      },
+      "sample": "Required to save: Name, Trigger"
+    },
+    {
       "id": "s11",
       "pattern": "^Clear(\\s*[^A-Za-z\\s].*?)$",
       "template": "Temizle{1}",
@@ -4372,6 +4822,41 @@
       "template": "Kimlik: {1}",
       "sample": "ID: 1",
       "scope": "sentence"
+    },
+    {
+      "id": "s157",
+      "pattern": "^Show all \\((.+?)\\)$",
+      "template": "Tümünü göster ({1})",
+      "sample": "Show all (1)",
+      "scope": "sentence"
+    },
+    {
+      "id": "s163",
+      "pattern": "^Your plan: (.+?)$",
+      "template": "Planınız: {1}",
+      "sample": "Your plan: 1",
+      "scope": "sentence"
+    },
+    {
+      "id": "s164",
+      "pattern": "^([^a-z\\s].*?|\\S+?) can now ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} artık şu işlemi yapabilir: {2}",
+      "sample": "1 can now 1",
+      "scope": "sentence"
+    },
+    {
+      "id": "s165",
+      "pattern": "^([^a-z\\s].*?|\\S+?) waiting$",
+      "template": "{1} bekliyor",
+      "sample": "1 waiting",
+      "scope": "sentence"
+    },
+    {
+      "id": "s167",
+      "pattern": "^Target([^A-Za-z].*?)$",
+      "template": "Hedef{1}",
+      "sample": "Target1",
+      "scope": "sentence"
     }
   ],
   "valueMaps": {
@@ -4426,6 +4911,21 @@
       "view.html is over 64 KB": "view.html 64 KB boyutunu aşıyor",
       "no view.html yet": "henüz view.html yok",
       "loading the narrator view": "anlatıcı görünümü yükleniyor"
+    },
+    "s_159_1": {
+      "worker": "çalışan"
+    },
+    "credentialKind": {
+      "an Environment Variable": "bir ortam değişkeni",
+      "a Network Secret": "bir ağ gizli anahtarı"
+    },
+    "credentialField": {
+      "key": "anahtar",
+      "name": "ad"
+    },
+    "requiredAction": {
+      "save": "Kaydetmek",
+      "create": "Oluşturmak"
     }
   },
   "valueRules": {
@@ -8941,9 +9441,387 @@
     "Close preview": "Önizlemeyi kapat",
     "Exported swarm graph replay": "Dışa aktarılan sürü grafik tekrarı",
     "Clear filters": "Filtreleri temizle",
+    "— older history available": "— daha eski geçmiş mevcut",
+    ", not available, opens in your browser": ", kullanılamıyor, tarayıcınızda açılır",
+    "(opens in your browser)": "(tarayıcınızda açılır)",
+    "+ Add secret": "+ Gizli anahtar ekle",
+    "+ Add variable": "+ Değişken ekle",
+    "1 reply": "1 yanıt",
+    "Add env secret": "Ortam gizli anahtarı ekle",
+    "Add reaction": "Tepki ekle",
+    "Add secret": "Gizli anahtar ekle",
+    "Add your API key or configuration to use this plugin.": "Bu eklentiyi kullanmak için API anahtarınızı veya yapılandırmanızı ekleyin.",
+    "Administrator access (UAC)": "Yönetici erişimi (UAC)",
+    "Agents Options": "Ajan seçenekleri",
+    "Alert": "Uyarı",
+    "API key for Arize AX": "Arize AX için API anahtarı",
+    "API key for Meshy 3D generation": "Meshy 3D oluşturma için API anahtarı",
+    "Approve & proceed": "Onayla ve devam et",
+    "Approve & run": "Onayla ve çalıştır",
+    "Arize API Key": "Arize API Anahtarı",
+    "Ask anything": "İstediğinizi sorun",
+    "Ask for a follow-up…": "Takip sorusu sorun…",
+    "Attached": "Eklendi",
+    "Auth format": "Kimlik doğrulama biçimi",
+    "Available directly inside your environment. Code running in the environment can read these values.": "Doğrudan ortamınızda kullanılabilir. Ortamda çalışan kod bu değerleri okuyabilir.",
+    "Back to split view": "Bölünmüş görünüme dön",
+    "Bolt": "Şimşek",
+    "Bug": "Hata",
+    "Canceling": "İptal ediliyor",
+    "Close details": "Ayrıntıları kapat",
+    "Close search": "Aramayı kapat",
+    "Close search (Esc)": "Aramayı kapat (Esc)",
+    "Code in the environment can read this value directly. Use Network Secrets for API keys instead.": "Ortamda çalışan kod bu değeri doğrudan okuyabilir. API anahtarları için bunun yerine Ağ Gizli Anahtarlarını kullanın.",
+    "Collapse panel": "Paneli daralt",
+    "Comment on plan": "Plana yorum yap",
+    "Configuration saved.": "Yapılandırma kaydedildi.",
+    "Configure global network secrets and environment variables for your remote environments.": "Uzak ortamlarınız için genel ağ gizli anahtarlarını ve ortam değişkenlerini yapılandırın.",
+    "Configure global network secrets for your remote environments.": "Uzak ortamlarınız için genel ağ gizli anahtarlarını yapılandırın.",
+    "Conversation input": "Konuşma girişi",
+    "Couldn't load plugin configuration.": "Eklenti yapılandırması yüklenemedi.",
+    "Creates a git worktree of this repository, with a working copy of its own.": "Bu deponun kendine ait bir çalışma kopyasına sahip bir git çalışma ağacını oluşturur.",
+    "Delete Environment Variable": "Ortam Değişkenini Sil",
+    "Delete Network Secret": "Ağ Gizli Anahtarını Sil",
+    "Deleted environment variables cannot be recovered.": "Silinen ortam değişkenleri kurtarılamaz.",
+    "Deleted secrets cannot be recovered.": "Silinen gizli anahtarlar kurtarılamaz.",
+    "Deliverable": "Çıktı",
+    "Diff": "Fark",
+    "Document": "Belge",
+    "Enter value": "Değer girin",
+    "Env var": "Ortam değ.",
+    "Environment error": "Ortam hatası",
+    "Environment paused": "Ortam duraklatıldı",
+    "Environment URL": "Ortam URL'si",
+    "Environment Variable": "Ortam Değişkeni",
+    "Environment variables": "Ortam değişkenleri",
+    "Everything here is handled. Switch back to All to see the rest of your stream.": "Buradaki her şey halledildi. Akışınızın geri kalanını görmek için Tümü görünümüne geri dönün.",
+    "Expand full view": "Tam görünümü genişlet",
+    "Expand panel": "Paneli genişlet",
+    "Feeds": "Akışlar",
+    "Filter feed": "Akışı filtrele",
+    "Fork in Current Folder": "Geçerli Klasörde Fork Oluştur",
+    "Fork in New Git Worktree": "Yeni Git Çalışma Ağacında Fork Oluştur",
+    "Full screen": "Tam ekran",
+    "Global (all projects)": "Genel (tüm projeler)",
+    "Google Doc": "Google Dokümanı",
+    "Grant one-time administrator access": "Tek seferlik yönetici erişimi ver",
+    "Grant permission": "İzin ver",
+    "Hide from Sidebar": "Kenar çubuğundan gizle",
+    "Hide link previews": "Bağlantı önizlemelerini gizle",
+    "Hide matching messages list": "Eşleşen mesajlar listesini gizle",
+    "Hide non-admin (": "Yönetici olmayanları gizle (",
+    "Idea": "Fikir",
+    "in loaded messages.": "yüklenen mesajlarda.",
+    "In thread": "Konu içinde",
+    "Input required": "Giriş gerekli",
+    "Inspect": "İncele",
+    "Kept outside your environment and sent only on requests to allowed hosts.": "Ortamınızın dışında tutulur ve yalnızca izin verilen ana bilgisayarlara yapılan isteklerde gönderilir.",
+    "Latest screenshot": "Son ekran görüntüsü",
+    "Link": "Bağlantı",
+    "Load older": "Daha eskileri yükle",
+    "Loading more results…": "Daha fazla sonuç yükleniyor…",
+    "Looks good": "İyi görünüyor",
+    "Mark done": "Tamamlandı olarak işaretle",
+    "Mention suggestions": "Bahsetme önerileri",
+    "Meshy API Key": "Meshy API Anahtarı",
+    "Network Secret": "Ağ Gizli Anahtarı",
+    "Network secrets": "Ağ gizli anahtarları",
+    "New Personal Agent": "Yeni Kişisel Ajan",
+    "New Team Agent": "Yeni Ekip Ajanı",
+    "New value": "Yeni değer",
+    "Next (newer) match (Enter)": "Sonraki (daha yeni) eşleşme (Enter)",
+    "No matches on this page.": "Bu sayfada eşleşme yok.",
+    "No messages matching “": "Şununla eşleşen mesaj yok: “",
+    "No settings match “": "Şununla eşleşen ayar yok: “",
+    "Not available on your plan": "Planınızda kullanılamıyor",
+    "Nothing in this view": "Bu görünümde hiçbir şey yok",
+    "Nothing needs your attention right now. New deliverables, docs, and agent updates will appear here.": "Şu anda ilginizi gerektiren bir şey yok. Yeni çıktılar, belgeler ve ajan güncellemeleri burada görünecektir.",
+    "Open conversation": "Konuşmayı aç",
+    "Open doc": "Belgeyi aç",
+    "Open linked conversation": "Bağlı konuşmayı aç",
+    "Open parent": "Üst öğeyi aç",
+    "Open parent conversation": "Üst konuşmayı aç",
+    "Org recommended": "Kuruluş önerisi",
+    "Org required": "Kuruluş gereksinimi",
+    "Organization prepaid wallet is empty": "Kuruluşun ön ödemeli cüzdanı boş",
+    "Package": "Paket",
+    "parent conversation": "üst konuşma",
+    "Parent thread": "Üst konu",
+    "Parse .env": ".env dosyasını ayrıştır",
+    "Paste .env": ".env yapıştır",
+    "Paste .env entries": ".env girdilerini yapıştır",
+    "Pick →": "Seç →",
+    "Pick this back up…": "Buradan devam et…",
+    "Platform Token": "Platform Token'ı",
+    "Previous (older) match (Shift+Enter)": "Önceki (daha eski) eşleşme (Shift+Enter)",
+    "Ready for your review.": "İncelemeniz için hazır.",
+    "Replace Secret": "Gizli anahtarı değiştir",
+    "Replace Variable": "Değişkeni değiştir",
+    "Reply in thread": "Konuda yanıtla",
+    "Reply in Thread": "Konuda yanıtla",
+    "Reply, or approve with changes…": "Yanıtlayın veya değişikliklerle onaylayın…",
+    "Reset (": "Sıfırla (",
+    "Resize details panel": "Ayrıntılar panelini yeniden boyutlandır",
+    "Respond": "Yanıtla",
+    "Resume it to see its git changes.": "git değişikliklerini görmek için devam ettirin.",
+    "Review details": "Ayrıntıları incele",
+    "Rocket": "Roket",
+    "Run error": "Çalıştırma hatası",
+    "Run now": "Şimdi çalıştır",
+    "Save Secret": "Gizli bilgiyi kaydet",
+    "Save Variable": "Değişkeni kaydet",
+    "Saved securely. Secret values are hidden after saving.": "Güvenli bir şekilde kaydedildi. Gizli bilgi değerleri kaydedildikten sonra gizlenir.",
+    "Screenshot": "Ekran görüntüsü",
+    "Search by name or identity…": "Ada veya kimliğe göre ara…",
+    "Search messages in this chat": "Bu sohbetteki mesajlarda ara",
+    "Search messages…": "Mesajlarda ara…",
+    "Search settings": "Ayarlarda ara",
+    "Searching messages…": "Mesajlar aranıyor…",
+    "Sent as a quiet FYI (delivered on next turn without waking agent)": "Sessiz bilgi notu olarak gönderildi (ajanı uyandırmadan sonraki turda iletilir)",
+    "Show all (": "Tümünü göster (",
+    "Show link previews": "Bağlantı önizlemelerini göster",
+    "Show matching messages list": "Eşleşen mesajlar listesini göster",
+    "spawned from": "şuradan başlatıldı",
+    "Steer while it works…": "Çalışırken yönlendirin…",
+    "Subagent worker": "Alt ajan çalışanı",
+    "Thread reply": "Konu yanıtı",
+    "Unread message": "Okunmamış mesaj",
+    "Value": "Değer",
+    "View plan": "Planı görüntüle",
+    "Worker": "Çalışan",
+    "You're all caught up": "Her şeyi incelediniz",
+    "Your Dynatrace environment URL": "Dynatrace ortam URL'niz",
+    "Your organization has run out of Antigravity funds. Prompt generation is paused until your administrator adds funds.": "Kuruluşunuzun Antigravity bakiyesi tükendi. Yöneticiniz bakiye ekleyene kadar istem oluşturma duraklatıldı.",
+    "Your quota for this model has been reached.": "Bu model için kotanıza ulaşıldı.",
+    "Plugins are unavailable until your organization's policy loads.": "Kuruluşunuzun politikası yüklenene kadar eklentiler kullanılamaz.",
+    "Plugins are disabled by your organization.": "Eklentiler kuruluşunuz tarafından devre dışı bırakıldı.",
+    "The plugin marketplace is disabled by your organization.": "Eklenti Marketplace kuruluşunuz tarafından devre dışı bırakıldı.",
+    "Folders cannot be attached": "Klasörler eklenemez",
+    "Attachments are currently disabled": "Ekler şu anda devre dışı",
+    "Sending is currently disabled": "Gönderme şu anda devre dışı",
+    "Remove attachments before sending": "Göndermeden önce ekleri kaldırın",
+    "Waiting for attachments to finish uploading…": "Eklerin yüklenmesinin tamamlanması bekleniyor…",
+    "Remove or retry failed attachments before sending": "Göndermeden önce başarısız ekleri kaldırın veya yeniden deneyin",
+    "Type a message to send": "Göndermek için bir mesaj yazın",
+    "Type a message or attach an image to send": "Göndermek için bir mesaj yazın veya resim ekleyin",
+    "Unable to load preview media.": "Önizleme medyası yüklenemedi.",
+    "Loading Remote Control QR code…": "Uzaktan Kontrol QR kodu yükleniyor…",
+    "Value is required.": "Değer gereklidir.",
+    "Key is required.": "Anahtar gereklidir.",
+    "Secret value is required.": "Gizli değer gereklidir.",
+    "At least one allowed host is required.": "En az bir izin verilen ana bilgisayar gereklidir.",
+    "Name is required.": "Ad gereklidir.",
+    "Add Environment Variable": "Ortam Değişkeni Ekle",
+    "Add Network Secret": "Ağ Gizli Anahtarı Ekle",
+    "New secret value": "Yeni gizli değer",
+    "Paste secret key (hidden after saving)": "Gizli anahtarı yapıştırın (kaydedildikten sonra gizlenir)",
+    "Header prefix (optional)": "Üstbilgi öneki (isteğe bağlı)",
+    "Env var (optional)": "Ortam değişkeni (isteğe bağlı)",
+    "No environment variables saved for this project yet.": "Bu proje için henüz kayıtlı ortam değişkeni yok.",
+    "No global environment variables saved yet.": "Henüz kayıtlı genel ortam değişkeni yok.",
+    "No network secrets saved for this project yet.": "Bu proje için henüz kayıtlı ağ gizli anahtarı yok.",
+    "No global network secrets saved yet.": "Henüz kayıtlı genel ağ gizli anahtarı yok.",
+    "Required by your organization": "Kuruluşunuz tarafından zorunlu tutuluyor",
+    "Settings search results": "Ayarlar arama sonuçları",
+    "Group chat · Thread": "Grup sohbeti · Konu",
+    "Link copied to clipboard": "Bağlantı panoya kopyalandı",
+    "Load more results": "Daha fazla sonuç yükle",
+    "Plugin installation is not available.": "Eklenti yükleme kullanılamıyor.",
+    "Bundle installation is not available.": "Paket yükleme kullanılamıyor.",
+    "Bundle membership updates are not available.": "Paket üyeliği güncellemeleri kullanılamıyor.",
+    "Plugin removal is not available.": "Eklenti kaldırma kullanılamıyor.",
+    "You have exhausted your capacity on this model.": "Bu modeldeki kapasitenizi tükettiniz.",
+    "You have exhausted your quota on this model.": "Bu modeldeki kotanızı tükettiniz.",
+    "Our servers are experiencing high traffic right now, please try again in a minute.": "Sunucularımız şu anda yoğun trafik altında, lütfen bir dakika sonra yeniden deneyin.",
+    "Agent execution terminated due to error.": "Ajan yürütmesi bir hata nedeniyle sonlandırıldı.",
+    "Select model, current": "Model seç, geçerli",
+    "Upgrade for access": "Erişim için yükselt",
+    "Disabled by your organization": "Kuruluşunuz tarafından devre dışı bırakıldı",
+    "Needs permission to continue.": "Devam etmek için izin gerekiyor.",
+    "Ready to review": "İncelemeye hazır",
+    "Ready for your review and sign-off.": "İncelemeniz ve onayınız için hazır.",
+    "Document created and ready to review.": "Belge oluşturuldu ve incelemeye hazır.",
+    "Published site ready to view.": "Yayınlanan site görüntülenmeye hazır.",
+    "Deliverable ready to review.": "Teslim edilecek çalışma incelenmeye hazır.",
+    "Scheduled run is waiting for your input.": "Zamanlanmış çalıştırma girdinizi bekliyor.",
+    "Scheduled automation is running now.": "Zamanlanmış otomasyon şu anda çalışıyor.",
+    "Scheduled run finished.": "Zamanlanmış çalıştırma tamamlandı.",
+    "Cloud automation credentials expired — re-authorize to resume scheduled runs.": "Bulut otomasyonu kimlik bilgilerinin süresi doldu — zamanlanmış çalıştırmaları sürdürmek için yeniden yetkilendirin.",
+    "Cloud automation credentials expire soon — renew to keep runs going.": "Bulut otomasyonu kimlik bilgilerinin süresi yakında dolacak — çalıştırmaların devam etmesi için yenileyin.",
+    "Subagent is blocked and needs your decision.": "Alt ajan engellendi ve kararınızı bekliyor.",
+    "Subagent stopped with an error before finishing.": "Alt ajan tamamlanmadan önce bir hatayla durdu.",
+    "Side Question Conversation Log": "Yan soru konuşma günlüğü",
+    "Subagent needs approval": "Alt ajan onay gerektiriyor",
+    "Creating git worktree for the forked conversation...": "Çatallanmış konuşma için git çalışma ağacı oluşturuluyor...",
+    "<> Saving...": "<> Kaydediliyor...",
+    "<> Loading...": "<> Yükleniyor...",
     "For": "Şunlar için:",
     "Include at least one positive": "En az bir olumlu koşul ekleyin",
     "run in a dedicated": "özel bir ortamda çalışır",
-    "the <>": "<>"
+    "the <>": "<>",
+    "Include Jetski default customizations": "Jetski Varsayılan Özelleştirmelerini Dahil Et",
+    "Device name": "Cihaz Adı",
+    "Enable sounds for agent": "Ajan için sesleri etkinleştir",
+    "Enable notifications for agent": "Ajan için bildirimleri etkinleştir",
+    "Conversation steps": "Konuşma adımları",
+    "Custom context menus": "Özel Bağlam Menüleri",
+    "Screen reader mode": "Ekran okuyucu modu",
+    "Conversation width": "Konuşma Genişliği",
+    "Terminal placement": "Terminal konumu",
+    "Markdown artifact width": "Markdown Yapıt Genişliği",
+    "Context and quota indicator": "Bağlam ve kota göstergesi",
+    "Open links in": "Bağlantıları Şurada Aç",
+    "Enable browser agent": "Tarayıcı ajanını etkinleştir",
+    "Browser JavaScript execution policy": "Tarayıcı JavaScript yürütme ilkesi",
+    "Prevent sleep": "Uykuyu engelle",
+    "Keep in menu bar": "Menü çubuğunda tut",
+    "Automatic check for updates": "Güncellemeleri Otomatik Denetle",
+    "Delete all Remote Agents data": "Tüm Uzak Ajan Verilerini Sil",
+    "Marketing emails": "Pazarlama e-postaları",
+    "Your plan": "Planınız",
+    "Google One referral": "Google One Daveti",
+    "Project required": "Proje Gerekli",
+    "License required": "Lisans Gerekli",
+    "Notification settings": "Bildirim ayarları",
+    "Browsing data": "Gezinti verileri",
+    "Cookies the built-in browser stores for each site. Deleting a site's cookies usually signs you out of it. Other site data (local storage, IndexedDB, cache) is cleared only by Browsing data → Clear.": "Yerleşik tarayıcının her site için depoladığı çerezler. Bir sitenin çerezlerini silmek genellikle o sitedeki oturumunuzu kapatır. Diğer site verileri (yerel depolama, IndexedDB, önbellek) yalnızca Gezinti verileri → Temizle ile temizlenir.",
+    "Browser actuation rules": "Tarayıcı eylem kuralları",
+    "Operating system": "İşletim Sistemi",
+    "Host environment": "Ana Bilgisayar Ortamı",
+    "User type": "Kullanıcı türü",
+    "Your plan:": "Planınız:",
+    "Enable AI credit overages": "Yapay zeka kredisi aşımını etkinleştir",
+    "VS Code keyboard shortcuts": "VS Code klavye kısayolları",
+    "Build With Google plugins": "Google eklentileriyle geliştir",
+    "Manage hooks": "Kancaları Yönet",
+    "Updating": "güncelleniyor",
+    "Manage permissions": "İzinleri Yönet",
+    "#1 Primary": "#1 Birincil",
+    "Add target": "Hedef ekle",
+    "Agent goal": "Ajan hedefi",
+    "Agent name": "Ajan adı",
+    "Allowed by you": "İzin verdikleriniz",
+    "Answered in chat": "Sohbette yanıtlandı",
+    "Application Menu": "Uygulama Menüsü",
+    "Applied": "Uygulandı",
+    "Auto-detect (browser defaults)": "Otomatik algıla (tarayıcı varsayılanları)",
+    "Automatically pin conversations when you send a message. Unpin as needed to keep your Pinned list focused.": "Bir mesaj gönderdiğinizde konuşmaları otomatik olarak sabitleyin. Sabitlenenler listenizi düzenli tutmak için gerektiğinde sabitlemeyi kaldırın.",
+    "Available dictation languages": "Kullanılabilir dikte dilleri",
+    "background work": "arka plan çalışması",
+    "can now": "artık şunları yapabilir:",
+    "Changes plugins can make without asking.": "Eklentilerin sormadan yapabileceği değişiklikler.",
+    "Chosen": "Seçildi",
+    "Click items to multi-select · Drag or ‹/› pills to reorder": "Çoklu seçim için öğelere tıklayın · Sıralamayı değiştirmek için sürükleyin veya ‹/› kullanın",
+    "Clone from Remote": "Uzaktan klonla",
+    "Clone from This Computer": "Bu Bilgisayardan Klonla",
+    "Clone locally": "Yerel olarak klonla",
+    "Cloning locally…": "Yerel olarak klonlanıyor…",
+    "Cloud conversation": "Bulut konuşması",
+    "Cloud Conversation": "Bulut Konuşması",
+    "Constrain voice dictation to selected languages in priority order. Leave empty to auto-detect.": "Sesli dikteyi öncelik sırasına göre seçili dillerle sınırlandırın. Otomatik algılama için boş bırakın.",
+    "Continue as a new conversation": "Yeni bir konuşma olarak devam et",
+    "Continue in Current Workspace": "Mevcut Çalışma Alanında Devam Et",
+    "Continue in New Workspace": "Yeni Çalışma Alanında Devam Et",
+    "Continue in Shared Workspace": "Paylaşılan Çalışma Alanında Devam Et",
+    "Create Agent": "Ajan Oluştur",
+    "Default (Gemini Pro)": "Varsayılan (Gemini Pro)",
+    "Default uses server-managed routing and Orchestrator quota. Custom pins specific models for orchestration and execution.": "Varsayılan, sunucu tarafından yönetilen yönlendirmeyi ve Orchestrator kotasını kullanır. Özel, orkestrasyon ve yürütme için belirli modelleri sabitler.",
+    "Dictation language options": "Dikte dili seçenekleri",
+    "Dictation languages": "Dikte dilleri",
+    "Dismissed": "Kapatıldı",
+    "e.g., chromium/chromium/src": "örn. chromium/chromium/src",
+    "Failed": "Başarısız",
+    "from a plugin": "bir eklentiden",
+    "From a plugin": "Bir eklentiden",
+    "Git-on-Borg repository used when creating a new Cog workspace from your initial prompt (e.g., chromium/chromium/src or android/platform/superproject).": "İlk isteminizden yeni bir Cog çalışma alanı oluştururken kullanılan Git-on-Borg deposu (örn. chromium/chromium/src veya android/platform/superproject).",
+    "Inbox": "Gelen Kutusu",
+    "Inbox Mode": "Gelen Kutusu Modu",
+    "Included with plugin": "Eklentiyle birlikte gelir",
+    "Keep running conversations in a separate Working section instead of in the Inbox.": "Çalışan konuşmaları Gelen Kutusu yerine ayrı bir Çalışılıyor bölümünde tutun.",
+    "Loading newer messages…": "Daha yeni mesajlar yükleniyor…",
+    "Locked while grouped by Status": "Duruma göre gruplandırıldığında kilitlenir",
+    "Matches this automation's active identity.": "Bu otomasyonun etkin kimliğiyle eşleşir.",
+    "Model selection": "Model seçimi",
+    "Move": "Taşı",
+    "Move Conversation": "Konuşmayı taşı",
+    "Move idle Inbox conversations to Resolved automatically after the selected time.": "Seçilen süreden sonra boşta kalan Gelen Kutusu konuşmalarını otomatik olarak Çözüldü bölümüne taşıyın.",
+    "Moved to Resolved.": "Çözüldü bölümüne taşındı.",
+    "Name unavailable": "Ad kullanılamıyor",
+    "Never": "Hiçbir zaman",
+    "New agent": "Yeni ajan",
+    "New Agent": "Yeni Ajan",
+    "New Remote Project": "Yeni Uzak Proje",
+    "No agents": "Ajan yok",
+    "No longer active": "Artık etkin değil",
+    "Nothing is always allowed. You'll be asked before this plugin makes changes.": "Hiçbir şeye her zaman izin verilmiyor. Bu eklenti değişiklik yapmadan önce size sorulacaktır.",
+    "Open with": "Birlikte aç",
+    "Orchestrator model selection": "Orchestrator model seçimi",
+    "Permission": "İzin",
+    "Permission decision": "İzin kararı",
+    "Plugin permissions": "Eklenti izinleri",
+    "Provisioning": "Sağlanıyor",
+    "Reset to auto": "Otomatiğe sıfırla",
+    "Resolve": "Çöz",
+    "Resolve conversation": "Konuşmayı çöz",
+    "Resolved": "Çözüldü",
+    "Return to Inbox": "Gelen Kutusuna döndür",
+    "Revoke all": "Tümünü iptal et",
+    "Search by name or username": "Ada veya kullanıcı adına göre ara",
+    "Search Hosts…": "Ana bilgisayarları ara…",
+    "Search identities": "Kimlikleri ara",
+    "Search languages to add (e.g. English, Spanish, 中文, yue)...": "Eklenecek dilleri arayın (ör. İngilizce, İspanyolca, 中文, yue)...",
+    "Search Repositories…": "Depoları ara…",
+    "Selected dictation languages": "Seçilen dikte dilleri",
+    "Self": "Kendi",
+    "Self-watch target presets": "Kendi kendini izleme hedef ön ayarları",
+    "Show Automations": "Otomasyonları göster",
+    "Show Plugins": "Eklentileri göster",
+    "Stalled": "Durakladı",
+    "Subtitle": "Alt başlık",
+    "Text viewer": "Metin görüntüleyici",
+    "These come with the plugin and can't be revoked.": "Bunlar eklentiyle birlikte gelir ve geri alınamaz.",
+    "Toggle language list": "Dil listesini aç/kapat",
+    "Type your own answer": "Kendi yanıtınızı yazın",
+    "Waiting for approval to grant administrator access": "Yönetici erişimi verme onayı bekleniyor",
+    "What should this agent accomplish?": "Bu ajan neyi başarmalı?",
+    "Working Section": "Çalışıyor Bölümü",
+    "Error starting sign-in: this host can't start it": "Oturum açma başlatılırken hata oluştu: bu ana bilgisayar başlatamıyor",
+    "Yes, allow in this conversation": "Evet, bu konuşmada izin ver",
+    "Yes, always allow in this project": "Evet, bu projede her zaman izin ver",
+    "Yes, always allow": "Evet, her zaman izin ver",
+    "Yes, allow downloads from": "Evet, şuradan indirmelere izin ver:",
+    "Yes, allow for this task": "Evet, bu görev için izin ver",
+    "Yes, save rule for '": "Evet, şunun için kuralı kaydet: '",
+    "Yes, and always allow '": "Evet ve şuna her zaman izin ver: '",
+    "Yes, always allow downloads from": "Evet, şuradan indirmelere her zaman izin ver:",
+    "Switch to default text direction": "Varsayılan metin yönüne geç",
+    "Switch to RTL text direction": "RTL metin yönüne geç",
+    "Allowed in this conversation": "Bu konuşmada izin verildi",
+    "Always allowed in this project": "Bu projede her zaman izin verildi",
+    "Returned conversation to Inbox": "Konuşma Gelen Kutusu'na geri taşındı",
+    "Permissions cannot be changed while the agent is running": "Ajan çalışırken izinler değiştirilemez",
+    "Applies to /btw and messages sent after this turn": "/btw ve bu turdan sonra gönderilen mesajlar için geçerlidir",
+    "Applies to messages sent after this turn": "Bu turdan sonra gönderilen mesajlar için geçerlidir",
+    "Sends after background work finishes.": "Arka plan çalışması bittikten sonra gönderilir.",
+    "Agent finished. Queued messages send after background work finishes.": "Ajan tamamlandı. Sıradaki mesajlar arka plan çalışması bittikten sonra gönderilir.",
+    "No MCP servers available.": "Kullanılabilir MCP sunucusu yok.",
+    "Couldn't create the agent. Try again.": "Ajan oluşturulamadı. Tekrar deneyin.",
+    "Searching older messages": "Daha eski mesajlar aranıyor",
+    "Loading newer messages": "Daha yeni mesajlar yükleniyor",
+    "All caught up": "Her şey güncel",
+    "Continue as a New Conversation": "Yeni Konuşma Olarak Devam Et",
+    "Cannot continue as a new conversation during Battle Mode — end the battle first": "Savaş Modu sırasında yeni konuşma olarak devam edilemez — önce savaşı sonlandırın",
+    "Cannot continue a subagent's side question as a new conversation": "Bir alt ajanın yan sorusu yeni konuşma olarak devam ettirilemez",
+    "Cannot continue as a new conversation while side question is running": "Yan soru çalışırken yeni konuşma olarak devam edilemez",
+    "Incompatible event type": "Uyumsuz olay türü",
+    "Missing required field": "Gerekli alan eksik",
+    "Combined filter clauses share no compatible event type": "Birleştirilmiş filtre yan tümceleri uyumlu bir olay türü paylaşmıyor",
+    "Command: <>": "Komut: <>",
+    "<>Loading messages…": "<>Mesajlar yükleniyor…",
+    "<>Loading newer messages…": "<>Daha yeni mesajlar yükleniyor…",
+    "<>Required": "<>Gerekli",
+    "Instructions<>": "Talimatlar<>",
+    "Trigger<>": "Tetikleyici<>",
+    "When should it run?<>": "Ne zaman çalıştırılsın?<>"
   }
 }

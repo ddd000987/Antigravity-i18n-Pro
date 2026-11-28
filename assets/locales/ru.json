@@ -4457,7 +4457,385 @@
     "Export graph replay as an animated GIF": "Экспортировать повтор графа как анимированный GIF",
     "Close preview": "Закрыть предпросмотр",
     "Exported swarm graph replay": "Экспортированный повтор графа роя",
-    "Clear filters": "Сбросить фильтры"
+    "Clear filters": "Сбросить фильтры",
+    "— older history available": "— доступна более ранняя история",
+    ", not available, opens in your browser": ", недоступно, откроется в вашем браузере",
+    "(opens in your browser)": "(откроется в вашем браузере)",
+    "+ Add secret": "+ Добавить секрет",
+    "+ Add variable": "+ Добавить переменную",
+    "1 reply": "1 ответ",
+    "Add env secret": "Добавить секрет окружения",
+    "Add reaction": "Добавить реакцию",
+    "Add secret": "Добавить секрет",
+    "Add your API key or configuration to use this plugin.": "Добавьте свой API-ключ или конфигурацию, чтобы использовать этот плагин.",
+    "Administrator access (UAC)": "Доступ администратора (UAC)",
+    "Agents Options": "Параметры агентов",
+    "Alert": "Оповещение",
+    "API key for Arize AX": "API-ключ для Arize AX",
+    "API key for Meshy 3D generation": "API-ключ для 3D-генерации Meshy",
+    "Approve & proceed": "Одобрить и продолжить",
+    "Approve & run": "Одобрить и запустить",
+    "Arize API Key": "API-ключ Arize",
+    "Ask anything": "Спросите что угодно",
+    "Ask for a follow-up…": "Задать уточняющий вопрос…",
+    "Attached": "Прикреплено",
+    "Auth format": "Формат аутентификации",
+    "Available directly inside your environment. Code running in the environment can read these values.": "Доступно непосредственно в вашем окружении. Код, выполняющийся в окружении, может считывать эти значения.",
+    "Back to split view": "Вернуться к разделённому виду",
+    "Bolt": "Молния",
+    "Bug": "Ошибка",
+    "Canceling": "Отмена",
+    "Close details": "Закрыть подробности",
+    "Close search": "Закрыть поиск",
+    "Close search (Esc)": "Закрыть поиск (Esc)",
+    "Code in the environment can read this value directly. Use Network Secrets for API keys instead.": "Код в окружении может напрямую считывать это значение. Для API-ключей используйте вместо этого сетевые секреты.",
+    "Collapse panel": "Свернуть панель",
+    "Comment on plan": "Прокомментировать план",
+    "Configuration saved.": "Конфигурация сохранена.",
+    "Configure global network secrets and environment variables for your remote environments.": "Настройте глобальные сетевые секреты и переменные окружения для ваших удалённых окружений.",
+    "Configure global network secrets for your remote environments.": "Настройте глобальные сетевые секреты для ваших удалённых окружений.",
+    "Conversation input": "Поле ввода диалога",
+    "Couldn't load plugin configuration.": "Не удалось загрузить конфигурацию плагина.",
+    "Creates a git worktree of this repository, with a working copy of its own.": "Создаёт рабочее дерево git для этого репозитория с собственной рабочей копией.",
+    "Delete Environment Variable": "Удалить переменную среды",
+    "Delete Network Secret": "Удалить сетевой секрет",
+    "Deleted environment variables cannot be recovered.": "Удалённые переменные среды невозможно восстановить.",
+    "Deleted secrets cannot be recovered.": "Удалённые секреты невозможно восстановить.",
+    "Deliverable": "Результат",
+    "Diff": "Различия",
+    "Document": "Документ",
+    "Enter value": "Введите значение",
+    "Env var": "Перем. среды",
+    "Environment error": "Ошибка среды",
+    "Environment paused": "Среда приостановлена",
+    "Environment URL": "URL среды",
+    "Environment Variable": "Переменная среды",
+    "Environment variables": "Переменные среды",
+    "Everything here is handled. Switch back to All to see the rest of your stream.": "Здесь всё обработано. Вернитесь в «Все», чтобы увидеть остальную часть ленты.",
+    "Expand full view": "Развернуть полный вид",
+    "Expand panel": "Развернуть панель",
+    "Feeds": "Ленты",
+    "Filter feed": "Фильтровать ленту",
+    "Fork in Current Folder": "Создать форк в текущей папке",
+    "Fork in New Git Worktree": "Создать форк в новом рабочем дереве Git",
+    "Full screen": "Полный экран",
+    "Global (all projects)": "Глобально (все проекты)",
+    "Google Doc": "Google Документ",
+    "Grant one-time administrator access": "Предоставить разовый доступ администратора",
+    "Grant permission": "Предоставить разрешение",
+    "Hide from Sidebar": "Скрыть с боковой панели",
+    "Hide link previews": "Скрыть предпросмотр ссылок",
+    "Hide matching messages list": "Скрыть список совпадающих сообщений",
+    "Hide non-admin (": "Скрыть не-администраторов (",
+    "Idea": "Идея",
+    "in loaded messages.": "в загруженных сообщениях.",
+    "In thread": "В ветке",
+    "Input required": "Требуется ввод",
+    "Inspect": "Проверить",
+    "Kept outside your environment and sent only on requests to allowed hosts.": "Хранится за пределами вашей среды и отправляется только в запросах к разрешённым хостам.",
+    "Latest screenshot": "Последний снимок экрана",
+    "Link": "Ссылка",
+    "Load older": "Загрузить более старые",
+    "Loading more results…": "Загрузка дополнительных результатов…",
+    "Looks good": "Выглядит хорошо",
+    "Mark done": "Отметить как выполненное",
+    "Mention suggestions": "Подсказки упоминаний",
+    "Meshy API Key": "API-ключ Meshy",
+    "Network Secret": "Сетевой секрет",
+    "Network secrets": "Сетевые секреты",
+    "New Personal Agent": "Новый личный агент",
+    "New Team Agent": "Новый командный агент",
+    "New value": "Новое значение",
+    "Next (newer) match (Enter)": "Следующее (более новое) совпадение (Enter)",
+    "No matches on this page.": "На этой странице совпадений нет.",
+    "No messages matching “": "Нет сообщений, соответствующих “",
+    "No settings match “": "Нет настроек, соответствующих “",
+    "Not available on your plan": "Недоступно на вашем тарифе",
+    "Nothing in this view": "В этом представлении ничего нет",
+    "Nothing needs your attention right now. New deliverables, docs, and agent updates will appear here.": "Сейчас ничего не требует вашего внимания. Новые результаты, документы и обновления агента появятся здесь.",
+    "Open conversation": "Открыть диалог",
+    "Open doc": "Открыть документ",
+    "Open linked conversation": "Открыть связанный диалог",
+    "Open parent": "Открыть родительский",
+    "Open parent conversation": "Открыть родительский диалог",
+    "Org recommended": "Рекомендовано орг.",
+    "Org required": "Обязательно для орг.",
+    "Organization prepaid wallet is empty": "Предоплаченный кошелёк организации пуст",
+    "Package": "Пакет",
+    "parent conversation": "родительский диалог",
+    "Parent thread": "Родительская ветка",
+    "Parse .env": "Разобрать .env",
+    "Paste .env": "Вставить .env",
+    "Paste .env entries": "Вставить записи .env",
+    "Pick →": "Выбрать →",
+    "Pick this back up…": "Продолжить с этого места…",
+    "Platform Token": "Токен платформы",
+    "Previous (older) match (Shift+Enter)": "Предыдущее (более старое) совпадение (Shift+Enter)",
+    "Ready for your review.": "Готово к проверке.",
+    "Replace Secret": "Заменить секрет",
+    "Replace Variable": "Заменить переменную",
+    "Reply in thread": "Ответить в ветке",
+    "Reply in Thread": "Ответить в ветке",
+    "Reply, or approve with changes…": "Ответить или одобрить с изменениями…",
+    "Reset (": "Сбросить (",
+    "Resize details panel": "Изменить размер панели подробностей",
+    "Respond": "Ответить",
+    "Resume it to see its git changes.": "Возобновите, чтобы увидеть изменения git.",
+    "Review details": "Проверить подробности",
+    "Rocket": "Ракета",
+    "Run error": "Ошибка выполнения",
+    "Run now": "Запустить сейчас",
+    "Save Secret": "Сохранить секрет",
+    "Save Variable": "Сохранить переменную",
+    "Saved securely. Secret values are hidden after saving.": "Надёжно сохранено. Значения секретов скрываются после сохранения.",
+    "Screenshot": "Снимок экрана",
+    "Search by name or identity…": "Поиск по имени или идентификатору…",
+    "Search messages in this chat": "Поиск сообщений в этом чате",
+    "Search messages…": "Поиск сообщений…",
+    "Search settings": "Поиск настроек",
+    "Searching messages…": "Поиск сообщений…",
+    "Sent as a quiet FYI (delivered on next turn without waking agent)": "Отправлено как тихое уведомление (будет доставлено на следующем шаге без пробуждения агента)",
+    "Show all (": "Показать все (",
+    "Show link previews": "Показывать предпросмотр ссылок",
+    "Show matching messages list": "Показать список совпадающих сообщений",
+    "spawned from": "запущен из",
+    "Steer while it works…": "Направляйте во время работы…",
+    "Subagent worker": "Воркер субагента",
+    "Thread reply": "Ответ в ветке",
+    "Unread message": "Непрочитанное сообщение",
+    "Value": "Значение",
+    "View plan": "Посмотреть план",
+    "Worker": "Воркер",
+    "You're all caught up": "Вы всё просмотрели",
+    "Your Dynatrace environment URL": "URL вашей среды Dynatrace",
+    "Your organization has run out of Antigravity funds. Prompt generation is paused until your administrator adds funds.": "У вашей организации закончились средства Antigravity. Генерация запросов приостановлена, пока администратор не пополнит баланс.",
+    "Your quota for this model has been reached.": "Ваша квота для этой модели исчерпана.",
+    "Plugins are unavailable until your organization's policy loads.": "Плагины недоступны, пока не загрузится политика вашей организации.",
+    "Plugins are disabled by your organization.": "Плагины отключены вашей организацией.",
+    "The plugin marketplace is disabled by your organization.": "Маркетплейс плагинов отключён вашей организацией.",
+    "Folders cannot be attached": "Нельзя прикреплять папки",
+    "Attachments are currently disabled": "Вложения сейчас отключены",
+    "Sending is currently disabled": "Отправка сейчас отключена",
+    "Remove attachments before sending": "Удалите вложения перед отправкой",
+    "Waiting for attachments to finish uploading…": "Ожидание завершения загрузки вложений…",
+    "Remove or retry failed attachments before sending": "Удалите неудачные вложения или повторите их загрузку перед отправкой",
+    "Type a message to send": "Введите сообщение для отправки",
+    "Type a message or attach an image to send": "Введите сообщение или прикрепите изображение для отправки",
+    "Unable to load preview media.": "Не удалось загрузить медиафайл для предпросмотра.",
+    "Loading Remote Control QR code…": "Загрузка QR-кода удалённого управления…",
+    "Value is required.": "Необходимо указать значение.",
+    "Key is required.": "Необходимо указать ключ.",
+    "Secret value is required.": "Необходимо указать секретное значение.",
+    "At least one allowed host is required.": "Необходимо указать хотя бы один разрешённый хост.",
+    "Name is required.": "Необходимо указать имя.",
+    "Add Environment Variable": "Добавить переменную среды",
+    "Add Network Secret": "Добавить сетевой секрет",
+    "New secret value": "Новое секретное значение",
+    "Paste secret key (hidden after saving)": "Вставьте секретный ключ (скрывается после сохранения)",
+    "Header prefix (optional)": "Префикс заголовка (необязательно)",
+    "Env var (optional)": "Переменная среды (необязательно)",
+    "No environment variables saved for this project yet.": "Для этого проекта ещё не сохранены переменные среды.",
+    "No global environment variables saved yet.": "Глобальные переменные среды ещё не сохранены.",
+    "No network secrets saved for this project yet.": "Для этого проекта ещё не сохранены сетевые секреты.",
+    "No global network secrets saved yet.": "Глобальные сетевые секреты ещё не сохранены.",
+    "Required by your organization": "Требуется вашей организацией",
+    "Settings search results": "Результаты поиска по настройкам",
+    "Group chat · Thread": "Групповой чат · Ветка",
+    "Link copied to clipboard": "Ссылка скопирована в буфер обмена",
+    "Load more results": "Загрузить больше результатов",
+    "Plugin installation is not available.": "Установка плагинов недоступна.",
+    "Bundle installation is not available.": "Установка наборов недоступна.",
+    "Bundle membership updates are not available.": "Обновление состава набора недоступно.",
+    "Plugin removal is not available.": "Удаление плагинов недоступно.",
+    "You have exhausted your capacity on this model.": "Вы исчерпали доступную мощность для этой модели.",
+    "You have exhausted your quota on this model.": "Вы исчерпали квоту для этой модели.",
+    "Our servers are experiencing high traffic right now, please try again in a minute.": "Наши серверы сейчас испытывают высокую нагрузку, повторите попытку через минуту.",
+    "Agent execution terminated due to error.": "Выполнение агента прервано из-за ошибки.",
+    "Select model, current": "Выбрать модель, текущая",
+    "Upgrade for access": "Обновите план для доступа",
+    "Disabled by your organization": "Отключено вашей организацией",
+    "Needs permission to continue.": "Для продолжения требуется разрешение.",
+    "Ready to review": "Готово к проверке",
+    "Ready for your review and sign-off.": "Готово к вашей проверке и утверждению.",
+    "Document created and ready to review.": "Документ создан и готов к проверке.",
+    "Published site ready to view.": "Опубликованный сайт готов к просмотру.",
+    "Deliverable ready to review.": "Результат готов к проверке.",
+    "Scheduled run is waiting for your input.": "Запланированный запуск ожидает вашего ввода.",
+    "Scheduled automation is running now.": "Запланированная автоматизация сейчас выполняется.",
+    "Scheduled run finished.": "Запланированный запуск завершён.",
+    "Cloud automation credentials expired — re-authorize to resume scheduled runs.": "Срок действия учётных данных облачной автоматизации истёк — пройдите повторную авторизацию, чтобы возобновить запланированные запуски.",
+    "Cloud automation credentials expire soon — renew to keep runs going.": "Срок действия учётных данных облачной автоматизации скоро истечёт — обновите их, чтобы запуски продолжались.",
+    "Subagent is blocked and needs your decision.": "Субагент заблокирован и требует вашего решения.",
+    "Subagent stopped with an error before finishing.": "Субагент остановился с ошибкой до завершения.",
+    "Side Question Conversation Log": "Журнал диалога бокового вопроса",
+    "Subagent needs approval": "Субагенту требуется одобрение",
+    "Creating git worktree for the forked conversation...": "Создание рабочего дерева git для ответвлённого диалога...",
+    "<> Saving...": "<> Сохранение...",
+    "<> Loading...": "<> Загрузка...",
+    "Include Jetski default customizations": "Включить персонализацию Jetski по умолчанию",
+    "Device name": "Имя устройства",
+    "Enable sounds for agent": "Включить звуки для агента",
+    "Enable notifications for agent": "Включить уведомления для агента",
+    "Conversation steps": "Шаги диалога",
+    "Custom context menus": "Пользовательские контекстные меню",
+    "Screen reader mode": "Режим чтения с экрана",
+    "Conversation width": "Ширина диалога",
+    "Terminal placement": "Расположение терминала",
+    "Markdown artifact width": "Ширина артефакта Markdown",
+    "Context and quota indicator": "Индикатор контекста и квоты",
+    "Open links in": "Открывать ссылки в",
+    "Enable browser agent": "Включить браузерного агента",
+    "Browser JavaScript execution policy": "Политика выполнения JavaScript в браузере",
+    "Prevent sleep": "Предотвращать спящий режим",
+    "Keep in menu bar": "Оставлять в строке меню",
+    "Automatic check for updates": "Автоматическая проверка обновлений",
+    "Delete all Remote Agents data": "Удалить все данные удалённых агентов",
+    "Marketing emails": "Маркетинговые рассылки",
+    "Your plan": "Ваш тариф",
+    "Google One referral": "Реферальная программа Google One",
+    "Project required": "Требуется проект",
+    "License required": "Требуется лицензия",
+    "Notification settings": "Настройки уведомлений",
+    "Browsing data": "Данные просмотра",
+    "Cookies the built-in browser stores for each site. Deleting a site's cookies usually signs you out of it. Other site data (local storage, IndexedDB, cache) is cleared only by Browsing data → Clear.": "Файлы cookie, которые встроенный браузер хранит для каждого сайта. Удаление файлов cookie сайта обычно приводит к выходу из него. Другие данные сайтов (локальное хранилище, IndexedDB, кэш) очищаются только через Данные просмотра → Очистить.",
+    "Browser actuation rules": "Правила действий в браузере",
+    "Operating system": "Операционная система",
+    "Host environment": "Среда хоста",
+    "User type": "Тип пользователя",
+    "Your plan:": "Ваш тариф:",
+    "Enable AI credit overages": "Разрешить превышение лимита кредитов ИИ",
+    "VS Code keyboard shortcuts": "Сочетания клавиш VS Code",
+    "Build With Google plugins": "Создавайте с помощью плагинов Google",
+    "Manage hooks": "Управление хуками",
+    "Updating": "обновляет",
+    "Manage permissions": "Управление разрешениями",
+    "#1 Primary": "#1 Основной",
+    "Add target": "Добавить цель",
+    "Agent goal": "Цель агента",
+    "Agent name": "Имя агента",
+    "Allowed by you": "Разрешено вами",
+    "Answered in chat": "Ответ дан в чате",
+    "Application Menu": "Меню приложения",
+    "Applied": "Применено",
+    "Auto-detect (browser defaults)": "Автоопределение (по умолчанию в браузере)",
+    "Automatically pin conversations when you send a message. Unpin as needed to keep your Pinned list focused.": "Автоматически закреплять диалоги при отправке сообщения. Открепляйте ненужные, чтобы список закреплённых оставался упорядоченным.",
+    "Available dictation languages": "Доступные языки диктовки",
+    "background work": "фоновая работа",
+    "can now": "теперь может",
+    "Changes plugins can make without asking.": "Изменения, которые плагины могут вносить без запроса подтверждения.",
+    "Chosen": "Выбрано",
+    "Click items to multi-select · Drag or ‹/› pills to reorder": "Нажмите на элементы для множественного выбора · Перетащите или используйте ‹/› для изменения порядка",
+    "Clone from Remote": "Клонировать с удалённого сервера",
+    "Clone from This Computer": "Клонировать с этого компьютера",
+    "Clone locally": "Клонировать локально",
+    "Cloning locally…": "Локальное клонирование…",
+    "Cloud conversation": "Облачный диалог",
+    "Cloud Conversation": "Облачный диалог",
+    "Constrain voice dictation to selected languages in priority order. Leave empty to auto-detect.": "Ограничьте голосовой ввод выбранными языками в порядке приоритета. Оставьте пустым для автоопределения.",
+    "Continue as a new conversation": "Продолжить как новый диалог",
+    "Continue in Current Workspace": "Продолжить в текущей рабочей области",
+    "Continue in New Workspace": "Продолжить в новой рабочей области",
+    "Continue in Shared Workspace": "Продолжить в общей рабочей области",
+    "Create Agent": "Создать агента",
+    "Default (Gemini Pro)": "По умолчанию (Gemini Pro)",
+    "Default uses server-managed routing and Orchestrator quota. Custom pins specific models for orchestration and execution.": "Режим «По умолчанию» использует управляемую сервером маршрутизацию и квоту Orchestrator. Режим «Пользовательский» закрепляет конкретные модели для оркестрации и выполнения.",
+    "Dictation language options": "Параметры языков диктовки",
+    "Dictation languages": "Языки диктовки",
+    "Dismissed": "Отклонено",
+    "e.g., chromium/chromium/src": "например, chromium/chromium/src",
+    "Failed": "Ошибка",
+    "from a plugin": "из плагина",
+    "From a plugin": "Из плагина",
+    "Git-on-Borg repository used when creating a new Cog workspace from your initial prompt (e.g., chromium/chromium/src or android/platform/superproject).": "Репозиторий Git-on-Borg, используемый при создании новой рабочей области Cog из вашего начального запроса (например, chromium/chromium/src или android/platform/superproject).",
+    "Inbox": "Входящие",
+    "Inbox Mode": "Режим входящих",
+    "Included with plugin": "Включено в плагин",
+    "Keep running conversations in a separate Working section instead of in the Inbox.": "Оставлять запущенные диалоги в отдельном разделе «В работе», а не во «Входящих».",
+    "Loading newer messages…": "Загрузка более новых сообщений…",
+    "Locked while grouped by Status": "Заблокировано при группировке по статусу",
+    "Matches this automation's active identity.": "Соответствует активной учётной записи этой автоматизации.",
+    "Model selection": "Выбор модели",
+    "Move": "Переместить",
+    "Move Conversation": "Переместить диалог",
+    "Move idle Inbox conversations to Resolved automatically after the selected time.": "Автоматически перемещать неактивные диалоги из «Входящих» в «Решённые» по истечении выбранного времени.",
+    "Moved to Resolved.": "Перемещено в «Решённые».",
+    "Name unavailable": "Имя недоступно",
+    "Never": "Никогда",
+    "New agent": "Новый агент",
+    "New Agent": "Новый агент",
+    "New Remote Project": "Новый удалённый проект",
+    "No agents": "Нет агентов",
+    "No longer active": "Больше не активно",
+    "Nothing is always allowed. You'll be asked before this plugin makes changes.": "Ничего не разрешено постоянно. Перед тем как этот плагин внесёт изменения, у вас запросят подтверждение.",
+    "Open with": "Открыть с помощью",
+    "Orchestrator model selection": "Выбор модели Orchestrator",
+    "Permission": "Разрешение",
+    "Permission decision": "Решение о разрешении",
+    "Plugin permissions": "Разрешения плагинов",
+    "Provisioning": "Подготовка",
+    "Reset to auto": "Сбросить на авто",
+    "Resolve": "Решить",
+    "Resolve conversation": "Решить диалог",
+    "Resolved": "Решённые",
+    "Return to Inbox": "Вернуть во Входящие",
+    "Revoke all": "Отозвать все",
+    "Search by name or username": "Поиск по имени или имени пользователя",
+    "Search Hosts…": "Поиск хостов…",
+    "Search identities": "Поиск учётных записей",
+    "Search languages to add (e.g. English, Spanish, 中文, yue)...": "Поиск языков для добавления (например, английский, испанский, 中文, yue)...",
+    "Search Repositories…": "Поиск репозиториев…",
+    "Selected dictation languages": "Выбранные языки диктовки",
+    "Self": "Свой",
+    "Self-watch target presets": "Предустановки целей самоотслеживания",
+    "Show Automations": "Показать автоматизации",
+    "Show Plugins": "Показать плагины",
+    "Stalled": "Приостановлено",
+    "Subtitle": "Подзаголовок",
+    "Text viewer": "Просмотрщик текста",
+    "These come with the plugin and can't be revoked.": "Они входят в состав плагина и не могут быть отозваны.",
+    "Toggle language list": "Переключить список языков",
+    "Type your own answer": "Введите собственный ответ",
+    "Waiting for approval to grant administrator access": "Ожидание подтверждения для предоставления прав администратора",
+    "What should this agent accomplish?": "Что должен выполнить этот агент?",
+    "Working Section": "Раздел «В работе»",
+    "Error starting sign-in: this host can't start it": "Ошибка запуска входа: этот хост не может его запустить",
+    "Yes, allow in this conversation": "Да, разрешить в этом диалоге",
+    "Yes, always allow in this project": "Да, всегда разрешать в этом проекте",
+    "Yes, always allow": "Да, всегда разрешать",
+    "Yes, allow downloads from": "Да, разрешить загрузки с",
+    "Yes, allow for this task": "Да, разрешить для этой задачи",
+    "Yes, save rule for '": "Да, сохранить правило для '",
+    "Yes, and always allow '": "Да, и всегда разрешать '",
+    "Yes, always allow downloads from": "Да, всегда разрешать загрузки с",
+    "Switch to default text direction": "Переключить на направление текста по умолчанию",
+    "Switch to RTL text direction": "Переключить на направление текста RTL",
+    "Allowed in this conversation": "Разрешено в этом диалоге",
+    "Always allowed in this project": "Всегда разрешено в этом проекте",
+    "Returned conversation to Inbox": "Диалог возвращён во «Входящие»",
+    "Permissions cannot be changed while the agent is running": "Нельзя изменять разрешения во время работы агента",
+    "Applies to /btw and messages sent after this turn": "Применяется к /btw и сообщениям, отправленным после этого шага",
+    "Applies to messages sent after this turn": "Применяется к сообщениям, отправленным после этого шага",
+    "Sends after background work finishes.": "Будет отправлено после завершения фоновой работы.",
+    "Agent finished. Queued messages send after background work finishes.": "Агент завершил работу. Сообщения в очереди будут отправлены после завершения фоновой работы.",
+    "No MCP servers available.": "Нет доступных серверов MCP.",
+    "Couldn't create the agent. Try again.": "Не удалось создать агента. Повторите попытку.",
+    "Searching older messages": "Поиск более ранних сообщений",
+    "Loading newer messages": "Загрузка более новых сообщений",
+    "All caught up": "Всё просмотрено",
+    "Continue as a New Conversation": "Продолжить как новый диалог",
+    "Cannot continue as a new conversation during Battle Mode — end the battle first": "Нельзя продолжить как новый диалог во время режима битвы — сначала завершите битву",
+    "Cannot continue a subagent's side question as a new conversation": "Нельзя продолжить боковой вопрос субагента как новый диалог",
+    "Cannot continue as a new conversation while side question is running": "Нельзя продолжить как новый диалог во время выполнения бокового вопроса",
+    "Incompatible event type": "Несовместимый тип события",
+    "Missing required field": "Отсутствует обязательное поле",
+    "Combined filter clauses share no compatible event type": "Объединённые условия фильтра не имеют совместимого типа события",
+    "Command: <>": "Команда: <>",
+    "<>Loading messages…": "<>Загрузка сообщений…",
+    "<>Loading newer messages…": "<>Загрузка более новых сообщений…",
+    "<>Required": "<>Обязательно",
+    "Instructions<>": "Инструкции<>",
+    "Trigger<>": "Триггер<>",
+    "When should it run?<>": "Когда запускать?<>"
   },
   "patterns": [
     {
@@ -5222,6 +5600,72 @@
       "scope": "sentence",
       "template": "Телеметрия отключена для вашей учётной записи. {1} не собирает ваши запросы, контент или ответы модели, но по-прежнему собирает общие данные об использовании (например, о внедрении функций и количестве активных пользователей).",
       "sample": "Telemetry is turned off for your account. 1 does not collect any of your prompts, content, or model responses but will still collect general usage patterns (e.g., feature adoption, active user counts)."
+    },
+    {
+      "id": "s153",
+      "pattern": "^Are you sure you want to delete <>\\? (?:Deleted environment variables cannot be recovered\\.|Deleted secrets cannot be recovered\\.)$",
+      "template": "Вы уверены, что хотите удалить <>? Удалённые переменные среды невозможно восстановить.",
+      "sample": "Are you sure you want to delete <>? Deleted environment variables cannot be recovered.",
+      "scope": "sentence"
+    },
+    {
+      "id": "s154",
+      "pattern": "^No settings match “(.+?)”$",
+      "template": "Нет настроек, соответствующих «{1}»",
+      "sample": "No settings match “1”",
+      "scope": "sentence"
+    },
+    {
+      "id": "s155",
+      "pattern": "^Searching (.+?) loaded (?:message|messages) — older history available$",
+      "template": "Поиск в {1} загруженном сообщении — доступна более ранняя история",
+      "sample": "Searching 1 loaded message — older history available",
+      "scope": "sentence"
+    },
+    {
+      "id": "s156",
+      "pattern": "^No messages matching “(.+?)”(?: in loaded messages\\.|\\.)$",
+      "template": "В загруженных сообщениях нет совпадений с «{1}».",
+      "sample": "No messages matching “1” in loaded messages.",
+      "scope": "sentence"
+    },
+    {
+      "id": "s162",
+      "pattern": "^Show all \\((.+?) hidden\\)$",
+      "template": "Показать все (скрыто: {1})",
+      "sample": "Show all (1 hidden)",
+      "scope": "sentence"
+    },
+    {
+      "id": "s158",
+      "pattern": "^Restore (.+?) cleared$",
+      "template": "Восстановить очищенные ({1})",
+      "sample": "Restore 1 cleared",
+      "scope": "sentence"
+    },
+    {
+      "id": "s159",
+      "pattern": "^(Worker) spawned from <>\\.$",
+      "template": "{1} запущен из <>.",
+      "sample": "Worker spawned from <>.",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_159_1"
+      }
+    },
+    {
+      "id": "s160",
+      "pattern": "^Reset \\((.+?) cleared\\)$",
+      "template": "Сбросить (очищено: {1})",
+      "sample": "Reset (1 cleared)",
+      "scope": "sentence"
+    },
+    {
+      "id": "s161",
+      "pattern": "^Hide non-admin \\((.+?)\\)$",
+      "template": "Скрыть неадминистраторов ({1})",
+      "sample": "Hide non-admin (1)",
+      "scope": "sentence"
     },
     {
       "id": "greet1",
@@ -8658,6 +9102,405 @@
       "sample": "Open @worker-1"
     },
     {
+      "id": "ui1_",
+      "pattern": "^(.+?) — restore split view$",
+      "template": "{1} — восстановить разделённый вид",
+      "sample": "X — restore split view"
+    },
+    {
+      "id": "ui2_",
+      "pattern": "^(.+?) \\((.+?)\\), click to remove your reaction$",
+      "template": "{1} ({2}), нажмите, чтобы удалить свою реакцию",
+      "sample": "X (X), click to remove your reaction"
+    },
+    {
+      "id": "ui3_",
+      "pattern": "^(.+?) needing your input$",
+      "template": "{1} ожидают вашего ввода",
+      "sample": "X needing your input"
+    },
+    {
+      "id": "ui4_",
+      "pattern": "^(.+?) of (.+?) steps done$",
+      "template": "Выполнено шагов: {1} из {2}",
+      "sample": "X of X steps done"
+    },
+    {
+      "id": "ui19_",
+      "pattern": "^You reacted with (.+?)$",
+      "template": "Вы отреагировали: {1}",
+      "sample": "You reacted with X"
+    },
+    {
+      "id": "ui5_",
+      "pattern": "^(.+?) reacted with (.+?)$",
+      "template": "{1} отреагировал(а): {2}",
+      "sample": "X reacted with X"
+    },
+    {
+      "id": "ui6_",
+      "pattern": "^(.+?)\\. Managed by your organization\\.$",
+      "template": "{1}. Управляется вашей организацией.",
+      "sample": "X. Managed by your organization."
+    },
+    {
+      "id": "ui7_",
+      "pattern": "^(.+?)\\. Managed by your organization\\. Disabling the bundle turns off its plugins\\.$",
+      "template": "{1}. Управляется вашей организацией. Отключение набора отключает его плагины.",
+      "sample": "X. Managed by your organization. Disabling the bundle turns off its plugins."
+    },
+    {
+      "id": "ui8_",
+      "pattern": "^Copied link to (.+?)$",
+      "template": "Ссылка на {1} скопирована",
+      "sample": "Copied link to X"
+    },
+    {
+      "id": "ui9_",
+      "pattern": "^Copy link to (.+?)$",
+      "template": "Копировать ссылку на {1}",
+      "sample": "Copy link to X"
+    },
+    {
+      "id": "ui10_",
+      "pattern": "^Couldn't load plugin configuration: (.+?)$",
+      "template": "Не удалось загрузить конфигурацию плагина: {1}",
+      "sample": "Couldn't load plugin configuration: X"
+    },
+    {
+      "id": "ui11_",
+      "pattern": "^Create plugin, (.+?)$",
+      "template": "Создать плагин, {1}",
+      "sample": "Create plugin, X"
+    },
+    {
+      "id": "ui12_",
+      "pattern": "^Remove (.+?) reaction$",
+      "template": "Удалить реакцию {1}",
+      "sample": "Remove X reaction"
+    },
+    {
+      "id": "ui13_",
+      "pattern": "^Reply in thread to (.+?)$",
+      "template": "Ответить в ветке пользователю {1}",
+      "sample": "Reply in thread to X"
+    },
+    {
+      "id": "ui14_",
+      "pattern": "^Retry loading (.+?) configuration$",
+      "template": "Повторить загрузку конфигурации {1}",
+      "sample": "Retry loading X configuration"
+    },
+    {
+      "id": "ui15_",
+      "pattern": "^Retry uploading (.+?)$",
+      "template": "Повторить загрузку {1}",
+      "sample": "Retry uploading X"
+    },
+    {
+      "id": "ui16_",
+      "pattern": "^Show in Sidebar \\((.+?)/(.+?)\\)$",
+      "template": "Показать на боковой панели ({1}/{2})",
+      "sample": "Show in Sidebar (X/X)"
+    },
+    {
+      "id": "ui17_",
+      "pattern": "^Upload failed for (.+?)$",
+      "template": "Не удалось загрузить {1}",
+      "sample": "Upload failed for X"
+    },
+    {
+      "id": "ui18_",
+      "pattern": "^View (.+?) full screen$",
+      "template": "Открыть {1} на весь экран",
+      "sample": "View X full screen"
+    },
+    {
+      "id": "w1__",
+      "pattern": "^Scroll to Bottom \\((.+?) unread\\)$",
+      "templates": {
+        "one": "Прокрутить вниз ({1} непрочитанное)",
+        "few": "Прокрутить вниз ({1} непрочитанных)",
+        "many": "Прокрутить вниз ({1} непрочитанных)",
+        "other": "Прокрутить вниз ({1} непрочитанных)"
+      },
+      "sample": "Scroll to Bottom (X unread)"
+    },
+    {
+      "id": "w2__",
+      "pattern": "^Maximum (.+?) attachments reached$",
+      "template": "Достигнуто максимальное количество вложений: {1}",
+      "sample": "Maximum X attachments reached"
+    },
+    {
+      "id": "w5__",
+      "pattern": "^Open ([^a-z\\s].*?|\\S+?) preview ([^a-z\\s].*?|\\S+?) of ([^a-z\\s].*?|\\S+?)$",
+      "template": "Открыть предпросмотр {1} ({2} из {3})",
+      "sample": "Open X preview X of X"
+    },
+    {
+      "id": "w6__",
+      "pattern": "^Environment variable \"(.+?)\" is reserved by the system and cannot be used\\. Choose a different key\\.$",
+      "template": "Переменная среды «{1}» зарезервирована системой и не может быть использована. Выберите другой ключ.",
+      "sample": "Environment variable \"X\" is reserved by the system and cannot be used. Choose a different key."
+    },
+    {
+      "id": "w7__",
+      "pattern": "^Environment variable \"(.+?)\" is reserved by the system and cannot be used\\. Choose a different name\\.$",
+      "template": "Переменная среды «{1}» зарезервирована системой и не может быть использована. Выберите другое имя.",
+      "sample": "Environment variable \"X\" is reserved by the system and cannot be used. Choose a different name."
+    },
+    {
+      "id": "w10__",
+      "pattern": "^Replace environment variable: (.+?)$",
+      "template": "Заменить переменную среды: {1}",
+      "sample": "Replace environment variable: X"
+    },
+    {
+      "id": "w11__",
+      "pattern": "^Replace secret: (.+?)$",
+      "template": "Заменить секрет: {1}",
+      "sample": "Replace secret: X"
+    },
+    {
+      "id": "w12__",
+      "pattern": "^No settings match ([^a-z\\s].*?|\\S+?)$",
+      "template": "Нет настроек, соответствующих {1}",
+      "sample": "No settings match X"
+    },
+    {
+      "id": "w18__",
+      "pattern": "^Your quota for ([^a-z\\s].*?|\\S+?) resets ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "Ваша квота для {1} сбросится {2}.",
+      "sample": "Your quota for X resets X."
+    },
+    {
+      "id": "w19_",
+      "pattern": "^Your quota for (.+?) has been reached\\.$",
+      "template": "Ваша квота для {1} исчерпана.",
+      "sample": "Your quota for X has been reached."
+    },
+    {
+      "id": "w20_",
+      "pattern": "^Hid ([^a-z\\s].*?|\\S+?) from sidebar$",
+      "template": "{1} скрыто с боковой панели",
+      "sample": "Hid X from sidebar"
+    },
+    {
+      "id": "w22_",
+      "pattern": "^Screenshot for ([^a-z\\s].*?|\\S+?)$",
+      "template": "Снимок экрана для {1}",
+      "sample": "Screenshot for X"
+    },
+    {
+      "id": "w24_",
+      "pattern": "^Running “(.+?)” now$",
+      "template": "Выполняется «{1}»",
+      "sample": "Running “X” now"
+    },
+    {
+      "id": "w25_",
+      "pattern": "^Run failed: (.+?)$",
+      "template": "Ошибка выполнения: {1}",
+      "sample": "Run failed: X"
+    },
+    {
+      "id": "w26_",
+      "pattern": "^Automation error: (.+?)$",
+      "template": "Ошибка автоматизации: {1}",
+      "sample": "Automation error: X"
+    },
+    {
+      "id": "envVarUsedByKindLabel",
+      "pattern": "^Environment variable \"(.+?)\" is already used by (an Environment Variable|a Network Secret) \\(\"(.+?)\"\\) in this scope\\. Choose a different (key|name) or delete the existing credential\\.$",
+      "template": "Переменная среды «{1}» уже используется {2} («{3}») в этой области. Укажите другое значение ({4}) или удалите существующие учётные данные.",
+      "replace": {
+        "2": "credentialKind",
+        "4": "credentialField"
+      },
+      "sample": "Environment variable \"API_KEY\" is already used by a Network Secret (\"OpenAI\") in this scope. Choose a different key or delete the existing credential."
+    },
+    {
+      "id": "envVarUsedByKind",
+      "pattern": "^Environment variable \"(.+?)\" is already used by (an Environment Variable|a Network Secret) in this scope\\. Choose a different (key|name) or delete the existing credential\\.$",
+      "template": "Переменная среды «{1}» уже используется {2} в этой области. Укажите другое значение ({3}) или удалите существующие учётные данные.",
+      "replace": {
+        "2": "credentialKind",
+        "3": "credentialField"
+      },
+      "sample": "Environment variable \"API_KEY\" is already used by an Environment Variable in this scope. Choose a different name or delete the existing credential."
+    },
+    {
+      "id": "envVarUsedByLabel",
+      "pattern": "^Environment variable \"(.+?)\" is already used by \"(.+?)\" in this scope\\. Choose a different (key|name) or replace the existing credential\\.$",
+      "template": "Переменная среды «{1}» уже используется «{2}» в этой области. Укажите другое значение ({3}) или замените существующие учётные данные.",
+      "replace": {
+        "3": "credentialField"
+      },
+      "sample": "Environment variable \"API_KEY\" is already used by \"OpenAI\" in this scope. Choose a different key or replace the existing credential."
+    },
+    {
+      "id": "envVarUsedByOther",
+      "pattern": "^Environment variable \"(.+?)\" is already used by another credential in this scope\\. Choose a different (key|name) or replace the existing credential\\.$",
+      "template": "Переменная среды «{1}» уже используется другими учётными данными в этой области. Укажите другое значение ({2}) или замените существующие учётные данные.",
+      "replace": {
+        "2": "credentialField"
+      },
+      "sample": "Environment variable \"API_KEY\" is already used by another credential in this scope. Choose a different name or replace the existing credential."
+    },
+    {
+      "id": "agentsWorkingQuietly",
+      "pattern": "^(\\d+) agents? (?:is|are) working quietly in the background\\. Anything that needs your input will show up here\\.$",
+      "templates": {
+        "one": "{1} агент тихо работает в фоновом режиме. Всё, что потребует вашего участия, появится здесь.",
+        "few": "{1} агента тихо работают в фоновом режиме. Всё, что потребует вашего участия, появится здесь.",
+        "many": "{1} агентов тихо работают в фоновом режиме. Всё, что потребует вашего участия, появится здесь.",
+        "other": "{1} агента тихо работают в фоновом режиме. Всё, что потребует вашего участия, появится здесь."
+      },
+      "sample": "2 agents are working quietly in the background. Anything that needs your input will show up here."
+    },
+    {
+      "id": "ui1__",
+      "pattern": "^(.+?) \\(excluded by current filter\\)$",
+      "template": "{1} (исключено текущим фильтром)",
+      "sample": "X (excluded by current filter)"
+    },
+    {
+      "id": "ui2__",
+      "pattern": "^(.+?) \\(incompatible with current filter\\)$",
+      "template": "{1} (несовместимо с текущим фильтром)",
+      "sample": "X (incompatible with current filter)"
+    },
+    {
+      "id": "ui3__",
+      "pattern": "^(.+?) waiting on you$",
+      "template": "{1} ожидает вас",
+      "sample": "X waiting on you"
+    },
+    {
+      "id": "ui4__",
+      "pattern": "^All (.+?) will be revoked\\. The plugin will ask before doing this again\\.$",
+      "template": "Все {1} будут отозваны. Плагин запросит подтверждение, прежде чем сделать это снова.",
+      "sample": "All X will be revoked. The plugin will ask before doing this again."
+    },
+    {
+      "id": "ui5__",
+      "pattern": "^Available AI credits: (.+?)$",
+      "template": "Доступные кредиты ИИ: {1}",
+      "sample": "Available AI credits: X"
+    },
+    {
+      "id": "ui6__",
+      "pattern": "^Move this conversation to \"(.+?)\"\\?$",
+      "template": "Переместить этот диалог в «{1}»?",
+      "sample": "Move this conversation to \"X\"?"
+    },
+    {
+      "id": "ui7__",
+      "pattern": "^Move to (.+?)$",
+      "template": "Переместить в {1}",
+      "sample": "Move to X"
+    },
+    {
+      "id": "ui8__",
+      "pattern": "^Remove from (.+?)$",
+      "template": "Удалить из {1}",
+      "sample": "Remove from X"
+    },
+    {
+      "id": "ui9__",
+      "pattern": "^Remove this conversation from its (.+?)\\?$",
+      "template": "Удалить этот диалог из {1}?",
+      "sample": "Remove this conversation from its X?"
+    },
+    {
+      "id": "ui10__",
+      "pattern": "^Revoke all: (.+?)$",
+      "template": "Отозвать всё: {1}",
+      "sample": "Revoke all: X"
+    },
+    {
+      "id": "ui11__",
+      "pattern": "^Waiting for approval to (.+?)(.+?)$",
+      "template": "Ожидание одобрения: {1}{2}",
+      "sample": "Waiting for approval to XX"
+    },
+    {
+      "id": "w1___",
+      "pattern": "^Allowed in ([^a-z\\s].*?|\\S+?)$",
+      "template": "Разрешено в {1}",
+      "sample": "Allowed in X"
+    },
+    {
+      "id": "w2___",
+      "pattern": "^Error signing in to MCP server: (.+?)$",
+      "template": "Ошибка входа на сервер MCP: {1}",
+      "sample": "Error signing in to MCP server: X"
+    },
+    {
+      "id": "w3__",
+      "pattern": "^Error starting sign-in: (.+?)$",
+      "template": "Ошибка запуска входа: {1}",
+      "sample": "Error starting sign-in: X"
+    },
+    {
+      "id": "w4_",
+      "pattern": "^File exceeds 262144 bytes \\((.+?) bytes\\)$",
+      "templates": {
+        "one": "Размер файла превышает 262144 байта ({1} байт)",
+        "few": "Размер файла превышает 262144 байта ({1} байта)",
+        "many": "Размер файла превышает 262144 байта ({1} байт)",
+        "other": "Размер файла превышает 262144 байта ({1} байта)"
+      },
+      "sample": "File exceeds 262144 bytes (X bytes)"
+    },
+    {
+      "id": "w5___",
+      "pattern": "^Selected event types \\((.+?)\\) share no compatible target field$",
+      "template": "Выбранные типы событий ({1}) не имеют общего совместимого целевого поля",
+      "sample": "Selected event types (X) share no compatible target field"
+    },
+    {
+      "id": "w6___",
+      "pattern": "^Filter does not apply to (.+?) \\(supported on (.+?)\\)$",
+      "template": "Фильтр не применяется к {1} (поддерживается для {2})",
+      "sample": "Filter does not apply to X (supported on X)"
+    },
+    {
+      "id": "w7___",
+      "pattern": "^Filter only applies to ([^a-z\\s].*?|\\S+?)$",
+      "template": "Фильтр применяется только к {1}",
+      "sample": "Filter only applies to X"
+    },
+    {
+      "id": "w8__",
+      "pattern": "^Matches ([^a-z\\s].*?|\\S+?) of ([^a-z\\s].*?|\\S+?) event types$",
+      "template": "Совпадает с {1} из {2} типов событий",
+      "sample": "Matches X of X event types"
+    },
+    {
+      "id": "pluginAllowThis",
+      "pattern": "^Allow this plugin to (.+?)\\?$",
+      "template": "Разрешить этому плагину {1}?",
+      "sample": "Allow this plugin to read your files?"
+    },
+    {
+      "id": "pluginAllowNamed",
+      "pattern": "^Allow the (.+?) plugin to (.+?)\\?$",
+      "flags": "i",
+      "template": "Разрешить плагину «{1}» {2}?",
+      "sample": "Allow the GitHub plugin to open pull requests?"
+    },
+    {
+      "id": "requiredToAction",
+      "pattern": "^Required to (save|create): (.+?)$",
+      "template": "Обязательно для {1}: {2}",
+      "replace": {
+        "1": "requiredAction"
+      },
+      "sample": "Required to save: Name, Trigger"
+    },
+    {
       "id": "s11",
       "pattern": "^Clear(\\s*[^A-Za-z\\s].*?)$",
       "scope": "sentence",
@@ -9061,6 +9904,41 @@
       "scope": "sentence",
       "template": "ID: {1}",
       "sample": "ID: 1"
+    },
+    {
+      "id": "s157",
+      "pattern": "^Show all \\((.+?)\\)$",
+      "template": "Показать все ({1})",
+      "sample": "Show all (1)",
+      "scope": "sentence"
+    },
+    {
+      "id": "s163",
+      "pattern": "^Your plan: (.+?)$",
+      "template": "Ваш тариф: {1}",
+      "sample": "Your plan: 1",
+      "scope": "sentence"
+    },
+    {
+      "id": "s164",
+      "pattern": "^([^a-z\\s].*?|\\S+?) can now ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} теперь может {2}",
+      "sample": "1 can now 1",
+      "scope": "sentence"
+    },
+    {
+      "id": "s165",
+      "pattern": "^([^a-z\\s].*?|\\S+?) waiting$",
+      "template": "{1} в ожидании",
+      "sample": "1 waiting",
+      "scope": "sentence"
+    },
+    {
+      "id": "s167",
+      "pattern": "^Target([^A-Za-z].*?)$",
+      "template": "Цель{1}",
+      "sample": "Target1",
+      "scope": "sentence"
     }
   ],
   "menu": {
@@ -9172,6 +10050,21 @@
       "view.html is over 64 KB": "view.html превышает 64 КБ",
       "no view.html yet": "view.html ещё нет",
       "loading the narrator view": "загрузка представления рассказчика"
+    },
+    "s_159_1": {
+      "worker": "воркер"
+    },
+    "credentialKind": {
+      "an Environment Variable": "переменной среды",
+      "a Network Secret": "сетевым секретом"
+    },
+    "credentialField": {
+      "key": "ключ",
+      "name": "имя"
+    },
+    "requiredAction": {
+      "save": "сохранения",
+      "create": "создания"
     }
   },
   "valueRules": {

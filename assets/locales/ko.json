@@ -4458,7 +4458,385 @@
     "Export graph replay as an animated GIF": "그래프 리플레이를 애니메이션 GIF로 내보내기",
     "Close preview": "미리보기 닫기",
     "Exported swarm graph replay": "내보낸 스웜 그래프 리플레이",
-    "Clear filters": "필터 지우기"
+    "Clear filters": "필터 지우기",
+    "— older history available": "— 이전 기록 있음",
+    ", not available, opens in your browser": ", 사용 불가, 브라우저에서 열림",
+    "(opens in your browser)": "(브라우저에서 열림)",
+    "+ Add secret": "+ 시크릿 추가",
+    "+ Add variable": "+ 변수 추가",
+    "1 reply": "답글 1개",
+    "Add env secret": "환경 시크릿 추가",
+    "Add reaction": "반응 추가",
+    "Add secret": "시크릿 추가",
+    "Add your API key or configuration to use this plugin.": "이 플러그인을 사용하려면 API 키 또는 구성을 추가하세요.",
+    "Administrator access (UAC)": "관리자 권한(UAC)",
+    "Agents Options": "에이전트 옵션",
+    "Alert": "알림",
+    "API key for Arize AX": "Arize AX용 API 키",
+    "API key for Meshy 3D generation": "Meshy 3D 생성용 API 키",
+    "Approve & proceed": "승인 및 계속",
+    "Approve & run": "승인 및 실행",
+    "Arize API Key": "Arize API 키",
+    "Ask anything": "무엇이든 물어보세요",
+    "Ask for a follow-up…": "추가 질문하기…",
+    "Attached": "첨부됨",
+    "Auth format": "인증 형식",
+    "Available directly inside your environment. Code running in the environment can read these values.": "환경 내에서 직접 사용할 수 있습니다. 환경에서 실행되는 코드는 이러한 값을 읽을 수 있습니다.",
+    "Back to split view": "분할 보기로 돌아가기",
+    "Bolt": "번개",
+    "Bug": "버그",
+    "Canceling": "취소 중",
+    "Close details": "세부 정보 닫기",
+    "Close search": "검색 닫기",
+    "Close search (Esc)": "검색 닫기(Esc)",
+    "Code in the environment can read this value directly. Use Network Secrets for API keys instead.": "환경의 코드는 이 값을 직접 읽을 수 있습니다. API 키에는 대신 네트워크 시크릿을 사용하세요.",
+    "Collapse panel": "패널 접기",
+    "Comment on plan": "계획에 댓글 달기",
+    "Configuration saved.": "구성이 저장되었습니다.",
+    "Configure global network secrets and environment variables for your remote environments.": "원격 환경을 위한 전역 네트워크 시크릿 및 환경 변수를 구성합니다.",
+    "Configure global network secrets for your remote environments.": "원격 환경을 위한 전역 네트워크 시크릿을 구성합니다.",
+    "Conversation input": "대화 입력",
+    "Couldn't load plugin configuration.": "플러그인 구성을 로드할 수 없습니다.",
+    "Creates a git worktree of this repository, with a working copy of its own.": "자체 작업 복사본을 가진 이 저장소의 git 워크트리를 만듭니다.",
+    "Delete Environment Variable": "환경 변수 삭제",
+    "Delete Network Secret": "네트워크 시크릿 삭제",
+    "Deleted environment variables cannot be recovered.": "삭제된 환경 변수는 복구할 수 없습니다.",
+    "Deleted secrets cannot be recovered.": "삭제된 시크릿은 복구할 수 없습니다.",
+    "Deliverable": "결과물",
+    "Diff": "차이",
+    "Document": "문서",
+    "Enter value": "값 입력",
+    "Env var": "환경 변수",
+    "Environment error": "환경 오류",
+    "Environment paused": "환경 일시 중지됨",
+    "Environment URL": "환경 URL",
+    "Environment Variable": "환경 변수",
+    "Environment variables": "환경 변수",
+    "Everything here is handled. Switch back to All to see the rest of your stream.": "여기의 모든 항목이 처리되었습니다. 스트림의 나머지 항목을 보려면 '전체'로 다시 전환하세요.",
+    "Expand full view": "전체 보기로 펼치기",
+    "Expand panel": "패널 펼치기",
+    "Feeds": "피드",
+    "Filter feed": "피드 필터링",
+    "Fork in Current Folder": "현재 폴더에서 포크",
+    "Fork in New Git Worktree": "새 Git 워크트리에서 포크",
+    "Full screen": "전체 화면",
+    "Global (all projects)": "전역(모든 프로젝트)",
+    "Google Doc": "Google 문서",
+    "Grant one-time administrator access": "일회성 관리자 액세스 권한 부여",
+    "Grant permission": "권한 부여",
+    "Hide from Sidebar": "사이드바에서 숨기기",
+    "Hide link previews": "링크 미리보기 숨기기",
+    "Hide matching messages list": "일치하는 메시지 목록 숨기기",
+    "Hide non-admin (": "비관리자 숨기기 (",
+    "Idea": "아이디어",
+    "in loaded messages.": "불러온 메시지에서.",
+    "In thread": "스레드 내",
+    "Input required": "입력 필요",
+    "Inspect": "검사",
+    "Kept outside your environment and sent only on requests to allowed hosts.": "환경 외부에 보관되며 허용된 호스트로의 요청 시에만 전송됩니다.",
+    "Latest screenshot": "최신 스크린샷",
+    "Link": "링크",
+    "Load older": "이전 항목 불러오기",
+    "Loading more results…": "결과를 더 불러오는 중…",
+    "Looks good": "좋아 보임",
+    "Mark done": "완료로 표시",
+    "Mention suggestions": "멘션 제안",
+    "Meshy API Key": "Meshy API 키",
+    "Network Secret": "네트워크 시크릿",
+    "Network secrets": "네트워크 시크릿",
+    "New Personal Agent": "새 개인 에이전트",
+    "New Team Agent": "새 팀 에이전트",
+    "New value": "새 값",
+    "Next (newer) match (Enter)": "다음(최신) 일치 항목 (Enter)",
+    "No matches on this page.": "이 페이지에 일치하는 항목이 없습니다.",
+    "No messages matching “": "일치하는 메시지가 없습니다: “",
+    "No settings match “": "일치하는 설정이 없습니다: “",
+    "Not available on your plan": "현재 플랜에서는 사용할 수 없음",
+    "Nothing in this view": "이 보기에 항목이 없습니다",
+    "Nothing needs your attention right now. New deliverables, docs, and agent updates will appear here.": "지금 확인이 필요한 항목이 없습니다. 새 결과물, 문서 및 에이전트 업데이트가 여기에 표시됩니다.",
+    "Open conversation": "대화 열기",
+    "Open doc": "문서 열기",
+    "Open linked conversation": "연결된 대화 열기",
+    "Open parent": "상위 항목 열기",
+    "Open parent conversation": "상위 대화 열기",
+    "Org recommended": "조직 권장",
+    "Org required": "조직 필수",
+    "Organization prepaid wallet is empty": "조직 선불 지갑 잔액이 비어 있습니다",
+    "Package": "패키지",
+    "parent conversation": "상위 대화",
+    "Parent thread": "상위 스레드",
+    "Parse .env": ".env 구문 분석",
+    "Paste .env": ".env 붙여넣기",
+    "Paste .env entries": ".env 항목 붙여넣기",
+    "Pick →": "선택 →",
+    "Pick this back up…": "이어서 진행…",
+    "Platform Token": "플랫폼 토큰",
+    "Previous (older) match (Shift+Enter)": "이전(오래된) 일치 항목 (Shift+Enter)",
+    "Ready for your review.": "검토할 준비가 되었습니다.",
+    "Replace Secret": "시크릿 바꾸기",
+    "Replace Variable": "변수 바꾸기",
+    "Reply in thread": "스레드에서 답장",
+    "Reply in Thread": "스레드에서 답장",
+    "Reply, or approve with changes…": "답장하거나 변경 사항과 함께 승인…",
+    "Reset (": "재설정 (",
+    "Resize details panel": "세부 정보 패널 크기 조정",
+    "Respond": "응답",
+    "Resume it to see its git changes.": "git 변경 사항을 보려면 재개하세요.",
+    "Review details": "세부 정보 검토",
+    "Rocket": "로켓",
+    "Run error": "실행 오류",
+    "Run now": "지금 실행",
+    "Save Secret": "시크릿 저장",
+    "Save Variable": "변수 저장",
+    "Saved securely. Secret values are hidden after saving.": "안전하게 저장되었습니다. 시크릿 값은 저장 후 숨겨집니다.",
+    "Screenshot": "스크린샷",
+    "Search by name or identity…": "이름 또는 식별 정보로 검색…",
+    "Search messages in this chat": "이 채팅에서 메시지 검색",
+    "Search messages…": "메시지 검색…",
+    "Search settings": "설정 검색",
+    "Searching messages…": "메시지 검색 중…",
+    "Sent as a quiet FYI (delivered on next turn without waking agent)": "조용한 참고용으로 전송됨(에이전트를 깨우지 않고 다음 턴에 전달됨)",
+    "Show all (": "모두 표시 (",
+    "Show link previews": "링크 미리 보기 표시",
+    "Show matching messages list": "일치하는 메시지 목록 표시",
+    "spawned from": "파생 출처",
+    "Steer while it works…": "작업하는 동안 방향 조정…",
+    "Subagent worker": "하위 에이전트 워커",
+    "Thread reply": "스레드 답글",
+    "Unread message": "읽지 않은 메시지",
+    "Value": "값",
+    "View plan": "계획 보기",
+    "Worker": "워커",
+    "You're all caught up": "모두 확인했습니다",
+    "Your Dynatrace environment URL": "Dynatrace 환경 URL",
+    "Your organization has run out of Antigravity funds. Prompt generation is paused until your administrator adds funds.": "조직의 Antigravity 잔액이 모두 소진되었습니다. 관리자가 자금을 추가할 때까지 프롬프트 생성이 일시 중지됩니다.",
+    "Your quota for this model has been reached.": "이 모델의 할당량에 도달했습니다.",
+    "Plugins are unavailable until your organization's policy loads.": "조직의 정책이 로드될 때까지 플러그인을 사용할 수 없습니다.",
+    "Plugins are disabled by your organization.": "조직에서 플러그인을 비활성화했습니다.",
+    "The plugin marketplace is disabled by your organization.": "조직에서 플러그인 마켓플레이스를 비활성화했습니다.",
+    "Folders cannot be attached": "폴더는 첨부할 수 없습니다",
+    "Attachments are currently disabled": "현재 첨부 파일이 비활성화되어 있습니다",
+    "Sending is currently disabled": "현재 전송이 비활성화되어 있습니다",
+    "Remove attachments before sending": "보내기 전에 첨부 파일을 제거하세요",
+    "Waiting for attachments to finish uploading…": "첨부 파일 업로드가 완료되기를 기다리는 중…",
+    "Remove or retry failed attachments before sending": "보내기 전에 실패한 첨부 파일을 제거하거나 다시 시도하세요",
+    "Type a message to send": "보낼 메시지 입력",
+    "Type a message or attach an image to send": "메시지를 입력하거나 이미지를 첨부하여 보내기",
+    "Unable to load preview media.": "미리 보기 미디어를 로드할 수 없습니다.",
+    "Loading Remote Control QR code…": "원격 제어 QR 코드 로드 중…",
+    "Value is required.": "값은 필수입니다.",
+    "Key is required.": "키는 필수입니다.",
+    "Secret value is required.": "시크릿 값은 필수입니다.",
+    "At least one allowed host is required.": "허용된 호스트가 하나 이상 필요합니다.",
+    "Name is required.": "이름은 필수입니다.",
+    "Add Environment Variable": "환경 변수 추가",
+    "Add Network Secret": "네트워크 시크릿 추가",
+    "New secret value": "새 시크릿 값",
+    "Paste secret key (hidden after saving)": "시크릿 키 붙여넣기(저장 후 숨겨짐)",
+    "Header prefix (optional)": "헤더 접두사(선택 사항)",
+    "Env var (optional)": "환경 변수(선택 사항)",
+    "No environment variables saved for this project yet.": "이 프로젝트에 저장된 환경 변수가 아직 없습니다.",
+    "No global environment variables saved yet.": "저장된 전역 환경 변수가 아직 없습니다.",
+    "No network secrets saved for this project yet.": "이 프로젝트에 저장된 네트워크 시크릿이 아직 없습니다.",
+    "No global network secrets saved yet.": "저장된 전역 네트워크 시크릿이 아직 없습니다.",
+    "Required by your organization": "조직에서 필수로 요구함",
+    "Settings search results": "설정 검색 결과",
+    "Group chat · Thread": "그룹 채팅 · 스레드",
+    "Link copied to clipboard": "링크가 클립보드에 복사됨",
+    "Load more results": "더 많은 결과 로드",
+    "Plugin installation is not available.": "플러그인 설치를 사용할 수 없습니다.",
+    "Bundle installation is not available.": "번들 설치를 사용할 수 없습니다.",
+    "Bundle membership updates are not available.": "번들 멤버십 업데이트를 사용할 수 없습니다.",
+    "Plugin removal is not available.": "플러그인 제거를 사용할 수 없습니다.",
+    "You have exhausted your capacity on this model.": "이 모델의 용량을 모두 사용했습니다.",
+    "You have exhausted your quota on this model.": "이 모델의 할당량을 모두 사용했습니다.",
+    "Our servers are experiencing high traffic right now, please try again in a minute.": "현재 서버 트래픽이 많습니다. 잠시 후 다시 시도하세요.",
+    "Agent execution terminated due to error.": "오류로 인해 에이전트 실행이 종료되었습니다.",
+    "Select model, current": "모델 선택, 현재",
+    "Upgrade for access": "액세스하려면 업그레이드",
+    "Disabled by your organization": "조직에서 사용 중지함",
+    "Needs permission to continue.": "계속하려면 권한이 필요합니다.",
+    "Ready to review": "검토 준비 완료",
+    "Ready for your review and sign-off.": "검토 및 승인 준비가 완료되었습니다.",
+    "Document created and ready to review.": "문서가 생성되어 검토할 준비가 되었습니다.",
+    "Published site ready to view.": "게시된 사이트를 볼 준비가 되었습니다.",
+    "Deliverable ready to review.": "결과물을 검토할 준비가 되었습니다.",
+    "Scheduled run is waiting for your input.": "예약된 실행이 입력을 기다리고 있습니다.",
+    "Scheduled automation is running now.": "예약된 자동화가 지금 실행 중입니다.",
+    "Scheduled run finished.": "예약된 실행이 완료되었습니다.",
+    "Cloud automation credentials expired — re-authorize to resume scheduled runs.": "클라우드 자동화 자격 증명이 만료되었습니다. 예약된 실행을 재개하려면 다시 인증하세요.",
+    "Cloud automation credentials expire soon — renew to keep runs going.": "클라우드 자동화 자격 증명이 곧 만료됩니다. 실행을 계속하려면 갱신하세요.",
+    "Subagent is blocked and needs your decision.": "하위 에이전트가 차단되어 사용자의 결정이 필요합니다.",
+    "Subagent stopped with an error before finishing.": "하위 에이전트가 완료되기 전에 오류로 중지되었습니다.",
+    "Side Question Conversation Log": "사이드 질문 대화 로그",
+    "Subagent needs approval": "하위 에이전트 승인 필요",
+    "Creating git worktree for the forked conversation...": "포크된 대화를 위한 git 워크트리를 만드는 중...",
+    "<> Saving...": "<> 저장 중...",
+    "<> Loading...": "<> 불러오는 중...",
+    "Include Jetski default customizations": "Jetski 기본 사용자 정의 포함",
+    "Device name": "기기 이름",
+    "Enable sounds for agent": "에이전트에 대한 소리 활성화",
+    "Enable notifications for agent": "에이전트에 대한 알림 활성화",
+    "Conversation steps": "대화 단계",
+    "Custom context menus": "사용자 지정 상황에 맞는 메뉴",
+    "Screen reader mode": "화면 읽기 프로그램 모드",
+    "Conversation width": "대화 너비",
+    "Terminal placement": "터미널 위치",
+    "Markdown artifact width": "마크다운 아티팩트 너비",
+    "Context and quota indicator": "컨텍스트 및 할당량 표시기",
+    "Open links in": "링크 열기 위치",
+    "Enable browser agent": "브라우저 에이전트 활성화",
+    "Browser JavaScript execution policy": "브라우저 JavaScript 실행 정책",
+    "Prevent sleep": "절전 방지",
+    "Keep in menu bar": "메뉴 막대에 유지",
+    "Automatic check for updates": "자동 업데이트 확인",
+    "Delete all Remote Agents data": "모든 원격 에이전트 데이터 삭제",
+    "Marketing emails": "마케팅 이메일",
+    "Your plan": "내 플랜",
+    "Google One referral": "Google One 추천",
+    "Project required": "프로젝트 필요",
+    "License required": "라이선스 필요",
+    "Notification settings": "알림 설정",
+    "Browsing data": "탐색 데이터",
+    "Cookies the built-in browser stores for each site. Deleting a site's cookies usually signs you out of it. Other site data (local storage, IndexedDB, cache) is cleared only by Browsing data → Clear.": "내장 브라우저가 사이트별로 저장하는 쿠키입니다. 사이트의 쿠키를 삭제하면 보통 해당 사이트에서 로그아웃됩니다. 그 밖의 사이트 데이터(로컬 스토리지, IndexedDB, 캐시)는 탐색 데이터 → 지우기에서만 지워집니다.",
+    "Browser actuation rules": "브라우저 실행 규칙",
+    "Operating system": "운영체제",
+    "Host environment": "호스트 환경",
+    "User type": "사용자 유형",
+    "Your plan:": "내 플랜:",
+    "Enable AI credit overages": "AI 크레딧 초과 사용 사용",
+    "VS Code keyboard shortcuts": "VS Code 키보드 단축키",
+    "Build With Google plugins": "Build With Google 플러그인",
+    "Manage hooks": "후크 관리",
+    "Updating": "업데이트 중",
+    "Manage permissions": "권한 관리",
+    "#1 Primary": "#1 기본",
+    "Add target": "대상 추가",
+    "Agent goal": "에이전트 목표",
+    "Agent name": "에이전트 이름",
+    "Allowed by you": "사용자가 허용함",
+    "Answered in chat": "채팅에서 답변됨",
+    "Application Menu": "애플리케이션 메뉴",
+    "Applied": "적용됨",
+    "Auto-detect (browser defaults)": "자동 감지(브라우저 기본값)",
+    "Automatically pin conversations when you send a message. Unpin as needed to keep your Pinned list focused.": "메시지를 보낼 때 대화를 자동으로 고정합니다. 고정된 목록을 깔끔하게 유지하려면 필요에 따라 고정을 해제하세요.",
+    "Available dictation languages": "사용 가능한 받아쓰기 언어",
+    "background work": "백그라운드 작업",
+    "can now": "이제 다음 작업을 수행할 수 있습니다:",
+    "Changes plugins can make without asking.": "플러그인이 확인 없이 수행할 수 있는 변경 사항입니다.",
+    "Chosen": "선택됨",
+    "Click items to multi-select · Drag or ‹/› pills to reorder": "항목을 클릭하여 다중 선택 · 드래그하거나 ‹/› 버튼으로 순서 변경",
+    "Clone from Remote": "원격에서 복제",
+    "Clone from This Computer": "이 컴퓨터에서 복제",
+    "Clone locally": "로컬로 복제",
+    "Cloning locally…": "로컬로 복제 중…",
+    "Cloud conversation": "클라우드 대화",
+    "Cloud Conversation": "클라우드 대화",
+    "Constrain voice dictation to selected languages in priority order. Leave empty to auto-detect.": "음성 받아쓰기를 우선순위 순서대로 선택한 언어로 제한합니다. 자동 감지하려면 비워 두세요.",
+    "Continue as a new conversation": "새 대화로 계속",
+    "Continue in Current Workspace": "현재 작업 공간에서 계속",
+    "Continue in New Workspace": "새 작업 공간에서 계속",
+    "Continue in Shared Workspace": "공유 작업 공간에서 계속",
+    "Create Agent": "에이전트 만들기",
+    "Default (Gemini Pro)": "기본값(Gemini Pro)",
+    "Default uses server-managed routing and Orchestrator quota. Custom pins specific models for orchestration and execution.": "'기본값'은 서버 관리 라우팅과 Orchestrator 할당량을 사용합니다. '사용자 지정'은 오케스트레이션 및 실행에 특정 모델을 고정합니다.",
+    "Dictation language options": "받아쓰기 언어 옵션",
+    "Dictation languages": "받아쓰기 언어",
+    "Dismissed": "무시됨",
+    "e.g., chromium/chromium/src": "예: chromium/chromium/src",
+    "Failed": "실패함",
+    "from a plugin": "플러그인에서",
+    "From a plugin": "플러그인에서",
+    "Git-on-Borg repository used when creating a new Cog workspace from your initial prompt (e.g., chromium/chromium/src or android/platform/superproject).": "초기 프롬프트에서 새 Cog 작업 공간을 만들 때 사용하는 Git-on-Borg 저장소입니다(예: chromium/chromium/src 또는 android/platform/superproject).",
+    "Inbox": "받은 편지함",
+    "Inbox Mode": "받은 편지함 모드",
+    "Included with plugin": "플러그인에 포함됨",
+    "Keep running conversations in a separate Working section instead of in the Inbox.": "실행 중인 대화를 받은 편지함 대신 별도의 작업 중 섹션에 유지합니다.",
+    "Loading newer messages…": "최신 메시지를 불러오는 중…",
+    "Locked while grouped by Status": "상태별로 그룹화하는 동안 잠김",
+    "Matches this automation's active identity.": "이 자동화의 활성 ID와 일치합니다.",
+    "Model selection": "모델 선택",
+    "Move": "이동",
+    "Move Conversation": "대화 이동",
+    "Move idle Inbox conversations to Resolved automatically after the selected time.": "선택한 시간이 지나면 유휴 상태인 받은 편지함 대화를 자동으로 해결됨으로 이동합니다.",
+    "Moved to Resolved.": "해결됨으로 이동했습니다.",
+    "Name unavailable": "이름을 사용할 수 없음",
+    "Never": "안 함",
+    "New agent": "새 에이전트",
+    "New Agent": "새 에이전트",
+    "New Remote Project": "새 원격 프로젝트",
+    "No agents": "에이전트 없음",
+    "No longer active": "더 이상 활성 상태가 아님",
+    "Nothing is always allowed. You'll be asked before this plugin makes changes.": "항상 허용된 항목이 없습니다. 이 플러그인이 변경 사항을 적용하기 전에 확인을 요청합니다.",
+    "Open with": "연결 프로그램",
+    "Orchestrator model selection": "Orchestrator 모델 선택",
+    "Permission": "권한",
+    "Permission decision": "권한 결정",
+    "Plugin permissions": "플러그인 권한",
+    "Provisioning": "프로비저닝 중",
+    "Reset to auto": "자동으로 재설정",
+    "Resolve": "해결",
+    "Resolve conversation": "대화 해결",
+    "Resolved": "해결됨",
+    "Return to Inbox": "받은 편지함으로 되돌리기",
+    "Revoke all": "모두 취소",
+    "Search by name or username": "이름 또는 사용자 이름으로 검색",
+    "Search Hosts…": "호스트 검색…",
+    "Search identities": "ID 검색",
+    "Search languages to add (e.g. English, Spanish, 中文, yue)...": "추가할 언어 검색(예: 영어, 스페인어, 中文, yue)...",
+    "Search Repositories…": "저장소 검색…",
+    "Selected dictation languages": "선택된 받아쓰기 언어",
+    "Self": "자신",
+    "Self-watch target presets": "자체 감시 대상 사전 설정",
+    "Show Automations": "자동화 표시",
+    "Show Plugins": "플러그인 표시",
+    "Stalled": "정체됨",
+    "Subtitle": "부제목",
+    "Text viewer": "텍스트 뷰어",
+    "These come with the plugin and can't be revoked.": "플러그인에 포함되어 있으며 취소할 수 없습니다.",
+    "Toggle language list": "언어 목록 전환",
+    "Type your own answer": "직접 답변 입력",
+    "Waiting for approval to grant administrator access": "관리자 액세스 권한 부여 승인 대기 중",
+    "What should this agent accomplish?": "이 에이전트가 무엇을 수행해야 하나요?",
+    "Working Section": "진행 중 섹션",
+    "Error starting sign-in: this host can't start it": "로그인 시작 오류: 이 호스트에서는 시작할 수 없습니다",
+    "Yes, allow in this conversation": "예, 이 대화에서 허용",
+    "Yes, always allow in this project": "예, 이 프로젝트에서 항상 허용",
+    "Yes, always allow": "예, 항상 허용",
+    "Yes, allow downloads from": "예, 다음에서 다운로드 허용:",
+    "Yes, allow for this task": "예, 이 작업에서 허용",
+    "Yes, save rule for '": "예, 다음 규칙 저장: '",
+    "Yes, and always allow '": "예, 항상 허용: '",
+    "Yes, always allow downloads from": "예, 다음에서 다운로드 항상 허용:",
+    "Switch to default text direction": "기본 텍스트 방향으로 전환",
+    "Switch to RTL text direction": "RTL 텍스트 방향으로 전환",
+    "Allowed in this conversation": "이 대화에서 허용됨",
+    "Always allowed in this project": "이 프로젝트에서 항상 허용됨",
+    "Returned conversation to Inbox": "대화를 받은 편지함으로 되돌렸습니다",
+    "Permissions cannot be changed while the agent is running": "에이전트가 실행 중일 때는 권한을 변경할 수 없습니다",
+    "Applies to /btw and messages sent after this turn": "/btw 및 이 턴 이후에 전송되는 메시지에 적용됩니다",
+    "Applies to messages sent after this turn": "이 턴 이후에 전송되는 메시지에 적용됩니다",
+    "Sends after background work finishes.": "백그라운드 작업이 완료된 후 전송됩니다.",
+    "Agent finished. Queued messages send after background work finishes.": "에이전트가 완료되었습니다. 대기 중인 메시지는 백그라운드 작업이 완료된 후 전송됩니다.",
+    "No MCP servers available.": "사용 가능한 MCP 서버가 없습니다.",
+    "Couldn't create the agent. Try again.": "에이전트를 생성할 수 없습니다. 다시 시도하세요.",
+    "Searching older messages": "이전 메시지 검색 중",
+    "Loading newer messages": "최신 메시지 로드 중",
+    "All caught up": "모두 확인됨",
+    "Continue as a New Conversation": "새 대화로 계속",
+    "Cannot continue as a new conversation during Battle Mode — end the battle first": "배틀 모드 중에는 새 대화로 계속할 수 없습니다. 먼저 배틀을 종료하세요",
+    "Cannot continue a subagent's side question as a new conversation": "하위 에이전트의 사이드 질문은 새 대화로 계속할 수 없습니다",
+    "Cannot continue as a new conversation while side question is running": "사이드 질문이 실행 중인 동안에는 새 대화로 계속할 수 없습니다",
+    "Incompatible event type": "호환되지 않는 이벤트 유형",
+    "Missing required field": "필수 필드가 누락되었습니다",
+    "Combined filter clauses share no compatible event type": "결합된 필터 절에 호환되는 이벤트 유형이 없습니다",
+    "Command: <>": "명령: <>",
+    "<>Loading messages…": "<>메시지를 불러오는 중…",
+    "<>Loading newer messages…": "<>최신 메시지를 불러오는 중…",
+    "<>Required": "<>필수",
+    "Instructions<>": "지침<>",
+    "Trigger<>": "트리거<>",
+    "When should it run?<>": "언제 실행할까요?<>"
   },
   "patterns": [
     {
@@ -5197,6 +5575,72 @@
       "pattern": "^Telemetry is turned off for your account\\. (.+?) does not collect any of your prompts, content, or model responses but will still collect general usage patterns \\(e\\.g\\., feature adoption, active user counts\\)\\.$",
       "template": "이 계정의 원격 측정이 꺼져 있습니다. {1}는 사용자의 프롬프트, 콘텐츠, 모델 응답을 수집하지 않지만, 일반적인 사용 패턴(예: 기능 채택, 활성 사용자 수)은 계속 수집합니다.",
       "sample": "Telemetry is turned off for your account. 1 does not collect any of your prompts, content, or model responses but will still collect general usage patterns (e.g., feature adoption, active user counts).",
+      "scope": "sentence"
+    },
+    {
+      "id": "s153",
+      "pattern": "^Are you sure you want to delete <>\\? (?:Deleted environment variables cannot be recovered\\.|Deleted secrets cannot be recovered\\.)$",
+      "template": "<>을(를) 삭제하시겠습니까? 삭제된 환경 변수는 복구할 수 없습니다.",
+      "sample": "Are you sure you want to delete <>? Deleted environment variables cannot be recovered.",
+      "scope": "sentence"
+    },
+    {
+      "id": "s154",
+      "pattern": "^No settings match “(.+?)”$",
+      "template": "“{1}”과(와) 일치하는 설정이 없습니다",
+      "sample": "No settings match “1”",
+      "scope": "sentence"
+    },
+    {
+      "id": "s155",
+      "pattern": "^Searching (.+?) loaded (?:message|messages) — older history available$",
+      "template": "불러온 메시지 {1}개 검색 중 — 이전 기록 사용 가능",
+      "sample": "Searching 1 loaded message — older history available",
+      "scope": "sentence"
+    },
+    {
+      "id": "s156",
+      "pattern": "^No messages matching “(.+?)”(?: in loaded messages\\.|\\.)$",
+      "template": "불러온 메시지 중 “{1}”과(와) 일치하는 메시지가 없습니다.",
+      "sample": "No messages matching “1” in loaded messages.",
+      "scope": "sentence"
+    },
+    {
+      "id": "s162",
+      "pattern": "^Show all \\((.+?) hidden\\)$",
+      "template": "모두 표시({1}개 숨김)",
+      "sample": "Show all (1 hidden)",
+      "scope": "sentence"
+    },
+    {
+      "id": "s158",
+      "pattern": "^Restore (.+?) cleared$",
+      "template": "지워진 {1}개 복원",
+      "sample": "Restore 1 cleared",
+      "scope": "sentence"
+    },
+    {
+      "id": "s159",
+      "pattern": "^(Worker) spawned from <>\\.$",
+      "template": "{1}이(가) <>에서 생성되었습니다.",
+      "sample": "Worker spawned from <>.",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_159_1"
+      }
+    },
+    {
+      "id": "s160",
+      "pattern": "^Reset \\((.+?) cleared\\)$",
+      "template": "재설정({1}개 지워짐)",
+      "sample": "Reset (1 cleared)",
+      "scope": "sentence"
+    },
+    {
+      "id": "s161",
+      "pattern": "^Hide non-admin \\((.+?)\\)$",
+      "template": "관리자가 아닌 항목 숨기기({1})",
+      "sample": "Hide non-admin (1)",
       "scope": "sentence"
     },
     {
@@ -8453,6 +8897,390 @@
       "sample": "Open @worker-1"
     },
     {
+      "id": "ui1_",
+      "pattern": "^(.+?) — restore split view$",
+      "template": "{1} — 분할 보기 복원",
+      "sample": "X — restore split view"
+    },
+    {
+      "id": "ui2_",
+      "pattern": "^(.+?) \\((.+?)\\), click to remove your reaction$",
+      "template": "{1}({2}), 클릭하여 반응 제거",
+      "sample": "X (X), click to remove your reaction"
+    },
+    {
+      "id": "ui3_",
+      "pattern": "^(.+?) needing your input$",
+      "template": "입력이 필요한 {1}",
+      "sample": "X needing your input"
+    },
+    {
+      "id": "ui4_",
+      "pattern": "^(.+?) of (.+?) steps done$",
+      "template": "{2}단계 중 {1}개 완료",
+      "sample": "X of X steps done"
+    },
+    {
+      "id": "ui19_",
+      "pattern": "^You reacted with (.+?)$",
+      "template": "{1} 반응을 남겼습니다",
+      "sample": "You reacted with X"
+    },
+    {
+      "id": "ui5_",
+      "pattern": "^(.+?) reacted with (.+?)$",
+      "template": "{1}님이 {2} 반응을 남겼습니다",
+      "sample": "X reacted with X"
+    },
+    {
+      "id": "ui6_",
+      "pattern": "^(.+?)\\. Managed by your organization\\.$",
+      "template": "{1}. 조직에서 관리합니다.",
+      "sample": "X. Managed by your organization."
+    },
+    {
+      "id": "ui7_",
+      "pattern": "^(.+?)\\. Managed by your organization\\. Disabling the bundle turns off its plugins\\.$",
+      "template": "{1}. 조직에서 관리합니다. 번들을 비활성화하면 해당 플러그인이 꺼집니다.",
+      "sample": "X. Managed by your organization. Disabling the bundle turns off its plugins."
+    },
+    {
+      "id": "ui8_",
+      "pattern": "^Copied link to (.+?)$",
+      "template": "{1} 링크 복사됨",
+      "sample": "Copied link to X"
+    },
+    {
+      "id": "ui9_",
+      "pattern": "^Copy link to (.+?)$",
+      "template": "{1} 링크 복사",
+      "sample": "Copy link to X"
+    },
+    {
+      "id": "ui10_",
+      "pattern": "^Couldn't load plugin configuration: (.+?)$",
+      "template": "플러그인 구성을 불러올 수 없음: {1}",
+      "sample": "Couldn't load plugin configuration: X"
+    },
+    {
+      "id": "ui11_",
+      "pattern": "^Create plugin, (.+?)$",
+      "template": "플러그인 만들기, {1}",
+      "sample": "Create plugin, X"
+    },
+    {
+      "id": "ui12_",
+      "pattern": "^Remove (.+?) reaction$",
+      "template": "{1} 반응 제거",
+      "sample": "Remove X reaction"
+    },
+    {
+      "id": "ui13_",
+      "pattern": "^Reply in thread to (.+?)$",
+      "template": "스레드에서 {1}에게 답글 달기",
+      "sample": "Reply in thread to X"
+    },
+    {
+      "id": "ui14_",
+      "pattern": "^Retry loading (.+?) configuration$",
+      "template": "{1} 구성 불러오기 다시 시도",
+      "sample": "Retry loading X configuration"
+    },
+    {
+      "id": "ui15_",
+      "pattern": "^Retry uploading (.+?)$",
+      "template": "{1} 업로드 다시 시도",
+      "sample": "Retry uploading X"
+    },
+    {
+      "id": "ui16_",
+      "pattern": "^Show in Sidebar \\((.+?)/(.+?)\\)$",
+      "template": "사이드바에 표시({1}/{2})",
+      "sample": "Show in Sidebar (X/X)"
+    },
+    {
+      "id": "ui17_",
+      "pattern": "^Upload failed for (.+?)$",
+      "template": "{1} 업로드에 실패했습니다",
+      "sample": "Upload failed for X"
+    },
+    {
+      "id": "ui18_",
+      "pattern": "^View (.+?) full screen$",
+      "template": "{1} 전체 화면으로 보기",
+      "sample": "View X full screen"
+    },
+    {
+      "id": "w1__",
+      "pattern": "^Scroll to Bottom \\((.+?) unread\\)$",
+      "template": "맨 아래로 스크롤(읽지 않음 {1}개)",
+      "sample": "Scroll to Bottom (X unread)"
+    },
+    {
+      "id": "w2__",
+      "pattern": "^Maximum (.+?) attachments reached$",
+      "template": "최대 첨부 파일 수({1}개)에 도달했습니다",
+      "sample": "Maximum X attachments reached"
+    },
+    {
+      "id": "w5__",
+      "pattern": "^Open ([^a-z\\s].*?|\\S+?) preview ([^a-z\\s].*?|\\S+?) of ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} 미리 보기 열기({2}/{3})",
+      "sample": "Open X preview X of X"
+    },
+    {
+      "id": "w6__",
+      "pattern": "^Environment variable \"(.+?)\" is reserved by the system and cannot be used\\. Choose a different key\\.$",
+      "template": "환경 변수 \"{1}\"은(는) 시스템에서 예약되어 있어 사용할 수 없습니다. 다른 키를 선택하세요.",
+      "sample": "Environment variable \"X\" is reserved by the system and cannot be used. Choose a different key."
+    },
+    {
+      "id": "w7__",
+      "pattern": "^Environment variable \"(.+?)\" is reserved by the system and cannot be used\\. Choose a different name\\.$",
+      "template": "환경 변수 \"{1}\"은(는) 시스템에서 예약되어 있어 사용할 수 없습니다. 다른 이름을 선택하세요.",
+      "sample": "Environment variable \"X\" is reserved by the system and cannot be used. Choose a different name."
+    },
+    {
+      "id": "w10__",
+      "pattern": "^Replace environment variable: (.+?)$",
+      "template": "환경 변수 교체: {1}",
+      "sample": "Replace environment variable: X"
+    },
+    {
+      "id": "w11__",
+      "pattern": "^Replace secret: (.+?)$",
+      "template": "시크릿 교체: {1}",
+      "sample": "Replace secret: X"
+    },
+    {
+      "id": "w12__",
+      "pattern": "^No settings match ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1}과(와) 일치하는 설정이 없습니다",
+      "sample": "No settings match X"
+    },
+    {
+      "id": "w18__",
+      "pattern": "^Your quota for ([^a-z\\s].*?|\\S+?) resets ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "{1} 할당량은 {2}에 초기화됩니다.",
+      "sample": "Your quota for X resets X."
+    },
+    {
+      "id": "w19_",
+      "pattern": "^Your quota for (.+?) has been reached\\.$",
+      "template": "{1} 할당량에 도달했습니다.",
+      "sample": "Your quota for X has been reached."
+    },
+    {
+      "id": "w20_",
+      "pattern": "^Hid ([^a-z\\s].*?|\\S+?) from sidebar$",
+      "template": "사이드바에서 {1}을(를) 숨겼습니다",
+      "sample": "Hid X from sidebar"
+    },
+    {
+      "id": "w22_",
+      "pattern": "^Screenshot for ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} 스크린샷",
+      "sample": "Screenshot for X"
+    },
+    {
+      "id": "w24_",
+      "pattern": "^Running “(.+?)” now$",
+      "template": "“{1}” 실행 중",
+      "sample": "Running “X” now"
+    },
+    {
+      "id": "w25_",
+      "pattern": "^Run failed: (.+?)$",
+      "template": "실행 실패: {1}",
+      "sample": "Run failed: X"
+    },
+    {
+      "id": "w26_",
+      "pattern": "^Automation error: (.+?)$",
+      "template": "자동화 오류: {1}",
+      "sample": "Automation error: X"
+    },
+    {
+      "id": "envVarUsedByKindLabel",
+      "pattern": "^Environment variable \"(.+?)\" is already used by (an Environment Variable|a Network Secret) \\(\"(.+?)\"\\) in this scope\\. Choose a different (key|name) or delete the existing credential\\.$",
+      "template": "환경 변수 \"{1}\"은(는) 이 범위의 {2}(\"{3}\")에서 이미 사용 중입니다. 다른 {4}을(를) 선택하거나 기존 자격 증명을 삭제하세요.",
+      "replace": {
+        "2": "credentialKind",
+        "4": "credentialField"
+      },
+      "sample": "Environment variable \"API_KEY\" is already used by a Network Secret (\"OpenAI\") in this scope. Choose a different key or delete the existing credential."
+    },
+    {
+      "id": "envVarUsedByKind",
+      "pattern": "^Environment variable \"(.+?)\" is already used by (an Environment Variable|a Network Secret) in this scope\\. Choose a different (key|name) or delete the existing credential\\.$",
+      "template": "환경 변수 \"{1}\"은(는) 이 범위의 {2}에서 이미 사용 중입니다. 다른 {3}을(를) 선택하거나 기존 자격 증명을 삭제하세요.",
+      "replace": {
+        "2": "credentialKind",
+        "3": "credentialField"
+      },
+      "sample": "Environment variable \"API_KEY\" is already used by an Environment Variable in this scope. Choose a different name or delete the existing credential."
+    },
+    {
+      "id": "envVarUsedByLabel",
+      "pattern": "^Environment variable \"(.+?)\" is already used by \"(.+?)\" in this scope\\. Choose a different (key|name) or replace the existing credential\\.$",
+      "template": "환경 변수 \"{1}\"은(는) 이 범위의 \"{2}\"에서 이미 사용 중입니다. 다른 {3}을(를) 선택하거나 기존 자격 증명을 교체하세요.",
+      "replace": {
+        "3": "credentialField"
+      },
+      "sample": "Environment variable \"API_KEY\" is already used by \"OpenAI\" in this scope. Choose a different key or replace the existing credential."
+    },
+    {
+      "id": "envVarUsedByOther",
+      "pattern": "^Environment variable \"(.+?)\" is already used by another credential in this scope\\. Choose a different (key|name) or replace the existing credential\\.$",
+      "template": "환경 변수 \"{1}\"은(는) 이 범위의 다른 자격 증명에서 이미 사용 중입니다. 다른 {2}을(를) 선택하거나 기존 자격 증명을 교체하세요.",
+      "replace": {
+        "2": "credentialField"
+      },
+      "sample": "Environment variable \"API_KEY\" is already used by another credential in this scope. Choose a different name or replace the existing credential."
+    },
+    {
+      "id": "agentsWorkingQuietly",
+      "pattern": "^(\\d+) agents? (?:is|are) working quietly in the background\\. Anything that needs your input will show up here\\.$",
+      "template": "에이전트 {1}개가 백그라운드에서 조용히 작업하고 있습니다. 입력이 필요한 항목은 여기에 표시됩니다.",
+      "sample": "2 agents are working quietly in the background. Anything that needs your input will show up here."
+    },
+    {
+      "id": "ui1__",
+      "pattern": "^(.+?) \\(excluded by current filter\\)$",
+      "template": "{1} (현재 필터에 의해 제외됨)",
+      "sample": "X (excluded by current filter)"
+    },
+    {
+      "id": "ui2__",
+      "pattern": "^(.+?) \\(incompatible with current filter\\)$",
+      "template": "{1} (현재 필터와 호환되지 않음)",
+      "sample": "X (incompatible with current filter)"
+    },
+    {
+      "id": "ui3__",
+      "pattern": "^(.+?) waiting on you$",
+      "template": "{1} 사용자 응답 대기 중",
+      "sample": "X waiting on you"
+    },
+    {
+      "id": "ui4__",
+      "pattern": "^All (.+?) will be revoked\\. The plugin will ask before doing this again\\.$",
+      "template": "모든 {1}이(가) 취소됩니다. 플러그인이 이 작업을 다시 수행하기 전에 확인을 요청합니다.",
+      "sample": "All X will be revoked. The plugin will ask before doing this again."
+    },
+    {
+      "id": "ui5__",
+      "pattern": "^Available AI credits: (.+?)$",
+      "template": "사용 가능한 AI 크레딧: {1}",
+      "sample": "Available AI credits: X"
+    },
+    {
+      "id": "ui6__",
+      "pattern": "^Move this conversation to \"(.+?)\"\\?$",
+      "template": "이 대화를 \"{1}\"(으)로 이동하시겠습니까?",
+      "sample": "Move this conversation to \"X\"?"
+    },
+    {
+      "id": "ui7__",
+      "pattern": "^Move to (.+?)$",
+      "template": "{1}(으)로 이동",
+      "sample": "Move to X"
+    },
+    {
+      "id": "ui8__",
+      "pattern": "^Remove from (.+?)$",
+      "template": "{1}에서 제거",
+      "sample": "Remove from X"
+    },
+    {
+      "id": "ui9__",
+      "pattern": "^Remove this conversation from its (.+?)\\?$",
+      "template": "이 대화를 해당 {1}에서 제거하시겠습니까?",
+      "sample": "Remove this conversation from its X?"
+    },
+    {
+      "id": "ui10__",
+      "pattern": "^Revoke all: (.+?)$",
+      "template": "모두 취소: {1}",
+      "sample": "Revoke all: X"
+    },
+    {
+      "id": "ui11__",
+      "pattern": "^Waiting for approval to (.+?)(.+?)$",
+      "template": "{1}{2} 승인 대기 중",
+      "sample": "Waiting for approval to XX"
+    },
+    {
+      "id": "w1___",
+      "pattern": "^Allowed in ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1}에서 허용됨",
+      "sample": "Allowed in X"
+    },
+    {
+      "id": "w2___",
+      "pattern": "^Error signing in to MCP server: (.+?)$",
+      "template": "MCP 서버 로그인 오류: {1}",
+      "sample": "Error signing in to MCP server: X"
+    },
+    {
+      "id": "w3__",
+      "pattern": "^Error starting sign-in: (.+?)$",
+      "template": "로그인 시작 오류: {1}",
+      "sample": "Error starting sign-in: X"
+    },
+    {
+      "id": "w4_",
+      "pattern": "^File exceeds 262144 bytes \\((.+?) bytes\\)$",
+      "template": "파일이 262144바이트를 초과합니다({1}바이트)",
+      "sample": "File exceeds 262144 bytes (X bytes)"
+    },
+    {
+      "id": "w5___",
+      "pattern": "^Selected event types \\((.+?)\\) share no compatible target field$",
+      "template": "선택한 이벤트 유형({1})에 호환되는 공통 대상 필드가 없습니다",
+      "sample": "Selected event types (X) share no compatible target field"
+    },
+    {
+      "id": "w6___",
+      "pattern": "^Filter does not apply to (.+?) \\(supported on (.+?)\\)$",
+      "template": "필터는 {1}에 적용되지 않습니다({2}에서 지원됨)",
+      "sample": "Filter does not apply to X (supported on X)"
+    },
+    {
+      "id": "w7___",
+      "pattern": "^Filter only applies to ([^a-z\\s].*?|\\S+?)$",
+      "template": "필터는 {1}에만 적용됩니다",
+      "sample": "Filter only applies to X"
+    },
+    {
+      "id": "w8__",
+      "pattern": "^Matches ([^a-z\\s].*?|\\S+?) of ([^a-z\\s].*?|\\S+?) event types$",
+      "template": "{2}개 중 {1}개 이벤트 유형과 일치",
+      "sample": "Matches X of X event types"
+    },
+    {
+      "id": "pluginAllowThis",
+      "pattern": "^Allow this plugin to (.+?)\\?$",
+      "template": "이 플러그인이 {1} 작업을 수행하도록 허용하시겠습니까?",
+      "sample": "Allow this plugin to read your files?"
+    },
+    {
+      "id": "pluginAllowNamed",
+      "pattern": "^Allow the (.+?) plugin to (.+?)\\?$",
+      "flags": "i",
+      "template": "{1} 플러그인이 {2} 작업을 수행하도록 허용하시겠습니까?",
+      "sample": "Allow the GitHub plugin to open pull requests?"
+    },
+    {
+      "id": "requiredToAction",
+      "pattern": "^Required to (save|create): (.+?)$",
+      "template": "{1}에 필수: {2}",
+      "replace": {
+        "1": "requiredAction"
+      },
+      "sample": "Required to save: Name, Trigger"
+    },
+    {
       "id": "s11",
       "pattern": "^Clear(\\s*[^A-Za-z\\s].*?)$",
       "template": "지우기{1}",
@@ -8801,6 +9629,41 @@
       "template": "ID: {1}",
       "sample": "ID: 1",
       "scope": "sentence"
+    },
+    {
+      "id": "s157",
+      "pattern": "^Show all \\((.+?)\\)$",
+      "template": "모두 표시({1})",
+      "sample": "Show all (1)",
+      "scope": "sentence"
+    },
+    {
+      "id": "s163",
+      "pattern": "^Your plan: (.+?)$",
+      "template": "내 플랜: {1}",
+      "sample": "Your plan: 1",
+      "scope": "sentence"
+    },
+    {
+      "id": "s164",
+      "pattern": "^([^a-z\\s].*?|\\S+?) can now ([^a-z\\s].*?|\\S+?)$",
+      "template": "이제 {1}이(가) {2}할 수 있습니다",
+      "sample": "1 can now 1",
+      "scope": "sentence"
+    },
+    {
+      "id": "s165",
+      "pattern": "^([^a-z\\s].*?|\\S+?) waiting$",
+      "template": "{1} 대기 중",
+      "sample": "1 waiting",
+      "scope": "sentence"
+    },
+    {
+      "id": "s167",
+      "pattern": "^Target([^A-Za-z].*?)$",
+      "template": "대상{1}",
+      "sample": "Target1",
+      "scope": "sentence"
     }
   ],
   "menu": {
@@ -8884,6 +9747,21 @@
       "view.html is over 64 KB": "view.html이 64 KB를 초과함",
       "no view.html yet": "아직 view.html 없음",
       "loading the narrator view": "내레이터 보기 로드 중"
+    },
+    "s_159_1": {
+      "worker": "워커"
+    },
+    "credentialKind": {
+      "an Environment Variable": "환경 변수",
+      "a Network Secret": "네트워크 시크릿"
+    },
+    "credentialField": {
+      "key": "키",
+      "name": "이름"
+    },
+    "requiredAction": {
+      "save": "저장",
+      "create": "생성"
     }
   },
   "valueRules": {

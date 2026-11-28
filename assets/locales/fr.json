@@ -22,7 +22,11 @@
     "Hooks",
     "1 question",
     "Cloud",
-    "via @all"
+    "via @all",
+    "Bug",
+    "Document",
+    "Google Doc",
+    "Instructions<>"
   ],
   "dialogs": {
     "Confirm Quit": "Confirmer la fermeture",
@@ -4465,7 +4469,385 @@
     "Export graph replay as an animated GIF": "Exporter la relecture du graphe en GIF animé",
     "Close preview": "Fermer l'aperçu",
     "Exported swarm graph replay": "Relecture du graphe d'essaim exportée",
-    "Clear filters": "Effacer les filtres"
+    "Clear filters": "Effacer les filtres",
+    "— older history available": "— historique plus ancien disponible",
+    ", not available, opens in your browser": ", non disponible, s'ouvre dans votre navigateur",
+    "(opens in your browser)": "(s'ouvre dans votre navigateur)",
+    "+ Add secret": "+ Ajouter un secret",
+    "+ Add variable": "+ Ajouter une variable",
+    "1 reply": "1 réponse",
+    "Add env secret": "Ajouter un secret d'environnement",
+    "Add reaction": "Ajouter une réaction",
+    "Add secret": "Ajouter un secret",
+    "Add your API key or configuration to use this plugin.": "Ajoutez votre clé API ou votre configuration pour utiliser ce plugin.",
+    "Administrator access (UAC)": "Accès administrateur (UAC)",
+    "Agents Options": "Options des agents",
+    "Alert": "Alerte",
+    "API key for Arize AX": "Clé API pour Arize AX",
+    "API key for Meshy 3D generation": "Clé API pour la génération 3D Meshy",
+    "Approve & proceed": "Approuver et continuer",
+    "Approve & run": "Approuver et exécuter",
+    "Arize API Key": "Clé API Arize",
+    "Ask anything": "Posez n'importe quelle question",
+    "Ask for a follow-up…": "Demander un suivi…",
+    "Attached": "Joint",
+    "Auth format": "Format d'authentification",
+    "Available directly inside your environment. Code running in the environment can read these values.": "Disponible directement dans votre environnement. Le code exécuté dans l'environnement peut lire ces valeurs.",
+    "Back to split view": "Revenir à la vue fractionnée",
+    "Bolt": "Éclair",
+    "Bug": "Bug",
+    "Canceling": "Annulation",
+    "Close details": "Fermer les détails",
+    "Close search": "Fermer la recherche",
+    "Close search (Esc)": "Fermer la recherche (Esc)",
+    "Code in the environment can read this value directly. Use Network Secrets for API keys instead.": "Le code dans l'environnement peut lire cette valeur directement. Utilisez plutôt les secrets réseau pour les clés API.",
+    "Collapse panel": "Réduire le panneau",
+    "Comment on plan": "Commenter le plan",
+    "Configuration saved.": "Configuration enregistrée.",
+    "Configure global network secrets and environment variables for your remote environments.": "Configurez les secrets réseau globaux et les variables d'environnement pour vos environnements à distance.",
+    "Configure global network secrets for your remote environments.": "Configurez les secrets réseau globaux pour vos environnements à distance.",
+    "Conversation input": "Saisie de conversation",
+    "Couldn't load plugin configuration.": "Impossible de charger la configuration du plugin.",
+    "Creates a git worktree of this repository, with a working copy of its own.": "Crée un arbre de travail git de ce dépôt, avec sa propre copie de travail.",
+    "Delete Environment Variable": "Supprimer la variable d'environnement",
+    "Delete Network Secret": "Supprimer le secret réseau",
+    "Deleted environment variables cannot be recovered.": "Les variables d'environnement supprimées ne peuvent pas être récupérées.",
+    "Deleted secrets cannot be recovered.": "Les secrets supprimés ne peuvent pas être récupérés.",
+    "Deliverable": "Livrable",
+    "Diff": "Différences",
+    "Document": "Document",
+    "Enter value": "Saisir une valeur",
+    "Env var": "Var. d'env.",
+    "Environment error": "Erreur d'environnement",
+    "Environment paused": "Environnement en pause",
+    "Environment URL": "URL de l'environnement",
+    "Environment Variable": "Variable d'environnement",
+    "Environment variables": "Variables d'environnement",
+    "Everything here is handled. Switch back to All to see the rest of your stream.": "Tout est traité ici. Revenez sur Tout pour voir le reste de votre flux.",
+    "Expand full view": "Passer en vue complète",
+    "Expand panel": "Développer le panneau",
+    "Feeds": "Flux",
+    "Filter feed": "Filtrer le flux",
+    "Fork in Current Folder": "Dupliquer dans le dossier actuel",
+    "Fork in New Git Worktree": "Dupliquer dans un nouvel arbre de travail Git",
+    "Full screen": "Plein écran",
+    "Global (all projects)": "Global (tous les projets)",
+    "Google Doc": "Google Doc",
+    "Grant one-time administrator access": "Accorder un accès administrateur unique",
+    "Grant permission": "Accorder l'autorisation",
+    "Hide from Sidebar": "Masquer de la barre latérale",
+    "Hide link previews": "Masquer les aperçus de liens",
+    "Hide matching messages list": "Masquer la liste des messages correspondants",
+    "Hide non-admin (": "Masquer les non-administrateurs (",
+    "Idea": "Idée",
+    "in loaded messages.": "dans les messages chargés.",
+    "In thread": "Dans le fil",
+    "Input required": "Saisie requise",
+    "Inspect": "Inspecter",
+    "Kept outside your environment and sent only on requests to allowed hosts.": "Conservé en dehors de votre environnement et envoyé uniquement lors des requêtes vers des hôtes autorisés.",
+    "Latest screenshot": "Dernière capture d'écran",
+    "Link": "Lien",
+    "Load older": "Charger les plus anciens",
+    "Loading more results…": "Chargement de résultats supplémentaires…",
+    "Looks good": "C'est bon",
+    "Mark done": "Marquer comme terminé",
+    "Mention suggestions": "Suggestions de mention",
+    "Meshy API Key": "Clé API Meshy",
+    "Network Secret": "Secret réseau",
+    "Network secrets": "Secrets réseau",
+    "New Personal Agent": "Nouvel agent personnel",
+    "New Team Agent": "Nouvel agent d'équipe",
+    "New value": "Nouvelle valeur",
+    "Next (newer) match (Enter)": "Occurrence suivante (plus récente) (Entrée)",
+    "No matches on this page.": "Aucune correspondance sur cette page.",
+    "No messages matching “": "Aucun message ne correspond à “",
+    "No settings match “": "Aucun paramètre ne correspond à “",
+    "Not available on your plan": "Non disponible dans votre forfait",
+    "Nothing in this view": "Rien dans cette vue",
+    "Nothing needs your attention right now. New deliverables, docs, and agent updates will appear here.": "Rien ne requiert votre attention pour le moment. Les nouveaux livrables, documents et mises à jour de l'agent apparaîtront ici.",
+    "Open conversation": "Ouvrir la conversation",
+    "Open doc": "Ouvrir le document",
+    "Open linked conversation": "Ouvrir la conversation liée",
+    "Open parent": "Ouvrir le parent",
+    "Open parent conversation": "Ouvrir la conversation parente",
+    "Org recommended": "Recommandé par l'org.",
+    "Org required": "Requis par l'org.",
+    "Organization prepaid wallet is empty": "Le portefeuille prépayé de l'organisation est vide",
+    "Package": "Paquet",
+    "parent conversation": "conversation parente",
+    "Parent thread": "Fil parent",
+    "Parse .env": "Analyser .env",
+    "Paste .env": "Coller .env",
+    "Paste .env entries": "Coller des entrées .env",
+    "Pick →": "Choisir →",
+    "Pick this back up…": "Reprendre ceci…",
+    "Platform Token": "Jeton de plateforme",
+    "Previous (older) match (Shift+Enter)": "Occurrence précédente (plus ancienne) (Maj+Entrée)",
+    "Ready for your review.": "Prêt à être examiné.",
+    "Replace Secret": "Remplacer le secret",
+    "Replace Variable": "Remplacer la variable",
+    "Reply in thread": "Répondre dans le fil",
+    "Reply in Thread": "Répondre dans le fil",
+    "Reply, or approve with changes…": "Répondre ou approuver avec des changements…",
+    "Reset (": "Réinitialiser (",
+    "Resize details panel": "Redimensionner le panneau des détails",
+    "Respond": "Répondre",
+    "Resume it to see its git changes.": "Reprenez-le pour voir ses changements git.",
+    "Review details": "Examiner les détails",
+    "Rocket": "Fusée",
+    "Run error": "Erreur d'exécution",
+    "Run now": "Exécuter maintenant",
+    "Save Secret": "Enregistrer le secret",
+    "Save Variable": "Enregistrer la variable",
+    "Saved securely. Secret values are hidden after saving.": "Enregistré en toute sécurité. Les valeurs des secrets sont masquées après l'enregistrement.",
+    "Screenshot": "Capture d'écran",
+    "Search by name or identity…": "Rechercher par nom ou identité…",
+    "Search messages in this chat": "Rechercher des messages dans ce chat",
+    "Search messages…": "Rechercher des messages…",
+    "Search settings": "Rechercher dans les paramètres",
+    "Searching messages…": "Recherche de messages…",
+    "Sent as a quiet FYI (delivered on next turn without waking agent)": "Envoyé à titre informatif silencieux (transmis au tour suivant sans réveiller l'agent)",
+    "Show all (": "Tout afficher (",
+    "Show link previews": "Afficher les aperçus de liens",
+    "Show matching messages list": "Afficher la liste des messages correspondants",
+    "spawned from": "généré depuis",
+    "Steer while it works…": "Orientez-le pendant qu'il travaille…",
+    "Subagent worker": "Sous-agent exécutant",
+    "Thread reply": "Réponse dans le fil",
+    "Unread message": "Message non lu",
+    "Value": "Valeur",
+    "View plan": "Voir le plan",
+    "Worker": "Exécutant",
+    "You're all caught up": "Vous êtes à jour",
+    "Your Dynatrace environment URL": "URL de votre environnement Dynatrace",
+    "Your organization has run out of Antigravity funds. Prompt generation is paused until your administrator adds funds.": "Votre organisation n'a plus de fonds Antigravity. La génération d'invites est mise en pause jusqu'à ce que votre administrateur ajoute des fonds.",
+    "Your quota for this model has been reached.": "Votre quota pour ce modèle a été atteint.",
+    "Plugins are unavailable until your organization's policy loads.": "Les plugins ne sont pas disponibles tant que la politique de votre organisation n'est pas chargée.",
+    "Plugins are disabled by your organization.": "Les plugins sont désactivés par votre organisation.",
+    "The plugin marketplace is disabled by your organization.": "Le marché de plugins est désactivé par votre organisation.",
+    "Folders cannot be attached": "Impossible de joindre des dossiers",
+    "Attachments are currently disabled": "Les pièces jointes sont actuellement désactivées",
+    "Sending is currently disabled": "L'envoi est actuellement désactivé",
+    "Remove attachments before sending": "Supprimez les pièces jointes avant d'envoyer",
+    "Waiting for attachments to finish uploading…": "En attente de la fin du téléversement des pièces jointes…",
+    "Remove or retry failed attachments before sending": "Supprimez ou réessayez les pièces jointes en échec avant d'envoyer",
+    "Type a message to send": "Saisissez un message à envoyer",
+    "Type a message or attach an image to send": "Saisissez un message ou joignez une image à envoyer",
+    "Unable to load preview media.": "Impossible de charger le média d'aperçu.",
+    "Loading Remote Control QR code…": "Chargement du code QR de contrôle à distance…",
+    "Value is required.": "Une valeur est requise.",
+    "Key is required.": "Une clé est requise.",
+    "Secret value is required.": "La valeur du secret est requise.",
+    "At least one allowed host is required.": "Au moins un hôte autorisé est requis.",
+    "Name is required.": "Un nom est requis.",
+    "Add Environment Variable": "Ajouter une variable d'environnement",
+    "Add Network Secret": "Ajouter un secret réseau",
+    "New secret value": "Nouvelle valeur du secret",
+    "Paste secret key (hidden after saving)": "Coller la clé secrète (masquée après enregistrement)",
+    "Header prefix (optional)": "Préfixe d'en-tête (facultatif)",
+    "Env var (optional)": "Variable d'environnement (facultatif)",
+    "No environment variables saved for this project yet.": "Aucune variable d'environnement enregistrée pour ce projet pour le moment.",
+    "No global environment variables saved yet.": "Aucune variable d'environnement globale enregistrée pour le moment.",
+    "No network secrets saved for this project yet.": "Aucun secret réseau enregistré pour ce projet pour le moment.",
+    "No global network secrets saved yet.": "Aucun secret réseau global enregistré pour le moment.",
+    "Required by your organization": "Requis par votre organisation",
+    "Settings search results": "Résultats de recherche des paramètres",
+    "Group chat · Thread": "Discussion de groupe · Fil",
+    "Link copied to clipboard": "Lien copié dans le presse-papiers",
+    "Load more results": "Charger plus de résultats",
+    "Plugin installation is not available.": "L'installation de plugins n'est pas disponible.",
+    "Bundle installation is not available.": "L'installation de packs n'est pas disponible.",
+    "Bundle membership updates are not available.": "Les mises à jour d'appartenance au pack ne sont pas disponibles.",
+    "Plugin removal is not available.": "La suppression de plugins n'est pas disponible.",
+    "You have exhausted your capacity on this model.": "Vous avez épuisé votre capacité sur ce modèle.",
+    "You have exhausted your quota on this model.": "Vous avez épuisé votre quota sur ce modèle.",
+    "Our servers are experiencing high traffic right now, please try again in a minute.": "Nos serveurs connaissent actuellement un trafic élevé, veuillez réessayer dans une minute.",
+    "Agent execution terminated due to error.": "L'exécution de l'agent s'est terminée en raison d'une erreur.",
+    "Select model, current": "Sélectionner un modèle, actuel",
+    "Upgrade for access": "Mettre à niveau pour y accéder",
+    "Disabled by your organization": "Désactivé par votre organisation",
+    "Needs permission to continue.": "Une autorisation est requise pour continuer.",
+    "Ready to review": "Prêt à examiner",
+    "Ready for your review and sign-off.": "Prêt pour votre examen et approbation.",
+    "Document created and ready to review.": "Document créé et prêt à examiner.",
+    "Published site ready to view.": "Le site publié est prêt à être consulté.",
+    "Deliverable ready to review.": "Le livrable est prêt à être examiné.",
+    "Scheduled run is waiting for your input.": "L'exécution planifiée attend votre saisie.",
+    "Scheduled automation is running now.": "L'automatisation planifiée est en cours d'exécution.",
+    "Scheduled run finished.": "L'exécution planifiée est terminée.",
+    "Cloud automation credentials expired — re-authorize to resume scheduled runs.": "Les identifiants d'automatisation cloud ont expiré — réautorisez pour reprendre les exécutions planifiées.",
+    "Cloud automation credentials expire soon — renew to keep runs going.": "Les identifiants d'automatisation cloud expirent bientôt — renouvelez-les pour poursuivre les exécutions.",
+    "Subagent is blocked and needs your decision.": "Le sous-agent est bloqué et attend votre décision.",
+    "Subagent stopped with an error before finishing.": "Le sous-agent s'est arrêté avec une erreur avant de terminer.",
+    "Side Question Conversation Log": "Journal de conversation de question secondaire",
+    "Subagent needs approval": "Le sous-agent nécessite une approbation",
+    "Creating git worktree for the forked conversation...": "Création de l'arbre de travail git pour la conversation forkée...",
+    "<> Saving...": "<> Enregistrement...",
+    "<> Loading...": "<> Chargement...",
+    "Include Jetski default customizations": "Inclure les personnalisations par défaut de Jetski",
+    "Device name": "Nom de l'appareil",
+    "Enable sounds for agent": "Activer les sons pour l'agent",
+    "Enable notifications for agent": "Activer les notifications pour l'agent",
+    "Conversation steps": "Étapes de la conversation",
+    "Custom context menus": "Menus contextuels personnalisés",
+    "Screen reader mode": "Mode lecteur d’écran",
+    "Conversation width": "Largeur de la conversation",
+    "Terminal placement": "Emplacement du terminal",
+    "Markdown artifact width": "Largeur de l’artefact Markdown",
+    "Context and quota indicator": "Indicateur de contexte et de quota",
+    "Open links in": "Ouvrir les liens dans",
+    "Enable browser agent": "Activer l’agent du navigateur",
+    "Browser JavaScript execution policy": "Politique d'exécution Javascript du navigateur",
+    "Prevent sleep": "Empêcher la mise en veille",
+    "Keep in menu bar": "Garder dans la barre de menus",
+    "Automatic check for updates": "Vérification automatique des mises à jour",
+    "Delete all Remote Agents data": "Supprimer toutes les données des agents distants",
+    "Marketing emails": "E-mails marketing",
+    "Your plan": "Votre forfait",
+    "Google One referral": "Parrainage Google One",
+    "Project required": "Projet requis",
+    "License required": "Licence requise",
+    "Notification settings": "Paramètres de notification",
+    "Browsing data": "Données de navigation",
+    "Cookies the built-in browser stores for each site. Deleting a site's cookies usually signs you out of it. Other site data (local storage, IndexedDB, cache) is cleared only by Browsing data → Clear.": "Cookies stockés par le navigateur intégré pour chaque site. Supprimer les cookies d’un site vous déconnecte généralement de celui-ci. Les autres données de site (stockage local, IndexedDB, cache) ne sont effacées que via Données de navigation → Effacer.",
+    "Browser actuation rules": "Règles d'actionnement du navigateur",
+    "Operating system": "Système d’exploitation",
+    "Host environment": "Environnement de l’hôte",
+    "User type": "Type d’utilisateur",
+    "Your plan:": "Votre forfait :",
+    "Enable AI credit overages": "Activer les dépassements de crédit IA",
+    "VS Code keyboard shortcuts": "Raccourcis clavier de VS Code",
+    "Build With Google plugins": "Construire avec les plugins Google",
+    "Manage hooks": "Gérer les hooks",
+    "Updating": "mise à jour",
+    "Manage permissions": "Gérer les autorisations",
+    "#1 Primary": "#1 Principale",
+    "Add target": "Ajouter une cible",
+    "Agent goal": "Objectif de l'agent",
+    "Agent name": "Nom de l'agent",
+    "Allowed by you": "Autorisé par vous",
+    "Answered in chat": "Répondu dans le chat",
+    "Application Menu": "Menu de l'application",
+    "Applied": "Appliqué",
+    "Auto-detect (browser defaults)": "Détection automatique (paramètres par défaut du navigateur)",
+    "Automatically pin conversations when you send a message. Unpin as needed to keep your Pinned list focused.": "Épingle automatiquement les conversations lorsque vous envoyez un message. Désépinglez-les au besoin pour garder votre liste Épinglées ciblée.",
+    "Available dictation languages": "Langues de dictée disponibles",
+    "background work": "travail en arrière-plan",
+    "can now": "peut désormais",
+    "Changes plugins can make without asking.": "Changements que les plugins peuvent effectuer sans demander.",
+    "Chosen": "Choisi",
+    "Click items to multi-select · Drag or ‹/› pills to reorder": "Cliquez sur les éléments pour une sélection multiple · Faites glisser ou utilisez ‹/› pour réorganiser",
+    "Clone from Remote": "Cloner à distance",
+    "Clone from This Computer": "Cloner depuis cet ordinateur",
+    "Clone locally": "Cloner localement",
+    "Cloning locally…": "Clonage local en cours…",
+    "Cloud conversation": "Conversation cloud",
+    "Cloud Conversation": "Conversation cloud",
+    "Constrain voice dictation to selected languages in priority order. Leave empty to auto-detect.": "Limitez la dictée vocale aux langues sélectionnées par ordre de priorité. Laissez vide pour la détection automatique.",
+    "Continue as a new conversation": "Continuer dans une nouvelle conversation",
+    "Continue in Current Workspace": "Continuer dans l'espace de travail actuel",
+    "Continue in New Workspace": "Continuer dans un nouvel espace de travail",
+    "Continue in Shared Workspace": "Continuer dans un espace de travail partagé",
+    "Create Agent": "Créer un agent",
+    "Default (Gemini Pro)": "Par défaut (Gemini Pro)",
+    "Default uses server-managed routing and Orchestrator quota. Custom pins specific models for orchestration and execution.": "L'option Par défaut utilise le routage géré par le serveur et le quota Orchestrator. L'option Personnalisé épingle des modèles spécifiques pour l'orchestration et l'exécution.",
+    "Dictation language options": "Options de langue de dictée",
+    "Dictation languages": "Langues de dictée",
+    "Dismissed": "Ignoré",
+    "e.g., chromium/chromium/src": "par ex., chromium/chromium/src",
+    "Failed": "Échec",
+    "from a plugin": "d'un plugin",
+    "From a plugin": "D'un plugin",
+    "Git-on-Borg repository used when creating a new Cog workspace from your initial prompt (e.g., chromium/chromium/src or android/platform/superproject).": "Dépôt Git-on-Borg utilisé lors de la création d'un nouvel espace de travail Cog à partir de votre invite initiale (par ex., chromium/chromium/src ou android/platform/superproject).",
+    "Inbox": "Boîte de réception",
+    "Inbox Mode": "Mode Boîte de réception",
+    "Included with plugin": "Inclus avec le plugin",
+    "Keep running conversations in a separate Working section instead of in the Inbox.": "Conservez les conversations en cours d'exécution dans une section En cours distincte plutôt que dans la Boîte de réception.",
+    "Loading newer messages…": "Chargement des messages plus récents…",
+    "Locked while grouped by Status": "Verrouillé lors du regroupement par état",
+    "Matches this automation's active identity.": "Correspond à l'identité active de cette automatisation.",
+    "Model selection": "Sélection du modèle",
+    "Move": "Déplacer",
+    "Move Conversation": "Déplacer la conversation",
+    "Move idle Inbox conversations to Resolved automatically after the selected time.": "Déplacez automatiquement les conversations inactives de la Boîte de réception vers Résolu après le délai sélectionné.",
+    "Moved to Resolved.": "Déplacé vers Résolu.",
+    "Name unavailable": "Nom indisponible",
+    "Never": "Jamais",
+    "New agent": "Nouvel agent",
+    "New Agent": "Nouvel agent",
+    "New Remote Project": "Nouveau projet à distance",
+    "No agents": "Aucun agent",
+    "No longer active": "N'est plus actif",
+    "Nothing is always allowed. You'll be asked before this plugin makes changes.": "Rien n'est toujours autorisé. Votre confirmation vous sera demandée avant que ce plugin n'effectue des changements.",
+    "Open with": "Ouvrir avec",
+    "Orchestrator model selection": "Sélection du modèle Orchestrator",
+    "Permission": "Autorisation",
+    "Permission decision": "Décision d'autorisation",
+    "Plugin permissions": "Autorisations des plugins",
+    "Provisioning": "Provisionnement",
+    "Reset to auto": "Réinitialiser sur automatique",
+    "Resolve": "Résoudre",
+    "Resolve conversation": "Résoudre la conversation",
+    "Resolved": "Résolu",
+    "Return to Inbox": "Renvoyer dans la Boîte de réception",
+    "Revoke all": "Tout révoquer",
+    "Search by name or username": "Rechercher par nom ou nom d'utilisateur",
+    "Search Hosts…": "Rechercher des hôtes…",
+    "Search identities": "Rechercher des identités",
+    "Search languages to add (e.g. English, Spanish, 中文, yue)...": "Rechercher des langues à ajouter (par ex. anglais, espagnol, 中文, yue)...",
+    "Search Repositories…": "Rechercher des dépôts…",
+    "Selected dictation languages": "Langues de dictée sélectionnées",
+    "Self": "Soi-même",
+    "Self-watch target presets": "Préréglages de cible d'autosurveillance",
+    "Show Automations": "Afficher les automatisations",
+    "Show Plugins": "Afficher les plugins",
+    "Stalled": "Bloqué",
+    "Subtitle": "Sous-titre",
+    "Text viewer": "Visionneuse de texte",
+    "These come with the plugin and can't be revoked.": "Celles-ci sont incluses avec le plugin et ne peuvent pas être révoquées.",
+    "Toggle language list": "Afficher/masquer la liste des langues",
+    "Type your own answer": "Saisissez votre propre réponse",
+    "Waiting for approval to grant administrator access": "En attente d'approbation pour accorder l'accès administrateur",
+    "What should this agent accomplish?": "Que doit accomplir cet agent?",
+    "Working Section": "Section En cours",
+    "Error starting sign-in: this host can't start it": "Erreur lors du démarrage de la connexion: cet hôte ne peut pas la démarrer",
+    "Yes, allow in this conversation": "Oui, autoriser dans cette conversation",
+    "Yes, always allow in this project": "Oui, toujours autoriser dans ce projet",
+    "Yes, always allow": "Oui, toujours autoriser",
+    "Yes, allow downloads from": "Oui, autoriser les téléchargements depuis",
+    "Yes, allow for this task": "Oui, autoriser pour cette tâche",
+    "Yes, save rule for '": "Oui, enregistrer la règle pour '",
+    "Yes, and always allow '": "Oui, et toujours autoriser '",
+    "Yes, always allow downloads from": "Oui, toujours autoriser les téléchargements depuis",
+    "Switch to default text direction": "Passer au sens de texte par défaut",
+    "Switch to RTL text direction": "Passer au sens de texte RTL",
+    "Allowed in this conversation": "Autorisé dans cette conversation",
+    "Always allowed in this project": "Toujours autorisé dans ce projet",
+    "Returned conversation to Inbox": "Conversation renvoyée dans la boîte de réception",
+    "Permissions cannot be changed while the agent is running": "Les autorisations ne peuvent pas être modifiées pendant l'exécution de l'agent",
+    "Applies to /btw and messages sent after this turn": "S'applique à /btw et aux messages envoyés après ce tour",
+    "Applies to messages sent after this turn": "S'applique aux messages envoyés après ce tour",
+    "Sends after background work finishes.": "Envoi une fois les tâches en arrière-plan terminées.",
+    "Agent finished. Queued messages send after background work finishes.": "L'agent a terminé. Les messages en file d'attente seront envoyés une fois les tâches en arrière-plan terminées.",
+    "No MCP servers available.": "Aucun serveur MCP disponible.",
+    "Couldn't create the agent. Try again.": "Impossible de créer l'agent. Veuillez réessayer.",
+    "Searching older messages": "Recherche de messages plus anciens",
+    "Loading newer messages": "Chargement des messages plus récents",
+    "All caught up": "Vous êtes à jour",
+    "Continue as a New Conversation": "Continuer en tant que nouvelle conversation",
+    "Cannot continue as a new conversation during Battle Mode — end the battle first": "Impossible de continuer en tant que nouvelle conversation pendant le mode Bataille: terminez d'abord la bataille",
+    "Cannot continue a subagent's side question as a new conversation": "Impossible de continuer la question secondaire d'un sous-agent en tant que nouvelle conversation",
+    "Cannot continue as a new conversation while side question is running": "Impossible de continuer en tant que nouvelle conversation pendant l'exécution de la question secondaire",
+    "Incompatible event type": "Type d'événement incompatible",
+    "Missing required field": "Champ obligatoire manquant",
+    "Combined filter clauses share no compatible event type": "Les clauses de filtre combinées ne partagent aucun type d'événement compatible",
+    "Command: <>": "Commande: <>",
+    "<>Loading messages…": "<>Chargement des messages…",
+    "<>Loading newer messages…": "<>Chargement des messages plus récents…",
+    "<>Required": "<>Obligatoire",
+    "Instructions<>": "Instructions<>",
+    "Trigger<>": "Déclencheur<>",
+    "When should it run?<>": "Quand doit-il s'exécuter?<>"
   },
   "patterns": [
     {
@@ -5216,6 +5598,81 @@
       "pattern": "^Telemetry is turned off for your account\\. (.+?) does not collect any of your prompts, content, or model responses but will still collect general usage patterns \\(e\\.g\\., feature adoption, active user counts\\)\\.$",
       "template": "La télémétrie est désactivée pour votre compte. {1} ne collecte aucune de vos invites, aucun de vos contenus ni aucune réponse du modèle, mais recueille tout de même des tendances générales d’utilisation (par exemple, l’adoption des fonctionnalités, le nombre d’utilisateurs actifs).",
       "sample": "Telemetry is turned off for your account. 1 does not collect any of your prompts, content, or model responses but will still collect general usage patterns (e.g., feature adoption, active user counts).",
+      "scope": "sentence"
+    },
+    {
+      "id": "s153",
+      "pattern": "^Are you sure you want to delete <>\\? (?:Deleted environment variables cannot be recovered\\.|Deleted secrets cannot be recovered\\.)$",
+      "template": "Voulez-vous vraiment supprimer <>? Les variables d'environnement supprimées ne peuvent pas être récupérées.",
+      "sample": "Are you sure you want to delete <>? Deleted environment variables cannot be recovered.",
+      "scope": "sentence"
+    },
+    {
+      "id": "s154",
+      "pattern": "^No settings match “(.+?)”$",
+      "template": "Aucun paramètre ne correspond à « {1} »",
+      "sample": "No settings match “1”",
+      "scope": "sentence"
+    },
+    {
+      "id": "s155",
+      "pattern": "^Searching (.+?) loaded (?:message|messages) — older history available$",
+      "template": "Recherche dans {1} message chargé — historique plus ancien disponible",
+      "sample": "Searching 1 loaded message — older history available",
+      "scope": "sentence"
+    },
+    {
+      "id": "s156",
+      "pattern": "^No messages matching “(.+?)”(?: in loaded messages\\.|\\.)$",
+      "template": "Aucun message correspondant à « {1} » dans les messages chargés.",
+      "sample": "No messages matching “1” in loaded messages.",
+      "scope": "sentence"
+    },
+    {
+      "id": "s162",
+      "pattern": "^Show all \\((.+?) hidden\\)$",
+      "templates": {
+        "one": "Tout afficher ({1} masqué)",
+        "other": "Tout afficher ({1} masqués)"
+      },
+      "sample": "Show all (1 hidden)",
+      "scope": "sentence"
+    },
+    {
+      "id": "s158",
+      "pattern": "^Restore (.+?) cleared$",
+      "templates": {
+        "one": "Restaurer {1} effacé",
+        "other": "Restaurer {1} effacés"
+      },
+      "sample": "Restore 1 cleared",
+      "scope": "sentence"
+    },
+    {
+      "id": "s159",
+      "pattern": "^(Worker) spawned from <>\\.$",
+      "template": "{1} a été lancé depuis <>.",
+      "sample": "Worker spawned from <>.",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_159_1"
+      }
+    },
+    {
+      "id": "s160",
+      "pattern": "^Reset \\((.+?) cleared\\)$",
+      "templates": {
+        "one": "Réinitialiser ({1} effacé)",
+        "other": "Réinitialiser ({1} effacés)"
+      },
+      "sample": "Reset (1 cleared)",
+      "scope": "sentence"
+    },
+    {
+      "id": "s161",
+      "pattern": "^Hide non-admin \\((.+?)\\)$",
+      "template": "Masquer les non-administrateurs ({1})",
+      "sample": "Hide non-admin (1)",
       "scope": "sentence"
     },
     {
@@ -8596,6 +9053,393 @@
       "sample": "Open @worker-1"
     },
     {
+      "id": "ui1_",
+      "pattern": "^(.+?) — restore split view$",
+      "template": "{1} — restaurer la vue fractionnée",
+      "sample": "X — restore split view"
+    },
+    {
+      "id": "ui2_",
+      "pattern": "^(.+?) \\((.+?)\\), click to remove your reaction$",
+      "template": "{1} ({2}), cliquez pour retirer votre réaction",
+      "sample": "X (X), click to remove your reaction"
+    },
+    {
+      "id": "ui3_",
+      "pattern": "^(.+?) needing your input$",
+      "template": "{1} nécessitant votre saisie",
+      "sample": "X needing your input"
+    },
+    {
+      "id": "ui4_",
+      "pattern": "^(.+?) of (.+?) steps done$",
+      "template": "{1} étapes sur {2} terminées",
+      "sample": "X of X steps done"
+    },
+    {
+      "id": "ui19_",
+      "pattern": "^You reacted with (.+?)$",
+      "template": "Vous avez réagi avec {1}",
+      "sample": "You reacted with X"
+    },
+    {
+      "id": "ui5_",
+      "pattern": "^(.+?) reacted with (.+?)$",
+      "template": "{1} a réagi avec {2}",
+      "sample": "X reacted with X"
+    },
+    {
+      "id": "ui6_",
+      "pattern": "^(.+?)\\. Managed by your organization\\.$",
+      "template": "{1}. Géré par votre organisation.",
+      "sample": "X. Managed by your organization."
+    },
+    {
+      "id": "ui7_",
+      "pattern": "^(.+?)\\. Managed by your organization\\. Disabling the bundle turns off its plugins\\.$",
+      "template": "{1}. Géré par votre organisation. La désactivation du pack désactive ses plugins.",
+      "sample": "X. Managed by your organization. Disabling the bundle turns off its plugins."
+    },
+    {
+      "id": "ui8_",
+      "pattern": "^Copied link to (.+?)$",
+      "template": "Lien vers {1} copié",
+      "sample": "Copied link to X"
+    },
+    {
+      "id": "ui9_",
+      "pattern": "^Copy link to (.+?)$",
+      "template": "Copier le lien vers {1}",
+      "sample": "Copy link to X"
+    },
+    {
+      "id": "ui10_",
+      "pattern": "^Couldn't load plugin configuration: (.+?)$",
+      "template": "Impossible de charger la configuration du plugin: {1}",
+      "sample": "Couldn't load plugin configuration: X"
+    },
+    {
+      "id": "ui11_",
+      "pattern": "^Create plugin, (.+?)$",
+      "template": "Créer un plugin, {1}",
+      "sample": "Create plugin, X"
+    },
+    {
+      "id": "ui12_",
+      "pattern": "^Remove (.+?) reaction$",
+      "template": "Retirer la réaction {1}",
+      "sample": "Remove X reaction"
+    },
+    {
+      "id": "ui13_",
+      "pattern": "^Reply in thread to (.+?)$",
+      "template": "Répondre dans le fil à {1}",
+      "sample": "Reply in thread to X"
+    },
+    {
+      "id": "ui14_",
+      "pattern": "^Retry loading (.+?) configuration$",
+      "template": "Réessayer de charger la configuration de {1}",
+      "sample": "Retry loading X configuration"
+    },
+    {
+      "id": "ui15_",
+      "pattern": "^Retry uploading (.+?)$",
+      "template": "Réessayer d'importer {1}",
+      "sample": "Retry uploading X"
+    },
+    {
+      "id": "ui16_",
+      "pattern": "^Show in Sidebar \\((.+?)/(.+?)\\)$",
+      "template": "Afficher dans la barre latérale ({1}/{2})",
+      "sample": "Show in Sidebar (X/X)"
+    },
+    {
+      "id": "ui17_",
+      "pattern": "^Upload failed for (.+?)$",
+      "template": "Échec de l'importation de {1}",
+      "sample": "Upload failed for X"
+    },
+    {
+      "id": "ui18_",
+      "pattern": "^View (.+?) full screen$",
+      "template": "Afficher {1} en plein écran",
+      "sample": "View X full screen"
+    },
+    {
+      "id": "w1__",
+      "pattern": "^Scroll to Bottom \\((.+?) unread\\)$",
+      "templates": {
+        "one": "Aller en bas ({1} non lu)",
+        "other": "Aller en bas ({1} non lus)"
+      },
+      "sample": "Scroll to Bottom (X unread)"
+    },
+    {
+      "id": "w2__",
+      "pattern": "^Maximum (.+?) attachments reached$",
+      "template": "Nombre maximal de {1} pièces jointes atteint",
+      "sample": "Maximum X attachments reached"
+    },
+    {
+      "id": "w5__",
+      "pattern": "^Open ([^a-z\\s].*?|\\S+?) preview ([^a-z\\s].*?|\\S+?) of ([^a-z\\s].*?|\\S+?)$",
+      "template": "Ouvrir l'aperçu de {1} ({2} sur {3})",
+      "sample": "Open X preview X of X"
+    },
+    {
+      "id": "w6__",
+      "pattern": "^Environment variable \"(.+?)\" is reserved by the system and cannot be used\\. Choose a different key\\.$",
+      "template": "La variable d'environnement « {1} » est réservée par le système et ne peut pas être utilisée. Choisissez une autre clé.",
+      "sample": "Environment variable \"X\" is reserved by the system and cannot be used. Choose a different key."
+    },
+    {
+      "id": "w7__",
+      "pattern": "^Environment variable \"(.+?)\" is reserved by the system and cannot be used\\. Choose a different name\\.$",
+      "template": "La variable d'environnement « {1} » est réservée par le système et ne peut pas être utilisée. Choisissez un autre nom.",
+      "sample": "Environment variable \"X\" is reserved by the system and cannot be used. Choose a different name."
+    },
+    {
+      "id": "w10__",
+      "pattern": "^Replace environment variable: (.+?)$",
+      "template": "Remplacer la variable d'environnement: {1}",
+      "sample": "Replace environment variable: X"
+    },
+    {
+      "id": "w11__",
+      "pattern": "^Replace secret: (.+?)$",
+      "template": "Remplacer le secret: {1}",
+      "sample": "Replace secret: X"
+    },
+    {
+      "id": "w12__",
+      "pattern": "^No settings match ([^a-z\\s].*?|\\S+?)$",
+      "template": "Aucun paramètre ne correspond à {1}",
+      "sample": "No settings match X"
+    },
+    {
+      "id": "w18__",
+      "pattern": "^Your quota for ([^a-z\\s].*?|\\S+?) resets ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "Votre quota pour {1} sera réinitialisé {2}.",
+      "sample": "Your quota for X resets X."
+    },
+    {
+      "id": "w19_",
+      "pattern": "^Your quota for (.+?) has been reached\\.$",
+      "template": "Votre quota pour {1} a été atteint.",
+      "sample": "Your quota for X has been reached."
+    },
+    {
+      "id": "w20_",
+      "pattern": "^Hid ([^a-z\\s].*?|\\S+?) from sidebar$",
+      "template": "{1} masqué de la barre latérale",
+      "sample": "Hid X from sidebar"
+    },
+    {
+      "id": "w22_",
+      "pattern": "^Screenshot for ([^a-z\\s].*?|\\S+?)$",
+      "template": "Capture d'écran pour {1}",
+      "sample": "Screenshot for X"
+    },
+    {
+      "id": "w24_",
+      "pattern": "^Running “(.+?)” now$",
+      "template": "Exécution de « {1} » en cours",
+      "sample": "Running “X” now"
+    },
+    {
+      "id": "w25_",
+      "pattern": "^Run failed: (.+?)$",
+      "template": "Échec de l'exécution: {1}",
+      "sample": "Run failed: X"
+    },
+    {
+      "id": "w26_",
+      "pattern": "^Automation error: (.+?)$",
+      "template": "Erreur d'automatisation: {1}",
+      "sample": "Automation error: X"
+    },
+    {
+      "id": "envVarUsedByKindLabel",
+      "pattern": "^Environment variable \"(.+?)\" is already used by (an Environment Variable|a Network Secret) \\(\"(.+?)\"\\) in this scope\\. Choose a different (key|name) or delete the existing credential\\.$",
+      "template": "La variable d'environnement « {1} » est déjà utilisée par {2} (« {3} ») dans cette portée. Indiquez une autre valeur de {4} ou supprimez l'identifiant existant.",
+      "replace": {
+        "2": "credentialKind",
+        "4": "credentialField"
+      },
+      "sample": "Environment variable \"API_KEY\" is already used by a Network Secret (\"OpenAI\") in this scope. Choose a different key or delete the existing credential."
+    },
+    {
+      "id": "envVarUsedByKind",
+      "pattern": "^Environment variable \"(.+?)\" is already used by (an Environment Variable|a Network Secret) in this scope\\. Choose a different (key|name) or delete the existing credential\\.$",
+      "template": "La variable d'environnement « {1} » est déjà utilisée par {2} dans cette portée. Indiquez une autre valeur de {3} ou supprimez l'identifiant existant.",
+      "replace": {
+        "2": "credentialKind",
+        "3": "credentialField"
+      },
+      "sample": "Environment variable \"API_KEY\" is already used by an Environment Variable in this scope. Choose a different name or delete the existing credential."
+    },
+    {
+      "id": "envVarUsedByLabel",
+      "pattern": "^Environment variable \"(.+?)\" is already used by \"(.+?)\" in this scope\\. Choose a different (key|name) or replace the existing credential\\.$",
+      "template": "La variable d'environnement « {1} » est déjà utilisée par « {2} » dans cette portée. Indiquez une autre valeur de {3} ou remplacez l'identifiant existant.",
+      "replace": {
+        "3": "credentialField"
+      },
+      "sample": "Environment variable \"API_KEY\" is already used by \"OpenAI\" in this scope. Choose a different key or replace the existing credential."
+    },
+    {
+      "id": "envVarUsedByOther",
+      "pattern": "^Environment variable \"(.+?)\" is already used by another credential in this scope\\. Choose a different (key|name) or replace the existing credential\\.$",
+      "template": "La variable d'environnement « {1} » est déjà utilisée par un autre identifiant dans cette portée. Indiquez une autre valeur de {2} ou remplacez l'identifiant existant.",
+      "replace": {
+        "2": "credentialField"
+      },
+      "sample": "Environment variable \"API_KEY\" is already used by another credential in this scope. Choose a different name or replace the existing credential."
+    },
+    {
+      "id": "agentsWorkingQuietly",
+      "pattern": "^(\\d+) agents? (?:is|are) working quietly in the background\\. Anything that needs your input will show up here\\.$",
+      "template": "{1} agents travaillent discrètement en arrière-plan. Tout ce qui nécessite votre intervention s'affichera ici.",
+      "sample": "2 agents are working quietly in the background. Anything that needs your input will show up here."
+    },
+    {
+      "id": "ui1__",
+      "pattern": "^(.+?) \\(excluded by current filter\\)$",
+      "template": "{1} (exclu par le filtre actuel)",
+      "sample": "X (excluded by current filter)"
+    },
+    {
+      "id": "ui2__",
+      "pattern": "^(.+?) \\(incompatible with current filter\\)$",
+      "template": "{1} (incompatible avec le filtre actuel)",
+      "sample": "X (incompatible with current filter)"
+    },
+    {
+      "id": "ui3__",
+      "pattern": "^(.+?) waiting on you$",
+      "template": "{1} en attente de votre action",
+      "sample": "X waiting on you"
+    },
+    {
+      "id": "ui4__",
+      "pattern": "^All (.+?) will be revoked\\. The plugin will ask before doing this again\\.$",
+      "template": "Tous les {1} seront révoqués. Le plugin vous demandera avant de recommencer.",
+      "sample": "All X will be revoked. The plugin will ask before doing this again."
+    },
+    {
+      "id": "ui5__",
+      "pattern": "^Available AI credits: (.+?)$",
+      "template": "Crédits IA disponibles: {1}",
+      "sample": "Available AI credits: X"
+    },
+    {
+      "id": "ui6__",
+      "pattern": "^Move this conversation to \"(.+?)\"\\?$",
+      "template": "Déplacer cette conversation vers « {1} »?",
+      "sample": "Move this conversation to \"X\"?"
+    },
+    {
+      "id": "ui7__",
+      "pattern": "^Move to (.+?)$",
+      "template": "Déplacer vers {1}",
+      "sample": "Move to X"
+    },
+    {
+      "id": "ui8__",
+      "pattern": "^Remove from (.+?)$",
+      "template": "Retirer de {1}",
+      "sample": "Remove from X"
+    },
+    {
+      "id": "ui9__",
+      "pattern": "^Remove this conversation from its (.+?)\\?$",
+      "template": "Retirer cette conversation de son {1}?",
+      "sample": "Remove this conversation from its X?"
+    },
+    {
+      "id": "ui10__",
+      "pattern": "^Revoke all: (.+?)$",
+      "template": "Tout révoquer: {1}",
+      "sample": "Revoke all: X"
+    },
+    {
+      "id": "ui11__",
+      "pattern": "^Waiting for approval to (.+?)(.+?)$",
+      "template": "En attente d'approbation pour {1}{2}",
+      "sample": "Waiting for approval to XX"
+    },
+    {
+      "id": "w1___",
+      "pattern": "^Allowed in ([^a-z\\s].*?|\\S+?)$",
+      "template": "Autorisé dans {1}",
+      "sample": "Allowed in X"
+    },
+    {
+      "id": "w2___",
+      "pattern": "^Error signing in to MCP server: (.+?)$",
+      "template": "Erreur de connexion au serveur MCP: {1}",
+      "sample": "Error signing in to MCP server: X"
+    },
+    {
+      "id": "w3__",
+      "pattern": "^Error starting sign-in: (.+?)$",
+      "template": "Erreur lors du démarrage de la connexion: {1}",
+      "sample": "Error starting sign-in: X"
+    },
+    {
+      "id": "w4_",
+      "pattern": "^File exceeds 262144 bytes \\((.+?) bytes\\)$",
+      "template": "Le fichier dépasse 262144 octets ({1} octets)",
+      "sample": "File exceeds 262144 bytes (X bytes)"
+    },
+    {
+      "id": "w5___",
+      "pattern": "^Selected event types \\((.+?)\\) share no compatible target field$",
+      "template": "Les types d'événements sélectionnés ({1}) ne partagent aucun champ cible compatible",
+      "sample": "Selected event types (X) share no compatible target field"
+    },
+    {
+      "id": "w6___",
+      "pattern": "^Filter does not apply to (.+?) \\(supported on (.+?)\\)$",
+      "template": "Le filtre ne s'applique pas à {1} (pris en charge sur {2})",
+      "sample": "Filter does not apply to X (supported on X)"
+    },
+    {
+      "id": "w7___",
+      "pattern": "^Filter only applies to ([^a-z\\s].*?|\\S+?)$",
+      "template": "Le filtre s'applique uniquement à {1}",
+      "sample": "Filter only applies to X"
+    },
+    {
+      "id": "w8__",
+      "pattern": "^Matches ([^a-z\\s].*?|\\S+?) of ([^a-z\\s].*?|\\S+?) event types$",
+      "template": "Correspond à {1} types d'événements sur {2}",
+      "sample": "Matches X of X event types"
+    },
+    {
+      "id": "pluginAllowThis",
+      "pattern": "^Allow this plugin to (.+?)\\?$",
+      "template": "Autoriser ce plugin à {1}?",
+      "sample": "Allow this plugin to read your files?"
+    },
+    {
+      "id": "pluginAllowNamed",
+      "pattern": "^Allow the (.+?) plugin to (.+?)\\?$",
+      "flags": "i",
+      "template": "Autoriser le plugin {1} à {2}?",
+      "sample": "Allow the GitHub plugin to open pull requests?"
+    },
+    {
+      "id": "requiredToAction",
+      "pattern": "^Required to (save|create): (.+?)$",
+      "template": "Obligatoire pour {1}: {2}",
+      "replace": {
+        "1": "requiredAction"
+      },
+      "sample": "Required to save: Name, Trigger"
+    },
+    {
       "id": "s11",
       "pattern": "^Clear(\\s*[^A-Za-z\\s].*?)$",
       "template": "Effacer{1}",
@@ -8993,6 +9837,41 @@
       "template": "ID : {1}",
       "sample": "ID: 1",
       "scope": "sentence"
+    },
+    {
+      "id": "s157",
+      "pattern": "^Show all \\((.+?)\\)$",
+      "template": "Tout afficher ({1})",
+      "sample": "Show all (1)",
+      "scope": "sentence"
+    },
+    {
+      "id": "s163",
+      "pattern": "^Your plan: (.+?)$",
+      "template": "Votre forfait: {1}",
+      "sample": "Your plan: 1",
+      "scope": "sentence"
+    },
+    {
+      "id": "s164",
+      "pattern": "^([^a-z\\s].*?|\\S+?) can now ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} peut désormais {2}",
+      "sample": "1 can now 1",
+      "scope": "sentence"
+    },
+    {
+      "id": "s165",
+      "pattern": "^([^a-z\\s].*?|\\S+?) waiting$",
+      "template": "{1} en attente",
+      "sample": "1 waiting",
+      "scope": "sentence"
+    },
+    {
+      "id": "s167",
+      "pattern": "^Target([^A-Za-z].*?)$",
+      "template": "Cible{1}",
+      "sample": "Target1",
+      "scope": "sentence"
     }
   ],
   "menu": {
@@ -9088,6 +9967,21 @@
       "view.html is over 64 KB": "view.html dépasse 64 Ko",
       "no view.html yet": "pas encore de view.html",
       "loading the narrator view": "chargement de la vue du narrateur"
+    },
+    "s_159_1": {
+      "worker": "worker"
+    },
+    "credentialKind": {
+      "an Environment Variable": "une variable d'environnement",
+      "a Network Secret": "un secret réseau"
+    },
+    "credentialField": {
+      "key": "clé",
+      "name": "nom"
+    },
+    "requiredAction": {
+      "save": "enregistrer",
+      "create": "créer"
     }
   },
   "valueRules": {
