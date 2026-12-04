@@ -153,7 +153,11 @@
     "Question from {0}": "{0} からの質問",
     "Verification code for {0}": "{0} の確認コード",
     "Password for {0}": "{0} のパスワード",
-    "PIN for {0}": "{0} の PIN"
+    "PIN for {0}": "{0} の PIN",
+    "{0} · Needs confirmation": "{0} · 確認が必要",
+    "{0} · Needs permission": "{0} · 権限が必要",
+    "{0} · You're in control": "{0} · ユーザーが操作中",
+    "{0} · Working": "{0} · 処理中"
   },
   "text": {
     "Run": "実行",
@@ -4836,7 +4840,334 @@
     "<>Required": "<>必須",
     "Instructions<>": "指示<>",
     "Trigger<>": "トリガー<>",
-    "When should it run?<>": "いつ実行しますか？<>"
+    "When should it run?<>": "いつ実行しますか？<>",
+    "Approved Sites": "承認済みサイト",
+    "Trust": "信頼する",
+    "Hide Seasonal Touches": "季節の演出を非表示",
+    "Open to review and confirm": "開いて確認・承認する",
+    "Chrome profile": "Chrome プロファイル",
+    "Chrome blocked cookie access while running. Open": "Chrome の実行中に Cookie へのアクセスがブロックされました。",
+    "in Chrome, turn on remote debugging, then try again.": "を Chrome で開き、リモートデバッグを有効にしてからもう一度お試しください。",
+    "This app is blocked for computer use.": "このアプリはコンピュータ操作でブロックされています。",
+    "Gemini API Key": "Gemini API キー",
+    "Delete key": "キーを削除",
+    "Gemini limits": "Gemini の上限",
+    "Delivered to agent": "エージェントに配信済み",
+    "This project is in Restricted Mode because it contains an untrusted folder. Customizations from this project (MCP servers, hooks, agents, plugins, environment variables) are blocked until all of its folders are trusted.": "信頼されていないフォルダーが含まれているため、このプロジェクトは制限モードになっています。すべてのフォルダーが信頼されるまで、このプロジェクトのカスタマイズ（MCP サーバー、フック、エージェント、プラグイン、環境変数）はブロックされます。",
+    "the app": "アプリ",
+    "Available Locally": "ローカルで利用可能",
+    "Available in Remote": "リモートで利用可能",
+    "Add Skill": "スキルを追加",
+    "· Offline": "· オフライン",
+    "Runs in": "実行環境",
+    "The page shows here once the agent opens one.": "エージェントがページを開くと、ここに表示されます。",
+    "Gemini API key status is unavailable.": "Gemini API キーのステータスを取得できません。",
+    "Sensitive action confirmation": "重要な操作の確認",
+    "Computer app access": "コンピュータアプリへのアクセス",
+    "Workspace Trust is not available": "ワークスペースの信頼は利用できません",
+    "You can open its conversations when it reconnects.": "再接続すると、その会話を開けるようになります。",
+    "This conversation isn't available here right now.": "この会話は現在ここでは利用できません。",
+    "Permission was denied. Allow microphone access in your browser or system settings and try again.": "権限が拒否されました。ブラウザーまたはシステム設定でマイクへのアクセスを許可してからもう一度お試しください。",
+    "No microphone was found. Connect or enable an audio input device and try again.": "マイクが見つかりませんでした。オーディオ入力デバイスを接続または有効にしてからもう一度お試しください。",
+    "Could not access your microphone. Make sure no other app is using it and try again.": "マイクにアクセスできませんでした。他のアプリが使用していないことを確認してからもう一度お試しください。",
+    "Your sign-in session expired. Sign in again to use voice dictation.": "サインインセッションの有効期限が切れました。音声入力を使用するにはもう一度サインインしてください。",
+    "Voice dictation is temporarily busy or another session is active. Close other dictation sessions or try again in a moment.": "音声入力が一時的に混み合っているか、別のセッションがアクティブです。他の音声入力セッションを閉じるか、しばらくしてからもう一度お試しください。",
+    "Voice dictation is unavailable right now. Check your permissions or try again later.": "音声入力は現在利用できません。権限を確認するか、後でもう一度お試しください。",
+    "Voice dictation timed out. Please try again.": "音声入力がタイムアウトしました。もう一度お試しください。",
+    "Voice dictation lost connection. Check your network and try again.": "音声入力の接続が切れました。ネットワークを確認してからもう一度お試しください。",
+    "Voice dictation failed. Please try again.": "音声入力に失敗しました。もう一度お試しください。",
+    "Finalizing transcription…": "文字起こしを完了しています…",
+    "Finalizing…": "完了処理中…",
+    "Dismiss voice dictation error": "音声入力エラーを閉じる",
+    "Send after the current tool call.": "現在のツール呼び出しの後に送信します。",
+    "Hide name and email": "名前とメールアドレスを非表示",
+    "Hide your name, email, and profile photo from the greeting, settings, and feedback screens.": "挨拶、設定、フィードバック画面で氏名、メールアドレス、プロフィール写真を非表示にします。",
+    "Sign in directly on Google.": "Google で直接サインインします。",
+    "Checking Chrome profiles...": "Chrome プロファイルを確認しています...",
+    "Import cookies from Chrome (": "Chrome から Cookie をインポート（",
+    "Copied Chrome remote debugging link": "Chrome リモートデバッグリンクがコピーされました",
+    "Copy Chrome remote debugging link": "Chrome リモートデバッグリンクをコピー",
+    "This permanently deletes all of your": "これにより、すべての",
+    "conversations, projects, scheduled tasks, connected plugins and settings, and stops any running": "の会話、プロジェクト、スケジュールされたタスク、接続済みのプラグイン、設定が完全に削除され、実行中のすべての",
+    ". It can't be undone. Data in the desktop app and your Google account are not affected, and you can keep using": "が停止されます。この操作は元に戻せません。デスクトップアプリのデータや Google アカウントには影響しないため、引き続き以下をご利用いただけます：",
+    "Hidden": "非表示",
+    "Take a moment to read the request, then choose again.": "リクエストの内容を確認してから、もう一度選択してください。",
+    "Click the button in this window to choose.": "このウィンドウ内のボタンをクリックして選択してください。",
+    "Always isn't available for this app. Allow it for this task or conversation instead.": "このアプリでは「常に」は使用できません。代わりに、このタスクまたは会話で許可してください。",
+    "Couldn't save this choice. Choose an option below instead.": "この選択を保存できませんでした。代わりに下のオプションを選択してください。",
+    "Choose again.": "もう一度選択してください。",
+    "Click in this window, then choose again.": "このウィンドウ内をクリックしてから、もう一度選択してください。",
+    "Always isn't available for this app.": "このアプリでは「常に」は使用できません。",
+    "Too many apps are set. Remove one first.": "設定されているアプリが多すぎます。先に 1 つ削除してください。",
+    "Couldn't save this change. Try again.": "この変更を保存できませんでした。もう一度お試しください。",
+    "Always": "常に",
+    "Never used": "未使用",
+    "Computer use: app permissions": "コンピュータ操作：アプリ権限",
+    "Revoke all Always": "すべての「常に」を取り消す",
+    "App permissions were reset: every app asks again.": "アプリ権限がリセットされました：すべてのアプリで再度確認されます。",
+    "App permissions are unavailable right now.": "アプリ権限は現在利用できません。",
+    "No apps are set to Always or Never. Choose one when the agent asks to control an app.": "「常に」または「しない」に設定されているアプリはありません。エージェントがアプリの操作を求めたときに選択してください。",
+    "Wildcard (*) sites are not supported. Enter a specific site like example.com.": "ワイルドカード (*) を含むサイトはサポートされていません。example.com のような具体的なサイトを入力してください。",
+    "One list for all websites the agent can visit or read. Accessible from both General → Permissions and Browser.": "エージェントがアクセスまたは読み取りできるすべてのウェブサイトを管理する単一のリストです。一般 → 権限とブラウザの両方からアクセスできます。",
+    "Site Access": "サイトへのアクセス",
+    "Websites allowed, asked, or blocked for the agent. Clicking \"Always allow\" on a prompt adds the site here.": "エージェントに対して許可、確認、またはブロックされたウェブサイトです。確認プロンプトで「常に許可」をクリックすると、そのサイトがここに追加されます。",
+    "Browser File Downloads": "ブラウザのファイルダウンロード",
+    "Allow or block sites from saving files to your computer through the built-in browser.": "組み込みブラウザ経由でサイトがファイルをコンピュータに保存することを許可またはブロックします。",
+    "Opened from": "開き元：",
+    "— edits here update the single shared list.": "— ここでの編集は単一の共有リストに反映されます。",
+    "No cookies found for the selected sites in Chrome.": "選択したサイトの Cookie が Chrome に見つかりませんでした。",
+    "Chrome blocked cookie access while running. Open chrome://inspect/#remote-debugging in Chrome, turn on remote debugging, then try again.": "実行中の Chrome によって Cookie へのアクセスがブロックされました。Chrome で chrome://inspect/#remote-debugging を開き、リモートデバッグをオンにしてからもう一度お試しください。",
+    "No local Chrome profile available. Managed and work profiles are excluded.": "利用可能なローカル Chrome プロファイルがありません。管理対象プロファイルおよび仕事用プロファイルは除外されます。",
+    "No sites have cookies in this Chrome profile.": "この Chrome プロファイルには Cookie を持つサイトがありません。",
+    "Couldn't load Chrome profiles.": "Chrome プロファイルを読み込めませんでした。",
+    "Couldn't load Chrome sites.": "Chrome のサイトを読み込めませんでした。",
+    "Sites in Chrome": "Chrome のサイト",
+    "Choose sites to sign into using your Chrome sessions. Nothing is selected until you choose it.": "Chrome のセッションを使用してログインするサイトを選択してください。選択するまで何も選ばれません。",
+    "Search Chrome sites": "Chrome のサイトを検索",
+    "Import from Chrome": "Chrome からインポート",
+    "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as General → Permissions). Browser subagent requires": "エージェントがブラウザでアクセスまたは直接読み取りできるウェブサイトを許可、確認、またはブロックします（一般 → 権限と同じリスト）。ブラウザサブエージェントには次が必要です：",
+    "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as General → Permissions). Browser subagent runs in the built-in browser, so no separate browser install is needed.": "エージェントがブラウザでアクセスまたは直接読み取りできるウェブサイトを許可、確認、またはブロックします（一般 → 権限と同じリスト）。ブラウザサブエージェントは内蔵ブラウザで動作するため、別途ブラウザをインストールする必要はありません。",
+    "Never exposed inside your environment. The proxy injects this secret only on requests to allowed hosts.": "環境内に公開されることはありません。プロキシは許可されたホストへのリクエストにのみ、このシークレットを挿入します。",
+    "At least one host is required (comma-separated). Leaving this empty does not allow all hosts.": "少なくとも 1 つのホストが必要です（カンマ区切り）。空のままにしても、すべてのホストが許可されるわけではありません。",
+    "Your environment gets a fake placeholder value under this name. The proxy swaps in the real secret only on requests to allowed hosts.": "環境にはこの名前でダミーのプレースホルダー値が渡されます。プロキシは許可されたホストへのリクエストにのみ、実際のシークレットに置き換えます。",
+    "Never exposed inside your environment. Injected by the proxy only on requests to allowed hosts.": "環境内に公開されることはありません。許可されたホストへのリクエストにのみプロキシによって挿入されます。",
+    "Electron (Gemini App, Browser Enabled)": "Electron（Gemini アプリ、ブラウザ有効）",
+    "Send feedback with your account": "アカウントを使用してフィードバックを送信",
+    "your Google AI Studio key": "Google AI Studio キー",
+    "API Keys": "API キー",
+    "to use Gemini models at API pricing for chats on this computer.": "を使用して、このコンピューターのチャットで Gemini モデルを API 料金で利用します。",
+    "Saved Gemini API key": "保存済みの Gemini API キー",
+    "Gemini API key": "Gemini API キー",
+    "Enter API key": "API キーを入力",
+    "Hide API key": "API キーを非表示",
+    "Show API key": "API キーを表示",
+    "1 banked reset": "保有リセット 1 回",
+    "Gemini quota reset": "Gemini クォータのリセット",
+    "Reset Gemini usage": "Gemini の使用量をリセット",
+    "no banked resets": "保有リセットなし",
+    "This will restore your": "これにより、次の項目が復元されます：",
+    "back to 100% using your": "を 100% に戻し、次を使用します：",
+    "banked reset": "保有リセット",
+    "). You will have": "）。実行後の残数は",
+    "remaining afterwards.": "となります。",
+    "You still have at least 20% quota remaining. Unused quota won't carry over.": "クォータがまだ 20% 以上残っています。未使用のクォータは繰り越されません。",
+    "Banked Resets": "保有リセット",
+    "Refill your Gemini limits to 100%. The soonest-expiring reset is used first.": "Gemini の上限を 100% まで補充します。有効期限が最も近いリセットから順に使用されます。",
+    "Covered by Banked Resets": "保有リセットの対象",
+    "Configure the websites the agent can visit or read.": "エージェントがアクセスまたは読み取りできるウェブサイトを設定します。",
+    "Couldn't trust this folder.": "このフォルダーを信頼できませんでした。",
+    "Couldn't untrust this folder.": "このフォルダーの信頼を解除できませんでした。",
+    "Trusted (inherited)": "信頼済み（継承）",
+    "Trusted": "信頼済み",
+    "Not trusted": "信頼されていません",
+    "Untrust": "信頼を解除",
+    "Add your Google AI Studio key to use Gemini models at API pricing for chats on this computer.": "Google AI Studio キーを追加すると、このコンピューターでのチャットで API 料金にて Gemini モデルを使用できます。",
+    "Queued for delivery to the agent": "エージェントへの送信待ち",
+    "Queued": "待機中",
+    "Message delivery failed": "メッセージの送信に失敗しました",
+    "Retrying…": "再試行中…",
+    "Take a moment to review, then try again.": "少し時間をおいて確認してから、もう一度お試しください。",
+    "Click again in the app.": "アプリ内でもう一度クリックしてください。",
+    "This action can't be approved here. Take over or deny.": "この操作はここでは承認できません。引き継ぐか拒否してください。",
+    "Already answered — nothing was performed.": "応答済みです。何も実行されませんでした。",
+    "Skill folder name cannot be empty.": "スキルフォルダー名は空にできません。",
+    "Trusting a folder also allows customizations in its parent folders, up to the root of its repository.": "フォルダーを信頼すると、そのリポジトリのルートまでの親フォルダーにあるカスタマイズも許可されます。",
+    "Trusting applies from your next message.": "信頼設定は次のメッセージから適用されます。",
+    "Untrusted folders": "信頼されていないフォルダー",
+    "Stay restricted": "制限付きのままにする",
+    "You have": "保有中：",
+    "You have a banked reset": "保存済みのリセットがあります",
+    "— use it now to restore 100%.": "— 今すぐ使用して 100% に復元します。",
+    "Gemini quota restored to 100%!": "Gemini のクォータが 100% に復元されました！",
+    "Your banked reset was applied. You can continue your conversation immediately.": "保存済みのリセットが適用されました。すぐに会話を続けることができます。",
+    "Personal Agents": "個人エージェント",
+    "Team Agents": "チームエージェント",
+    "Waiting for you to confirm a sensitive action": "機密性の高い操作の確認を待っています",
+    "Waiting for you to approve computer app access": "コンピューターアプリへのアクセス承認を待っています",
+    "Could not load the plugin panel.": "プラグインパネルを読み込めませんでした。",
+    "AI Credits are used when you've exceeded your model quota.": "モデルのクォータを超過すると、AI クレジットが使用されます。",
+    "Misheard me": "聞き間違いがあった",
+    "Made things up": "事実でないことを言った",
+    "Too wordy": "説明が長すぎる",
+    "Too slow": "遅すぎる",
+    "Didn't do it": "実行してくれなかった",
+    "Call dropped": "通話が途切れた",
+    "Cut me off": "発言を遮られた",
+    "Got it done": "タスクを完了した",
+    "Clear answers": "回答がわかりやすい",
+    "Understood me": "意図を理解してくれた",
+    "Accurate": "正確",
+    "Natural voice": "自然な音声",
+    "Fast replies": "応答が速い",
+    "Thanks for the feedback": "フィードバックありがとうございます",
+    "Rate call": "通話を評価",
+    "Good voice call": "良い音声通話",
+    "Bad voice call": "悪い音声通話",
+    "What did you like? Select any that apply (optional).": "良かった点は何ですか？当てはまるものをすべて選択してください（任意）。",
+    "What was off? Select any that apply (optional).": "気になった点は何ですか？当てはまるものをすべて選択してください（任意）。",
+    "Additional voice call feedback": "音声通話に関する追加フィードバック",
+    "What did you like about this call? (optional)": "この通話で良かった点は何ですか？（任意）",
+    "Tell us anything else here (optional)": "その他のご意見があればここに入力してください（任意）",
+    "Choice already saved": "選択はすでに保存されています",
+    "Checking app identity…": "アプリの ID を確認しています…",
+    "App identity check is taking longer than expected": "アプリの ID 確認に予想より時間がかかっています",
+    "Could not verify app identity": "アプリの ID を検証できませんでした",
+    "Always isn't offered for": "「常に」は次の対象では利用できません",
+    ": it can reach your messages, files or the web.": "：メッセージ、ファイル、または Web にアクセスできます。",
+    "· verified": "· 検証済み",
+    "· identity not verified": "· ID 未検証",
+    "Confirm before the agent continues": "エージェントが続行する前に確認する",
+    "You're in control — the agent has stopped. Finish in": "操作はユーザーに委ねられており、エージェントは停止しました。次のアプリで完了してください：",
+    ", then message the agent if you want it to continue.": "。続行させたい場合は、エージェントにメッセージを送信してください。",
+    "Loading what the agent wants to do…": "エージェントが実行しようとしている内容を読み込んでいます…",
+    "This request is no longer available.": "このリクエストは利用できなくなりました。",
+    "A sensitive action is waiting.": "機密性の高い操作が待機しています。",
+    "to approve or take over.": "承認するか引き継いでください。",
+    "Agent's description (not verified)": "エージェントの説明（未検証）",
+    "Approve isn’t available: type this yourself.": "「承認する」は利用できません：ご自身で入力してください。",
+    "Approve isn’t available for this action.": "この操作では「承認する」は利用できません。",
+    "Approve isn’t available: there is no screenshot of the target.": "「承認する」は利用できません：対象のスクリーンショットがありません。",
+    "Take over myself": "自分で引き継ぐ",
+    "Deny & Stop": "拒否して停止",
+    "Verified": "検証済み",
+    "Action": "操作",
+    "Element": "要素",
+    "Text to type": "入力するテキスト",
+    "Text to send": "送信するテキスト",
+    "To": "宛先",
+    "Site": "サイト",
+    "server hostname": "サーバーホスト名",
+    "server URL": "サーバー URL",
+    "If your server requires an OAuth redirect URI, register:": "サーバーで OAuth リダイレクト URI が必要な場合は、次を登録してください：",
+    "Copy OAuth redirect URI": "OAuth リダイレクト URI をコピー",
+    "Your sign-in page was opened in a new browser tab. If your browser blocked the popup, open it directly below.": "サインインページが新しいブラウザータブで開かれました。ブラウザーがポップアップをブロックした場合は、下から直接開いてください。",
+    "Open sign-in page": "サインインページを開く",
+    "Continue to Sign In": "サインインを続行",
+    "Send feedback or report a problem.": "フィードバックを送信するか、問題を報告します。",
+    "Could not load plugin panels.": "プラグインパネルを読み込めませんでした。",
+    "Plugin panel is unavailable.": "プラグインパネルは利用できません。",
+    "Could not start the plugin panel.": "プラグインパネルを起動できませんでした。",
+    "Plugin panel is stopped.": "プラグインパネルは停止しています。",
+    "Could not load plugin panels": "プラグインパネルを読み込めませんでした",
+    "Waiting to confirm a sensitive action": "重要な操作の確認を待っています",
+    "Waiting for computer app access approval": "コンピューターアプリへのアクセス承認を待っています",
+    "Context Window": "コンテキストウィンドウ",
+    "% used": "% 使用済み",
+    "Instructions and tools": "指示とツール",
+    "Free": "空き",
+    "This project is in Restricted Mode": "このプロジェクトは制限モードになっています",
+    "Couldn't trust this project. Try again.": "このプロジェクトを信頼できませんでした。もう一度お試しください。",
+    "Using your Gemini API key": "ご自身の Gemini API キーを使用中",
+    "Manage API Key": "API キーを管理",
+    "Hide snow": "雪を非表示",
+    "Voice dictation error": "音声入力エラー",
+    "Feedback is not available here": "ここではフィードバックを利用できません",
+    "This removes it from your remote personal skills.": "これにより、リモートの個人用スキルから削除されます。",
+    "This removes it from your config directory.": "これにより、設定ディレクトリから削除されます。",
+    "Re-upload the folder if you want it back.": "元に戻すには、フォルダーを再度アップロードしてください。",
+    "Replace Skill": "スキルを置換",
+    "A personal skill named": "個人用スキル",
+    "already exists. Replace it with the selected folder?": "は既に存在します。選択したフォルダーで置き換えますか？",
+    "Upload to Remote": "リモートにアップロード",
+    "Upload": "アップロード",
+    "Uploading": "アップロード中",
+    "Added customizations are available in new conversations": "追加されたカスタマイズは新しい会話で利用できます",
+    "Sign in to an app once and your agent can use it on any device. Newly connected apps are available in new conversations. Open an app to see the account it uses or to disconnect it.": "アプリに一度サインインすると、エージェントはどのデバイスでもそのアプリを使用できます。新しく接続したアプリは新しい会話で利用できます。アプリを開くと、使用中のアカウントの確認や接続解除ができます。",
+    "Error: Artifacts from": "エラー：",
+    "conversations are not available here.": "会話のアーティファクトはここでは利用できません。",
+    "Same conversation each run": "実行ごとに同じ会話を使用",
+    "New conversation each run": "実行ごとに新しい会話を使用",
+    "Change conversation": "会話を変更",
+    "in the same conversation": "同じ会話で",
+    "on this computer": "このコンピューターで",
+    "Each run continues this automation’s latest unarchived conversation, or starts one if there is none.": "各実行では、この自動化の最新の未アーカイブ会話が続行されます。該当する会話がない場合は、新しい会話が開始されます。",
+    "No command.": "コマンドがありません。",
+    "Connect an account so the agent can run automations while you're offline.": "オフライン中もエージェントが自動化を実行できるよう、アカウントを接続してください。",
+    "Someone else is controlling this tab.": "他のユーザーが現在このタブを操作しています。",
+    "Control went back to the agent: no input for two minutes.": "制御がエージェントに戻りました：2 分間入力がありませんでした。",
+    "Control went back to the agent: the time limit was reached.": "制御がエージェントに戻りました：制限時間に達しました。",
+    "The tab was closed.": "タブが閉じられました。",
+    "Take control": "制御を引き継ぐ",
+    "Browser agents": "ブラウザエージェント",
+    "The browser was restarted. Pages that were open, text typed into them and sign-ins from before are gone.": "ブラウザが再起動されました。開いていたページ、入力したテキスト、以前のログイン状態はすべて失われました。",
+    "Starting the browser…": "ブラウザを起動しています…",
+    "Live browser": "ライブブラウザ",
+    "Seasonal touches": "季節の演出",
+    "Small holiday details through Jan 1": "1 月 1 日までのささやかなホリデー演出",
+    "Update required": "アップデートが必要",
+    "Falcon MCP server URL": "Falcon MCP サーバー URL",
+    "Your CrowdStrike Falcon MCP server URL": "CrowdStrike Falcon MCP サーバーの URL",
+    "Failed to save API key. Please try again.": "API キーの保存に失敗しました。もう一度お試しください。",
+    "Failed to reset API key. Please try again.": "API キーのリセットに失敗しました。もう一度お試しください。",
+    "Requesting your permission to open site:": "サイトを開く権限をリクエストしています：",
+    "Requesting your permission to download from:": "次からのダウンロード権限をリクエストしています：",
+    "Confirm sensitive action": "機密性の高い操作を確認",
+    "Open to review and confirm before the agent continues.": "エージェントが続行する前に開いて確認・承認してください。",
+    "Could not check Chrome profiles.": "Chrome プロファイルを確認できませんでした。",
+    "Select Chrome profile": "Chrome プロファイルを選択",
+    "Back to General": "一般に戻る",
+    "Settings → General → Permissions": "設定 → 一般 → 権限",
+    "Back to Browser": "ブラウザに戻る",
+    "Settings → Browser → Browser Subagent": "設定 → ブラウザ → ブラウザサブエージェント",
+    "Loading Chrome profiles…": "Chrome プロファイルを読み込み中…",
+    "Loading Chrome sites…": "Chrome のサイトを読み込み中…",
+    "Signed in here · Available in Chrome": "ここでログイン済み · Chrome で利用可能",
+    "Signed in in Chrome": "Chrome でログイン済み",
+    "Back to Cookies by Site": "サイト別の Cookie に戻る",
+    "Placeholder env var is required.": "プレースホルダー環境変数は必須です。",
+    "Placeholder env var": "プレースホルダー環境変数",
+    "Failed to save configuration": "設定の保存に失敗しました",
+    "Use 1 banked reset?": "ストック済みのリセットを 1 回使用しますか？",
+    "Resetting Gemini usage": "Gemini の使用量をリセットしています",
+    "Could not reset quota right now. Please try again in a moment.": "現在クォータをリセットできません。しばらくしてからもう一度お試しください。",
+    "Your Gemini usage does not need a reset right now (all covered limits are already at 100%).": "現在、Gemini の使用量をリセットする必要はありません（対象の制限はすべてすでに 100% です）。",
+    "Only your Google One family plan manager can redeem banked resets.": "ストック済みのリセットを引き換えられるのは、Google One ファミリープランの管理者のみです。",
+    "Banked resets cannot be used right now.": "現在、ストック済みのリセットは使用できません。",
+    "Already turned on": "オンになっています",
+    "Skill upload is not available.": "スキルのアップロードは利用できません。",
+    "Failed to upload skill.": "スキルのアップロードに失敗しました。",
+    "Remote skill deletion is not available.": "リモートスキルの削除は利用できません。",
+    "Failed to delete remote skill.": "リモートスキルの削除に失敗しました。",
+    "Local skill upload is not available.": "ローカルスキルのアップロードは利用できません。",
+    "Couldn't trust these folders. Try again.": "これらのフォルダーを信頼できませんでした。もう一度お試しください。",
+    "Gemini quota restored to 100%! Your banked reset was applied.": "Gemini クォータが 100% に回復しました！ストック済みのリセットが適用されました。",
+    "Waiting for app identity verification": "アプリの本人確認を待機しています",
+    "Saving your choice": "選択内容を保存しています",
+    "Available in a moment": "まもなく利用可能になります",
+    "Available in new conversations": "新しい会話で利用可能",
+    "Fewer than 1,000 users": "ユーザー数 1,000 人未満",
+    "Failed to start sign-in": "サインインを開始できませんでした",
+    "Browser tools are not available in this session.": "このセッションではブラウザー ツールを利用できません。",
+    "The models of this machine are still loading.": "このマシンのモデルはまだ読み込み中です。",
+    "Use /feedback on its own to open the feedback form": "フィードバック フォームを開くには /feedback を単独で使用してください",
+    "Failed to open folder picker.": "フォルダー選択ダイアログを開けませんでした。",
+    "Failed to read skill folder.": "スキル フォルダーの読み取りに失敗しました。",
+    "Failed to check existing skills.": "既存のスキルの確認に失敗しました。",
+    "Failed to upload skills.": "スキルのアップロードに失敗しました。",
+    "Most relevant first": "関連度の高い順",
+    "Its conversations appear when it reconnects.": "再接続されると会話が表示されます。",
+    "New personal agent": "新しい個人エージェント",
+    "Personal Agents Options": "個人エージェントのオプション",
+    "New team agent": "新しいチーム エージェント",
+    "Team Agents Options": "チーム エージェントのオプション",
+    "The browser view is not available for this conversation": "この会話ではブラウザー ビューを利用できません",
+    "The environment is not running": "環境が実行されていません",
+    "The browser has not started yet": "ブラウザーはまだ起動していません",
+    "You’re in control": "ユーザーが操作中です",
+    "Agent paused — interact directly with the browser tab, then click Resume when done.": "エージェントは一時停止中です — ブラウザー タブを直接操作し、完了したら「再開」をクリックしてください。",
+    "Failed to start plugin panel.": "プラグイン パネルの起動に失敗しました。",
+    "Browser tools are not available in the Gemini app.": "Gemini アプリではブラウザー ツールを利用できません。",
+    "Browser tools are disabled in the Gemini app.": "Gemini アプリではブラウザー ツールが無効になっています。",
+    "Chrome blocked cookie access while running. Open <> in Chrome, turn on remote debugging, then try again.": "実行中に Chrome が Cookie へのアクセスをブロックしました。Chrome で <> を開き、リモート デバッグをオンにしてからもう一度お試しください。",
+    "Opened from <> — edits here update the single shared list.": "<> から開かれました — ここでの編集は単一の共有リストに反映されます。",
+    "Add <> to use Gemini models at API pricing for chats on this computer.": "このコンピューターでのチャットで API 料金の Gemini モデルを使用するには、<> を追加してください。",
+    "This project is in Restricted Mode because it contains an untrusted folder. Customizations from this project (MCP servers, hooks, agents, plugins, environment variables) are blocked until all of its folders are trusted. Trusting a folder also allows customizations in its parent folders, up to the root of its repository. Trusting applies from your next message.": "信頼されていないフォルダーが含まれているため、このプロジェクトは制限モードになっています。すべてのフォルダーが信頼されるまで、このプロジェクトのカスタマイズ（MCP サーバー、フック、エージェント、プラグイン、環境変数）はブロックされます。フォルダーを信頼すると、そのリポジトリのルートまでの親フォルダー内のカスタマイズも許可されます。信頼の設定は次のメッセージから適用されます。",
+    "You have <>": "次をお持ちです： <>",
+    "Open sign-in page<>": "サインインページを開く<>",
+    "A personal skill named <> already exists. Replace it with the selected folder?": "<> という名前の個人用スキルは既に存在します。選択したフォルダーで置き換えますか？",
+    "<>Upload to Remote": "<>リモートにアップロード",
+    "Uploading <>...": "<> をアップロード中...",
+    "with <>": "使用： <>"
   },
   "patterns": [
     {
@@ -5642,6 +5973,128 @@
       "template": "管理者以外を非表示（{1}）",
       "sample": "Hide non-admin (1)",
       "scope": "sentence"
+    },
+    {
+      "id": "s166",
+      "pattern": "^Import cookies from Chrome \\((.+?)\\)$",
+      "template": "Chrome から Cookie をインポート（{1}）",
+      "sample": "Import cookies from Chrome (1)",
+      "scope": "sentence"
+    },
+    {
+      "id": "s168",
+      "pattern": "^This permanently deletes all of your (Remote Agents) conversations, projects, scheduled tasks, connected plugins and settings, and stops any running (remote agents)\\. It can't be undone\\. Data in the desktop app and your Google account are not affected, and you can keep using (Remote Agents) afterwards\\.$",
+      "template": "これにより、すべての {1} の会話、プロジェクト、スケジュールされたタスク、接続済みのプラグインおよび設定が完全に削除され、実行中の {2} はすべて停止されます。この操作は元に戻せません。デスクトップアプリ内のデータと Google アカウントには影響せず、その後も {3} を引き続きご利用いただけます。",
+      "sample": "This permanently deletes all of your Remote Agents conversations, projects, scheduled tasks, connected plugins and settings, and stops any running remote agents. It can't be undone. Data in the desktop app and your Google account are not affected, and you can keep using Remote Agents afterwards.",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_agents",
+        "2": "s_agentsLower",
+        "3": "s_agents"
+      }
+    },
+    {
+      "id": "s169",
+      "pattern": "^Import selected([^A-Za-z].*?)$",
+      "template": "選択項目をインポート{1}",
+      "sample": "Import selected1",
+      "scope": "sentence"
+    },
+    {
+      "id": "s170",
+      "pattern": "^Allow, ask, or block websites the agent can visit in the browser or read directly \\(same list as General → Permissions\\)\\. Browser subagent requires (.+?)\\.$",
+      "template": "エージェントがブラウザでアクセスしたり直接読み取ったりできるウェブサイトを許可、確認、またはブロックします（「一般 → 権限」と同じリストです）。ブラウザサブエージェントには {1} が必要です。",
+      "sample": "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as General → Permissions). Browser subagent requires 1.",
+      "scope": "sentence"
+    },
+    {
+      "id": "s171",
+      "pattern": "^Configure allowed and denied URLs for the browser subagent \\(invoked with /browser\\)\\. Requires (.+?)\\.$",
+      "template": "ブラウザサブエージェント（/browser で呼び出し）の許可および拒否する URL を設定します。{1} が必要です。",
+      "sample": "Configure allowed and denied URLs for the browser subagent (invoked with /browser). Requires 1.",
+      "scope": "sentence"
+    },
+    {
+      "id": "s172",
+      "pattern": "^This will restore your <> back to 100% using your (?:soonest-expiring banked reset|banked reset) \\(<>(.+?)\\)\\. You will have <> remaining afterwards\\.$",
+      "template": "<> を 100% に復元します（最も早く有効期限が切れるストック済みリセット <>{1} を使用）。その後、残りは <> になります。",
+      "sample": "This will restore your <> back to 100% using your soonest-expiring banked reset (<>1). You will have <> remaining afterwards.",
+      "scope": "sentence"
+    },
+    {
+      "id": "s174",
+      "pattern": "^Already turned on (Screen Recording)\\?$",
+      "template": "{1} は既にオンになっていますか？",
+      "sample": "Already turned on Screen Recording?",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_screenRecording"
+      }
+    },
+    {
+      "id": "s175",
+      "pattern": "^(You have a banked reset) — use it now to restore 100%\\.$",
+      "template": "{1} — 今すぐ使用して 100% に復元しましょう。",
+      "sample": "You have a banked reset — use it now to restore 100%.",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_175_1"
+      }
+    },
+    {
+      "id": "s176",
+      "pattern": "^Always isn't offered for (.+?): it can reach your messages, files or the web\\.$",
+      "template": "{1} では「常時」は提供されていません：メッセージ、ファイル、またはウェブにアクセスできるためです。",
+      "sample": "Always isn't offered for 1: it can reach your messages, files or the web.",
+      "scope": "sentence"
+    },
+    {
+      "id": "s177",
+      "pattern": "^Confirm before the agent continues([^A-Za-z].*?)$",
+      "template": "エージェントが続行する前に確認する{1}",
+      "sample": "Confirm before the agent continues1",
+      "scope": "sentence"
+    },
+    {
+      "id": "s178",
+      "pattern": "^You're in control — the agent has stopped\\. Finish in (the app), then message the agent if you want it to continue\\.$",
+      "template": "現在ユーザーが操作中です — エージェントは停止しました。{1} で作業を完了し、続行してほしい場合はエージェントにメッセージを送ってください。",
+      "sample": "You're in control — the agent has stopped. Finish in the app, then message the agent if you want it to continue.",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_178_1"
+      }
+    },
+    {
+      "id": "s179",
+      "pattern": "^(A sensitive action is waiting\\.) Open (the app) to approve or take over\\.$",
+      "template": "{1} 承認または引き継ぐには {2} を開いてください。",
+      "sample": "A sensitive action is waiting. Open the app to approve or take over.",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_179_1",
+        "2": "s_179_2"
+      }
+    },
+    {
+      "id": "s180",
+      "pattern": "^New (Remote Project)$",
+      "template": "新しい {1}",
+      "sample": "New Remote Project",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_project"
+      }
+    },
+    {
+      "id": "s183",
+      "pattern": "^Error: Artifacts from (remote) conversations are not available here\\.$",
+      "template": "エラー：{1} の会話のアーティファクトはここでは利用できません。",
+      "sample": "Error: Artifacts from remote conversations are not available here.",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_surfaceLower"
+      }
     },
     {
       "id": "greet1",
@@ -6477,6 +6930,12 @@
       "sample": "Failed to create X."
     },
     {
+      "id": "w41_",
+      "pattern": "^Failed to create ([^a-z\\s].*?|\\S+?) project$",
+      "template": "{1} プロジェクトの作成に失敗しました",
+      "sample": "Failed to create X project"
+    },
+    {
       "id": "ui101",
       "pattern": "^Failed to create ([^a-z\\s].*?|\\S+?)$",
       "template": "{1}の作成に失敗しました",
@@ -7219,6 +7678,12 @@
       "pattern": "^Sign in to ([^a-z\\s].*?|\\S+?) remotely$",
       "template": "リモートで{1}にサインイン",
       "sample": "Sign in to X remotely"
+    },
+    {
+      "id": "w23_",
+      "pattern": "^Sign in to ([^a-z\\s].*?|\\S+?) \\((.+?)\\)$",
+      "template": "{1} にサインイン（{2}）",
+      "sample": "Sign in to X (X)"
     },
     {
       "id": "ui229",
@@ -9281,6 +9746,372 @@
       "sample": "Required to save: Name, Trigger"
     },
     {
+      "id": "w1____",
+      "pattern": "^([^a-z\\s].*?|\\S+?) is offline$",
+      "template": "{1} はオフラインです",
+      "sample": "X is offline"
+    },
+    {
+      "id": "w2____",
+      "pattern": "^The ([^a-z\\s].*?|\\S+?) workspace is not running$",
+      "template": "{1} ワークスペースは実行されていません",
+      "sample": "The X workspace is not running"
+    },
+    {
+      "id": "w3___",
+      "pattern": "^No server is listening on port (.+?) inside the (.+?) workspace\\. Start it, or ask the agent to, then retry\\.$",
+      "template": "{2} ワークスペース内のポート {1} で待機しているサーバーがありません。サーバーを起動するか、エージェントに起動を依頼してから再試行してください。",
+      "sample": "No server is listening on port X inside the X workspace. Start it, or ask the agent to, then retry."
+    },
+    {
+      "id": "w4__",
+      "pattern": "^Delete all ([^a-z\\s].*?|\\S+?) data$",
+      "template": "すべての {1} データを削除",
+      "sample": "Delete all X data"
+    },
+    {
+      "id": "w5____",
+      "pattern": "^Permanently delete your (.+?) conversations, projects, scheduled tasks, connected plugins and settings\\. Data in the desktop app and your Google account are not affected\\.$",
+      "template": "{1} の会話、プロジェクト、スケジュールされたタスク、接続済みのプラグインおよび設定を完全に削除します。デスクトップアプリ内のデータと Google アカウントには影響しません。",
+      "sample": "Permanently delete your X conversations, projects, scheduled tasks, connected plugins and settings. Data in the desktop app and your Google account are not affected."
+    },
+    {
+      "id": "w6____",
+      "pattern": "^Delete All ([^a-z\\s].*?|\\S+?) Data\\?$",
+      "template": "すべての {1} データを削除しますか？",
+      "sample": "Delete All X Data?"
+    },
+    {
+      "id": "w7____",
+      "pattern": "^(.+?) couldn't save this choice\\. Choose an option below instead\\.$",
+      "template": "{1} はこの選択を保存できませんでした。代わりに下のオプションから選択してください。",
+      "sample": "X couldn't save this choice. Choose an option below instead."
+    },
+    {
+      "id": "w8___",
+      "pattern": "^(.+?) couldn't save this change\\. Try again\\.$",
+      "template": "{1} はこの変更を保存できませんでした。もう一度お試しください。",
+      "sample": "X couldn't save this change. Try again."
+    },
+    {
+      "id": "w9__",
+      "pattern": "^Last used ([^a-z\\s].*?|\\S+?)$",
+      "template": "最終使用：{1}",
+      "sample": "Last used X"
+    },
+    {
+      "id": "w10___",
+      "pattern": "^Permission for ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} の権限",
+      "sample": "Permission for X"
+    },
+    {
+      "id": "w11___",
+      "pattern": "^Imported ([^a-z\\s].*?|\\S+?) for ([^a-z\\s].*?|\\S+?) from ([^a-z\\s].*?|\\S+?)\\.([^a-z\\s].*?|\\S+?)$",
+      "template": "{3} から {2} の {1} をインポートしました。{4}",
+      "sample": "Imported X for X from X.X"
+    },
+    {
+      "id": "w12___",
+      "pattern": "^Couldn't import cookies for (.+?)\\. Try again\\.$",
+      "template": "{1} の Cookie をインポートできませんでした。もう一度お試しください。",
+      "sample": "Couldn't import cookies for X. Try again."
+    },
+    {
+      "id": "w13__",
+      "pattern": "^No cookies found for (.+?) in Chrome\\.$",
+      "template": "Chrome で {1} の Cookie が見つかりませんでした。",
+      "sample": "No cookies found for X in Chrome."
+    },
+    {
+      "id": "w52_",
+      "pattern": "^Could not import cookies for ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "{1} の Cookie をインポートできませんでした。",
+      "sample": "Could not import cookies for X."
+    },
+    {
+      "id": "w14__",
+      "pattern": "^([^a-z\\s].*?|\\S+?) cookies for ([^a-z\\s].*?|\\S+?)$",
+      "template": "{2} の Cookie {1} 件",
+      "sample": "X cookies for X"
+    },
+    {
+      "id": "w15__",
+      "pattern": "^Configure global network secrets and environment variables for your (.+?) environments\\.$",
+      "template": "{1} 環境のグローバルネットワークシークレットと環境変数を設定します。",
+      "sample": "Configure global network secrets and environment variables for your X environments."
+    },
+    {
+      "id": "w16__",
+      "pattern": "^Configure global network secrets for your (.+?) environments\\.$",
+      "template": "{1} 環境のグローバルネットワークシークレットを設定します。",
+      "sample": "Configure global network secrets for your X environments."
+    },
+    {
+      "id": "w17__",
+      "pattern": "^Changes take effect after restarting (.+?)\\.$",
+      "template": "変更点は {1} の再起動後に反映されます。",
+      "sample": "Changes take effect after restarting X."
+    },
+    {
+      "id": "w18___",
+      "pattern": "^Saved Gemini API key ending in (.+?)$",
+      "template": "末尾が {1} の Gemini API キーを保存しました",
+      "sample": "Saved Gemini API key ending in X"
+    },
+    {
+      "id": "w19__",
+      "pattern": "^([^a-z\\s].*?|\\S+?) banked resets$",
+      "template": "ストック済みリセット {1} 回",
+      "sample": "X banked resets"
+    },
+    {
+      "id": "w20__",
+      "pattern": "^· Expires ([^a-z\\s].*?|\\S+?) \\((.+?)d left\\)$",
+      "template": "· {1} に期限切れ（残り {2} 日）",
+      "sample": "· Expires X (Xd left)"
+    },
+    {
+      "id": "w21_",
+      "pattern": "^Configure what the agent can do in local and (.+?) conversations\\.$",
+      "template": "ローカルおよび {1} の会話でエージェントができることを設定します。",
+      "sample": "Configure what the agent can do in local and X conversations."
+    },
+    {
+      "id": "w22__",
+      "pattern": "^Controls permissions for (.+?) conversations\\.$",
+      "template": "{1} の会話の権限を制御します。",
+      "sample": "Controls permissions for X conversations."
+    },
+    {
+      "id": "w24__",
+      "pattern": "^Click again in ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "{1} 後にもう一度クリックしてください。",
+      "sample": "Click again in X."
+    },
+    {
+      "id": "w25__",
+      "pattern": "^Relaunch ([^a-z\\s].*?|\\S+?) for ([^a-z\\s].*?|\\S+?)$",
+      "template": "{2} のために {1} を再起動",
+      "sample": "Relaunch X for X"
+    },
+    {
+      "id": "w26__",
+      "pattern": "^Invalid skill folder name \"(.+?)\"\\.$",
+      "template": "無効なスキルフォルダ名「{1}」です。",
+      "sample": "Invalid skill folder name \"X\"."
+    },
+    {
+      "id": "w27_",
+      "pattern": "^Trust folders in ([^a-z\\s].*?|\\S+?)\\?$",
+      "template": "{1} 内のフォルダを信頼しますか？",
+      "sample": "Trust folders in X?"
+    },
+    {
+      "id": "w28_",
+      "pattern": "^Use banked reset \\((.+?) left\\)$",
+      "template": "ストック済みリセットを使用（残り {1} 回）",
+      "sample": "Use banked reset (X left)"
+    },
+    {
+      "id": "w29_",
+      "pattern": "^([^a-z\\s].*?|\\S+?) agents are busy$",
+      "template": "{1} 件のエージェントが処理中",
+      "sample": "X agents are busy"
+    },
+    {
+      "id": "w30_",
+      "pattern": "^Show ([^a-z\\s].*?|\\S+?) more$",
+      "template": "さらに {1} 件を表示",
+      "sample": "Show X more"
+    },
+    {
+      "id": "w31_",
+      "pattern": "^Show ([^a-z\\s].*?|\\S+?) more \\((.+?) remaining\\)$",
+      "template": "さらに {1} 件を表示（残り {2} 件）",
+      "sample": "Show X more (X remaining)"
+    },
+    {
+      "id": "w32_",
+      "pattern": "^Already saved in ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} に保存済み",
+      "sample": "Already saved in X"
+    },
+    {
+      "id": "w33_",
+      "pattern": "^Always allow (.+?) \\(still asks before deleting or sending\\)$",
+      "template": "{1} を常に許可（削除や送信の前には引き続き確認）",
+      "sample": "Always allow X (still asks before deleting or sending)"
+    },
+    {
+      "id": "w34_",
+      "pattern": "^Never allow ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} を許可しない",
+      "sample": "Never allow X"
+    },
+    {
+      "id": "w35_",
+      "pattern": "^· verified by ([^a-z\\s].*?|\\S+?)$",
+      "template": "· {1} により検証済み",
+      "sample": "· verified by X"
+    },
+    {
+      "id": "w36_",
+      "pattern": "^Verified by ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} により検証済み",
+      "sample": "Verified by X"
+    },
+    {
+      "id": "w37_",
+      "pattern": "^Screenshot of ([^a-z\\s].*?|\\S+?) in ([^a-z\\s].*?|\\S+?)$",
+      "template": "{2} の {1} のスクリーンショット",
+      "sample": "Screenshot of X in X"
+    },
+    {
+      "id": "w38_",
+      "pattern": "^Your connection expired\\. Enter your (.+?) to reconnect\\.$",
+      "template": "接続の有効期限が切れました。再接続するには {1} を入力してください。",
+      "sample": "Your connection expired. Enter your X to reconnect."
+    },
+    {
+      "id": "w39_",
+      "pattern": "^Enter your (.+?) to connect an account\\.$",
+      "template": "アカウントを接続するには {1} を入力してください。",
+      "sample": "Enter your X to connect an account."
+    },
+    {
+      "id": "w40_",
+      "pattern": "^Enter your (.+?) to continue to OAuth sign-in\\.$",
+      "template": "OAuth サインインを続行するには {1} を入力してください。",
+      "sample": "Enter your X to continue to OAuth sign-in."
+    },
+    {
+      "id": "w42_",
+      "pattern": "^Clone from ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} からクローン",
+      "sample": "Clone from X"
+    },
+    {
+      "id": "w43_",
+      "pattern": "^Context window about (.+?)% full, compacted since the last response$",
+      "template": "コンテキストウィンドウの使用率は約 {1}% です（前回の応答以降に圧縮済み）",
+      "sample": "Context window about X% full, compacted since the last response"
+    },
+    {
+      "id": "w44_",
+      "pattern": "^Context window ([^a-z\\s].*?|\\S+?)% full$",
+      "template": "コンテキストウィンドウ使用率 {1}%",
+      "sample": "Context window X% full"
+    },
+    {
+      "id": "w45_",
+      "pattern": "^([^a-z\\s].*?|\\S+?)% of the context window used$",
+      "template": "コンテキストウィンドウの {1}% を使用中",
+      "sample": "X% of the context window used"
+    },
+    {
+      "id": "w46_",
+      "pattern": "^Upload ([^a-z\\s].*?|\\S+?) to Remote$",
+      "template": "{1} をリモートにアップロード",
+      "sample": "Upload X to Remote"
+    },
+    {
+      "id": "w47_",
+      "pattern": "^Upload all local \\((.+?)\\)$",
+      "template": "すべてのローカルをアップロード（{1}）",
+      "sample": "Upload all local (X)"
+    },
+    {
+      "id": "w48_",
+      "pattern": "^Connect an account for (.+?) so the agent can run automations while you're offline\\.$",
+      "template": "オフライン中でもエージェントが自動化を実行できるよう、{1} のアカウントを接続します。",
+      "sample": "Connect an account for X so the agent can run automations while you're offline."
+    },
+    {
+      "id": "w49_",
+      "pattern": "^Stopped (\\d+) agents? · Always-allowed apps unchanged$",
+      "template": "{1} 件のエージェントを停止しました · 常に許可されたアプリは変更なし",
+      "sample": "Stopped 2 agents · Always-allowed apps unchanged"
+    },
+    {
+      "id": "w50_",
+      "pattern": "^Live tab of ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} のライブタブ",
+      "sample": "Live tab of X"
+    },
+    {
+      "id": "w51_",
+      "pattern": "^Keyboard input for ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} のキーボード入力",
+      "sample": "Keyboard input for X"
+    },
+    {
+      "id": "w53_",
+      "pattern": "^Imported ([^a-z\\s].*?|\\S+?) ([^a-z\\s].*?|\\S+?) from ([^a-z\\s].*?|\\S+?) and reloaded ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "{3} から {1} {2} をインポートし、{4} を再読み込みしました。",
+      "sample": "Imported X X from X and reloaded X."
+    },
+    {
+      "id": "w54_",
+      "pattern": "^Managed by ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} が管理",
+      "sample": "Managed by X"
+    },
+    {
+      "id": "w55_",
+      "pattern": "^Redeemed ([^a-z\\s].*?|\\S+?)! ([^a-z\\s].*?|\\S+?) (?:is|are) back to 100%\\.$",
+      "template": "{1} を利用しました！{2} が 100% に戻りました。",
+      "sample": "Redeemed X! X is back to 100%."
+    },
+    {
+      "id": "w56_",
+      "pattern": "^Trusted through ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} まで信頼済み",
+      "sample": "Trusted through X"
+    },
+    {
+      "id": "w57_",
+      "pattern": "^Failed to upload ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "{1} のアップロードに失敗しました。",
+      "sample": "Failed to upload X."
+    },
+    {
+      "id": "w58_",
+      "pattern": "^Allow stays disabled until (.+?) verifies this app\\. You can wait, retry, or deny\\.$",
+      "template": "{1} がこのアプリを確認するまで、「許可」は無効のままになります。待機、再試行、または拒否できます。",
+      "sample": "Allow stays disabled until X verifies this app. You can wait, retry, or deny."
+    },
+    {
+      "id": "w59_",
+      "pattern": "^Couldn’t verify this app with (.+?)\\. Allow stays disabled — retry or deny\\.$",
+      "template": "{1} でこのアプリを確認できませんでした。「許可」は無効のままになります。再試行または拒否してください。",
+      "sample": "Couldn’t verify this app with X. Allow stays disabled — retry or deny."
+    },
+    {
+      "id": "w60_",
+      "pattern": "^Couldn’t verify this app with (.+?)\\. Allow stays disabled — deny this request\\.$",
+      "template": "{1} でこのアプリを確認できませんでした。「許可」は無効のままになります。このリクエストを拒否してください。",
+      "sample": "Couldn’t verify this app with X. Allow stays disabled — deny this request."
+    },
+    {
+      "id": "w61_",
+      "pattern": "^Your ([^a-z\\s].*?|\\S+?) setting$",
+      "template": "{1} の設定",
+      "sample": "Your X setting"
+    },
+    {
+      "id": "w62_",
+      "pattern": "^Messaging subagents isn't supported in (.+?) conversations yet\\.$",
+      "template": "{1} 会話では、サブエージェントへのメッセージ送信はまだサポートされていません。",
+      "sample": "Messaging subagents isn't supported in X conversations yet."
+    },
+    {
+      "id": "w63_",
+      "pattern": "^Its (.+?) appear when it reconnects\\.$",
+      "template": "再接続すると {1} が表示されます。",
+      "sample": "Its X appear when it reconnects."
+    },
+    {
       "id": "s11",
       "pattern": "^Clear(\\s*[^A-Za-z\\s].*?)$",
       "template": "クリア{1}",
@@ -9664,6 +10495,27 @@
       "template": "ターゲット{1}",
       "sample": "Target1",
       "scope": "sentence"
+    },
+    {
+      "id": "s173",
+      "pattern": "^([^a-z\\s].*?|\\S+?) available$",
+      "template": "{1} 利用可能",
+      "sample": "1 available",
+      "scope": "sentence"
+    },
+    {
+      "id": "s181",
+      "pattern": "^([^a-z\\s].*?|\\S+?)% used$",
+      "template": "{1}% 使用済み",
+      "sample": "1% used",
+      "scope": "sentence"
+    },
+    {
+      "id": "s182",
+      "pattern": "^([^a-z\\s].*?|\\S+?) of ([^a-z\\s].*?|\\S+?) tokens$",
+      "template": "{1} / {2} トークン",
+      "sample": "1 of 1 tokens",
+      "scope": "sentence"
     }
   ],
   "menu": {
@@ -9693,7 +10545,12 @@
     "Cut": "切り取り",
     "Copy": "コピー",
     "Paste": "貼り付け",
-    "Select All": "すべて選択"
+    "Select All": "すべて選択",
+    "Maximize": "最大化",
+    "Stop": "停止",
+    "Review in Hub": "Hub で確認",
+    "Deny && Stop": "拒否して停止",
+    "Stop all agents": "すべてのエージェントを停止"
   },
   "valueMaps": {
     "durationUnit": {
@@ -9762,6 +10619,33 @@
     "requiredAction": {
       "save": "保存",
       "create": "作成"
+    },
+    "s_agents": {
+      "remote agents": "リモートエージェント"
+    },
+    "s_agentsLower": {
+      "remote agents": "リモートエージェント"
+    },
+    "s_screenRecording": {
+      "screen recording": "画面収録"
+    },
+    "s_175_1": {
+      "you have a banked reset": "保存済みのリセットがあります"
+    },
+    "s_178_1": {
+      "the app": "アプリ"
+    },
+    "s_179_1": {
+      "a sensitive action is waiting.": "機密性の高い操作が待機中です。"
+    },
+    "s_179_2": {
+      "the app": "アプリ"
+    },
+    "s_project": {
+      "remote project": "リモートプロジェクト"
+    },
+    "s_surfaceLower": {
+      "remote": "リモート"
     }
   },
   "valueRules": {

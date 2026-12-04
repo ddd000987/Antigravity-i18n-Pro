@@ -98,7 +98,7 @@ try {
   assert(/\{1\}/.test(pattern.en), 'test data: the removed rule has a {1}');
   const outFile = path.join(outDir, 'todo-1.out.json');
   const edgeId = `t${textIndex.get(edgeMarker)}`;
-  const bad = { ...good, [markerId]: good[markerId].replace(/<>/g, ''), [edgeId]: `${good[edgeId]}x`, [badPatternId]: good[badPatternId].replace(/\{1\}/g, ''), 'x99999': 'unknown' };
+  const bad = { ...good, [markerId]: good[markerId].replace(/<>/g, ''), [edgeId]: `${good[edgeId]}x`, [badPatternId]: good[badPatternId].replace(/\{1\}/g, 'x'), 'x99999': 'unknown' };
   fs.writeFileSync(outFile, JSON.stringify(bad));
   run('merge-todo.js', outDir);
   const problems = readJson(path.join(outDir, 'problems.json'));

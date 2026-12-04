@@ -29,7 +29,8 @@
     "Google Drive",
     "Google Sheets",
     "Google Slides",
-    "Git commit"
+    "Git commit",
+    "Site"
   ],
   "patterns": [
     {
@@ -835,6 +836,128 @@
       "template": "Yönetici olmayanları gizle ({1})",
       "sample": "Hide non-admin (1)",
       "scope": "sentence"
+    },
+    {
+      "id": "s166",
+      "pattern": "^Import cookies from Chrome \\((.+?)\\)$",
+      "template": "Chrome'dan çerezleri içe aktar ({1})",
+      "sample": "Import cookies from Chrome (1)",
+      "scope": "sentence"
+    },
+    {
+      "id": "s168",
+      "pattern": "^This permanently deletes all of your (Remote Agents) conversations, projects, scheduled tasks, connected plugins and settings, and stops any running (remote agents)\\. It can't be undone\\. Data in the desktop app and your Google account are not affected, and you can keep using (Remote Agents) afterwards\\.$",
+      "template": "Bu işlem tüm {1} konuşmalarınızı, projelerinizi, zamanlanmış görevlerinizi, bağlı eklentilerinizi ve ayarlarınızı kalıcı olarak siler ve çalışan tüm {2} örneklerini durdurur. Bu işlem geri alınamaz. Masaüstü uygulamasındaki verileriniz ve Google hesabınız etkilenmez; sonrasında {3} kullanmaya devam edebilirsiniz.",
+      "sample": "This permanently deletes all of your Remote Agents conversations, projects, scheduled tasks, connected plugins and settings, and stops any running remote agents. It can't be undone. Data in the desktop app and your Google account are not affected, and you can keep using Remote Agents afterwards.",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_agents",
+        "2": "s_agentsLower",
+        "3": "s_agents"
+      }
+    },
+    {
+      "id": "s169",
+      "pattern": "^Import selected([^A-Za-z].*?)$",
+      "template": "Seçilenleri içe aktar{1}",
+      "sample": "Import selected1",
+      "scope": "sentence"
+    },
+    {
+      "id": "s170",
+      "pattern": "^Allow, ask, or block websites the agent can visit in the browser or read directly \\(same list as General → Permissions\\)\\. Browser subagent requires (.+?)\\.$",
+      "template": "Ajanın tarayıcıda ziyaret edebileceği veya doğrudan okuyabileceği web sitelerine izin verin, sorun veya bunları engelleyin (Genel → İzinler ile aynı liste). Tarayıcı alt ajanı için {1} gerekir.",
+      "sample": "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as General → Permissions). Browser subagent requires 1.",
+      "scope": "sentence"
+    },
+    {
+      "id": "s171",
+      "pattern": "^Configure allowed and denied URLs for the browser subagent \\(invoked with /browser\\)\\. Requires (.+?)\\.$",
+      "template": "Tarayıcı alt ajanı (/browser ile çağrılır) için izin verilen ve reddedilen URL'leri yapılandırın. {1} gerekir.",
+      "sample": "Configure allowed and denied URLs for the browser subagent (invoked with /browser). Requires 1.",
+      "scope": "sentence"
+    },
+    {
+      "id": "s172",
+      "pattern": "^This will restore your <> back to 100% using your (?:soonest-expiring banked reset|banked reset) \\(<>(.+?)\\)\\. You will have <> remaining afterwards\\.$",
+      "template": "Bu işlem <> değerinizi %100'e geri yükler (süresi en yakın zamanda dolacak birikmiş sıfırlamanız kullanılır: <>{1}). Sonrasında <> kalacaktır.",
+      "sample": "This will restore your <> back to 100% using your soonest-expiring banked reset (<>1). You will have <> remaining afterwards.",
+      "scope": "sentence"
+    },
+    {
+      "id": "s174",
+      "pattern": "^Already turned on (Screen Recording)\\?$",
+      "template": "{1} zaten açık mı?",
+      "sample": "Already turned on Screen Recording?",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_screenRecording"
+      }
+    },
+    {
+      "id": "s175",
+      "pattern": "^(You have a banked reset) — use it now to restore 100%\\.$",
+      "template": "{1} — %100'e geri yüklemek için şimdi kullanın.",
+      "sample": "You have a banked reset — use it now to restore 100%.",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_175_1"
+      }
+    },
+    {
+      "id": "s176",
+      "pattern": "^Always isn't offered for (.+?): it can reach your messages, files or the web\\.$",
+      "template": "{1} için Her zaman seçeneği sunulmaz: mesajlarınıza, dosyalarınıza veya web'e erişebilir.",
+      "sample": "Always isn't offered for 1: it can reach your messages, files or the web.",
+      "scope": "sentence"
+    },
+    {
+      "id": "s177",
+      "pattern": "^Confirm before the agent continues([^A-Za-z].*?)$",
+      "template": "Ajan devam etmeden önce onayla{1}",
+      "sample": "Confirm before the agent continues1",
+      "scope": "sentence"
+    },
+    {
+      "id": "s178",
+      "pattern": "^You're in control — the agent has stopped\\. Finish in (the app), then message the agent if you want it to continue\\.$",
+      "template": "Kontrol sizde — ajan durdu. İşlemi {1} içinde tamamlayın, ardından devam etmesini istiyorsanız ajana mesaj gönderin.",
+      "sample": "You're in control — the agent has stopped. Finish in the app, then message the agent if you want it to continue.",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_178_1"
+      }
+    },
+    {
+      "id": "s179",
+      "pattern": "^(A sensitive action is waiting\\.) Open (the app) to approve or take over\\.$",
+      "template": "{1} Onaylamak veya devralmak için {2} açın.",
+      "sample": "A sensitive action is waiting. Open the app to approve or take over.",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_179_1",
+        "2": "s_179_2"
+      }
+    },
+    {
+      "id": "s180",
+      "pattern": "^New (Remote Project)$",
+      "template": "Yeni {1}",
+      "sample": "New Remote Project",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_project"
+      }
+    },
+    {
+      "id": "s183",
+      "pattern": "^Error: Artifacts from (remote) conversations are not available here\\.$",
+      "template": "Hata: {1} konuşmalarındaki yapıtlar burada kullanılamaz.",
+      "sample": "Error: Artifacts from remote conversations are not available here.",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_surfaceLower"
+      }
     },
     {
       "id": "greet1",
@@ -1680,6 +1803,12 @@
       "sample": "Failed to create X."
     },
     {
+      "id": "w41_",
+      "pattern": "^Failed to create ([^a-z\\s].*?|\\S+?) project$",
+      "template": "{1} projesi oluşturulamadı",
+      "sample": "Failed to create X project"
+    },
+    {
       "id": "ui101",
       "pattern": "^Failed to create ([^a-z\\s].*?|\\S+?)$",
       "template": "{1} oluşturulamadı",
@@ -2422,6 +2551,12 @@
       "pattern": "^Sign in to ([^a-z\\s].*?|\\S+?) remotely$",
       "template": "Uzaktan oturum aç: {1}",
       "sample": "Sign in to X remotely"
+    },
+    {
+      "id": "w23_",
+      "pattern": "^Sign in to ([^a-z\\s].*?|\\S+?) \\((.+?)\\)$",
+      "template": "{1} için oturum aç ({2})",
+      "sample": "Sign in to X (X)"
     },
     {
       "id": "ui229",
@@ -4474,6 +4609,372 @@
       "sample": "Required to save: Name, Trigger"
     },
     {
+      "id": "w1____",
+      "pattern": "^([^a-z\\s].*?|\\S+?) is offline$",
+      "template": "{1} çevrimdışı",
+      "sample": "X is offline"
+    },
+    {
+      "id": "w2____",
+      "pattern": "^The ([^a-z\\s].*?|\\S+?) workspace is not running$",
+      "template": "{1} çalışma alanı çalışmıyor",
+      "sample": "The X workspace is not running"
+    },
+    {
+      "id": "w3___",
+      "pattern": "^No server is listening on port (.+?) inside the (.+?) workspace\\. Start it, or ask the agent to, then retry\\.$",
+      "template": "{2} çalışma alanı içinde {1} bağlantı noktasını dinleyen bir sunucu yok. Sunucuyu başlatın veya ajandan başlatmasını isteyin, ardından yeniden deneyin.",
+      "sample": "No server is listening on port X inside the X workspace. Start it, or ask the agent to, then retry."
+    },
+    {
+      "id": "w4__",
+      "pattern": "^Delete all ([^a-z\\s].*?|\\S+?) data$",
+      "template": "Tüm {1} verilerini sil",
+      "sample": "Delete all X data"
+    },
+    {
+      "id": "w5____",
+      "pattern": "^Permanently delete your (.+?) conversations, projects, scheduled tasks, connected plugins and settings\\. Data in the desktop app and your Google account are not affected\\.$",
+      "template": "{1} konuşmalarınızı, projelerinizi, zamanlanmış görevlerinizi, bağlı eklentilerinizi ve ayarlarınızı kalıcı olarak silin. Masaüstü uygulamasındaki verileriniz ve Google hesabınız etkilenmez.",
+      "sample": "Permanently delete your X conversations, projects, scheduled tasks, connected plugins and settings. Data in the desktop app and your Google account are not affected."
+    },
+    {
+      "id": "w6____",
+      "pattern": "^Delete All ([^a-z\\s].*?|\\S+?) Data\\?$",
+      "template": "Tüm {1} verileri silinsin mi?",
+      "sample": "Delete All X Data?"
+    },
+    {
+      "id": "w7____",
+      "pattern": "^(.+?) couldn't save this choice\\. Choose an option below instead\\.$",
+      "template": "{1} bu seçimi kaydedemedi. Bunun yerine aşağıdan bir seçenek belirleyin.",
+      "sample": "X couldn't save this choice. Choose an option below instead."
+    },
+    {
+      "id": "w8___",
+      "pattern": "^(.+?) couldn't save this change\\. Try again\\.$",
+      "template": "{1} bu değişikliği kaydedemedi. Yeniden deneyin.",
+      "sample": "X couldn't save this change. Try again."
+    },
+    {
+      "id": "w9__",
+      "pattern": "^Last used ([^a-z\\s].*?|\\S+?)$",
+      "template": "Son kullanım: {1}",
+      "sample": "Last used X"
+    },
+    {
+      "id": "w10___",
+      "pattern": "^Permission for ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} için izin",
+      "sample": "Permission for X"
+    },
+    {
+      "id": "w11___",
+      "pattern": "^Imported ([^a-z\\s].*?|\\S+?) for ([^a-z\\s].*?|\\S+?) from ([^a-z\\s].*?|\\S+?)\\.([^a-z\\s].*?|\\S+?)$",
+      "template": "{3} kaynağından {2} için {1} içe aktarıldı.{4}",
+      "sample": "Imported X for X from X.X"
+    },
+    {
+      "id": "w12___",
+      "pattern": "^Couldn't import cookies for (.+?)\\. Try again\\.$",
+      "template": "{1} için çerezler içe aktarılamadı. Tekrar deneyin.",
+      "sample": "Couldn't import cookies for X. Try again."
+    },
+    {
+      "id": "w13__",
+      "pattern": "^No cookies found for (.+?) in Chrome\\.$",
+      "template": "Chrome'da {1} için çerez bulunamadı.",
+      "sample": "No cookies found for X in Chrome."
+    },
+    {
+      "id": "w52_",
+      "pattern": "^Could not import cookies for ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "{1} için çerezler içe aktarılamadı.",
+      "sample": "Could not import cookies for X."
+    },
+    {
+      "id": "w14__",
+      "pattern": "^([^a-z\\s].*?|\\S+?) cookies for ([^a-z\\s].*?|\\S+?)$",
+      "template": "{2} için {1} çerez",
+      "sample": "X cookies for X"
+    },
+    {
+      "id": "w15__",
+      "pattern": "^Configure global network secrets and environment variables for your (.+?) environments\\.$",
+      "template": "{1} ortamlarınız için genel ağ gizli anahtarlarını ve ortam değişkenlerini yapılandırın.",
+      "sample": "Configure global network secrets and environment variables for your X environments."
+    },
+    {
+      "id": "w16__",
+      "pattern": "^Configure global network secrets for your (.+?) environments\\.$",
+      "template": "{1} ortamlarınız için genel ağ gizli anahtarlarını yapılandırın.",
+      "sample": "Configure global network secrets for your X environments."
+    },
+    {
+      "id": "w17__",
+      "pattern": "^Changes take effect after restarting (.+?)\\.$",
+      "template": "Değişiklikler {1} yeniden başlatıldıktan sonra geçerli olur.",
+      "sample": "Changes take effect after restarting X."
+    },
+    {
+      "id": "w18___",
+      "pattern": "^Saved Gemini API key ending in (.+?)$",
+      "template": "{1} ile biten Gemini API anahtarı kaydedildi",
+      "sample": "Saved Gemini API key ending in X"
+    },
+    {
+      "id": "w19__",
+      "pattern": "^([^a-z\\s].*?|\\S+?) banked resets$",
+      "template": "{1} birikmiş sıfırlama",
+      "sample": "X banked resets"
+    },
+    {
+      "id": "w20__",
+      "pattern": "^· Expires ([^a-z\\s].*?|\\S+?) \\((.+?)d left\\)$",
+      "template": "· {1} tarihinde sona erer ({2} g kaldı)",
+      "sample": "· Expires X (Xd left)"
+    },
+    {
+      "id": "w21_",
+      "pattern": "^Configure what the agent can do in local and (.+?) conversations\\.$",
+      "template": "Ajanın yerel ve {1} konuşmalarda neler yapabileceğini yapılandırın.",
+      "sample": "Configure what the agent can do in local and X conversations."
+    },
+    {
+      "id": "w22__",
+      "pattern": "^Controls permissions for (.+?) conversations\\.$",
+      "template": "{1} konuşmaları için izinleri denetler.",
+      "sample": "Controls permissions for X conversations."
+    },
+    {
+      "id": "w24__",
+      "pattern": "^Click again in ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "{1} sonra tekrar tıklayın.",
+      "sample": "Click again in X."
+    },
+    {
+      "id": "w25__",
+      "pattern": "^Relaunch ([^a-z\\s].*?|\\S+?) for ([^a-z\\s].*?|\\S+?)$",
+      "template": "{2} için {1} uygulamasını yeniden başlat",
+      "sample": "Relaunch X for X"
+    },
+    {
+      "id": "w26__",
+      "pattern": "^Invalid skill folder name \"(.+?)\"\\.$",
+      "template": "Geçersiz beceri klasörü adı: \"{1}\".",
+      "sample": "Invalid skill folder name \"X\"."
+    },
+    {
+      "id": "w27_",
+      "pattern": "^Trust folders in ([^a-z\\s].*?|\\S+?)\\?$",
+      "template": "{1} içindeki klasörlere güvenilsin mi?",
+      "sample": "Trust folders in X?"
+    },
+    {
+      "id": "w28_",
+      "pattern": "^Use banked reset \\((.+?) left\\)$",
+      "template": "Birikmiş sıfırlamayı kullan ({1} kaldı)",
+      "sample": "Use banked reset (X left)"
+    },
+    {
+      "id": "w29_",
+      "pattern": "^([^a-z\\s].*?|\\S+?) agents are busy$",
+      "template": "{1} ajan meşgul",
+      "sample": "X agents are busy"
+    },
+    {
+      "id": "w30_",
+      "pattern": "^Show ([^a-z\\s].*?|\\S+?) more$",
+      "template": "{1} tane daha göster",
+      "sample": "Show X more"
+    },
+    {
+      "id": "w31_",
+      "pattern": "^Show ([^a-z\\s].*?|\\S+?) more \\((.+?) remaining\\)$",
+      "template": "{1} tane daha göster ({2} kaldı)",
+      "sample": "Show X more (X remaining)"
+    },
+    {
+      "id": "w32_",
+      "pattern": "^Already saved in ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} konumuna zaten kaydedildi",
+      "sample": "Already saved in X"
+    },
+    {
+      "id": "w33_",
+      "pattern": "^Always allow (.+?) \\(still asks before deleting or sending\\)$",
+      "template": "{1} için her zaman izin ver (silmeden veya göndermeden önce yine sorar)",
+      "sample": "Always allow X (still asks before deleting or sending)"
+    },
+    {
+      "id": "w34_",
+      "pattern": "^Never allow ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} için hiçbir zaman izin verme",
+      "sample": "Never allow X"
+    },
+    {
+      "id": "w35_",
+      "pattern": "^· verified by ([^a-z\\s].*?|\\S+?)$",
+      "template": "· {1} tarafından doğrulandı",
+      "sample": "· verified by X"
+    },
+    {
+      "id": "w36_",
+      "pattern": "^Verified by ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} tarafından doğrulandı",
+      "sample": "Verified by X"
+    },
+    {
+      "id": "w37_",
+      "pattern": "^Screenshot of ([^a-z\\s].*?|\\S+?) in ([^a-z\\s].*?|\\S+?)$",
+      "template": "{2} içindeki {1} ekran görüntüsü",
+      "sample": "Screenshot of X in X"
+    },
+    {
+      "id": "w38_",
+      "pattern": "^Your connection expired\\. Enter your (.+?) to reconnect\\.$",
+      "template": "Bağlantınızın süresi doldu. Yeniden bağlanmak için {1} bilginizi girin.",
+      "sample": "Your connection expired. Enter your X to reconnect."
+    },
+    {
+      "id": "w39_",
+      "pattern": "^Enter your (.+?) to connect an account\\.$",
+      "template": "Hesap bağlamak için {1} bilginizi girin.",
+      "sample": "Enter your X to connect an account."
+    },
+    {
+      "id": "w40_",
+      "pattern": "^Enter your (.+?) to continue to OAuth sign-in\\.$",
+      "template": "OAuth oturum açma işlemine devam etmek için {1} bilginizi girin.",
+      "sample": "Enter your X to continue to OAuth sign-in."
+    },
+    {
+      "id": "w42_",
+      "pattern": "^Clone from ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} kaynağından klonla",
+      "sample": "Clone from X"
+    },
+    {
+      "id": "w43_",
+      "pattern": "^Context window about (.+?)% full, compacted since the last response$",
+      "template": "Bağlam penceresi yaklaşık %{1} dolu, son yanıttan bu yana sıkıştırıldı",
+      "sample": "Context window about X% full, compacted since the last response"
+    },
+    {
+      "id": "w44_",
+      "pattern": "^Context window ([^a-z\\s].*?|\\S+?)% full$",
+      "template": "Bağlam penceresi %{1} dolu",
+      "sample": "Context window X% full"
+    },
+    {
+      "id": "w45_",
+      "pattern": "^([^a-z\\s].*?|\\S+?)% of the context window used$",
+      "template": "Bağlam penceresinin %{1} kadarı kullanıldı",
+      "sample": "X% of the context window used"
+    },
+    {
+      "id": "w46_",
+      "pattern": "^Upload ([^a-z\\s].*?|\\S+?) to Remote$",
+      "template": "{1} öğesini Uzak'a yükle",
+      "sample": "Upload X to Remote"
+    },
+    {
+      "id": "w47_",
+      "pattern": "^Upload all local \\((.+?)\\)$",
+      "template": "Tüm yerel öğeleri yükle ({1})",
+      "sample": "Upload all local (X)"
+    },
+    {
+      "id": "w48_",
+      "pattern": "^Connect an account for (.+?) so the agent can run automations while you're offline\\.$",
+      "template": "Çevrimdışıyken ajanın otomasyonları çalıştırabilmesi için {1} için bir hesap bağlayın.",
+      "sample": "Connect an account for X so the agent can run automations while you're offline."
+    },
+    {
+      "id": "w49_",
+      "pattern": "^Stopped (\\d+) agents? · Always-allowed apps unchanged$",
+      "template": "{1} ajan durduruldu · Her zaman izin verilen uygulamalar değişmedi",
+      "sample": "Stopped 2 agents · Always-allowed apps unchanged"
+    },
+    {
+      "id": "w50_",
+      "pattern": "^Live tab of ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} canlı sekmesi",
+      "sample": "Live tab of X"
+    },
+    {
+      "id": "w51_",
+      "pattern": "^Keyboard input for ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} için klavye girişi",
+      "sample": "Keyboard input for X"
+    },
+    {
+      "id": "w53_",
+      "pattern": "^Imported ([^a-z\\s].*?|\\S+?) ([^a-z\\s].*?|\\S+?) from ([^a-z\\s].*?|\\S+?) and reloaded ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "{3} kaynağından {1} {2} içe aktarıldı ve {4} yeniden yüklendi.",
+      "sample": "Imported X X from X and reloaded X."
+    },
+    {
+      "id": "w54_",
+      "pattern": "^Managed by ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} tarafından yönetiliyor",
+      "sample": "Managed by X"
+    },
+    {
+      "id": "w55_",
+      "pattern": "^Redeemed ([^a-z\\s].*?|\\S+?)! ([^a-z\\s].*?|\\S+?) (?:is|are) back to 100%\\.$",
+      "template": "{1} kullanıldı! {2} tekrar %100 oldu.",
+      "sample": "Redeemed X! X is back to 100%."
+    },
+    {
+      "id": "w56_",
+      "pattern": "^Trusted through ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1}'e kadar güvenilir",
+      "sample": "Trusted through X"
+    },
+    {
+      "id": "w57_",
+      "pattern": "^Failed to upload ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "{1} yüklenemedi.",
+      "sample": "Failed to upload X."
+    },
+    {
+      "id": "w58_",
+      "pattern": "^Allow stays disabled until (.+?) verifies this app\\. You can wait, retry, or deny\\.$",
+      "template": "{1} bu uygulamayı doğrulayana kadar İzin ver devre dışı kalır. Bekleyebilir, yeniden deneyebilir veya reddedebilirsiniz.",
+      "sample": "Allow stays disabled until X verifies this app. You can wait, retry, or deny."
+    },
+    {
+      "id": "w59_",
+      "pattern": "^Couldn’t verify this app with (.+?)\\. Allow stays disabled — retry or deny\\.$",
+      "template": "Bu uygulama {1} ile doğrulanamadı. İzin ver devre dışı kalır — yeniden deneyin veya reddedin.",
+      "sample": "Couldn’t verify this app with X. Allow stays disabled — retry or deny."
+    },
+    {
+      "id": "w60_",
+      "pattern": "^Couldn’t verify this app with (.+?)\\. Allow stays disabled — deny this request\\.$",
+      "template": "Bu uygulama {1} ile doğrulanamadı. İzin ver devre dışı kalır — bu isteği reddedin.",
+      "sample": "Couldn’t verify this app with X. Allow stays disabled — deny this request."
+    },
+    {
+      "id": "w61_",
+      "pattern": "^Your ([^a-z\\s].*?|\\S+?) setting$",
+      "template": "{1} ayarınız",
+      "sample": "Your X setting"
+    },
+    {
+      "id": "w62_",
+      "pattern": "^Messaging subagents isn't supported in (.+?) conversations yet\\.$",
+      "template": "{1} konuşmalarda alt ajanlara mesaj gönderme henüz desteklenmiyor.",
+      "sample": "Messaging subagents isn't supported in X conversations yet."
+    },
+    {
+      "id": "w63_",
+      "pattern": "^Its (.+?) appear when it reconnects\\.$",
+      "template": "Yeniden bağlandığında {1} görünür.",
+      "sample": "Its X appear when it reconnects."
+    },
+    {
       "id": "s11",
       "pattern": "^Clear(\\s*[^A-Za-z\\s].*?)$",
       "template": "Temizle{1}",
@@ -4857,6 +5358,27 @@
       "template": "Hedef{1}",
       "sample": "Target1",
       "scope": "sentence"
+    },
+    {
+      "id": "s173",
+      "pattern": "^([^a-z\\s].*?|\\S+?) available$",
+      "template": "{1} kullanılabilir",
+      "sample": "1 available",
+      "scope": "sentence"
+    },
+    {
+      "id": "s181",
+      "pattern": "^([^a-z\\s].*?|\\S+?)% used$",
+      "template": "%{1} kullanıldı",
+      "sample": "1% used",
+      "scope": "sentence"
+    },
+    {
+      "id": "s182",
+      "pattern": "^([^a-z\\s].*?|\\S+?) of ([^a-z\\s].*?|\\S+?) tokens$",
+      "template": "{1} / {2} token",
+      "sample": "1 of 1 tokens",
+      "scope": "sentence"
     }
   ],
   "valueMaps": {
@@ -4926,6 +5448,33 @@
     "requiredAction": {
       "save": "Kaydetmek",
       "create": "Oluşturmak"
+    },
+    "s_agents": {
+      "remote agents": "uzak ajanlar"
+    },
+    "s_agentsLower": {
+      "remote agents": "uzak ajanlar"
+    },
+    "s_screenRecording": {
+      "screen recording": "ekran kaydı"
+    },
+    "s_175_1": {
+      "you have a banked reset": "biriktirilmiş bir sıfırlamanız var"
+    },
+    "s_178_1": {
+      "the app": "uygulama"
+    },
+    "s_179_1": {
+      "a sensitive action is waiting.": "hassas bir işlem bekliyor."
+    },
+    "s_179_2": {
+      "the app": "uygulama"
+    },
+    "s_project": {
+      "remote project": "uzak proje"
+    },
+    "s_surfaceLower": {
+      "remote": "uzak"
     }
   },
   "valueRules": {
@@ -5001,7 +5550,12 @@
     "Cut": "Kes",
     "Copy": "Kopyala",
     "Paste": "Yapıştır",
-    "Select All": "Tümünü Seç"
+    "Select All": "Tümünü Seç",
+    "Maximize": "Ekranı kapla",
+    "Stop": "Durdur",
+    "Review in Hub": "Hub'da incele",
+    "Deny && Stop": "Reddet ve durdur",
+    "Stop all agents": "Tüm ajanları durdur"
   },
   "dialogs": {
     "Confirm Quit": "Çıkışı Onayla",
@@ -5139,7 +5693,11 @@
     "Question from {0}": "{0} tarafından gelen soru",
     "Verification code for {0}": "{0} için doğrulama kodu",
     "Password for {0}": "{0} için parola",
-    "PIN for {0}": "{0} için PIN"
+    "PIN for {0}": "{0} için PIN",
+    "{0} · Needs confirmation": "{0} · Onay gerekiyor",
+    "{0} · Needs permission": "{0} · İzin gerekiyor",
+    "{0} · You're in control": "{0} · Kontrol sizde",
+    "{0} · Working": "{0} · Çalışıyor"
   },
   "text": {
     "Run": "Çalıştır",
@@ -9822,6 +10380,333 @@
     "<>Required": "<>Gerekli",
     "Instructions<>": "Talimatlar<>",
     "Trigger<>": "Tetikleyici<>",
-    "When should it run?<>": "Ne zaman çalıştırılsın?<>"
+    "When should it run?<>": "Ne zaman çalıştırılsın?<>",
+    "Approved Sites": "Onaylanan Siteler",
+    "Trust": "Güven",
+    "Hide Seasonal Touches": "Mevsimsel Efektleri Gizle",
+    "Open to review and confirm": "İncelemek ve onaylamak için açın",
+    "Chrome profile": "Chrome profili",
+    "Chrome blocked cookie access while running. Open": "Chrome çalışırken çerez erişimini engelledi.",
+    "in Chrome, turn on remote debugging, then try again.": "adresini Chrome'da açın, uzaktan hata ayıklamayı etkinleştirin ve tekrar deneyin.",
+    "This app is blocked for computer use.": "Bu uygulama bilgisayar kullanımı için engellendi.",
+    "Gemini API Key": "Gemini API Anahtarı",
+    "Delete key": "Anahtarı sil",
+    "Gemini limits": "Gemini sınırları",
+    "Delivered to agent": "Ajana iletildi",
+    "This project is in Restricted Mode because it contains an untrusted folder. Customizations from this project (MCP servers, hooks, agents, plugins, environment variables) are blocked until all of its folders are trusted.": "Bu proje, güvenilmeyen bir klasör içerdiği için Kısıtlı Mod'dadır. Tüm klasörlerine güvenilene kadar bu projedeki özelleştirmeler (MCP sunucuları, kancalar, ajanlar, eklentiler, ortam değişkenleri) engellenir.",
+    "the app": "uygulamayı",
+    "Available Locally": "Yerel olarak kullanılabilir",
+    "Available in Remote": "Uzak ortamda kullanılabilir",
+    "Add Skill": "Beceri Ekle",
+    "· Offline": "· Çevrimdışı",
+    "Runs in": "Çalıştığı ortam",
+    "The page shows here once the agent opens one.": "Ajan bir sayfa açtığında sayfa burada görünür.",
+    "Gemini API key status is unavailable.": "Gemini API anahtarı durumu kullanılamıyor.",
+    "Sensitive action confirmation": "Hassas işlem onayı",
+    "Computer app access": "Bilgisayar uygulaması erişimi",
+    "Workspace Trust is not available": "Çalışma alanı güveni kullanılamıyor",
+    "You can open its conversations when it reconnects.": "Yeniden bağlandığında konuşmalarını açabilirsiniz.",
+    "This conversation isn't available here right now.": "Bu konuşma şu anda burada kullanılamıyor.",
+    "Permission was denied. Allow microphone access in your browser or system settings and try again.": "İzin reddedildi. Tarayıcı veya sistem ayarlarınızdan mikrofon erişimine izin verin ve tekrar deneyin.",
+    "No microphone was found. Connect or enable an audio input device and try again.": "Mikrofon bulunamadı. Bir ses giriş cihazı bağlayın veya etkinleştirin ve tekrar deneyin.",
+    "Could not access your microphone. Make sure no other app is using it and try again.": "Mikrofonunuza erişilemedi. Başka bir uygulamanın kullanmadığından emin olun ve tekrar deneyin.",
+    "Your sign-in session expired. Sign in again to use voice dictation.": "Oturumunuzun süresi doldu. Sesli dikteyi kullanmak için tekrar oturum açın.",
+    "Voice dictation is temporarily busy or another session is active. Close other dictation sessions or try again in a moment.": "Sesli dikte geçici olarak meşgul veya başka bir oturum etkin. Diğer dikte oturumlarını kapatın veya birazdan tekrar deneyin.",
+    "Voice dictation is unavailable right now. Check your permissions or try again later.": "Sesli dikte şu anda kullanılamıyor. İzinlerinizi kontrol edin veya daha sonra tekrar deneyin.",
+    "Voice dictation timed out. Please try again.": "Sesli dikte zaman aşımına uğradı. Lütfen tekrar deneyin.",
+    "Voice dictation lost connection. Check your network and try again.": "Sesli dikte bağlantısı kesildi. Ağınızı kontrol edin ve tekrar deneyin.",
+    "Voice dictation failed. Please try again.": "Sesli dikte başarısız oldu. Lütfen tekrar deneyin.",
+    "Finalizing transcription…": "Transkripsiyon tamamlanıyor…",
+    "Finalizing…": "Tamamlanıyor…",
+    "Dismiss voice dictation error": "Sesli dikte hatasını kapat",
+    "Send after the current tool call.": "Geçerli araç çağrısından sonra gönder.",
+    "Hide name and email": "Adı ve e-postayı gizle",
+    "Hide your name, email, and profile photo from the greeting, settings, and feedback screens.": "Karşılama, ayarlar ve geri bildirim ekranlarında adınızı, e-posta adresinizi ve profil fotoğrafınızı gizleyin.",
+    "Sign in directly on Google.": "Doğrudan Google'da oturum açın.",
+    "Checking Chrome profiles...": "Chrome profilleri denetleniyor...",
+    "Import cookies from Chrome (": "Chrome'dan çerezleri içe aktar (",
+    "Copied Chrome remote debugging link": "Chrome uzaktan hata ayıklama bağlantısı kopyalandı",
+    "Copy Chrome remote debugging link": "Chrome uzaktan hata ayıklama bağlantısını kopyala",
+    "This permanently deletes all of your": "Bu işlem tüm",
+    "conversations, projects, scheduled tasks, connected plugins and settings, and stops any running": "konuşmalarınızı, projelerinizi, zamanlanmış görevlerinizi, bağlı eklentilerinizi ve ayarlarınızı kalıcı olarak siler ve çalışan tüm",
+    ". It can't be undone. Data in the desktop app and your Google account are not affected, and you can keep using": "durdurulur. Bu işlem geri alınamaz. Masaüstü uygulamasındaki verileriniz ve Google hesabınız etkilenmez ve kullanmaya devam edebilirsiniz:",
+    "Hidden": "Gizli",
+    "Take a moment to read the request, then choose again.": "İsteği okumak için bir an durun, ardından tekrar seçin.",
+    "Click the button in this window to choose.": "Seçim yapmak için bu penceredeki düğmeye tıklayın.",
+    "Always isn't available for this app. Allow it for this task or conversation instead.": "\"Her zaman\" seçeneği bu uygulama için kullanılamıyor. Bunun yerine bu görev veya konuşma için izin verin.",
+    "Couldn't save this choice. Choose an option below instead.": "Bu seçim kaydedilemedi. Bunun yerine aşağıdan bir seçenek belirleyin.",
+    "Choose again.": "Tekrar seçin.",
+    "Click in this window, then choose again.": "Bu pencereye tıklayın, ardından tekrar seçin.",
+    "Always isn't available for this app.": "\"Her zaman\" seçeneği bu uygulama için kullanılamıyor.",
+    "Too many apps are set. Remove one first.": "Çok fazla uygulama ayarlanmış. Önce birini kaldırın.",
+    "Couldn't save this change. Try again.": "Bu değişiklik kaydedilemedi. Tekrar deneyin.",
+    "Always": "Her zaman",
+    "Never used": "Hiç kullanılmadı",
+    "Computer use: app permissions": "Bilgisayar kullanımı: uygulama izinleri",
+    "Revoke all Always": "Tüm \"Her zaman\" izinlerini iptal et",
+    "App permissions were reset: every app asks again.": "Uygulama izinleri sıfırlandı: her uygulama tekrar soracak.",
+    "App permissions are unavailable right now.": "Uygulama izinleri şu anda kullanılamıyor.",
+    "No apps are set to Always or Never. Choose one when the agent asks to control an app.": "Hiçbir uygulama \"Her zaman\" veya \"Asla\" olarak ayarlanmadı. Ajan bir uygulamayı kontrol etmek istediğinde birini seçin.",
+    "Wildcard (*) sites are not supported. Enter a specific site like example.com.": "Joker karakter (*) içeren siteler desteklenmez. example.com gibi belirli bir site girin.",
+    "One list for all websites the agent can visit or read. Accessible from both General → Permissions and Browser.": "Ajanın ziyaret edebileceği veya okuyabileceği tüm web siteleri için tek bir liste. Hem Genel → İzinler hem de Tarayıcı üzerinden erişilebilir.",
+    "Site Access": "Site Erişimi",
+    "Websites allowed, asked, or blocked for the agent. Clicking \"Always allow\" on a prompt adds the site here.": "Ajan için izin verilen, sorulan veya engellenen web siteleri. Bir istemde \"Her zaman izin ver\" seçeneğine tıklamak siteyi buraya ekler.",
+    "Browser File Downloads": "Tarayıcı Dosya İndirmeleri",
+    "Allow or block sites from saving files to your computer through the built-in browser.": "Sitelerin yerleşik tarayıcı aracılığıyla bilgisayarınıza dosya kaydetmesine izin verin veya bunu engelleyin.",
+    "Opened from": "Açıldığı yer:",
+    "— edits here update the single shared list.": "— burada yapılan düzenlemeler tek paylaşılan listeyi günceller.",
+    "No cookies found for the selected sites in Chrome.": "Chrome'da seçilen siteler için çerez bulunamadı.",
+    "Chrome blocked cookie access while running. Open chrome://inspect/#remote-debugging in Chrome, turn on remote debugging, then try again.": "Chrome çalışırken çerez erişimini engelledi. Chrome'da chrome://inspect/#remote-debugging adresini açın, uzaktan hata ayıklamayı etkinleştirin ve tekrar deneyin.",
+    "No local Chrome profile available. Managed and work profiles are excluded.": "Kullanılabilir yerel Chrome profili yok. Yönetilen ve iş profilleri hariç tutulur.",
+    "No sites have cookies in this Chrome profile.": "Bu Chrome profilinde çerezi olan site yok.",
+    "Couldn't load Chrome profiles.": "Chrome profilleri yüklenemedi.",
+    "Couldn't load Chrome sites.": "Chrome siteleri yüklenemedi.",
+    "Sites in Chrome": "Chrome'daki siteler",
+    "Choose sites to sign into using your Chrome sessions. Nothing is selected until you choose it.": "Chrome oturumlarınızı kullanarak giriş yapacağınız siteleri seçin. Siz seçene kadar hiçbir şey seçilmez.",
+    "Search Chrome sites": "Chrome sitelerinde ara",
+    "Import from Chrome": "Chrome'dan içe aktar",
+    "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as General → Permissions). Browser subagent requires": "Ajanın tarayıcıda ziyaret edebileceği veya doğrudan okuyabileceği web sitelerine izin verin, sorun ya da bunları engelleyin (Genel → İzinler ile aynı liste). Tarayıcı alt ajanı için gerekli:",
+    "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as General → Permissions). Browser subagent runs in the built-in browser, so no separate browser install is needed.": "Ajanın tarayıcıda ziyaret edebileceği veya doğrudan okuyabileceği web sitelerine izin verin, sorun ya da bunları engelleyin (Genel → İzinler ile aynı liste). Tarayıcı alt ajanı yerleşik tarayıcıda çalıştığından ayrı bir tarayıcı yüklenmesi gerekmez.",
+    "Never exposed inside your environment. The proxy injects this secret only on requests to allowed hosts.": "Ortamınızda asla açığa çıkmaz. Proxy bu gizli anahtarı yalnızca izin verilen ana bilgisayarlara yapılan isteklere ekler.",
+    "At least one host is required (comma-separated). Leaving this empty does not allow all hosts.": "En az bir ana bilgisayar gereklidir (virgülle ayrılmış). Bu alanı boş bırakmak tüm ana bilgisayarlara izin vermez.",
+    "Your environment gets a fake placeholder value under this name. The proxy swaps in the real secret only on requests to allowed hosts.": "Ortamınız bu ad altında sahte bir yer tutucu değeri alır. Proxy yalnızca izin verilen ana bilgisayarlara yapılan isteklerde gerçek gizli anahtarı yerine koyar.",
+    "Never exposed inside your environment. Injected by the proxy only on requests to allowed hosts.": "Ortamınızda asla açığa çıkmaz. Proxy tarafından yalnızca izin verilen ana bilgisayarlara yapılan isteklere eklenir.",
+    "Electron (Gemini App, Browser Enabled)": "Electron (Gemini uygulaması, tarayıcı etkin)",
+    "Send feedback with your account": "Hesabınızla geri bildirim gönderin",
+    "your Google AI Studio key": "Google AI Studio anahtarınızı",
+    "API Keys": "API Anahtarları",
+    "to use Gemini models at API pricing for chats on this computer.": "ekleyerek bu bilgisayardaki sohbetlerde Gemini modellerini API fiyatlandırmasıyla kullanın.",
+    "Saved Gemini API key": "Kaydedilmiş Gemini API anahtarı",
+    "Gemini API key": "Gemini API anahtarı",
+    "Enter API key": "API anahtarı girin",
+    "Hide API key": "API anahtarını gizle",
+    "Show API key": "API anahtarını göster",
+    "1 banked reset": "1 birikmiş sıfırlama",
+    "Gemini quota reset": "Gemini kota sıfırlama",
+    "Reset Gemini usage": "Gemini kullanımını sıfırla",
+    "no banked resets": "hiç birikmiş sıfırlama",
+    "This will restore your": "Bu işlem şunu geri yükler:",
+    "back to 100% using your": "%100'e çıkarır ve şunu kullanır:",
+    "banked reset": "birikmiş sıfırlama",
+    "). You will have": "). Sonrasında kalan:",
+    "remaining afterwards.": "kalacaktır.",
+    "You still have at least 20% quota remaining. Unused quota won't carry over.": "Hâlâ en az %20 kotanız kaldı. Kullanılmayan kota devredilmez.",
+    "Banked Resets": "Birikmiş sıfırlamalar",
+    "Refill your Gemini limits to 100%. The soonest-expiring reset is used first.": "Gemini sınırlarınızı %100'e yenileyin. Süresi en erken dolacak sıfırlama ilk olarak kullanılır.",
+    "Covered by Banked Resets": "Birikmiş sıfırlamalar kapsamında",
+    "Configure the websites the agent can visit or read.": "Ajanın ziyaret edebileceği veya okuyabileceği web sitelerini yapılandırın.",
+    "Couldn't trust this folder.": "Bu klasöre güvenilemedi.",
+    "Couldn't untrust this folder.": "Bu klasörün güveni kaldırılamadı.",
+    "Trusted (inherited)": "Güvenilen (devralınan)",
+    "Trusted": "Güvenilen",
+    "Not trusted": "Güvenilmeyen",
+    "Untrust": "Güveni kaldır",
+    "Add your Google AI Studio key to use Gemini models at API pricing for chats on this computer.": "Bu bilgisayardaki sohbetlerde Gemini modellerini API fiyatlandırmasıyla kullanmak için Google AI Studio anahtarınızı ekleyin.",
+    "Queued for delivery to the agent": "Ajana iletilmek üzere sıraya alındı",
+    "Queued": "Sırada",
+    "Message delivery failed": "Mesaj iletilemedi",
+    "Retrying…": "Yeniden deneniyor…",
+    "Take a moment to review, then try again.": "İncelemek için biraz zaman ayırın, ardından tekrar deneyin.",
+    "Click again in the app.": "Uygulamada tekrar tıklayın.",
+    "This action can't be approved here. Take over or deny.": "Bu işlem buradan onaylanamaz. Kontrolü devralın veya reddedin.",
+    "Already answered — nothing was performed.": "Zaten yanıtlandı — hiçbir işlem yapılmadı.",
+    "Skill folder name cannot be empty.": "Beceri klasörü adı boş olamaz.",
+    "Trusting a folder also allows customizations in its parent folders, up to the root of its repository.": "Bir klasöre güvenmek, deposunun kök dizinine kadar üst klasörlerindeki özelleştirmelere de izin verir.",
+    "Trusting applies from your next message.": "Güven ayarı bir sonraki mesajınızdan itibaren geçerli olur.",
+    "Untrusted folders": "Güvenilmeyen klasörler",
+    "Stay restricted": "Kısıtlı kal",
+    "You have": "Mevcut:",
+    "You have a banked reset": "Saklı bir sıfırlamanız var",
+    "— use it now to restore 100%.": "— %100'e geri yüklemek için şimdi kullanın.",
+    "Gemini quota restored to 100%!": "Gemini kotası %100'e geri yüklendi!",
+    "Your banked reset was applied. You can continue your conversation immediately.": "Saklı sıfırlamanız uygulandı. Konuşmanıza hemen devam edebilirsiniz.",
+    "Personal Agents": "Kişisel Ajanlar",
+    "Team Agents": "Ekip Ajanları",
+    "Waiting for you to confirm a sensitive action": "Hassas bir işlemi onaylamanız bekleniyor",
+    "Waiting for you to approve computer app access": "Bilgisayar uygulamalarına erişimi onaylamanız bekleniyor",
+    "Could not load the plugin panel.": "Eklenti paneli yüklenemedi.",
+    "AI Credits are used when you've exceeded your model quota.": "Model kotanızı aştığınızda yapay zeka kredileri kullanılır.",
+    "Misheard me": "Beni yanlış duydu",
+    "Made things up": "Bilgi uydurdu",
+    "Too wordy": "Çok uzun konuştu",
+    "Too slow": "Çok yavaş",
+    "Didn't do it": "İstediğimi yapmadı",
+    "Call dropped": "Arama kesildi",
+    "Cut me off": "Sözümü kesti",
+    "Got it done": "İşi halletti",
+    "Clear answers": "Net yanıtlar",
+    "Understood me": "Beni anladı",
+    "Accurate": "Doğru",
+    "Natural voice": "Doğal ses",
+    "Fast replies": "Hızlı yanıtlar",
+    "Thanks for the feedback": "Geri bildiriminiz için teşekkürler",
+    "Rate call": "Aramayı değerlendir",
+    "Good voice call": "İyi sesli arama",
+    "Bad voice call": "Kötü sesli arama",
+    "What did you like? Select any that apply (optional).": "Neyi beğendiniz? Geçerli olanların tümünü seçin (isteğe bağlı).",
+    "What was off? Select any that apply (optional).": "Sorun neydi? Geçerli olanların tümünü seçin (isteğe bağlı).",
+    "Additional voice call feedback": "Ek sesli arama geri bildirimi",
+    "What did you like about this call? (optional)": "Bu aramada neyi beğendiniz? (isteğe bağlı)",
+    "Tell us anything else here (optional)": "Eklemek istediğiniz başka bir şey varsa buraya yazın (isteğe bağlı)",
+    "Choice already saved": "Seçim zaten kaydedildi",
+    "Checking app identity…": "Uygulama kimliği kontrol ediliyor…",
+    "App identity check is taking longer than expected": "Uygulama kimliği kontrolü beklenenden uzun sürüyor",
+    "Could not verify app identity": "Uygulama kimliği doğrulanamadı",
+    "Always isn't offered for": "\"Her zaman\" şu uygulama için sunulmaz",
+    ": it can reach your messages, files or the web.": ": mesajlarınıza, dosyalarınıza veya web'e erişebilir.",
+    "· verified": "· doğrulandı",
+    "· identity not verified": "· kimlik doğrulanmadı",
+    "Confirm before the agent continues": "Ajan devam etmeden önce onayla",
+    "You're in control — the agent has stopped. Finish in": "Kontrol sizde — ajan durdu. Şurada tamamlayın:",
+    ", then message the agent if you want it to continue.": ", ardından devam etmesini istiyorsanız ajana mesaj gönderin.",
+    "Loading what the agent wants to do…": "Ajanın yapmak istediği işlem yükleniyor…",
+    "This request is no longer available.": "Bu istek artık kullanılamıyor.",
+    "A sensitive action is waiting.": "Hassas bir işlem bekliyor.",
+    "to approve or take over.": "onaylamak veya devralmak için.",
+    "Agent's description (not verified)": "Ajanın açıklaması (doğrulanmadı)",
+    "Approve isn’t available: type this yourself.": "\"Onayla\" kullanılamıyor: bunu kendiniz yazın.",
+    "Approve isn’t available for this action.": "\"Onayla\" bu işlem için kullanılamıyor.",
+    "Approve isn’t available: there is no screenshot of the target.": "\"Onayla\" kullanılamıyor: hedefin ekran görüntüsü yok.",
+    "Take over myself": "Kendim devral",
+    "Deny & Stop": "Reddet ve Durdur",
+    "Verified": "Doğrulandı",
+    "Action": "İşlem",
+    "Element": "Öğe",
+    "Text to type": "Yazılacak metin",
+    "Text to send": "Gönderilecek metin",
+    "To": "Kime",
+    "Site": "Site",
+    "server hostname": "sunucu ana bilgisayar adı",
+    "server URL": "sunucu URL'si",
+    "If your server requires an OAuth redirect URI, register:": "Sunucunuz bir OAuth yönlendirme URI'si gerektiriyorsa şunu kaydedin:",
+    "Copy OAuth redirect URI": "OAuth yönlendirme URI'sini kopyala",
+    "Your sign-in page was opened in a new browser tab. If your browser blocked the popup, open it directly below.": "Oturum açma sayfanız yeni bir tarayıcı sekmesinde açıldı. Tarayıcınız açılır pencereyi engellediyse doğrudan aşağıdan açın.",
+    "Open sign-in page": "Oturum açma sayfasını aç",
+    "Continue to Sign In": "Oturum açmaya devam et",
+    "Send feedback or report a problem.": "Geri bildirim gönderin veya bir sorun bildirin.",
+    "Could not load plugin panels.": "Eklenti panelleri yüklenemedi.",
+    "Plugin panel is unavailable.": "Eklenti paneli kullanılamıyor.",
+    "Could not start the plugin panel.": "Eklenti paneli başlatılamadı.",
+    "Plugin panel is stopped.": "Eklenti paneli durduruldu.",
+    "Could not load plugin panels": "Eklenti panelleri yüklenemedi",
+    "Waiting to confirm a sensitive action": "Hassas bir işlemin onayı bekleniyor",
+    "Waiting for computer app access approval": "Bilgisayar uygulaması erişim onayı bekleniyor",
+    "Context Window": "Bağlam penceresi",
+    "% used": "% kullanıldı",
+    "Instructions and tools": "Talimatlar ve araçlar",
+    "Free": "Boş",
+    "This project is in Restricted Mode": "Bu proje Kısıtlı Modda",
+    "Couldn't trust this project. Try again.": "Bu projeye güvenilemedi. Tekrar deneyin.",
+    "Using your Gemini API key": "Gemini API anahtarınız kullanılıyor",
+    "Manage API Key": "API anahtarını yönet",
+    "Hide snow": "Karı gizle",
+    "Voice dictation error": "Sesli dikte hatası",
+    "Feedback is not available here": "Geri bildirim burada kullanılamıyor",
+    "This removes it from your remote personal skills.": "Bu işlem bunu uzak kişisel becerilerinizden kaldırır.",
+    "This removes it from your config directory.": "Bu işlem bunu yapılandırma dizininizden kaldırır.",
+    "Re-upload the folder if you want it back.": "Geri almak isterseniz klasörü yeniden yükleyin.",
+    "Replace Skill": "Beceriyi değiştir",
+    "A personal skill named": "Kişisel beceri:",
+    "already exists. Replace it with the selected folder?": "zaten var. Seçilen klasörle değiştirilsin mi?",
+    "Upload to Remote": "Uzak konuma yükle",
+    "Upload": "Yükle",
+    "Uploading": "Yükleniyor",
+    "Added customizations are available in new conversations": "Eklenen özelleştirmeler yeni konuşmalarda kullanılabilir",
+    "Sign in to an app once and your agent can use it on any device. Newly connected apps are available in new conversations. Open an app to see the account it uses or to disconnect it.": "Bir uygulamada bir kez oturum açtığınızda ajanınız bunu herhangi bir cihazda kullanabilir. Yeni bağlanan uygulamalar yeni konuşmalarda kullanılabilir. Kullandığı hesabı görmek veya bağlantısını kesmek için bir uygulamayı açın.",
+    "Error: Artifacts from": "Hata:",
+    "conversations are not available here.": "konuşmalarındaki yapıtlar burada kullanılamıyor.",
+    "Same conversation each run": "Her çalıştırmada aynı konuşma",
+    "New conversation each run": "Her çalıştırmada yeni konuşma",
+    "Change conversation": "Konuşmayı değiştir",
+    "in the same conversation": "aynı konuşmada",
+    "on this computer": "bu bilgisayarda",
+    "Each run continues this automation’s latest unarchived conversation, or starts one if there is none.": "Her çalıştırma, bu otomasyonun arşivlenmemiş en son konuşmasına devam eder veya yoksa yeni bir konuşma başlatır.",
+    "No command.": "Komut yok.",
+    "Connect an account so the agent can run automations while you're offline.": "Çevrimdışıyken ajanın otomasyonları çalıştırabilmesi için bir hesap bağlayın.",
+    "Someone else is controlling this tab.": "Bu sekmeyi başka biri kontrol ediyor.",
+    "Control went back to the agent: no input for two minutes.": "Kontrol ajana geri döndü: iki dakika boyunca giriş yapılmadı.",
+    "Control went back to the agent: the time limit was reached.": "Kontrol ajana geri döndü: süre sınırına ulaşıldı.",
+    "The tab was closed.": "Sekme kapatıldı.",
+    "Take control": "Kontrolü devral",
+    "Browser agents": "Tarayıcı ajanları",
+    "The browser was restarted. Pages that were open, text typed into them and sign-ins from before are gone.": "Tarayıcı yeniden başlatıldı. Açık olan sayfalar, yazılan metinler ve önceki oturum açma bilgileri silindi.",
+    "Starting the browser…": "Tarayıcı başlatılıyor…",
+    "Live browser": "Canlı tarayıcı",
+    "Seasonal touches": "Sezonluk dokunuşlar",
+    "Small holiday details through Jan 1": "1 Ocak'a kadar küçük yılbaşı detayları",
+    "Update required": "Güncelleme gerekli",
+    "Falcon MCP server URL": "Falcon MCP sunucusu URL'si",
+    "Your CrowdStrike Falcon MCP server URL": "CrowdStrike Falcon MCP sunucusu URL'niz",
+    "Failed to save API key. Please try again.": "API anahtarı kaydedilemedi. Lütfen tekrar deneyin.",
+    "Failed to reset API key. Please try again.": "API anahtarı sıfırlanamadı. Lütfen tekrar deneyin.",
+    "Requesting your permission to open site:": "Siteyi açmak için izniniz isteniyor:",
+    "Requesting your permission to download from:": "Şuradan indirmek için izniniz isteniyor:",
+    "Confirm sensitive action": "Hassas işlemi onayla",
+    "Open to review and confirm before the agent continues.": "Ajan devam etmeden önce incelemek ve onaylamak için açın.",
+    "Could not check Chrome profiles.": "Chrome profilleri kontrol edilemedi.",
+    "Select Chrome profile": "Chrome profili seçin",
+    "Back to General": "Genel'e dön",
+    "Settings → General → Permissions": "Ayarlar → Genel → İzinler",
+    "Back to Browser": "Tarayıcı'ya dön",
+    "Settings → Browser → Browser Subagent": "Ayarlar → Tarayıcı → Tarayıcı alt ajanı",
+    "Loading Chrome profiles…": "Chrome profilleri yükleniyor…",
+    "Loading Chrome sites…": "Chrome siteleri yükleniyor…",
+    "Signed in here · Available in Chrome": "Burada oturum açıldı · Chrome'da kullanılabilir",
+    "Signed in in Chrome": "Chrome'da oturum açıldı",
+    "Back to Cookies by Site": "Siteye Göre Çerezler'e dön",
+    "Placeholder env var is required.": "Yer tutucu ortam değişkeni gereklidir.",
+    "Placeholder env var": "Yer tutucu ortam değişkeni",
+    "Failed to save configuration": "Yapılandırma kaydedilemedi",
+    "Use 1 banked reset?": "1 birikmiş sıfırlama kullanılsın mı?",
+    "Resetting Gemini usage": "Gemini kullanımı sıfırlanıyor",
+    "Could not reset quota right now. Please try again in a moment.": "Kota şu anda sıfırlanamadı. Lütfen birazdan tekrar deneyin.",
+    "Your Gemini usage does not need a reset right now (all covered limits are already at 100%).": "Gemini kullanımınızın şu anda sıfırlanması gerekmiyor (kapsanan tüm sınırlar zaten %100).",
+    "Only your Google One family plan manager can redeem banked resets.": "Birikmiş sıfırlamaları yalnızca Google One aile planı yöneticiniz kullanabilir.",
+    "Banked resets cannot be used right now.": "Birikmiş sıfırlamalar şu anda kullanılamıyor.",
+    "Already turned on": "Zaten açık",
+    "Skill upload is not available.": "Beceri yükleme kullanılamıyor.",
+    "Failed to upload skill.": "Beceri yüklenemedi.",
+    "Remote skill deletion is not available.": "Uzak beceri silme kullanılamıyor.",
+    "Failed to delete remote skill.": "Uzak beceri silinemedi.",
+    "Local skill upload is not available.": "Yerel beceri yükleme kullanılamıyor.",
+    "Couldn't trust these folders. Try again.": "Bu klasörlere güvenilemedi. Tekrar deneyin.",
+    "Gemini quota restored to 100%! Your banked reset was applied.": "Gemini kotası %100'e geri yüklendi! Birikmiş sıfırlamanız uygulandı.",
+    "Waiting for app identity verification": "Uygulama kimlik doğrulaması bekleniyor",
+    "Saving your choice": "Seçiminiz kaydediliyor",
+    "Available in a moment": "Birazdan kullanılabilir",
+    "Available in new conversations": "Yeni konuşmalarda kullanılabilir",
+    "Fewer than 1,000 users": "1.000'den az kullanıcı",
+    "Failed to start sign-in": "Oturum açma başlatılamadı",
+    "Browser tools are not available in this session.": "Tarayıcı araçları bu oturumda kullanılamıyor.",
+    "The models of this machine are still loading.": "Bu makinenin modelleri hâlâ yükleniyor.",
+    "Use /feedback on its own to open the feedback form": "Geri bildirim formunu açmak için /feedback komutunu tek başına kullanın",
+    "Failed to open folder picker.": "Klasör seçici açılamadı.",
+    "Failed to read skill folder.": "Beceri klasörü okunamadı.",
+    "Failed to check existing skills.": "Mevcut beceriler denetlenemedi.",
+    "Failed to upload skills.": "Beceriler yüklenemedi.",
+    "Most relevant first": "Önce en alakalılar",
+    "Its conversations appear when it reconnects.": "Yeniden bağlandığında konuşmaları görünür.",
+    "New personal agent": "Yeni kişisel ajan",
+    "Personal Agents Options": "Kişisel Ajan Seçenekleri",
+    "New team agent": "Yeni ekip ajanı",
+    "Team Agents Options": "Ekip Ajanı Seçenekleri",
+    "The browser view is not available for this conversation": "Bu konuşma için tarayıcı görünümü kullanılamıyor",
+    "The environment is not running": "Ortam çalışmıyor",
+    "The browser has not started yet": "Tarayıcı henüz başlatılmadı",
+    "You’re in control": "Kontrol sizde",
+    "Agent paused — interact directly with the browser tab, then click Resume when done.": "Ajan duraklatıldı — doğrudan tarayıcı sekmesiyle etkileşime geçin, işiniz bittiğinde Devam Et'e tıklayın.",
+    "Failed to start plugin panel.": "Eklenti paneli başlatılamadı.",
+    "Browser tools are not available in the Gemini app.": "Tarayıcı araçları Gemini uygulamasında kullanılamıyor.",
+    "Browser tools are disabled in the Gemini app.": "Tarayıcı araçları Gemini uygulamasında devre dışı bırakıldı.",
+    "Chrome blocked cookie access while running. Open <> in Chrome, turn on remote debugging, then try again.": "Chrome çalışırken çerez erişimini engelledi. Chrome'da <> adresini açın, uzak hata ayıklamayı etkinleştirin ve tekrar deneyin.",
+    "Opened from <> — edits here update the single shared list.": "<> konumundan açıldı — buradaki düzenlemeler tek paylaşılan listeyi günceller.",
+    "Add <> to use Gemini models at API pricing for chats on this computer.": "Bu bilgisayardaki sohbetlerde API fiyatlandırmasıyla Gemini modellerini kullanmak için <> ekleyin.",
+    "This project is in Restricted Mode because it contains an untrusted folder. Customizations from this project (MCP servers, hooks, agents, plugins, environment variables) are blocked until all of its folders are trusted. Trusting a folder also allows customizations in its parent folders, up to the root of its repository. Trusting applies from your next message.": "Bu proje güvenilmeyen bir klasör içerdiği için Kısıtlı Mod'da. Tüm klasörlerine güvenilene kadar bu projedeki özelleştirmeler (MCP sunucuları, kancalar, ajanlar, eklentiler, ortam değişkenleri) engellenir. Bir klasöre güvenmek, deposunun köküne kadar üst klasörlerindeki özelleştirmelere de izin verir. Güvenme işlemi bir sonraki mesajınızdan itibaren geçerli olur.",
+    "You have <>": "Şuna sahipsiniz: <>",
+    "Open sign-in page<>": "Oturum açma sayfasını aç<>",
+    "A personal skill named <> already exists. Replace it with the selected folder?": "<> adlı kişisel beceri zaten var. Seçilen klasörle değiştirilsin mi?",
+    "<>Upload to Remote": "<>Uzağa yükle",
+    "Uploading <>...": "<> yükleniyor...",
+    "with <>": "şununla: <>"
   }
 }

@@ -823,6 +823,128 @@
       "scope": "sentence"
     },
     {
+      "id": "s166",
+      "pattern": "^Import cookies from Chrome \\((.+?)\\)$",
+      "template": "從 Chrome（{1}）匯入 Cookie",
+      "sample": "Import cookies from Chrome (1)",
+      "scope": "sentence"
+    },
+    {
+      "id": "s168",
+      "pattern": "^This permanently deletes all of your (Remote Agents) conversations, projects, scheduled tasks, connected plugins and settings, and stops any running (remote agents)\\. It can't be undone\\. Data in the desktop app and your Google account are not affected, and you can keep using (Remote Agents) afterwards\\.$",
+      "template": "這將永久刪除您所有的{1}對話、專案、排程工作、已連線的外掛程式與設定，並停止所有執行中的{2}。此操作無法復原。桌面應用程式中的資料與您的 Google 帳戶不受影響，且您之後仍可繼續使用{3}。",
+      "sample": "This permanently deletes all of your Remote Agents conversations, projects, scheduled tasks, connected plugins and settings, and stops any running remote agents. It can't be undone. Data in the desktop app and your Google account are not affected, and you can keep using Remote Agents afterwards.",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_agents",
+        "2": "s_agentsLower",
+        "3": "s_agents"
+      }
+    },
+    {
+      "id": "s169",
+      "pattern": "^Import selected([^A-Za-z].*?)$",
+      "template": "匯入選取內容{1}",
+      "sample": "Import selected1",
+      "scope": "sentence"
+    },
+    {
+      "id": "s170",
+      "pattern": "^Allow, ask, or block websites the agent can visit in the browser or read directly \\(same list as General → Permissions\\)\\. Browser subagent requires (.+?)\\.$",
+      "template": "允許、詢問或封鎖代理程式可在瀏覽器中造訪或直接讀取的網站（與「一般 → 權限」使用相同清單）。瀏覽器子代理程式需要 {1}。",
+      "sample": "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as General → Permissions). Browser subagent requires 1.",
+      "scope": "sentence"
+    },
+    {
+      "id": "s171",
+      "pattern": "^Configure allowed and denied URLs for the browser subagent \\(invoked with /browser\\)\\. Requires (.+?)\\.$",
+      "template": "設定瀏覽器子代理程式（使用 /browser 叫用）的允許與拒絕網址。需要 {1}。",
+      "sample": "Configure allowed and denied URLs for the browser subagent (invoked with /browser). Requires 1.",
+      "scope": "sentence"
+    },
+    {
+      "id": "s172",
+      "pattern": "^This will restore your <> back to 100% using your (?:soonest-expiring banked reset|banked reset) \\(<>(.+?)\\)\\. You will have <> remaining afterwards\\.$",
+      "template": "這會將您的 <> 恢復至 100%，並使用您的保留重設次數（<>{1}）。之後您將剩餘 <>。",
+      "sample": "This will restore your <> back to 100% using your soonest-expiring banked reset (<>1). You will have <> remaining afterwards.",
+      "scope": "sentence"
+    },
+    {
+      "id": "s174",
+      "pattern": "^Already turned on (Screen Recording)\\?$",
+      "template": "已經開啟{1}了嗎？",
+      "sample": "Already turned on Screen Recording?",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_screenRecording"
+      }
+    },
+    {
+      "id": "s175",
+      "pattern": "^(You have a banked reset) — use it now to restore 100%\\.$",
+      "template": "{1} — 立即使用即可恢復至 100%。",
+      "sample": "You have a banked reset — use it now to restore 100%.",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_175_1"
+      }
+    },
+    {
+      "id": "s176",
+      "pattern": "^Always isn't offered for (.+?): it can reach your messages, files or the web\\.$",
+      "template": "「一律允許」不適用於 {1}：此功能可存取您的訊息、檔案或網路。",
+      "sample": "Always isn't offered for 1: it can reach your messages, files or the web.",
+      "scope": "sentence"
+    },
+    {
+      "id": "s177",
+      "pattern": "^Confirm before the agent continues([^A-Za-z].*?)$",
+      "template": "代理程式繼續執行前請先確認{1}",
+      "sample": "Confirm before the agent continues1",
+      "scope": "sentence"
+    },
+    {
+      "id": "s178",
+      "pattern": "^You're in control — the agent has stopped\\. Finish in (the app), then message the agent if you want it to continue\\.$",
+      "template": "目前由您接管 — 代理程式已停止。請在 {1} 中完成操作，若需要代理程式繼續執行，請傳送訊息給它。",
+      "sample": "You're in control — the agent has stopped. Finish in the app, then message the agent if you want it to continue.",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_178_1"
+      }
+    },
+    {
+      "id": "s179",
+      "pattern": "^(A sensitive action is waiting\\.) Open (the app) to approve or take over\\.$",
+      "template": "{1} 請開啟 {2} 以核准或接管。",
+      "sample": "A sensitive action is waiting. Open the app to approve or take over.",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_179_1",
+        "2": "s_179_2"
+      }
+    },
+    {
+      "id": "s180",
+      "pattern": "^New (Remote Project)$",
+      "template": "新增{1}",
+      "sample": "New Remote Project",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_project"
+      }
+    },
+    {
+      "id": "s183",
+      "pattern": "^Error: Artifacts from (remote) conversations are not available here\\.$",
+      "template": "錯誤：無法在此存取來自{1}對話的 Artifact。",
+      "sample": "Error: Artifacts from remote conversations are not available here.",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_surfaceLower"
+      }
+    },
+    {
       "id": "greet1",
       "pattern": "^Hey (.+?), what should we build today\\?$",
       "template": "嗨，{1}，今天要做點什麼？",
@@ -986,13 +1108,6 @@
         "1": "tokenSection"
       },
       "sample": "Rules: 848 tokens"
-    },
-    {
-      "id": "s163",
-      "pattern": "^Your plan: (.+?)$",
-      "template": "您的方案：{1}",
-      "sample": "Your plan: 1",
-      "scope": "sentence"
     },
     {
       "id": "ui235",
@@ -1671,6 +1786,12 @@
       "pattern": "^Failed to create ([^a-z\\s].*?|\\S+?)\\.$",
       "template": "無法建立 {1}。",
       "sample": "Failed to create X."
+    },
+    {
+      "id": "w41_",
+      "pattern": "^Failed to create ([^a-z\\s].*?|\\S+?) project$",
+      "template": "無法建立 {1} 專案",
+      "sample": "Failed to create X project"
     },
     {
       "id": "ui101",
@@ -2415,6 +2536,12 @@
       "pattern": "^Sign in to ([^a-z\\s].*?|\\S+?) remotely$",
       "template": "從遠端登入 {1}",
       "sample": "Sign in to X remotely"
+    },
+    {
+      "id": "w23_",
+      "pattern": "^Sign in to ([^a-z\\s].*?|\\S+?) \\((.+?)\\)$",
+      "template": "登入 {1}（{2}）",
+      "sample": "Sign in to X (X)"
     },
     {
       "id": "ui229",
@@ -4467,6 +4594,400 @@
       "sample": "Required to save: Name, Trigger"
     },
     {
+      "id": "w1____",
+      "pattern": "^([^a-z\\s].*?|\\S+?) is offline$",
+      "template": "{1} 已離線",
+      "sample": "X is offline"
+    },
+    {
+      "id": "w2____",
+      "pattern": "^The ([^a-z\\s].*?|\\S+?) workspace is not running$",
+      "template": "{1} 工作區未執行",
+      "sample": "The X workspace is not running"
+    },
+    {
+      "id": "w3___",
+      "pattern": "^No server is listening on port (.+?) inside the (.+?) workspace\\. Start it, or ask the agent to, then retry\\.$",
+      "template": "{2} 工作區內沒有伺服器正在監聽連接埠 {1}。請啟動伺服器或請代理程式代為啟動，然後重試。",
+      "sample": "No server is listening on port X inside the X workspace. Start it, or ask the agent to, then retry."
+    },
+    {
+      "id": "w4__",
+      "pattern": "^Delete all ([^a-z\\s].*?|\\S+?) data$",
+      "template": "刪除所有 {1} 資料",
+      "sample": "Delete all X data"
+    },
+    {
+      "id": "w5____",
+      "pattern": "^Permanently delete your (.+?) conversations, projects, scheduled tasks, connected plugins and settings\\. Data in the desktop app and your Google account are not affected\\.$",
+      "template": "永久刪除您的 {1} 對話、專案、排程工作、已連結的外掛程式與設定。桌面應用程式和 Google 帳戶中的資料不受影響。",
+      "sample": "Permanently delete your X conversations, projects, scheduled tasks, connected plugins and settings. Data in the desktop app and your Google account are not affected."
+    },
+    {
+      "id": "w6____",
+      "pattern": "^Delete All ([^a-z\\s].*?|\\S+?) Data\\?$",
+      "template": "要刪除所有 {1} 資料嗎？",
+      "sample": "Delete All X Data?"
+    },
+    {
+      "id": "w7____",
+      "pattern": "^(.+?) couldn't save this choice\\. Choose an option below instead\\.$",
+      "template": "{1} 無法儲存此選擇。請改為選擇下方選項。",
+      "sample": "X couldn't save this choice. Choose an option below instead."
+    },
+    {
+      "id": "w8___",
+      "pattern": "^(.+?) couldn't save this change\\. Try again\\.$",
+      "template": "{1} 無法儲存此變更。請再試一次。",
+      "sample": "X couldn't save this change. Try again."
+    },
+    {
+      "id": "w9__",
+      "pattern": "^Last used ([^a-z\\s].*?|\\S+?)$",
+      "template": "上次使用：{1}",
+      "sample": "Last used X"
+    },
+    {
+      "id": "w10___",
+      "pattern": "^Permission for ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} 的權限",
+      "sample": "Permission for X"
+    },
+    {
+      "id": "w11___",
+      "pattern": "^Imported ([^a-z\\s].*?|\\S+?) for ([^a-z\\s].*?|\\S+?) from ([^a-z\\s].*?|\\S+?)\\.([^a-z\\s].*?|\\S+?)$",
+      "template": "已從 {3} 為 {2} 匯入 {1}。{4}",
+      "sample": "Imported X for X from X.X"
+    },
+    {
+      "id": "w12___",
+      "pattern": "^Couldn't import cookies for (.+?)\\. Try again\\.$",
+      "template": "無法匯入 {1} 的 Cookie。請再試一次。",
+      "sample": "Couldn't import cookies for X. Try again."
+    },
+    {
+      "id": "w13__",
+      "pattern": "^No cookies found for (.+?) in Chrome\\.$",
+      "template": "在 Chrome 中找不到 {1} 的 Cookie。",
+      "sample": "No cookies found for X in Chrome."
+    },
+    {
+      "id": "w52_",
+      "pattern": "^Could not import cookies for ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "無法匯入 {1} 的 Cookie。",
+      "sample": "Could not import cookies for X."
+    },
+    {
+      "id": "w14__",
+      "pattern": "^([^a-z\\s].*?|\\S+?) cookies for ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} {2} 的 Cookie",
+      "sample": "X cookies for X"
+    },
+    {
+      "id": "w15__",
+      "pattern": "^Configure global network secrets and environment variables for your (.+?) environments\\.$",
+      "template": "為您的 {1} 環境設定全域網路密鑰與環境變數。",
+      "sample": "Configure global network secrets and environment variables for your X environments."
+    },
+    {
+      "id": "w16__",
+      "pattern": "^Configure global network secrets for your (.+?) environments\\.$",
+      "template": "為您的 {1} 環境設定全域網路密鑰。",
+      "sample": "Configure global network secrets for your X environments."
+    },
+    {
+      "id": "w17__",
+      "pattern": "^Changes take effect after restarting (.+?)\\.$",
+      "template": "變更將於重新啟動 {1} 後生效。",
+      "sample": "Changes take effect after restarting X."
+    },
+    {
+      "id": "w18___",
+      "pattern": "^Saved Gemini API key ending in (.+?)$",
+      "template": "已儲存結尾為 {1} 的 Gemini API 金鑰",
+      "sample": "Saved Gemini API key ending in X"
+    },
+    {
+      "id": "w19__",
+      "pattern": "^([^a-z\\s].*?|\\S+?) banked resets$",
+      "template": "{1} 次預存重設",
+      "sample": "X banked resets"
+    },
+    {
+      "id": "w20__",
+      "pattern": "^· Expires ([^a-z\\s].*?|\\S+?) \\((.+?)d left\\)$",
+      "template": "· 將於 {1} 到期（剩餘 {2} 天）",
+      "sample": "· Expires X (Xd left)"
+    },
+    {
+      "id": "w21_",
+      "pattern": "^Configure what the agent can do in local and (.+?) conversations\\.$",
+      "template": "設定代理程式在本機和 {1} 對話中可執行的操作。",
+      "sample": "Configure what the agent can do in local and X conversations."
+    },
+    {
+      "id": "w22__",
+      "pattern": "^Controls permissions for (.+?) conversations\\.$",
+      "template": "控制 {1} 對話的權限。",
+      "sample": "Controls permissions for X conversations."
+    },
+    {
+      "id": "w24__",
+      "pattern": "^Click again in ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "請在 {1} 中再按一下。",
+      "sample": "Click again in X."
+    },
+    {
+      "id": "w25__",
+      "pattern": "^Relaunch ([^a-z\\s].*?|\\S+?) for ([^a-z\\s].*?|\\S+?)$",
+      "template": "重新啟動 {1} 以套用 {2}",
+      "sample": "Relaunch X for X"
+    },
+    {
+      "id": "w26__",
+      "pattern": "^Invalid skill folder name \"(.+?)\"\\.$",
+      "template": "無效的技能資料夾名稱「{1}」。",
+      "sample": "Invalid skill folder name \"X\"."
+    },
+    {
+      "id": "w27_",
+      "pattern": "^Trust folders in ([^a-z\\s].*?|\\S+?)\\?$",
+      "template": "要信任 {1} 中的資料夾嗎？",
+      "sample": "Trust folders in X?"
+    },
+    {
+      "id": "w28_",
+      "pattern": "^Use banked reset \\((.+?) left\\)$",
+      "template": "使用預存重設（剩餘 {1} 次）",
+      "sample": "Use banked reset (X left)"
+    },
+    {
+      "id": "w29_",
+      "pattern": "^([^a-z\\s].*?|\\S+?) agents are busy$",
+      "template": "{1} 代理程式忙碌中",
+      "sample": "X agents are busy"
+    },
+    {
+      "id": "w30_",
+      "pattern": "^Show ([^a-z\\s].*?|\\S+?) more$",
+      "template": "再顯示 {1} 項",
+      "sample": "Show X more"
+    },
+    {
+      "id": "w31_",
+      "pattern": "^Show ([^a-z\\s].*?|\\S+?) more \\((.+?) remaining\\)$",
+      "template": "再顯示 {1} 項（剩餘 {2} 項）",
+      "sample": "Show X more (X remaining)"
+    },
+    {
+      "id": "w32_",
+      "pattern": "^Already saved in ([^a-z\\s].*?|\\S+?)$",
+      "template": "已儲存於 {1}",
+      "sample": "Already saved in X"
+    },
+    {
+      "id": "w33_",
+      "pattern": "^Always allow (.+?) \\(still asks before deleting or sending\\)$",
+      "template": "一律允許 {1}（刪除或傳送前仍會詢問）",
+      "sample": "Always allow X (still asks before deleting or sending)"
+    },
+    {
+      "id": "w34_",
+      "pattern": "^Never allow ([^a-z\\s].*?|\\S+?)$",
+      "template": "永不允許 {1}",
+      "sample": "Never allow X"
+    },
+    {
+      "id": "w35_",
+      "pattern": "^· verified by ([^a-z\\s].*?|\\S+?)$",
+      "template": "· 已由 {1} 驗證",
+      "sample": "· verified by X"
+    },
+    {
+      "id": "w36_",
+      "pattern": "^Verified by ([^a-z\\s].*?|\\S+?)$",
+      "template": "已由 {1} 驗證",
+      "sample": "Verified by X"
+    },
+    {
+      "id": "w37_",
+      "pattern": "^Screenshot of ([^a-z\\s].*?|\\S+?) in ([^a-z\\s].*?|\\S+?)$",
+      "template": "{2} 中 {1} 的螢幕擷取畫面",
+      "sample": "Screenshot of X in X"
+    },
+    {
+      "id": "w38_",
+      "pattern": "^Your connection expired\\. Enter your (.+?) to reconnect\\.$",
+      "template": "您的連線已過期。請輸入您的 {1} 以重新連線。",
+      "sample": "Your connection expired. Enter your X to reconnect."
+    },
+    {
+      "id": "w39_",
+      "pattern": "^Enter your (.+?) to connect an account\\.$",
+      "template": "請輸入您的 {1} 以連結帳戶。",
+      "sample": "Enter your X to connect an account."
+    },
+    {
+      "id": "w40_",
+      "pattern": "^Enter your (.+?) to continue to OAuth sign-in\\.$",
+      "template": "請輸入您的 {1} 以繼續進行 OAuth 登入。",
+      "sample": "Enter your X to continue to OAuth sign-in."
+    },
+    {
+      "id": "w42_",
+      "pattern": "^Clone from ([^a-z\\s].*?|\\S+?)$",
+      "template": "從 {1} 複製",
+      "sample": "Clone from X"
+    },
+    {
+      "id": "w43_",
+      "pattern": "^Context window about (.+?)% full, compacted since the last response$",
+      "template": "上下文視窗已使用約 {1}%，自上次回應後已壓縮",
+      "sample": "Context window about X% full, compacted since the last response"
+    },
+    {
+      "id": "w44_",
+      "pattern": "^Context window ([^a-z\\s].*?|\\S+?)% full$",
+      "template": "上下文視窗已使用 {1}%",
+      "sample": "Context window X% full"
+    },
+    {
+      "id": "w45_",
+      "pattern": "^([^a-z\\s].*?|\\S+?)% of the context window used$",
+      "template": "已使用 {1}% 的上下文視窗",
+      "sample": "X% of the context window used"
+    },
+    {
+      "id": "w46_",
+      "pattern": "^Upload ([^a-z\\s].*?|\\S+?) to Remote$",
+      "template": "將 {1} 上傳至遠端",
+      "sample": "Upload X to Remote"
+    },
+    {
+      "id": "w47_",
+      "pattern": "^Upload all local \\((.+?)\\)$",
+      "template": "上傳全部本機（{1}）",
+      "sample": "Upload all local (X)"
+    },
+    {
+      "id": "w48_",
+      "pattern": "^Connect an account for (.+?) so the agent can run automations while you're offline\\.$",
+      "template": "連結 {1} 的帳戶，讓代理程式在您離線時也能執行自動化作業。",
+      "sample": "Connect an account for X so the agent can run automations while you're offline."
+    },
+    {
+      "id": "w49_",
+      "pattern": "^Stopped (\\d+) agents? · Always-allowed apps unchanged$",
+      "template": "已停止 {1} 個代理程式 · 一律允許的應用程式維持不變",
+      "sample": "Stopped 2 agents · Always-allowed apps unchanged"
+    },
+    {
+      "id": "w50_",
+      "pattern": "^Live tab of ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} 的即時分頁",
+      "sample": "Live tab of X"
+    },
+    {
+      "id": "w51_",
+      "pattern": "^Keyboard input for ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} 的鍵盤輸入",
+      "sample": "Keyboard input for X"
+    },
+    {
+      "id": "w53_",
+      "pattern": "^Imported ([^a-z\\s].*?|\\S+?) ([^a-z\\s].*?|\\S+?) from ([^a-z\\s].*?|\\S+?) and reloaded ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "已從 {3} 匯入 {1} 個 {2} 並重新載入 {4}。",
+      "sample": "Imported X X from X and reloaded X."
+    },
+    {
+      "id": "w54_",
+      "pattern": "^Managed by ([^a-z\\s].*?|\\S+?)$",
+      "template": "由 {1} 管理",
+      "sample": "Managed by X"
+    },
+    {
+      "id": "w55_",
+      "pattern": "^Redeemed ([^a-z\\s].*?|\\S+?)! ([^a-z\\s].*?|\\S+?) (?:is|are) back to 100%\\.$",
+      "template": "已兌換 {1}！{2} 已恢復至 100%。",
+      "sample": "Redeemed X! X is back to 100%."
+    },
+    {
+      "id": "w56_",
+      "pattern": "^Trusted through ([^a-z\\s].*?|\\S+?)$",
+      "template": "透過 {1} 信任",
+      "sample": "Trusted through X"
+    },
+    {
+      "id": "w57_",
+      "pattern": "^Failed to upload ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "無法上傳 {1}。",
+      "sample": "Failed to upload X."
+    },
+    {
+      "id": "w58_",
+      "pattern": "^Allow stays disabled until (.+?) verifies this app\\. You can wait, retry, or deny\\.$",
+      "template": "在 {1} 驗證此應用程式之前，「允許」將維持停用。您可以等待、重試或拒絕。",
+      "sample": "Allow stays disabled until X verifies this app. You can wait, retry, or deny."
+    },
+    {
+      "id": "w59_",
+      "pattern": "^Couldn’t verify this app with (.+?)\\. Allow stays disabled — retry or deny\\.$",
+      "template": "無法透過 {1} 驗證此應用程式。「允許」將維持停用 — 請重試或拒絕。",
+      "sample": "Couldn’t verify this app with X. Allow stays disabled — retry or deny."
+    },
+    {
+      "id": "w60_",
+      "pattern": "^Couldn’t verify this app with (.+?)\\. Allow stays disabled — deny this request\\.$",
+      "template": "無法透過 {1} 驗證此應用程式。「允許」將維持停用 — 請拒絕此要求。",
+      "sample": "Couldn’t verify this app with X. Allow stays disabled — deny this request."
+    },
+    {
+      "id": "w61_",
+      "pattern": "^Your ([^a-z\\s].*?|\\S+?) setting$",
+      "template": "您的 {1} 設定",
+      "sample": "Your X setting"
+    },
+    {
+      "id": "w62_",
+      "pattern": "^Messaging subagents isn't supported in (.+?) conversations yet\\.$",
+      "template": "{1} 對話尚未支援傳送訊息給子代理程式。",
+      "sample": "Messaging subagents isn't supported in X conversations yet."
+    },
+    {
+      "id": "w63_",
+      "pattern": "^Its (.+?) appear when it reconnects\\.$",
+      "template": "重新連線後將會顯示其 {1}。",
+      "sample": "Its X appear when it reconnects."
+    },
+    {
+      "id": "s173",
+      "pattern": "^([^a-z\\s].*?|\\S+?) available$",
+      "template": "{1} 可用",
+      "sample": "1 available",
+      "scope": "sentence"
+    },
+    {
+      "id": "s181",
+      "pattern": "^([^a-z\\s].*?|\\S+?)% used$",
+      "template": "已使用 {1}%",
+      "sample": "1% used",
+      "scope": "sentence"
+    },
+    {
+      "id": "s182",
+      "pattern": "^([^a-z\\s].*?|\\S+?) of ([^a-z\\s].*?|\\S+?) tokens$",
+      "template": "{1} / {2} 個 token",
+      "sample": "1 of 1 tokens",
+      "scope": "sentence"
+    },
+    {
+      "id": "s163",
+      "pattern": "^Your plan: (.+?)$",
+      "template": "您的方案：{1}",
+      "sample": "Your plan: 1",
+      "scope": "sentence"
+    },
+    {
       "id": "s164",
       "pattern": "^([^a-z\\s].*?|\\S+?) can now ([^a-z\\s].*?|\\S+?)$",
       "template": "{1} 現在可以 {2}",
@@ -4912,6 +5433,33 @@
     "requiredAction": {
       "save": "儲存",
       "create": "建立"
+    },
+    "s_agents": {
+      "remote agents": "遠端代理程式"
+    },
+    "s_agentsLower": {
+      "remote agents": "遠端代理程式"
+    },
+    "s_screenRecording": {
+      "screen recording": "螢幕錄製"
+    },
+    "s_175_1": {
+      "you have a banked reset": "您有保留重設次數"
+    },
+    "s_178_1": {
+      "the app": "應用程式"
+    },
+    "s_179_1": {
+      "a sensitive action is waiting.": "有一項敏感操作正在等待處理。"
+    },
+    "s_179_2": {
+      "the app": "應用程式"
+    },
+    "s_project": {
+      "remote project": "遠端專案"
+    },
+    "s_surfaceLower": {
+      "remote": "遠端"
     }
   },
   "valueRules": {
@@ -4987,7 +5535,12 @@
     "Cut": "剪下",
     "Copy": "複製",
     "Paste": "貼上",
-    "Select All": "全選"
+    "Select All": "全選",
+    "Maximize": "最大化",
+    "Stop": "停止",
+    "Review in Hub": "在 Hub 中審查",
+    "Deny && Stop": "拒絕並停止",
+    "Stop all agents": "停止所有代理程式"
   },
   "dialogs": {
     "Confirm Quit": "確認結束",
@@ -5125,7 +5678,11 @@
     "Question from {0}": "來自 {0} 的問題",
     "Verification code for {0}": "{0} 的驗證碼",
     "Password for {0}": "{0} 的密碼",
-    "PIN for {0}": "{0} 的 PIN 碼"
+    "PIN for {0}": "{0} 的 PIN 碼",
+    "{0} · Needs confirmation": "{0} · 需要確認",
+    "{0} · Needs permission": "{0} · 需要權限",
+    "{0} · You're in control": "{0} · 由您控制",
+    "{0} · Working": "{0} · 處理中"
   },
   "text": {
     "Run": "執行",
@@ -7240,7 +7797,7 @@
     "On a schedule": "依排程",
     "on for this conversation": "已在此對話中開啟",
     "on the": "於",
-    "on this computer.": "在此電腦上。",
+    "on this computer.": "在這台電腦上。",
     "on your cloudtop server": "在您的 cloudtop 伺服器上",
     "One last thing before getting started…": "開始前還有最後一件事…",
     "One or more, comma-separated": "一個或多個，以逗號分隔",
@@ -9808,6 +10365,333 @@
     "<>Required": "<>必填",
     "Instructions<>": "指示<>",
     "Trigger<>": "觸發條件<>",
-    "When should it run?<>": "應在何時執行？<>"
+    "When should it run?<>": "應在何時執行？<>",
+    "Approved Sites": "已核准的網站",
+    "Trust": "信任",
+    "Hide Seasonal Touches": "隱藏季節性裝飾",
+    "Open to review and confirm": "開啟以審查並確認",
+    "Chrome profile": "Chrome 設定檔",
+    "Chrome blocked cookie access while running. Open": "Chrome 在執行期間封鎖了 Cookie 存取權。請在 Chrome 中開啟",
+    "in Chrome, turn on remote debugging, then try again.": "並啟用遠端偵錯，然後再試一次。",
+    "This app is blocked for computer use.": "此應用程式已遭封鎖，無法用於電腦操作。",
+    "Gemini API Key": "Gemini API 金鑰",
+    "Delete key": "刪除金鑰",
+    "Gemini limits": "Gemini 用量上限",
+    "Delivered to agent": "已傳送至代理程式",
+    "This project is in Restricted Mode because it contains an untrusted folder. Customizations from this project (MCP servers, hooks, agents, plugins, environment variables) are blocked until all of its folders are trusted.": "此專案目前處於受限模式，因為其中包含不受信任的資料夾。在所有資料夾都獲得信任之前，此專案的自訂設定（MCP 伺服器、掛鉤、代理程式、外掛程式、環境變數）都會遭到封鎖。",
+    "the app": "該應用程式",
+    "Available Locally": "可於本機使用",
+    "Available in Remote": "可於遠端使用",
+    "Add Skill": "新增技能",
+    "· Offline": "· 離線",
+    "Runs in": "執行位置",
+    "The page shows here once the agent opens one.": "代理程式開啟網頁後，頁面會顯示在這裡。",
+    "Gemini API key status is unavailable.": "無法取得 Gemini API 金鑰狀態。",
+    "Sensitive action confirmation": "敏感操作確認",
+    "Computer app access": "電腦應用程式存取權",
+    "Workspace Trust is not available": "無法使用工作區信任功能",
+    "You can open its conversations when it reconnects.": "重新連線後即可開啟其中的對話。",
+    "This conversation isn't available here right now.": "此對話目前無法在這裡使用。",
+    "Permission was denied. Allow microphone access in your browser or system settings and try again.": "權限遭拒。請在瀏覽器或系統設定中允許麥克風存取權，然後再試一次。",
+    "No microphone was found. Connect or enable an audio input device and try again.": "找不到麥克風。請連接或啟用音訊輸入裝置，然後再試一次。",
+    "Could not access your microphone. Make sure no other app is using it and try again.": "無法存取您的麥克風。請確認沒有其他應用程式正在使用，然後再試一次。",
+    "Your sign-in session expired. Sign in again to use voice dictation.": "您的登入工作階段已過期。請重新登入以使用語音聽寫。",
+    "Voice dictation is temporarily busy or another session is active. Close other dictation sessions or try again in a moment.": "語音聽寫目前忙碌，或有其他工作階段正在進行中。請關閉其他聽寫工作階段，或稍後再試。",
+    "Voice dictation is unavailable right now. Check your permissions or try again later.": "語音聽寫目前無法使用。請檢查您的權限或稍後再試。",
+    "Voice dictation timed out. Please try again.": "語音聽寫逾時。請再試一次。",
+    "Voice dictation lost connection. Check your network and try again.": "語音聽寫連線中斷。請檢查您的網路並再試一次。",
+    "Voice dictation failed. Please try again.": "語音聽寫失敗。請再試一次。",
+    "Finalizing transcription…": "正在完成轉錄…",
+    "Finalizing…": "正在完成…",
+    "Dismiss voice dictation error": "關閉語音聽寫錯誤",
+    "Send after the current tool call.": "在目前的工具呼叫完成後傳送。",
+    "Hide name and email": "隱藏姓名與電子郵件",
+    "Hide your name, email, and profile photo from the greeting, settings, and feedback screens.": "在歡迎畫面、設定與意見回饋畫面中隱藏您的姓名、電子郵件與個人資料相片。",
+    "Sign in directly on Google.": "請直接在 Google 上登入。",
+    "Checking Chrome profiles...": "正在檢查 Chrome 設定檔...",
+    "Import cookies from Chrome (": "從 Chrome 匯入 Cookie (",
+    "Copied Chrome remote debugging link": "已複製 Chrome 遠端偵錯連結",
+    "Copy Chrome remote debugging link": "複製 Chrome 遠端偵錯連結",
+    "This permanently deletes all of your": "這將永久刪除您所有的",
+    "conversations, projects, scheduled tasks, connected plugins and settings, and stops any running": "對話、專案、排程工作、已連線的外掛程式與設定，並停止所有正在執行的",
+    ". It can't be undone. Data in the desktop app and your Google account are not affected, and you can keep using": "。此動作無法復原。桌面應用程式與您 Google 帳戶中的資料不會受到影響，之後您仍可繼續使用",
+    "Hidden": "已隱藏",
+    "Take a moment to read the request, then choose again.": "請稍作停留閱讀要求，然後再重新選擇。",
+    "Click the button in this window to choose.": "請按一下此視窗中的按鈕以進行選擇。",
+    "Always isn't available for this app. Allow it for this task or conversation instead.": "此應用程式無法設為「一律」。請改為針對此工作或對話允許。",
+    "Couldn't save this choice. Choose an option below instead.": "無法儲存此選擇。請改從下方選擇一個選項。",
+    "Choose again.": "請重新選擇。",
+    "Click in this window, then choose again.": "請按一下此視窗，然後重新選擇。",
+    "Always isn't available for this app.": "此應用程式無法設為「一律」。",
+    "Too many apps are set. Remove one first.": "已設定的應用程式過多。請先移除一個。",
+    "Couldn't save this change. Try again.": "無法儲存此變更。請再試一次。",
+    "Always": "一律",
+    "Never used": "從未使用",
+    "Computer use: app permissions": "電腦操作：應用程式權限",
+    "Revoke all Always": "撤銷所有「一律」權限",
+    "App permissions were reset: every app asks again.": "應用程式權限已重設：每個應用程式都會重新詢問。",
+    "App permissions are unavailable right now.": "目前無法使用應用程式權限。",
+    "No apps are set to Always or Never. Choose one when the agent asks to control an app.": "目前沒有設為「一律」或「永不」的應用程式。當代理程式要求控制應用程式時，即可進行選擇。",
+    "Wildcard (*) sites are not supported. Enter a specific site like example.com.": "不支援萬用字元（*） 網站。請輸入特定網站，例如 example.com。",
+    "One list for all websites the agent can visit or read. Accessible from both General → Permissions and Browser.": "統一列出代理程式可造訪或讀取的所有網站。可從「一般 → 權限」與「瀏覽器」兩處存取。",
+    "Site Access": "網站存取權",
+    "Websites allowed, asked, or blocked for the agent. Clicking \"Always allow\" on a prompt adds the site here.": "代理程式可允許、需詢問或遭封鎖的網站。在提示中按一下「一律允許」會將該網站新增至此處。",
+    "Browser File Downloads": "瀏覽器檔案下載",
+    "Allow or block sites from saving files to your computer through the built-in browser.": "允許或封鎖網站透過內建瀏覽器將檔案儲存至您的電腦。",
+    "Opened from": "開啟自",
+    "— edits here update the single shared list.": "— 在此處進行的編輯會更新共用的單一清單。",
+    "No cookies found for the selected sites in Chrome.": "在 Chrome 中找不到所選網站的 Cookie。",
+    "Chrome blocked cookie access while running. Open chrome://inspect/#remote-debugging in Chrome, turn on remote debugging, then try again.": "Chrome 在執行期間封鎖了 Cookie 存取權。請在 Chrome 中開啟 chrome://inspect/#remote-debugging，啟用遠端偵錯，然後再試一次。",
+    "No local Chrome profile available. Managed and work profiles are excluded.": "沒有可用的本機 Chrome 設定檔。已排除受管理的設定檔與工作設定檔。",
+    "No sites have cookies in this Chrome profile.": "此 Chrome 設定檔中沒有任何網站含有 Cookie。",
+    "Couldn't load Chrome profiles.": "無法載入 Chrome 設定檔。",
+    "Couldn't load Chrome sites.": "無法載入 Chrome 網站。",
+    "Sites in Chrome": "Chrome 中的網站",
+    "Choose sites to sign into using your Chrome sessions. Nothing is selected until you choose it.": "選擇要使用 Chrome 工作階段登入的網站。在您選擇之前不會選取任何網站。",
+    "Search Chrome sites": "搜尋 Chrome 網站",
+    "Import from Chrome": "從 Chrome 匯入",
+    "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as General → Permissions). Browser subagent requires": "允許、詢問或封鎖代理程式可在瀏覽器中造訪或直接讀取的網站（與「一般 → 權限」為同一清單）。瀏覽器子代理程式需要",
+    "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as General → Permissions). Browser subagent runs in the built-in browser, so no separate browser install is needed.": "允許、詢問或封鎖代理程式可在瀏覽器中造訪或直接讀取的網站（與「一般 → 權限」為同一清單）。瀏覽器子代理程式會在內建瀏覽器中執行，因此無需另外安裝瀏覽器。",
+    "Never exposed inside your environment. The proxy injects this secret only on requests to allowed hosts.": "絕不會在您的環境中公開。Proxy 只會在傳送至允許主機的要求中注入此密鑰。",
+    "At least one host is required (comma-separated). Leaving this empty does not allow all hosts.": "至少需要一個主機（以逗號分隔）。留空並不代表允許所有主機。",
+    "Your environment gets a fake placeholder value under this name. The proxy swaps in the real secret only on requests to allowed hosts.": "您的環境會以此名稱取得假的預留位置值。Proxy 只會在傳送至允許主機的要求中替換為真正的密鑰。",
+    "Never exposed inside your environment. Injected by the proxy only on requests to allowed hosts.": "絕不會在您的環境中公開。僅由 Proxy 在傳送至允許主機的要求中注入。",
+    "Electron (Gemini App, Browser Enabled)": "Electron（Gemini App，已啟用瀏覽器）",
+    "Send feedback with your account": "使用您的帳戶傳送意見回饋",
+    "your Google AI Studio key": "您的 Google AI Studio 金鑰",
+    "API Keys": "API 金鑰",
+    "to use Gemini models at API pricing for chats on this computer.": "即可在此電腦的聊天中以 API 定價使用 Gemini 模型。",
+    "Saved Gemini API key": "已儲存的 Gemini API 金鑰",
+    "Gemini API key": "Gemini API 金鑰",
+    "Enter API key": "輸入 API 金鑰",
+    "Hide API key": "隱藏 API 金鑰",
+    "Show API key": "顯示 API 金鑰",
+    "1 banked reset": "1 次預存重設",
+    "Gemini quota reset": "Gemini 配額重設",
+    "Reset Gemini usage": "重設 Gemini 用量",
+    "no banked resets": "0 次預存重設",
+    "This will restore your": "這將會把您的",
+    "back to 100% using your": "恢復至 100%，使用您的",
+    "banked reset": "預存重設",
+    "). You will have": ")。完成後您將有",
+    "remaining afterwards.": "剩餘。",
+    "You still have at least 20% quota remaining. Unused quota won't carry over.": "您仍有至少 20% 的剩餘配額。未使用的配額不會結轉。",
+    "Banked Resets": "預存重設次數",
+    "Refill your Gemini limits to 100%. The soonest-expiring reset is used first.": "將您的 Gemini 用量上限恢復至 100%。系統會優先使用最快到期的重設次數。",
+    "Covered by Banked Resets": "適用預存重設",
+    "Configure the websites the agent can visit or read.": "設定代理程式可造訪或讀取的網站。",
+    "Couldn't trust this folder.": "無法信任此資料夾。",
+    "Couldn't untrust this folder.": "無法取消信任此資料夾。",
+    "Trusted (inherited)": "已信任（繼承）",
+    "Trusted": "已信任",
+    "Not trusted": "未受信任",
+    "Untrust": "取消信任",
+    "Add your Google AI Studio key to use Gemini models at API pricing for chats on this computer.": "新增您的 Google AI Studio 金鑰，即可在此電腦的聊天中以 API 定價使用 Gemini 模型。",
+    "Queued for delivery to the agent": "已排入佇列，準備傳送至代理程式",
+    "Queued": "已排入佇列",
+    "Message delivery failed": "訊息傳送失敗",
+    "Retrying…": "正在重試…",
+    "Take a moment to review, then try again.": "請稍作停留審查，然後再試一次。",
+    "Click again in the app.": "請在應用程式中再按一下。",
+    "This action can't be approved here. Take over or deny.": "無法在此核准此操作。請接手或拒絕。",
+    "Already answered — nothing was performed.": "已回應 — 未執行任何操作。",
+    "Skill folder name cannot be empty.": "技能資料夾名稱不可為空白。",
+    "Trusting a folder also allows customizations in its parent folders, up to the root of its repository.": "信任資料夾也會允許其上層資料夾中的自訂設定，直到其存放庫的根目錄為止。",
+    "Trusting applies from your next message.": "信任設定會從您的下一則訊息開始套用。",
+    "Untrusted folders": "不受信任的資料夾",
+    "Stay restricted": "維持受限模式",
+    "You have": "您有",
+    "You have a banked reset": "您有 1 次預存重設",
+    "— use it now to restore 100%.": "— 立即使用以恢復至 100%。",
+    "Gemini quota restored to 100%!": "Gemini 配額已恢復至 100%！",
+    "Your banked reset was applied. You can continue your conversation immediately.": "已套用您的預存重設。您可以立即繼續對話。",
+    "Personal Agents": "個人代理程式",
+    "Team Agents": "團隊代理程式",
+    "Waiting for you to confirm a sensitive action": "正在等待您確認敏感操作",
+    "Waiting for you to approve computer app access": "正在等待您核准電腦應用程式存取權",
+    "Could not load the plugin panel.": "無法載入外掛程式面板。",
+    "AI Credits are used when you've exceeded your model quota.": "超出模型配額時，系統會使用 AI 額度。",
+    "Misheard me": "聽錯我的話",
+    "Made things up": "捏造內容",
+    "Too wordy": "過於冗長",
+    "Too slow": "速度太慢",
+    "Didn't do it": "沒有執行",
+    "Call dropped": "通話中斷",
+    "Cut me off": "打斷我說話",
+    "Got it done": "順利完成",
+    "Clear answers": "回答清楚",
+    "Understood me": "理解我的意思",
+    "Accurate": "準確",
+    "Natural voice": "語音自然",
+    "Fast replies": "回應迅速",
+    "Thanks for the feedback": "感謝您的意見回饋",
+    "Rate call": "為通話評分",
+    "Good voice call": "語音通話體驗良好",
+    "Bad voice call": "語音通話體驗不佳",
+    "What did you like? Select any that apply (optional).": "您喜歡哪些部分？請選取所有適用選項（選填）。",
+    "What was off? Select any that apply (optional).": "有哪些地方不盡理想？請選取所有適用選項（選填）。",
+    "Additional voice call feedback": "其他語音通話意見回饋",
+    "What did you like about this call? (optional)": "您喜歡這通電話的哪些地方？（選填）",
+    "Tell us anything else here (optional)": "歡迎在此告訴我們其他想法（選填）",
+    "Choice already saved": "已儲存選擇",
+    "Checking app identity…": "正在檢查應用程式身分…",
+    "App identity check is taking longer than expected": "應用程式身分檢查時間比預期長",
+    "Could not verify app identity": "無法驗證應用程式身分",
+    "Always isn't offered for": "「一律允許」不適用於",
+    ": it can reach your messages, files or the web.": "：它可存取您的訊息、檔案或網路。",
+    "· verified": "· 已驗證",
+    "· identity not verified": "· 身分未驗證",
+    "Confirm before the agent continues": "代理程式繼續前請先確認",
+    "You're in control — the agent has stopped. Finish in": "目前由您接管 — 代理程式已停止。請在",
+    ", then message the agent if you want it to continue.": "中完成操作，若要讓代理程式繼續，再傳送訊息給它。",
+    "Loading what the agent wants to do…": "正在載入代理程式欲執行的操作…",
+    "This request is no longer available.": "此要求已無法使用。",
+    "A sensitive action is waiting.": "有一項敏感操作正在等待處理。",
+    "to approve or take over.": "以核准或接管。",
+    "Agent's description (not verified)": "代理程式的說明（未驗證）",
+    "Approve isn’t available: type this yourself.": "無法核准：請自行輸入此內容。",
+    "Approve isn’t available for this action.": "此操作無法核准。",
+    "Approve isn’t available: there is no screenshot of the target.": "無法核准：沒有目標的螢幕擷取畫面。",
+    "Take over myself": "由我親自接管",
+    "Deny & Stop": "拒絕並停止",
+    "Verified": "已驗證",
+    "Action": "操作",
+    "Element": "元素",
+    "Text to type": "要輸入的文字",
+    "Text to send": "要傳送的文字",
+    "To": "收件者",
+    "Site": "網站",
+    "server hostname": "伺服器主機名稱",
+    "server URL": "伺服器網址",
+    "If your server requires an OAuth redirect URI, register:": "如果您的伺服器需要 OAuth 重新導向 URI，請註冊：",
+    "Copy OAuth redirect URI": "複製 OAuth 重新導向 URI",
+    "Your sign-in page was opened in a new browser tab. If your browser blocked the popup, open it directly below.": "您的登入頁面已在新瀏覽器分頁中開啟。如果瀏覽器封鎖了彈出式視窗，請直接從下方開啟。",
+    "Open sign-in page": "開啟登入頁面",
+    "Continue to Sign In": "繼續登入",
+    "Send feedback or report a problem.": "傳送意見回饋或回報問題。",
+    "Could not load plugin panels.": "無法載入外掛程式面板。",
+    "Plugin panel is unavailable.": "無法使用外掛程式面板。",
+    "Could not start the plugin panel.": "無法啟動外掛程式面板。",
+    "Plugin panel is stopped.": "外掛程式面板已停止。",
+    "Could not load plugin panels": "無法載入外掛程式面板",
+    "Waiting to confirm a sensitive action": "正在等待確認敏感操作",
+    "Waiting for computer app access approval": "正在等待核准電腦應用程式存取權",
+    "Context Window": "上下文視窗",
+    "% used": "% 已使用",
+    "Instructions and tools": "指示與工具",
+    "Free": "可用",
+    "This project is in Restricted Mode": "此專案目前處於受限模式",
+    "Couldn't trust this project. Try again.": "無法信任此專案，請再試一次。",
+    "Using your Gemini API key": "正在使用您的 Gemini API 金鑰",
+    "Manage API Key": "管理 API 金鑰",
+    "Hide snow": "隱藏飄雪",
+    "Voice dictation error": "語音聽寫錯誤",
+    "Feedback is not available here": "此處無法提供意見回饋",
+    "This removes it from your remote personal skills.": "這會將其從您的遠端個人技能中移除。",
+    "This removes it from your config directory.": "這會將其從您的設定目錄中移除。",
+    "Re-upload the folder if you want it back.": "如果您想還原，請重新上傳該資料夾。",
+    "Replace Skill": "取代技能",
+    "A personal skill named": "名為",
+    "already exists. Replace it with the selected folder?": "的個人技能已存在。要以選取的資料夾取代嗎？",
+    "Upload to Remote": "上傳至遠端",
+    "Upload": "上傳",
+    "Uploading": "正在上傳",
+    "Added customizations are available in new conversations": "新增的自訂內容可用於新對話",
+    "Sign in to an app once and your agent can use it on any device. Newly connected apps are available in new conversations. Open an app to see the account it uses or to disconnect it.": "只要登入應用程式一次，您的代理程式就能在任何裝置上使用它。新連結的應用程式可用於新對話。開啟應用程式即可檢視其使用的帳戶或中斷連線。",
+    "Error: Artifacts from": "錯誤：此處無法使用來自",
+    "conversations are not available here.": "對話的 Artifact。",
+    "Same conversation each run": "每次執行皆使用相同對話",
+    "New conversation each run": "每次執行皆開啟新對話",
+    "Change conversation": "變更對話",
+    "in the same conversation": "在相同對話中",
+    "on this computer": "在這台電腦上",
+    "Each run continues this automation’s latest unarchived conversation, or starts one if there is none.": "每次執行都會延續此自動化作業最新且未封存的對話；若無則開啟新對話。",
+    "No command.": "沒有指令。",
+    "Connect an account so the agent can run automations while you're offline.": "連結帳戶，讓代理程式在您離線時也能執行自動化作業。",
+    "Someone else is controlling this tab.": "其他人正在控制此分頁。",
+    "Control went back to the agent: no input for two minutes.": "控制權已交還給代理程式：超過兩分鐘無輸入。",
+    "Control went back to the agent: the time limit was reached.": "控制權已交還給代理程式：已達時間上限。",
+    "The tab was closed.": "分頁已關閉。",
+    "Take control": "接管控制權",
+    "Browser agents": "瀏覽器代理程式",
+    "The browser was restarted. Pages that were open, text typed into them and sign-ins from before are gone.": "瀏覽器已重新啟動。先前開啟的頁面、輸入的文字與登入狀態皆已清除。",
+    "Starting the browser…": "正在啟動瀏覽器…",
+    "Live browser": "即時瀏覽器",
+    "Seasonal touches": "季節性裝飾",
+    "Small holiday details through Jan 1": "持續至 1 月 1 日的節慶小細節",
+    "Update required": "需要更新",
+    "Falcon MCP server URL": "Falcon MCP 伺服器網址",
+    "Your CrowdStrike Falcon MCP server URL": "您的 CrowdStrike Falcon MCP 伺服器網址",
+    "Failed to save API key. Please try again.": "無法儲存 API 金鑰。請再試一次。",
+    "Failed to reset API key. Please try again.": "無法重設 API 金鑰。請再試一次。",
+    "Requesting your permission to open site:": "請求您的權限以開啟網站：",
+    "Requesting your permission to download from:": "請求您的權限以從以下位置下載：",
+    "Confirm sensitive action": "確認敏感操作",
+    "Open to review and confirm before the agent continues.": "開啟以審查並確認，代理程式才會繼續執行。",
+    "Could not check Chrome profiles.": "無法檢查 Chrome 設定檔。",
+    "Select Chrome profile": "選取 Chrome 設定檔",
+    "Back to General": "返回一般",
+    "Settings → General → Permissions": "設定 → 一般 → 權限",
+    "Back to Browser": "返回瀏覽器",
+    "Settings → Browser → Browser Subagent": "設定 → 瀏覽器 → 瀏覽器子代理程式",
+    "Loading Chrome profiles…": "正在載入 Chrome 設定檔…",
+    "Loading Chrome sites…": "正在載入 Chrome 網站…",
+    "Signed in here · Available in Chrome": "已在此處登入 · 可在 Chrome 中使用",
+    "Signed in in Chrome": "已在 Chrome 中登入",
+    "Back to Cookies by Site": "返回依網站分類的 Cookie",
+    "Placeholder env var is required.": "必須填寫預留位置環境變數。",
+    "Placeholder env var": "預留位置環境變數",
+    "Failed to save configuration": "無法儲存設定",
+    "Use 1 banked reset?": "要使用 1 次預存重設嗎？",
+    "Resetting Gemini usage": "正在重設 Gemini 使用量",
+    "Could not reset quota right now. Please try again in a moment.": "目前無法重設配額。請稍後再試。",
+    "Your Gemini usage does not need a reset right now (all covered limits are already at 100%).": "您的 Gemini 使用量目前不需要重設（所有涵蓋的上限均已為 100%）。",
+    "Only your Google One family plan manager can redeem banked resets.": "只有您的 Google One 家庭方案管理員可以兌換預存重設。",
+    "Banked resets cannot be used right now.": "目前無法使用預存重設。",
+    "Already turned on": "已經開啟",
+    "Skill upload is not available.": "無法使用技能上傳功能。",
+    "Failed to upload skill.": "無法上傳技能。",
+    "Remote skill deletion is not available.": "無法使用遠端技能刪除功能。",
+    "Failed to delete remote skill.": "無法刪除遠端技能。",
+    "Local skill upload is not available.": "無法使用本機技能上傳功能。",
+    "Couldn't trust these folders. Try again.": "無法信任這些資料夾。請再試一次。",
+    "Gemini quota restored to 100%! Your banked reset was applied.": "Gemini 配額已恢復至 100%！已套用您的預存重設。",
+    "Waiting for app identity verification": "正在等待應用程式身分驗證",
+    "Saving your choice": "正在儲存您的選擇",
+    "Available in a moment": "稍後即可使用",
+    "Available in new conversations": "在新對話中可用",
+    "Fewer than 1,000 users": "少於 1,000 位使用者",
+    "Failed to start sign-in": "無法開始登入",
+    "Browser tools are not available in this session.": "此工作階段無法使用瀏覽器工具。",
+    "The models of this machine are still loading.": "此電腦的模型仍在載入中。",
+    "Use /feedback on its own to open the feedback form": "請單獨使用 /feedback 來開啟意見回饋表單",
+    "Failed to open folder picker.": "無法開啟資料夾選取器。",
+    "Failed to read skill folder.": "無法讀取技能資料夾。",
+    "Failed to check existing skills.": "無法檢查現有技能。",
+    "Failed to upload skills.": "無法上傳技能。",
+    "Most relevant first": "最相關優先",
+    "Its conversations appear when it reconnects.": "重新連線後將會顯示其對話。",
+    "New personal agent": "新增個人代理程式",
+    "Personal Agents Options": "個人代理程式選項",
+    "New team agent": "新增團隊代理程式",
+    "Team Agents Options": "團隊代理程式選項",
+    "The browser view is not available for this conversation": "此對話無法使用瀏覽器檢視",
+    "The environment is not running": "環境尚未執行",
+    "The browser has not started yet": "瀏覽器尚未啟動",
+    "You’re in control": "目前由您控制",
+    "Agent paused — interact directly with the browser tab, then click Resume when done.": "代理程式已暫停 — 請直接與瀏覽器分頁互動，完成後按一下「繼續」。",
+    "Failed to start plugin panel.": "無法啟動外掛程式面板。",
+    "Browser tools are not available in the Gemini app.": "Gemini 應用程式中無法使用瀏覽器工具。",
+    "Browser tools are disabled in the Gemini app.": "Gemini 應用程式中已停用瀏覽器工具。",
+    "Chrome blocked cookie access while running. Open <> in Chrome, turn on remote debugging, then try again.": "Chrome 執行期間封鎖了 Cookie 存取。請在 Chrome 中開啟 <>，啟用遠端偵錯，然後再試一次。",
+    "Opened from <> — edits here update the single shared list.": "從 <> 開啟 — 此處的編輯會更新單一共用清單。",
+    "Add <> to use Gemini models at API pricing for chats on this computer.": "新增 <>，即可在此電腦上的聊天中以 API 計費方式使用 Gemini 模型。",
+    "This project is in Restricted Mode because it contains an untrusted folder. Customizations from this project (MCP servers, hooks, agents, plugins, environment variables) are blocked until all of its folders are trusted. Trusting a folder also allows customizations in its parent folders, up to the root of its repository. Trusting applies from your next message.": "此專案目前處於受限模式，因為其中包含不受信任的資料夾。在所有資料夾皆受信任之前，來自此專案的自訂設定（MCP 伺服器、掛鉤、代理程式、外掛程式、環境變數）將會遭到封鎖。信任資料夾也會允許其上層資料夾（直到所屬存放庫的根目錄）中的自訂設定。信任設定將自您的下一則訊息起生效。",
+    "You have <>": "您有 <>",
+    "Open sign-in page<>": "開啟登入頁面<>",
+    "A personal skill named <> already exists. Replace it with the selected folder?": "已存在名為 <> 的個人技能。要以選取的資料夾取代它嗎？",
+    "<>Upload to Remote": "<>上傳至遠端",
+    "Uploading <>...": "正在上傳 <>...",
+    "with <>": "使用 <>"
   }
 }

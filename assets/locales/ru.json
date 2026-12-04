@@ -152,7 +152,11 @@
     "Question from {0}": "Вопрос от {0}",
     "Verification code for {0}": "Код подтверждения для {0}",
     "Password for {0}": "Пароль для {0}",
-    "PIN for {0}": "PIN-код для {0}"
+    "PIN for {0}": "PIN-код для {0}",
+    "{0} · Needs confirmation": "{0} · Требуется подтверждение",
+    "{0} · Needs permission": "{0} · Требуется разрешение",
+    "{0} · You're in control": "{0} · Управление у вас",
+    "{0} · Working": "{0} · Выполняется"
   },
   "text": {
     "Run": "Запустить",
@@ -4835,7 +4839,334 @@
     "<>Required": "<>Обязательно",
     "Instructions<>": "Инструкции<>",
     "Trigger<>": "Триггер<>",
-    "When should it run?<>": "Когда запускать?<>"
+    "When should it run?<>": "Когда запускать?<>",
+    "Approved Sites": "Одобренные сайты",
+    "Trust": "Доверять",
+    "Hide Seasonal Touches": "Скрыть сезонное оформление",
+    "Open to review and confirm": "Открыть для проверки и подтверждения",
+    "Chrome profile": "Профиль Chrome",
+    "Chrome blocked cookie access while running. Open": "Chrome заблокировал доступ к файлам cookie во время работы. Откройте",
+    "in Chrome, turn on remote debugging, then try again.": "в Chrome, включите удалённую отладку и повторите попытку.",
+    "This app is blocked for computer use.": "Это приложение заблокировано для управления компьютером.",
+    "Gemini API Key": "Ключ API Gemini",
+    "Delete key": "Удалить ключ",
+    "Gemini limits": "Лимиты Gemini",
+    "Delivered to agent": "Доставлено агенту",
+    "This project is in Restricted Mode because it contains an untrusted folder. Customizations from this project (MCP servers, hooks, agents, plugins, environment variables) are blocked until all of its folders are trusted.": "Этот проект находится в ограниченном режиме, так как содержит ненадёжную папку. Персонализация из этого проекта (серверы MCP, хуки, агенты, плагины, переменные среды) заблокирована, пока не будет оказано доверие всем его папкам.",
+    "the app": "приложение",
+    "Available Locally": "Доступно локально",
+    "Available in Remote": "Доступно удалённо",
+    "Add Skill": "Добавить навык",
+    "· Offline": "· Не в сети",
+    "Runs in": "Выполняется в",
+    "The page shows here once the agent opens one.": "Страница появится здесь, как только агент откроет её.",
+    "Gemini API key status is unavailable.": "Статус ключа API Gemini недоступен.",
+    "Sensitive action confirmation": "Подтверждение важного действия",
+    "Computer app access": "Доступ к приложениям на компьютере",
+    "Workspace Trust is not available": "Доверие к рабочей области недоступно",
+    "You can open its conversations when it reconnects.": "Вы сможете открыть его диалоги после повторного подключения.",
+    "This conversation isn't available here right now.": "Этот диалог сейчас здесь недоступен.",
+    "Permission was denied. Allow microphone access in your browser or system settings and try again.": "В разрешении отказано. Разрешите доступ к микрофону в настройках браузера или системы и повторите попытку.",
+    "No microphone was found. Connect or enable an audio input device and try again.": "Микрофон не найден. Подключите или включите устройство ввода звука и повторите попытку.",
+    "Could not access your microphone. Make sure no other app is using it and try again.": "Не удалось получить доступ к микрофону. Убедитесь, что его не использует другое приложение, и повторите попытку.",
+    "Your sign-in session expired. Sign in again to use voice dictation.": "Срок действия сеанса входа истёк. Войдите снова, чтобы использовать голосовой ввод.",
+    "Voice dictation is temporarily busy or another session is active. Close other dictation sessions or try again in a moment.": "Голосовой ввод временно занят или активен другой сеанс. Закройте другие сеансы голосового ввода или повторите попытку через некоторое время.",
+    "Voice dictation is unavailable right now. Check your permissions or try again later.": "Голосовой ввод сейчас недоступен. Проверьте разрешения или повторите попытку позже.",
+    "Voice dictation timed out. Please try again.": "Время ожидания голосового ввода истекло. Повторите попытку.",
+    "Voice dictation lost connection. Check your network and try again.": "Потеряно соединение с голосовым вводом. Проверьте сеть и повторите попытку.",
+    "Voice dictation failed. Please try again.": "Сбой голосового ввода. Повторите попытку.",
+    "Finalizing transcription…": "Завершение расшифровки…",
+    "Finalizing…": "Завершение…",
+    "Dismiss voice dictation error": "Закрыть ошибку голосового ввода",
+    "Send after the current tool call.": "Отправить после текущего вызова инструмента.",
+    "Hide name and email": "Скрыть имя и адрес эл. почты",
+    "Hide your name, email, and profile photo from the greeting, settings, and feedback screens.": "Скрывать ваше имя, адрес электронной почты и фото профиля на экранах приветствия, настроек и обратной связи.",
+    "Sign in directly on Google.": "Войдите напрямую в Google.",
+    "Checking Chrome profiles...": "Проверка профилей Chrome...",
+    "Import cookies from Chrome (": "Импортировать файлы cookie из Chrome (",
+    "Copied Chrome remote debugging link": "Ссылка для удалённой отладки Chrome скопирована",
+    "Copy Chrome remote debugging link": "Скопировать ссылку для удалённой отладки Chrome",
+    "This permanently deletes all of your": "Это действие безвозвратно удалит все ваши",
+    "conversations, projects, scheduled tasks, connected plugins and settings, and stops any running": "диалоги, проекты, запланированные задачи, подключённые плагины и настройки, а также остановит все выполняющиеся",
+    ". It can't be undone. Data in the desktop app and your Google account are not affected, and you can keep using": ". Это действие нельзя отменить. Данные в настольном приложении и ваша учётная запись Google не будут затронуты, и вы сможете продолжить использовать",
+    "Hidden": "Скрыто",
+    "Take a moment to read the request, then choose again.": "Уделите немного времени чтению запроса, а затем выберите снова.",
+    "Click the button in this window to choose.": "Нажмите кнопку в этом окне, чтобы сделать выбор.",
+    "Always isn't available for this app. Allow it for this task or conversation instead.": "Вариант «Всегда» недоступен для этого приложения. Разрешите его только для этой задачи или диалога.",
+    "Couldn't save this choice. Choose an option below instead.": "Не удалось сохранить этот выбор. Выберите один из вариантов ниже.",
+    "Choose again.": "Выберите снова.",
+    "Click in this window, then choose again.": "Нажмите в этом окне, а затем выберите снова.",
+    "Always isn't available for this app.": "Вариант «Всегда» недоступен для этого приложения.",
+    "Too many apps are set. Remove one first.": "Задано слишком много приложений. Сначала удалите одно из них.",
+    "Couldn't save this change. Try again.": "Не удалось сохранить это изменение. Повторите попытку.",
+    "Always": "Всегда",
+    "Never used": "Не использовалось",
+    "Computer use: app permissions": "Использование компьютера: разрешения приложений",
+    "Revoke all Always": "Отозвать все «Всегда»",
+    "App permissions were reset: every app asks again.": "Разрешения приложений сброшены: каждое приложение снова будет запрашивать подтверждение.",
+    "App permissions are unavailable right now.": "Разрешения приложений сейчас недоступны.",
+    "No apps are set to Always or Never. Choose one when the agent asks to control an app.": "Ни для одного приложения не задано «Всегда» или «Никогда». Выберите вариант, когда агент запросит управление приложением.",
+    "Wildcard (*) sites are not supported. Enter a specific site like example.com.": "Сайты с подстановочным знаком (*) не поддерживаются. Введите конкретный сайт, например example.com.",
+    "One list for all websites the agent can visit or read. Accessible from both General → Permissions and Browser.": "Единый список всех веб-сайтов, которые агент может посещать или читать. Доступен как в разделе Общие → Разрешения, так и в разделе Браузер.",
+    "Site Access": "Доступ к сайтам",
+    "Websites allowed, asked, or blocked for the agent. Clicking \"Always allow\" on a prompt adds the site here.": "Веб-сайты, которые разрешены, требуют подтверждения или заблокированы для агента. Нажатие «Всегда разрешать» в запросе добавляет сайт сюда.",
+    "Browser File Downloads": "Загрузки файлов в браузере",
+    "Allow or block sites from saving files to your computer through the built-in browser.": "Разрешите или запретите сайтам сохранять файлы на ваш компьютер через встроенный браузер.",
+    "Opened from": "Открыто из",
+    "— edits here update the single shared list.": "— изменения здесь обновляют единый общий список.",
+    "No cookies found for the selected sites in Chrome.": "В Chrome не найдены файлы cookie для выбранных сайтов.",
+    "Chrome blocked cookie access while running. Open chrome://inspect/#remote-debugging in Chrome, turn on remote debugging, then try again.": "Chrome заблокировал доступ к файлам cookie во время работы. Откройте chrome://inspect/#remote-debugging в Chrome, включите удалённую отладку и повторите попытку.",
+    "No local Chrome profile available. Managed and work profiles are excluded.": "Нет доступных локальных профилей Chrome. Управляемые и рабочие профили исключены.",
+    "No sites have cookies in this Chrome profile.": "В этом профиле Chrome нет сайтов с файлами cookie.",
+    "Couldn't load Chrome profiles.": "Не удалось загрузить профили Chrome.",
+    "Couldn't load Chrome sites.": "Не удалось загрузить сайты Chrome.",
+    "Sites in Chrome": "Сайты в Chrome",
+    "Choose sites to sign into using your Chrome sessions. Nothing is selected until you choose it.": "Выберите сайты для входа с помощью ваших сеансов Chrome. Пока вы ничего не выберете, ничего не будет отмечено.",
+    "Search Chrome sites": "Поиск сайтов Chrome",
+    "Import from Chrome": "Импортировать из Chrome",
+    "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as General → Permissions). Browser subagent requires": "Разрешите, запрашивайте подтверждение или блокируйте сайты, которые агент может посещать в браузере или читать напрямую (тот же список, что и в разделе «Основные → Разрешения»). Для субагента браузера требуется",
+    "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as General → Permissions). Browser subagent runs in the built-in browser, so no separate browser install is needed.": "Разрешите, запрашивайте подтверждение или блокируйте сайты, которые агент может посещать в браузере или читать напрямую (тот же список, что и в разделе «Основные → Разрешения»). Субагент браузера работает во встроенном браузере, поэтому отдельная установка браузера не требуется.",
+    "Never exposed inside your environment. The proxy injects this secret only on requests to allowed hosts.": "Никогда не раскрывается в вашей среде. Прокси добавляет этот секрет только в запросы к разрешённым хостам.",
+    "At least one host is required (comma-separated). Leaving this empty does not allow all hosts.": "Требуется хотя бы один хост (через запятую). Если оставить поле пустым, доступ ко всем хостам разрешён не будет.",
+    "Your environment gets a fake placeholder value under this name. The proxy swaps in the real secret only on requests to allowed hosts.": "Ваша среда получает фиктивное значение-заполнитель под этим именем. Прокси подменяет его на настоящий секрет только в запросах к разрешённым хостам.",
+    "Never exposed inside your environment. Injected by the proxy only on requests to allowed hosts.": "Никогда не раскрывается в вашей среде. Добавляется прокси только в запросы к разрешённым хостам.",
+    "Electron (Gemini App, Browser Enabled)": "Electron (приложение Gemini, браузер включён)",
+    "Send feedback with your account": "Отправить отзыв с вашей учётной записью",
+    "your Google AI Studio key": "ваш ключ Google AI Studio",
+    "API Keys": "Ключи API",
+    "to use Gemini models at API pricing for chats on this computer.": "чтобы использовать модели Gemini по тарифам API для чатов на этом компьютере.",
+    "Saved Gemini API key": "Сохранённый ключ API Gemini",
+    "Gemini API key": "Ключ API Gemini",
+    "Enter API key": "Введите ключ API",
+    "Hide API key": "Скрыть ключ API",
+    "Show API key": "Показать ключ API",
+    "1 banked reset": "1 накопленный сброс",
+    "Gemini quota reset": "Сброс квоты Gemini",
+    "Reset Gemini usage": "Сбросить использование Gemini",
+    "no banked resets": "0 накопленных сбросов",
+    "This will restore your": "Это восстановит ваш",
+    "back to 100% using your": "до 100%, используя ваш",
+    "banked reset": "накопленный сброс",
+    "). You will have": "). После этого у вас будет",
+    "remaining afterwards.": "в остатке.",
+    "You still have at least 20% quota remaining. Unused quota won't carry over.": "У вас ещё осталось не менее 20% квоты. Неиспользованная квота не переносится.",
+    "Banked Resets": "Накопленные сбросы",
+    "Refill your Gemini limits to 100%. The soonest-expiring reset is used first.": "Восполните лимиты Gemini до 100%. Сначала используется сброс с ближайшим сроком действия.",
+    "Covered by Banked Resets": "Покрывается накопленными сбросами",
+    "Configure the websites the agent can visit or read.": "Настройте сайты, которые агент может посещать или читать.",
+    "Couldn't trust this folder.": "Не удалось добавить эту папку в доверенные.",
+    "Couldn't untrust this folder.": "Не удалось удалить эту папку из доверенных.",
+    "Trusted (inherited)": "Доверенная (унаследовано)",
+    "Trusted": "Доверенная",
+    "Not trusted": "Недоверенная",
+    "Untrust": "Отменить доверие",
+    "Add your Google AI Studio key to use Gemini models at API pricing for chats on this computer.": "Добавьте ключ Google AI Studio, чтобы использовать модели Gemini по тарифам API для чатов на этом компьютере.",
+    "Queued for delivery to the agent": "В очереди на доставку агенту",
+    "Queued": "В очереди",
+    "Message delivery failed": "Не удалось доставить сообщение",
+    "Retrying…": "Повторная попытка…",
+    "Take a moment to review, then try again.": "Уделите немного времени, чтобы проверить, а затем попробуйте снова.",
+    "Click again in the app.": "Нажмите ещё раз в приложении.",
+    "This action can't be approved here. Take over or deny.": "Это действие нельзя одобрить здесь. Перехватите управление или запретите.",
+    "Already answered — nothing was performed.": "Ответ уже дан — ничего не выполнено.",
+    "Skill folder name cannot be empty.": "Имя папки навыка не может быть пустым.",
+    "Trusting a folder also allows customizations in its parent folders, up to the root of its repository.": "Доверие к папке также разрешает персонализацию в её родительских папках вплоть до корня репозитория.",
+    "Trusting applies from your next message.": "Доверие начнёт действовать со следующего сообщения.",
+    "Untrusted folders": "Ненадёжные папки",
+    "Stay restricted": "Оставить ограничения",
+    "You have": "У вас есть",
+    "You have a banked reset": "У вас есть сохранённый сброс",
+    "— use it now to restore 100%.": "— используйте его сейчас, чтобы восстановить 100%.",
+    "Gemini quota restored to 100%!": "Квота Gemini восстановлена до 100%!",
+    "Your banked reset was applied. You can continue your conversation immediately.": "Ваш сохранённый сброс применён. Вы можете сразу продолжить диалог.",
+    "Personal Agents": "Личные агенты",
+    "Team Agents": "Командные агенты",
+    "Waiting for you to confirm a sensitive action": "Ожидание подтверждения конфиденциального действия",
+    "Waiting for you to approve computer app access": "Ожидание одобрения доступа к приложениям компьютера",
+    "Could not load the plugin panel.": "Не удалось загрузить панель плагина.",
+    "AI Credits are used when you've exceeded your model quota.": "Кредиты ИИ используются, когда вы превысили квоту модели.",
+    "Misheard me": "Неправильно расслышал",
+    "Made things up": "Выдумывал факты",
+    "Too wordy": "Слишком многословно",
+    "Too slow": "Слишком медленно",
+    "Didn't do it": "Не выполнил задачу",
+    "Call dropped": "Звонок прервался",
+    "Cut me off": "Перебивал меня",
+    "Got it done": "Выполнил задачу",
+    "Clear answers": "Чёткие ответы",
+    "Understood me": "Хорошо понимал меня",
+    "Accurate": "Точно",
+    "Natural voice": "Естественный голос",
+    "Fast replies": "Быстрые ответы",
+    "Thanks for the feedback": "Спасибо за отзыв",
+    "Rate call": "Оценить звонок",
+    "Good voice call": "Хороший голосовой вызов",
+    "Bad voice call": "Плохой голосовой вызов",
+    "What did you like? Select any that apply (optional).": "Что вам понравилось? Выберите все подходящие варианты (необязательно).",
+    "What was off? Select any that apply (optional).": "Что было не так? Выберите все подходящие варианты (необязательно).",
+    "Additional voice call feedback": "Дополнительный отзыв о голосовом вызове",
+    "What did you like about this call? (optional)": "Что вам понравилось в этом вызове? (необязательно)",
+    "Tell us anything else here (optional)": "Расскажите нам о чём-нибудь ещё здесь (необязательно)",
+    "Choice already saved": "Выбор уже сохранён",
+    "Checking app identity…": "Проверка подлинности приложения…",
+    "App identity check is taking longer than expected": "Проверка подлинности приложения занимает больше времени, чем ожидалось",
+    "Could not verify app identity": "Не удалось проверить подлинность приложения",
+    "Always isn't offered for": "Вариант «Всегда» недоступен для",
+    ": it can reach your messages, files or the web.": ": оно может получить доступ к вашим сообщениям, файлам или интернету.",
+    "· verified": "· подтверждено",
+    "· identity not verified": "· подлинность не подтверждена",
+    "Confirm before the agent continues": "Подтверждать перед продолжением работы агента",
+    "You're in control — the agent has stopped. Finish in": "Управление у вас — агент остановился. Завершите действие в",
+    ", then message the agent if you want it to continue.": ", а затем напишите агенту, если хотите, чтобы он продолжил.",
+    "Loading what the agent wants to do…": "Загрузка запланированного действия агента…",
+    "This request is no longer available.": "Этот запрос больше недоступен.",
+    "A sensitive action is waiting.": "Ожидается выполнение конфиденциального действия.",
+    "to approve or take over.": "чтобы одобрить или взять управление на себя.",
+    "Agent's description (not verified)": "Описание агента (не проверено)",
+    "Approve isn’t available: type this yourself.": "«Одобрить» недоступно: введите это самостоятельно.",
+    "Approve isn’t available for this action.": "«Одобрить» недоступно для этого действия.",
+    "Approve isn’t available: there is no screenshot of the target.": "«Одобрить» недоступно: нет снимка экрана цели.",
+    "Take over myself": "Взять управление на себя",
+    "Deny & Stop": "Запретить и остановить",
+    "Verified": "Подтверждено",
+    "Action": "Действие",
+    "Element": "Элемент",
+    "Text to type": "Текст для ввода",
+    "Text to send": "Текст для отправки",
+    "To": "Кому",
+    "Site": "Сайт",
+    "server hostname": "имя хоста сервера",
+    "server URL": "URL сервера",
+    "If your server requires an OAuth redirect URI, register:": "Если вашему серверу требуется URI перенаправления OAuth, зарегистрируйте:",
+    "Copy OAuth redirect URI": "Копировать URI перенаправления OAuth",
+    "Your sign-in page was opened in a new browser tab. If your browser blocked the popup, open it directly below.": "Страница входа открылась в новой вкладке браузера. Если браузер заблокировал всплывающее окно, откройте её напрямую ниже.",
+    "Open sign-in page": "Открыть страницу входа",
+    "Continue to Sign In": "Продолжить вход",
+    "Send feedback or report a problem.": "Отправьте отзыв или сообщите о проблеме.",
+    "Could not load plugin panels.": "Не удалось загрузить панели плагинов.",
+    "Plugin panel is unavailable.": "Панель плагина недоступна.",
+    "Could not start the plugin panel.": "Не удалось запустить панель плагина.",
+    "Plugin panel is stopped.": "Панель плагина остановлена.",
+    "Could not load plugin panels": "Не удалось загрузить панели плагинов",
+    "Waiting to confirm a sensitive action": "Ожидание подтверждения конфиденциального действия",
+    "Waiting for computer app access approval": "Ожидание одобрения доступа к приложениям компьютера",
+    "Context Window": "Контекстное окно",
+    "% used": "% использовано",
+    "Instructions and tools": "Инструкции и инструменты",
+    "Free": "Свободно",
+    "This project is in Restricted Mode": "Этот проект открыт в ограниченном режиме",
+    "Couldn't trust this project. Try again.": "Не удалось добавить этот проект в доверенные. Повторите попытку.",
+    "Using your Gemini API key": "Используется ваш ключ API Gemini",
+    "Manage API Key": "Управление ключом API",
+    "Hide snow": "Скрыть снег",
+    "Voice dictation error": "Ошибка голосового ввода",
+    "Feedback is not available here": "Отправка отзывов здесь недоступна",
+    "This removes it from your remote personal skills.": "Это удалит его из ваших удалённых личных навыков.",
+    "This removes it from your config directory.": "Это удалит его из вашего каталога конфигурации.",
+    "Re-upload the folder if you want it back.": "Загрузите папку повторно, если захотите вернуть её.",
+    "Replace Skill": "Заменить навык",
+    "A personal skill named": "Личный навык с именем",
+    "already exists. Replace it with the selected folder?": "уже существует. Заменить его выбранной папкой?",
+    "Upload to Remote": "Загрузить на удалённый сервер",
+    "Upload": "Загрузить",
+    "Uploading": "Загрузка",
+    "Added customizations are available in new conversations": "Добавленная персонализация доступна в новых диалогах",
+    "Sign in to an app once and your agent can use it on any device. Newly connected apps are available in new conversations. Open an app to see the account it uses or to disconnect it.": "Войдите в приложение один раз, и ваш агент сможет использовать его на любом устройстве. Недавно подключённые приложения доступны в новых диалогах. Откройте приложение, чтобы посмотреть используемую учётную запись или отключить его.",
+    "Error: Artifacts from": "Ошибка: артефакты из диалогов",
+    "conversations are not available here.": "здесь недоступны.",
+    "Same conversation each run": "Один и тот же диалог при каждом запуске",
+    "New conversation each run": "Новый диалог при каждом запуске",
+    "Change conversation": "Изменить диалог",
+    "in the same conversation": "в том же диалоге",
+    "on this computer": "на этом компьютере",
+    "Each run continues this automation’s latest unarchived conversation, or starts one if there is none.": "Каждый запуск продолжает последний неархивированный диалог этой автоматизации или начинает новый, если его нет.",
+    "No command.": "Нет команды.",
+    "Connect an account so the agent can run automations while you're offline.": "Подключите учётную запись, чтобы агент мог запускать автоматизации, пока вы не в сети.",
+    "Someone else is controlling this tab.": "Этой вкладкой сейчас управляет кто-то другой.",
+    "Control went back to the agent: no input for two minutes.": "Управление вернулось к агенту: не было ввода в течение двух минут.",
+    "Control went back to the agent: the time limit was reached.": "Управление вернулось к агенту: достигнут лимит времени.",
+    "The tab was closed.": "Вкладка была закрыта.",
+    "Take control": "Перехватить управление",
+    "Browser agents": "Агенты браузера",
+    "The browser was restarted. Pages that were open, text typed into them and sign-ins from before are gone.": "Браузер был перезапущен. Открытые страницы, введённый на них текст и прежние сеансы входа утеряны.",
+    "Starting the browser…": "Запуск браузера…",
+    "Live browser": "Браузер в реальном времени",
+    "Seasonal touches": "Праздничное оформление",
+    "Small holiday details through Jan 1": "Небольшие праздничные детали до 1 января",
+    "Update required": "Требуется обновление",
+    "Falcon MCP server URL": "URL сервера MCP Falcon",
+    "Your CrowdStrike Falcon MCP server URL": "Ваш URL сервера MCP CrowdStrike Falcon",
+    "Failed to save API key. Please try again.": "Не удалось сохранить ключ API. Повторите попытку.",
+    "Failed to reset API key. Please try again.": "Не удалось сбросить ключ API. Повторите попытку.",
+    "Requesting your permission to open site:": "Запрос вашего разрешения на открытие сайта:",
+    "Requesting your permission to download from:": "Запрос вашего разрешения на загрузку с:",
+    "Confirm sensitive action": "Подтвердите конфиденциальное действие",
+    "Open to review and confirm before the agent continues.": "Откройте, чтобы проверить и подтвердить, прежде чем агент продолжит работу.",
+    "Could not check Chrome profiles.": "Не удалось проверить профили Chrome.",
+    "Select Chrome profile": "Выберите профиль Chrome",
+    "Back to General": "Назад в «Общие»",
+    "Settings → General → Permissions": "Настройки → Общие → Разрешения",
+    "Back to Browser": "Назад в «Браузер»",
+    "Settings → Browser → Browser Subagent": "Настройки → Браузер → Субагент браузера",
+    "Loading Chrome profiles…": "Загрузка профилей Chrome…",
+    "Loading Chrome sites…": "Загрузка сайтов Chrome…",
+    "Signed in here · Available in Chrome": "Вход выполнен здесь · Доступно в Chrome",
+    "Signed in in Chrome": "Вход выполнен в Chrome",
+    "Back to Cookies by Site": "Назад в «Файлы cookie по сайтам»",
+    "Placeholder env var is required.": "Требуется переменная среды-заполнитель.",
+    "Placeholder env var": "Переменная среды-заполнитель",
+    "Failed to save configuration": "Не удалось сохранить конфигурацию",
+    "Use 1 banked reset?": "Использовать 1 накопленный сброс?",
+    "Resetting Gemini usage": "Сброс использования Gemini",
+    "Could not reset quota right now. Please try again in a moment.": "Не удалось сбросить квоту прямо сейчас. Повторите попытку чуть позже.",
+    "Your Gemini usage does not need a reset right now (all covered limits are already at 100%).": "Ваше использование Gemini сейчас не требует сброса (все покрываемые лимиты уже на 100%).",
+    "Only your Google One family plan manager can redeem banked resets.": "Только администратор вашего семейного тарифа Google One может использовать накопленные сбросы.",
+    "Banked resets cannot be used right now.": "Накопленные сбросы сейчас нельзя использовать.",
+    "Already turned on": "Уже включено",
+    "Skill upload is not available.": "Загрузка навыков недоступна.",
+    "Failed to upload skill.": "Не удалось загрузить навык.",
+    "Remote skill deletion is not available.": "Удаление удалённых навыков недоступно.",
+    "Failed to delete remote skill.": "Не удалось удалить удалённый навык.",
+    "Local skill upload is not available.": "Загрузка локальных навыков недоступна.",
+    "Couldn't trust these folders. Try again.": "Не удалось добавить эти папки в доверенные. Повторите попытку.",
+    "Gemini quota restored to 100%! Your banked reset was applied.": "Квота Gemini восстановлена до 100%! Ваш накопленный сброс применён.",
+    "Waiting for app identity verification": "Ожидание проверки подлинности приложения",
+    "Saving your choice": "Сохранение вашего выбора",
+    "Available in a moment": "Станет доступно через мгновение",
+    "Available in new conversations": "Доступно в новых диалогах",
+    "Fewer than 1,000 users": "Менее 1 000 пользователей",
+    "Failed to start sign-in": "Не удалось начать вход",
+    "Browser tools are not available in this session.": "Инструменты браузера недоступны в этом сеансе.",
+    "The models of this machine are still loading.": "Модели на этом компьютере всё ещё загружаются.",
+    "Use /feedback on its own to open the feedback form": "Используйте /feedback отдельно, чтобы открыть форму обратной связи",
+    "Failed to open folder picker.": "Не удалось открыть окно выбора папки.",
+    "Failed to read skill folder.": "Не удалось прочитать папку навыка.",
+    "Failed to check existing skills.": "Не удалось проверить существующие навыки.",
+    "Failed to upload skills.": "Не удалось загрузить навыки.",
+    "Most relevant first": "Сначала наиболее релевантные",
+    "Its conversations appear when it reconnects.": "Его диалоги появятся после повторного подключения.",
+    "New personal agent": "Новый личный агент",
+    "Personal Agents Options": "Параметры личных агентов",
+    "New team agent": "Новый командный агент",
+    "Team Agents Options": "Параметры командных агентов",
+    "The browser view is not available for this conversation": "Просмотр браузера недоступен для этого диалога",
+    "The environment is not running": "Среда не запущена",
+    "The browser has not started yet": "Браузер ещё не запущен",
+    "You’re in control": "Управление у вас",
+    "Agent paused — interact directly with the browser tab, then click Resume when done.": "Агент приостановлен — взаимодействуйте напрямую с вкладкой браузера, затем нажмите «Продолжить» по завершении.",
+    "Failed to start plugin panel.": "Не удалось запустить панель плагинов.",
+    "Browser tools are not available in the Gemini app.": "Инструменты браузера недоступны в приложении Gemini.",
+    "Browser tools are disabled in the Gemini app.": "Инструменты браузера отключены в приложении Gemini.",
+    "Chrome blocked cookie access while running. Open <> in Chrome, turn on remote debugging, then try again.": "Chrome заблокировал доступ к файлам cookie во время работы. Откройте <> в Chrome, включите удалённую отладку и повторите попытку.",
+    "Opened from <> — edits here update the single shared list.": "Открыто из <> — изменения здесь обновляют единый общий список.",
+    "Add <> to use Gemini models at API pricing for chats on this computer.": "Добавьте <>, чтобы использовать модели Gemini по ценам API для чатов на этом компьютере.",
+    "This project is in Restricted Mode because it contains an untrusted folder. Customizations from this project (MCP servers, hooks, agents, plugins, environment variables) are blocked until all of its folders are trusted. Trusting a folder also allows customizations in its parent folders, up to the root of its repository. Trusting applies from your next message.": "Этот проект находится в ограниченном режиме, так как содержит ненадёжную папку. Персонализация из этого проекта (серверы MCP, хуки, агенты, плагины, переменные среды) заблокирована, пока вы не начнёте доверять всем его папкам. Доверие к папке также разрешает персонализацию в её родительских папках вплоть до корня репозитория. Доверие начинает действовать со следующего вашего сообщения.",
+    "You have <>": "У вас есть <>",
+    "Open sign-in page<>": "Открыть страницу входа<>",
+    "A personal skill named <> already exists. Replace it with the selected folder?": "Личный навык с именем <> уже существует. Заменить его выбранной папкой?",
+    "<>Upload to Remote": "<>Загрузить на удалённый сервер",
+    "Uploading <>...": "Загрузка <>...",
+    "with <>": "с <>"
   },
   "patterns": [
     {
@@ -5666,6 +5997,128 @@
       "template": "Скрыть неадминистраторов ({1})",
       "sample": "Hide non-admin (1)",
       "scope": "sentence"
+    },
+    {
+      "id": "s166",
+      "pattern": "^Import cookies from Chrome \\((.+?)\\)$",
+      "template": "Импортировать файлы cookie из Chrome ({1})",
+      "sample": "Import cookies from Chrome (1)",
+      "scope": "sentence"
+    },
+    {
+      "id": "s168",
+      "pattern": "^This permanently deletes all of your (Remote Agents) conversations, projects, scheduled tasks, connected plugins and settings, and stops any running (remote agents)\\. It can't be undone\\. Data in the desktop app and your Google account are not affected, and you can keep using (Remote Agents) afterwards\\.$",
+      "template": "Это безвозвратно удалит все ваши диалоги, проекты, запланированные задачи, подключённые плагины и настройки {1}, а также остановит все запущенные {2}. Это действие нельзя отменить. Данные в настольном приложении и ваша учётная запись Google не будут затронуты, и вы сможете продолжить использовать {3}.",
+      "sample": "This permanently deletes all of your Remote Agents conversations, projects, scheduled tasks, connected plugins and settings, and stops any running remote agents. It can't be undone. Data in the desktop app and your Google account are not affected, and you can keep using Remote Agents afterwards.",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_agents",
+        "2": "s_agentsLower",
+        "3": "s_agents"
+      }
+    },
+    {
+      "id": "s169",
+      "pattern": "^Import selected([^A-Za-z].*?)$",
+      "template": "Импортировать выбранное{1}",
+      "sample": "Import selected1",
+      "scope": "sentence"
+    },
+    {
+      "id": "s170",
+      "pattern": "^Allow, ask, or block websites the agent can visit in the browser or read directly \\(same list as General → Permissions\\)\\. Browser subagent requires (.+?)\\.$",
+      "template": "Разрешайте, запрашивайте подтверждение или блокируйте веб-сайты, которые агент может посещать в браузере или читать напрямую (тот же список, что в разделе Общие → Разрешения). Для субагента браузера требуется {1}.",
+      "sample": "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as General → Permissions). Browser subagent requires 1.",
+      "scope": "sentence"
+    },
+    {
+      "id": "s171",
+      "pattern": "^Configure allowed and denied URLs for the browser subagent \\(invoked with /browser\\)\\. Requires (.+?)\\.$",
+      "template": "Настройте разрешённые и запрещённые URL для субагента браузера (вызывается командой /browser). Требуется {1}.",
+      "sample": "Configure allowed and denied URLs for the browser subagent (invoked with /browser). Requires 1.",
+      "scope": "sentence"
+    },
+    {
+      "id": "s172",
+      "pattern": "^This will restore your <> back to 100% using your (?:soonest-expiring banked reset|banked reset) \\(<>(.+?)\\)\\. You will have <> remaining afterwards\\.$",
+      "template": "Это восстановит ваш <> до 100%, использовав накопленный сброс с ближайшим сроком истечения (<>{1}). После этого у вас останется <>.",
+      "sample": "This will restore your <> back to 100% using your soonest-expiring banked reset (<>1). You will have <> remaining afterwards.",
+      "scope": "sentence"
+    },
+    {
+      "id": "s174",
+      "pattern": "^Already turned on (Screen Recording)\\?$",
+      "template": "Вы уже включили {1}?",
+      "sample": "Already turned on Screen Recording?",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_screenRecording"
+      }
+    },
+    {
+      "id": "s175",
+      "pattern": "^(You have a banked reset) — use it now to restore 100%\\.$",
+      "template": "{1} — используйте сейчас, чтобы восстановить 100%.",
+      "sample": "You have a banked reset — use it now to restore 100%.",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_175_1"
+      }
+    },
+    {
+      "id": "s176",
+      "pattern": "^Always isn't offered for (.+?): it can reach your messages, files or the web\\.$",
+      "template": "Вариант «Всегда» недоступен для {1}: возможен доступ к вашим сообщениям, файлам или интернету.",
+      "sample": "Always isn't offered for 1: it can reach your messages, files or the web.",
+      "scope": "sentence"
+    },
+    {
+      "id": "s177",
+      "pattern": "^Confirm before the agent continues([^A-Za-z].*?)$",
+      "template": "Подтверждать перед продолжением работы агента{1}",
+      "sample": "Confirm before the agent continues1",
+      "scope": "sentence"
+    },
+    {
+      "id": "s178",
+      "pattern": "^You're in control — the agent has stopped\\. Finish in (the app), then message the agent if you want it to continue\\.$",
+      "template": "Управление у вас — агент остановлен. Завершите действия в {1}, затем напишите агенту, если хотите, чтобы он продолжил.",
+      "sample": "You're in control — the agent has stopped. Finish in the app, then message the agent if you want it to continue.",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_178_1"
+      }
+    },
+    {
+      "id": "s179",
+      "pattern": "^(A sensitive action is waiting\\.) Open (the app) to approve or take over\\.$",
+      "template": "{1} Откройте {2}, чтобы одобрить или перехватить управление.",
+      "sample": "A sensitive action is waiting. Open the app to approve or take over.",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_179_1",
+        "2": "s_179_2"
+      }
+    },
+    {
+      "id": "s180",
+      "pattern": "^New (Remote Project)$",
+      "template": "Создать: {1}",
+      "sample": "New Remote Project",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_project"
+      }
+    },
+    {
+      "id": "s183",
+      "pattern": "^Error: Artifacts from (remote) conversations are not available here\\.$",
+      "template": "Ошибка: артефакты из диалогов ({1}) здесь недоступны.",
+      "sample": "Error: Artifacts from remote conversations are not available here.",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_surfaceLower"
+      }
     },
     {
       "id": "greet1",
@@ -6556,6 +7009,12 @@
       "sample": "Failed to create X."
     },
     {
+      "id": "w41_",
+      "pattern": "^Failed to create ([^a-z\\s].*?|\\S+?) project$",
+      "template": "Не удалось создать проект {1}",
+      "sample": "Failed to create X project"
+    },
+    {
       "id": "ui101",
       "pattern": "^Failed to create ([^a-z\\s].*?|\\S+?)$",
       "template": "Не удалось создать {1}",
@@ -7313,6 +7772,12 @@
       "pattern": "^Sign in to ([^a-z\\s].*?|\\S+?) remotely$",
       "template": "Войти в {1} удалённо",
       "sample": "Sign in to X remotely"
+    },
+    {
+      "id": "w23_",
+      "pattern": "^Sign in to ([^a-z\\s].*?|\\S+?) \\((.+?)\\)$",
+      "template": "Войти в {1} ({2})",
+      "sample": "Sign in to X (X)"
     },
     {
       "id": "ui229",
@@ -9501,6 +9966,392 @@
       "sample": "Required to save: Name, Trigger"
     },
     {
+      "id": "w1____",
+      "pattern": "^([^a-z\\s].*?|\\S+?) is offline$",
+      "template": "{1} не в сети",
+      "sample": "X is offline"
+    },
+    {
+      "id": "w2____",
+      "pattern": "^The ([^a-z\\s].*?|\\S+?) workspace is not running$",
+      "template": "Рабочая область {1} не запущена",
+      "sample": "The X workspace is not running"
+    },
+    {
+      "id": "w3___",
+      "pattern": "^No server is listening on port (.+?) inside the (.+?) workspace\\. Start it, or ask the agent to, then retry\\.$",
+      "template": "В рабочей области {2} ни один сервер не прослушивает порт {1}. Запустите его или попросите об этом агента, затем повторите попытку.",
+      "sample": "No server is listening on port X inside the X workspace. Start it, or ask the agent to, then retry."
+    },
+    {
+      "id": "w4__",
+      "pattern": "^Delete all ([^a-z\\s].*?|\\S+?) data$",
+      "template": "Удалить все данные {1}",
+      "sample": "Delete all X data"
+    },
+    {
+      "id": "w5____",
+      "pattern": "^Permanently delete your (.+?) conversations, projects, scheduled tasks, connected plugins and settings\\. Data in the desktop app and your Google account are not affected\\.$",
+      "template": "Безвозвратно удалите ваши диалоги, проекты, запланированные задачи, подключённые плагины и настройки {1}. Данные в настольном приложении и ваша учётная запись Google не будут затронуты.",
+      "sample": "Permanently delete your X conversations, projects, scheduled tasks, connected plugins and settings. Data in the desktop app and your Google account are not affected."
+    },
+    {
+      "id": "w6____",
+      "pattern": "^Delete All ([^a-z\\s].*?|\\S+?) Data\\?$",
+      "template": "Удалить все данные {1}?",
+      "sample": "Delete All X Data?"
+    },
+    {
+      "id": "w7____",
+      "pattern": "^(.+?) couldn't save this choice\\. Choose an option below instead\\.$",
+      "template": "{1} не удалось сохранить этот выбор. Выберите другой вариант ниже.",
+      "sample": "X couldn't save this choice. Choose an option below instead."
+    },
+    {
+      "id": "w8___",
+      "pattern": "^(.+?) couldn't save this change\\. Try again\\.$",
+      "template": "{1} не удалось сохранить это изменение. Повторите попытку.",
+      "sample": "X couldn't save this change. Try again."
+    },
+    {
+      "id": "w9__",
+      "pattern": "^Last used ([^a-z\\s].*?|\\S+?)$",
+      "template": "Последнее использование: {1}",
+      "sample": "Last used X"
+    },
+    {
+      "id": "w10___",
+      "pattern": "^Permission for ([^a-z\\s].*?|\\S+?)$",
+      "template": "Разрешение для {1}",
+      "sample": "Permission for X"
+    },
+    {
+      "id": "w11___",
+      "pattern": "^Imported ([^a-z\\s].*?|\\S+?) for ([^a-z\\s].*?|\\S+?) from ([^a-z\\s].*?|\\S+?)\\.([^a-z\\s].*?|\\S+?)$",
+      "template": "Импортировано из {3} для {2}: {1}.{4}",
+      "sample": "Imported X for X from X.X"
+    },
+    {
+      "id": "w12___",
+      "pattern": "^Couldn't import cookies for (.+?)\\. Try again\\.$",
+      "template": "Не удалось импортировать файлы cookie для {1}. Повторите попытку.",
+      "sample": "Couldn't import cookies for X. Try again."
+    },
+    {
+      "id": "w13__",
+      "pattern": "^No cookies found for (.+?) in Chrome\\.$",
+      "template": "Файлы cookie для {1} в Chrome не найдены.",
+      "sample": "No cookies found for X in Chrome."
+    },
+    {
+      "id": "w52_",
+      "pattern": "^Could not import cookies for ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "Не удалось импортировать файлы cookie для {1}.",
+      "sample": "Could not import cookies for X."
+    },
+    {
+      "id": "w14__",
+      "pattern": "^([^a-z\\s].*?|\\S+?) cookies for ([^a-z\\s].*?|\\S+?)$",
+      "templates": {
+        "one": "{1} файл cookie для {2}",
+        "few": "{1} файла cookie для {2}",
+        "many": "{1} файлов cookie для {2}",
+        "other": "{1} файлов cookie для {2}"
+      },
+      "sample": "X cookies for X"
+    },
+    {
+      "id": "w15__",
+      "pattern": "^Configure global network secrets and environment variables for your (.+?) environments\\.$",
+      "template": "Настройте глобальные сетевые секреты и переменные среды для ваших сред {1}.",
+      "sample": "Configure global network secrets and environment variables for your X environments."
+    },
+    {
+      "id": "w16__",
+      "pattern": "^Configure global network secrets for your (.+?) environments\\.$",
+      "template": "Настройте глобальные сетевые секреты для ваших сред {1}.",
+      "sample": "Configure global network secrets for your X environments."
+    },
+    {
+      "id": "w17__",
+      "pattern": "^Changes take effect after restarting (.+?)\\.$",
+      "template": "Изменения вступят в силу после перезапуска {1}.",
+      "sample": "Changes take effect after restarting X."
+    },
+    {
+      "id": "w18___",
+      "pattern": "^Saved Gemini API key ending in (.+?)$",
+      "template": "Сохранён ключ API Gemini, оканчивающийся на {1}",
+      "sample": "Saved Gemini API key ending in X"
+    },
+    {
+      "id": "w19__",
+      "pattern": "^([^a-z\\s].*?|\\S+?) banked resets$",
+      "templates": {
+        "one": "{1} накопленный сброс",
+        "few": "{1} накопленных сброса",
+        "many": "{1} накопленных сбросов",
+        "other": "{1} накопленных сбросов"
+      },
+      "sample": "X banked resets"
+    },
+    {
+      "id": "w20__",
+      "pattern": "^· Expires ([^a-z\\s].*?|\\S+?) \\((.+?)d left\\)$",
+      "template": "· Истекает {1} (осталось {2} дн.)",
+      "sample": "· Expires X (Xd left)"
+    },
+    {
+      "id": "w21_",
+      "pattern": "^Configure what the agent can do in local and (.+?) conversations\\.$",
+      "template": "Настройте, что агент может делать в локальных и {1} диалогах.",
+      "sample": "Configure what the agent can do in local and X conversations."
+    },
+    {
+      "id": "w22__",
+      "pattern": "^Controls permissions for (.+?) conversations\\.$",
+      "template": "Управляет разрешениями для диалогов {1}.",
+      "sample": "Controls permissions for X conversations."
+    },
+    {
+      "id": "w24__",
+      "pattern": "^Click again in ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "Нажмите ещё раз через {1}.",
+      "sample": "Click again in X."
+    },
+    {
+      "id": "w25__",
+      "pattern": "^Relaunch ([^a-z\\s].*?|\\S+?) for ([^a-z\\s].*?|\\S+?)$",
+      "template": "Перезапустить {1} для {2}",
+      "sample": "Relaunch X for X"
+    },
+    {
+      "id": "w26__",
+      "pattern": "^Invalid skill folder name \"(.+?)\"\\.$",
+      "template": "Недопустимое имя папки навыка «{1}».",
+      "sample": "Invalid skill folder name \"X\"."
+    },
+    {
+      "id": "w27_",
+      "pattern": "^Trust folders in ([^a-z\\s].*?|\\S+?)\\?$",
+      "template": "Доверять папкам в {1}?",
+      "sample": "Trust folders in X?"
+    },
+    {
+      "id": "w28_",
+      "pattern": "^Use banked reset \\((.+?) left\\)$",
+      "template": "Использовать накопленный сброс (осталось: {1})",
+      "sample": "Use banked reset (X left)"
+    },
+    {
+      "id": "w29_",
+      "pattern": "^([^a-z\\s].*?|\\S+?) agents are busy$",
+      "templates": {
+        "one": "{1} агент занят",
+        "few": "{1} агента заняты",
+        "many": "{1} агентов заняты",
+        "other": "{1} агентов заняты"
+      },
+      "sample": "X agents are busy"
+    },
+    {
+      "id": "w30_",
+      "pattern": "^Show ([^a-z\\s].*?|\\S+?) more$",
+      "template": "Показать ещё {1}",
+      "sample": "Show X more"
+    },
+    {
+      "id": "w31_",
+      "pattern": "^Show ([^a-z\\s].*?|\\S+?) more \\((.+?) remaining\\)$",
+      "template": "Показать ещё {1} (осталось: {2})",
+      "sample": "Show X more (X remaining)"
+    },
+    {
+      "id": "w32_",
+      "pattern": "^Already saved in ([^a-z\\s].*?|\\S+?)$",
+      "template": "Уже сохранено в {1}",
+      "sample": "Already saved in X"
+    },
+    {
+      "id": "w33_",
+      "pattern": "^Always allow (.+?) \\(still asks before deleting or sending\\)$",
+      "template": "Всегда разрешать {1} (перед удалением или отправкой всё равно будет запрос)",
+      "sample": "Always allow X (still asks before deleting or sending)"
+    },
+    {
+      "id": "w34_",
+      "pattern": "^Never allow ([^a-z\\s].*?|\\S+?)$",
+      "template": "Никогда не разрешать {1}",
+      "sample": "Never allow X"
+    },
+    {
+      "id": "w35_",
+      "pattern": "^· verified by ([^a-z\\s].*?|\\S+?)$",
+      "template": "· проверено: {1}",
+      "sample": "· verified by X"
+    },
+    {
+      "id": "w36_",
+      "pattern": "^Verified by ([^a-z\\s].*?|\\S+?)$",
+      "template": "Проверено: {1}",
+      "sample": "Verified by X"
+    },
+    {
+      "id": "w37_",
+      "pattern": "^Screenshot of ([^a-z\\s].*?|\\S+?) in ([^a-z\\s].*?|\\S+?)$",
+      "template": "Снимок экрана {1} в {2}",
+      "sample": "Screenshot of X in X"
+    },
+    {
+      "id": "w38_",
+      "pattern": "^Your connection expired\\. Enter your (.+?) to reconnect\\.$",
+      "template": "Срок действия подключения истёк. Введите {1}, чтобы подключиться снова.",
+      "sample": "Your connection expired. Enter your X to reconnect."
+    },
+    {
+      "id": "w39_",
+      "pattern": "^Enter your (.+?) to connect an account\\.$",
+      "template": "Введите {1}, чтобы подключить учётную запись.",
+      "sample": "Enter your X to connect an account."
+    },
+    {
+      "id": "w40_",
+      "pattern": "^Enter your (.+?) to continue to OAuth sign-in\\.$",
+      "template": "Введите {1}, чтобы перейти ко входу через OAuth.",
+      "sample": "Enter your X to continue to OAuth sign-in."
+    },
+    {
+      "id": "w42_",
+      "pattern": "^Clone from ([^a-z\\s].*?|\\S+?)$",
+      "template": "Клонировать из {1}",
+      "sample": "Clone from X"
+    },
+    {
+      "id": "w43_",
+      "pattern": "^Context window about (.+?)% full, compacted since the last response$",
+      "template": "Контекстное окно заполнено примерно на {1} %, сжато после последнего ответа",
+      "sample": "Context window about X% full, compacted since the last response"
+    },
+    {
+      "id": "w44_",
+      "pattern": "^Context window ([^a-z\\s].*?|\\S+?)% full$",
+      "template": "Контекстное окно заполнено на {1} %",
+      "sample": "Context window X% full"
+    },
+    {
+      "id": "w45_",
+      "pattern": "^([^a-z\\s].*?|\\S+?)% of the context window used$",
+      "template": "Использовано {1} % контекстного окна",
+      "sample": "X% of the context window used"
+    },
+    {
+      "id": "w46_",
+      "pattern": "^Upload ([^a-z\\s].*?|\\S+?) to Remote$",
+      "template": "Загрузить {1} на удалённый сервер",
+      "sample": "Upload X to Remote"
+    },
+    {
+      "id": "w47_",
+      "pattern": "^Upload all local \\((.+?)\\)$",
+      "template": "Загрузить все локальные ({1})",
+      "sample": "Upload all local (X)"
+    },
+    {
+      "id": "w48_",
+      "pattern": "^Connect an account for (.+?) so the agent can run automations while you're offline\\.$",
+      "template": "Подключите учётную запись для {1}, чтобы агент мог запускать автоматизации, пока вы не в сети.",
+      "sample": "Connect an account for X so the agent can run automations while you're offline."
+    },
+    {
+      "id": "w49_",
+      "pattern": "^Stopped (\\d+) agents? · Always-allowed apps unchanged$",
+      "templates": {
+        "one": "Остановлен {1} агент · Всегда разрешённые приложения не изменены",
+        "few": "Остановлены {1} агента · Всегда разрешённые приложения не изменены",
+        "many": "Остановлено {1} агентов · Всегда разрешённые приложения не изменены",
+        "other": "Остановлено {1} агентов · Всегда разрешённые приложения не изменены"
+      },
+      "sample": "Stopped 2 agents · Always-allowed apps unchanged"
+    },
+    {
+      "id": "w50_",
+      "pattern": "^Live tab of ([^a-z\\s].*?|\\S+?)$",
+      "template": "Вкладка {1} в реальном времени",
+      "sample": "Live tab of X"
+    },
+    {
+      "id": "w51_",
+      "pattern": "^Keyboard input for ([^a-z\\s].*?|\\S+?)$",
+      "template": "Ввод с клавиатуры для {1}",
+      "sample": "Keyboard input for X"
+    },
+    {
+      "id": "w53_",
+      "pattern": "^Imported ([^a-z\\s].*?|\\S+?) ([^a-z\\s].*?|\\S+?) from ([^a-z\\s].*?|\\S+?) and reloaded ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "Импортировано {1} {2} из {3}; {4} перезагружено.",
+      "sample": "Imported X X from X and reloaded X."
+    },
+    {
+      "id": "w54_",
+      "pattern": "^Managed by ([^a-z\\s].*?|\\S+?)$",
+      "template": "Под управлением {1}",
+      "sample": "Managed by X"
+    },
+    {
+      "id": "w55_",
+      "pattern": "^Redeemed ([^a-z\\s].*?|\\S+?)! ([^a-z\\s].*?|\\S+?) (?:is|are) back to 100%\\.$",
+      "template": "{1} использовано! {2} снова на 100%.",
+      "sample": "Redeemed X! X is back to 100%."
+    },
+    {
+      "id": "w56_",
+      "pattern": "^Trusted through ([^a-z\\s].*?|\\S+?)$",
+      "template": "Доверие действует до {1}",
+      "sample": "Trusted through X"
+    },
+    {
+      "id": "w57_",
+      "pattern": "^Failed to upload ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "Не удалось загрузить {1}.",
+      "sample": "Failed to upload X."
+    },
+    {
+      "id": "w58_",
+      "pattern": "^Allow stays disabled until (.+?) verifies this app\\. You can wait, retry, or deny\\.$",
+      "template": "Кнопка «Разрешить» останется недоступной, пока {1} не проверит это приложение. Вы можете подождать, повторить попытку или запретить.",
+      "sample": "Allow stays disabled until X verifies this app. You can wait, retry, or deny."
+    },
+    {
+      "id": "w59_",
+      "pattern": "^Couldn’t verify this app with (.+?)\\. Allow stays disabled — retry or deny\\.$",
+      "template": "Не удалось проверить это приложение с помощью {1}. Кнопка «Разрешить» останется недоступной — повторите попытку или запретите.",
+      "sample": "Couldn’t verify this app with X. Allow stays disabled — retry or deny."
+    },
+    {
+      "id": "w60_",
+      "pattern": "^Couldn’t verify this app with (.+?)\\. Allow stays disabled — deny this request\\.$",
+      "template": "Не удалось проверить это приложение с помощью {1}. Кнопка «Разрешить» останется недоступной — запретите этот запрос.",
+      "sample": "Couldn’t verify this app with X. Allow stays disabled — deny this request."
+    },
+    {
+      "id": "w61_",
+      "pattern": "^Your ([^a-z\\s].*?|\\S+?) setting$",
+      "template": "Ваша настройка {1}",
+      "sample": "Your X setting"
+    },
+    {
+      "id": "w62_",
+      "pattern": "^Messaging subagents isn't supported in (.+?) conversations yet\\.$",
+      "template": "Отправка сообщений субагентам пока не поддерживается в {1} диалогах.",
+      "sample": "Messaging subagents isn't supported in X conversations yet."
+    },
+    {
+      "id": "w63_",
+      "pattern": "^Its (.+?) appear when it reconnects\\.$",
+      "template": "Его {1} появятся после повторного подключения.",
+      "sample": "Its X appear when it reconnects."
+    },
+    {
       "id": "s11",
       "pattern": "^Clear(\\s*[^A-Za-z\\s].*?)$",
       "scope": "sentence",
@@ -9939,6 +10790,27 @@
       "template": "Цель{1}",
       "sample": "Target1",
       "scope": "sentence"
+    },
+    {
+      "id": "s173",
+      "pattern": "^([^a-z\\s].*?|\\S+?) available$",
+      "template": "{1} доступно",
+      "sample": "1 available",
+      "scope": "sentence"
+    },
+    {
+      "id": "s181",
+      "pattern": "^([^a-z\\s].*?|\\S+?)% used$",
+      "template": "Использовано {1}%",
+      "sample": "1% used",
+      "scope": "sentence"
+    },
+    {
+      "id": "s182",
+      "pattern": "^([^a-z\\s].*?|\\S+?) of ([^a-z\\s].*?|\\S+?) tokens$",
+      "template": "{1} из {2} токенов",
+      "sample": "1 of 1 tokens",
+      "scope": "sentence"
     }
   ],
   "menu": {
@@ -9968,7 +10840,12 @@
     "Cut": "Вырезать",
     "Copy": "Копировать",
     "Paste": "Вставить",
-    "Select All": "Выбрать всё"
+    "Select All": "Выбрать всё",
+    "Maximize": "Развернуть",
+    "Stop": "Остановить",
+    "Review in Hub": "Проверить в Hub",
+    "Deny && Stop": "Запретить и остановить",
+    "Stop all agents": "Остановить всех агентов"
   },
   "valueMaps": {
     "durationUnit": {
@@ -10065,6 +10942,33 @@
     "requiredAction": {
       "save": "сохранения",
       "create": "создания"
+    },
+    "s_agents": {
+      "remote agents": "удалённые агенты"
+    },
+    "s_agentsLower": {
+      "remote agents": "удалённые агенты"
+    },
+    "s_screenRecording": {
+      "screen recording": "запись экрана"
+    },
+    "s_175_1": {
+      "you have a banked reset": "у вас есть накопленный сброс"
+    },
+    "s_178_1": {
+      "the app": "приложении"
+    },
+    "s_179_1": {
+      "a sensitive action is waiting.": "конфиденциальное действие ожидает выполнения."
+    },
+    "s_179_2": {
+      "the app": "приложение"
+    },
+    "s_project": {
+      "remote project": "удалённый проект"
+    },
+    "s_surfaceLower": {
+      "remote": "удалённых"
     }
   },
   "valueRules": {

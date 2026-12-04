@@ -79,7 +79,8 @@
     "Link",
     "Screenshot",
     "Worker",
-    "Trigger<>"
+    "Trigger<>",
+    "· Offline"
   ],
   "patterns": [
     {
@@ -897,6 +898,128 @@
       "template": "Nascondi non amministratori ({1})",
       "sample": "Hide non-admin (1)",
       "scope": "sentence"
+    },
+    {
+      "id": "s166",
+      "pattern": "^Import cookies from Chrome \\((.+?)\\)$",
+      "template": "Importa i cookie da Chrome ({1})",
+      "sample": "Import cookies from Chrome (1)",
+      "scope": "sentence"
+    },
+    {
+      "id": "s168",
+      "pattern": "^This permanently deletes all of your (Remote Agents) conversations, projects, scheduled tasks, connected plugins and settings, and stops any running (remote agents)\\. It can't be undone\\. Data in the desktop app and your Google account are not affected, and you can keep using (Remote Agents) afterwards\\.$",
+      "template": "Questa azione elimina definitivamente tutte le conversazioni, i progetti, le attività pianificate, i plugin collegati e le impostazioni di {1}, e interrompe tutti i {2} in esecuzione. Non può essere annullata. I dati nell'app desktop e il tuo account Google non vengono modificati e puoi continuare a usare {3} in seguito.",
+      "sample": "This permanently deletes all of your Remote Agents conversations, projects, scheduled tasks, connected plugins and settings, and stops any running remote agents. It can't be undone. Data in the desktop app and your Google account are not affected, and you can keep using Remote Agents afterwards.",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_agents",
+        "2": "s_agentsLower",
+        "3": "s_agents"
+      }
+    },
+    {
+      "id": "s169",
+      "pattern": "^Import selected([^A-Za-z].*?)$",
+      "template": "Importa selezionati{1}",
+      "sample": "Import selected1",
+      "scope": "sentence"
+    },
+    {
+      "id": "s170",
+      "pattern": "^Allow, ask, or block websites the agent can visit in the browser or read directly \\(same list as General → Permissions\\)\\. Browser subagent requires (.+?)\\.$",
+      "template": "Consenti, chiedi conferma o blocca i siti web che l'agente può visitare nel browser o leggere direttamente (lo stesso elenco di Generali → Autorizzazioni). Il subagente del browser richiede {1}.",
+      "sample": "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as General → Permissions). Browser subagent requires 1.",
+      "scope": "sentence"
+    },
+    {
+      "id": "s171",
+      "pattern": "^Configure allowed and denied URLs for the browser subagent \\(invoked with /browser\\)\\. Requires (.+?)\\.$",
+      "template": "Configura gli URL consentiti e negati per il subagente del browser (richiamato con /browser). Richiede {1}.",
+      "sample": "Configure allowed and denied URLs for the browser subagent (invoked with /browser). Requires 1.",
+      "scope": "sentence"
+    },
+    {
+      "id": "s172",
+      "pattern": "^This will restore your <> back to 100% using your (?:soonest-expiring banked reset|banked reset) \\(<>(.+?)\\)\\. You will have <> remaining afterwards\\.$",
+      "template": "Questa azione ripristinerà il tuo <> al 100% usando il ripristino accumulato con scadenza più vicina (<>{1}). In seguito ti resterà <>.",
+      "sample": "This will restore your <> back to 100% using your soonest-expiring banked reset (<>1). You will have <> remaining afterwards.",
+      "scope": "sentence"
+    },
+    {
+      "id": "s174",
+      "pattern": "^Already turned on (Screen Recording)\\?$",
+      "template": "Hai già attivato {1}?",
+      "sample": "Already turned on Screen Recording?",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_screenRecording"
+      }
+    },
+    {
+      "id": "s175",
+      "pattern": "^(You have a banked reset) — use it now to restore 100%\\.$",
+      "template": "{1} — usalo ora per ripristinare al 100%.",
+      "sample": "You have a banked reset — use it now to restore 100%.",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_175_1"
+      }
+    },
+    {
+      "id": "s176",
+      "pattern": "^Always isn't offered for (.+?): it can reach your messages, files or the web\\.$",
+      "template": "L'opzione Sempre non è disponibile per {1}: può accedere ai tuoi messaggi, ai file o al web.",
+      "sample": "Always isn't offered for 1: it can reach your messages, files or the web.",
+      "scope": "sentence"
+    },
+    {
+      "id": "s177",
+      "pattern": "^Confirm before the agent continues([^A-Za-z].*?)$",
+      "template": "Conferma prima che l'agente continui{1}",
+      "sample": "Confirm before the agent continues1",
+      "scope": "sentence"
+    },
+    {
+      "id": "s178",
+      "pattern": "^You're in control — the agent has stopped\\. Finish in (the app), then message the agent if you want it to continue\\.$",
+      "template": "Hai il controllo — l'agente si è fermato. Completa l'operazione in {1}, poi invia un messaggio all'agente se vuoi che continui.",
+      "sample": "You're in control — the agent has stopped. Finish in the app, then message the agent if you want it to continue.",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_178_1"
+      }
+    },
+    {
+      "id": "s179",
+      "pattern": "^(A sensitive action is waiting\\.) Open (the app) to approve or take over\\.$",
+      "template": "{1} Apri {2} per approvare o prendere il controllo.",
+      "sample": "A sensitive action is waiting. Open the app to approve or take over.",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_179_1",
+        "2": "s_179_2"
+      }
+    },
+    {
+      "id": "s180",
+      "pattern": "^New (Remote Project)$",
+      "template": "Nuovo {1}",
+      "sample": "New Remote Project",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_project"
+      }
+    },
+    {
+      "id": "s183",
+      "pattern": "^Error: Artifacts from (remote) conversations are not available here\\.$",
+      "template": "Errore: gli artefatti delle conversazioni {1} non sono disponibili qui.",
+      "sample": "Error: Artifacts from remote conversations are not available here.",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_surfaceLower"
+      }
     },
     {
       "id": "greet1",
@@ -1742,6 +1865,12 @@
       "sample": "Failed to create X."
     },
     {
+      "id": "w41_",
+      "pattern": "^Failed to create ([^a-z\\s].*?|\\S+?) project$",
+      "template": "Impossibile creare il progetto {1}",
+      "sample": "Failed to create X project"
+    },
+    {
       "id": "ui101",
       "pattern": "^Failed to create ([^a-z\\s].*?|\\S+?)$",
       "template": "Impossibile creare {1}",
@@ -2484,6 +2613,12 @@
       "pattern": "^Sign in to ([^a-z\\s].*?|\\S+?) remotely$",
       "template": "Accedi a {1} da remoto",
       "sample": "Sign in to X remotely"
+    },
+    {
+      "id": "w23_",
+      "pattern": "^Sign in to ([^a-z\\s].*?|\\S+?) \\((.+?)\\)$",
+      "template": "Accedi a {1} ({2})",
+      "sample": "Sign in to X (X)"
     },
     {
       "id": "ui229",
@@ -4563,6 +4698,381 @@
       "sample": "Required to save: Name, Trigger"
     },
     {
+      "id": "w1____",
+      "pattern": "^([^a-z\\s].*?|\\S+?) is offline$",
+      "template": "{1} è offline",
+      "sample": "X is offline"
+    },
+    {
+      "id": "w2____",
+      "pattern": "^The ([^a-z\\s].*?|\\S+?) workspace is not running$",
+      "template": "L'area di lavoro {1} non è in esecuzione",
+      "sample": "The X workspace is not running"
+    },
+    {
+      "id": "w3___",
+      "pattern": "^No server is listening on port (.+?) inside the (.+?) workspace\\. Start it, or ask the agent to, then retry\\.$",
+      "template": "Nessun server è in ascolto sulla porta {1} nell'area di lavoro {2}. Avvialo o chiedi all'agente di farlo, quindi riprova.",
+      "sample": "No server is listening on port X inside the X workspace. Start it, or ask the agent to, then retry."
+    },
+    {
+      "id": "w4__",
+      "pattern": "^Delete all ([^a-z\\s].*?|\\S+?) data$",
+      "template": "Elimina tutti i dati di {1}",
+      "sample": "Delete all X data"
+    },
+    {
+      "id": "w5____",
+      "pattern": "^Permanently delete your (.+?) conversations, projects, scheduled tasks, connected plugins and settings\\. Data in the desktop app and your Google account are not affected\\.$",
+      "template": "Elimina definitivamente le conversazioni, i progetti, le attività pianificate, i plugin collegati e le impostazioni di {1}. I dati nell'app desktop e il tuo account Google non vengono modificati.",
+      "sample": "Permanently delete your X conversations, projects, scheduled tasks, connected plugins and settings. Data in the desktop app and your Google account are not affected."
+    },
+    {
+      "id": "w6____",
+      "pattern": "^Delete All ([^a-z\\s].*?|\\S+?) Data\\?$",
+      "template": "Eliminare tutti i dati di {1}?",
+      "sample": "Delete All X Data?"
+    },
+    {
+      "id": "w7____",
+      "pattern": "^(.+?) couldn't save this choice\\. Choose an option below instead\\.$",
+      "template": "{1} non ha potuto salvare questa scelta. Scegli invece un'opzione qui sotto.",
+      "sample": "X couldn't save this choice. Choose an option below instead."
+    },
+    {
+      "id": "w8___",
+      "pattern": "^(.+?) couldn't save this change\\. Try again\\.$",
+      "template": "{1} non ha potuto salvare questa modifica. Riprova.",
+      "sample": "X couldn't save this change. Try again."
+    },
+    {
+      "id": "w9__",
+      "pattern": "^Last used ([^a-z\\s].*?|\\S+?)$",
+      "template": "Ultimo utilizzo: {1}",
+      "sample": "Last used X"
+    },
+    {
+      "id": "w10___",
+      "pattern": "^Permission for ([^a-z\\s].*?|\\S+?)$",
+      "template": "Autorizzazione per {1}",
+      "sample": "Permission for X"
+    },
+    {
+      "id": "w11___",
+      "pattern": "^Imported ([^a-z\\s].*?|\\S+?) for ([^a-z\\s].*?|\\S+?) from ([^a-z\\s].*?|\\S+?)\\.([^a-z\\s].*?|\\S+?)$",
+      "template": "Importato {1} per {2} da {3}.{4}",
+      "sample": "Imported X for X from X.X"
+    },
+    {
+      "id": "w12___",
+      "pattern": "^Couldn't import cookies for (.+?)\\. Try again\\.$",
+      "template": "Impossibile importare i cookie per {1}. Riprova.",
+      "sample": "Couldn't import cookies for X. Try again."
+    },
+    {
+      "id": "w13__",
+      "pattern": "^No cookies found for (.+?) in Chrome\\.$",
+      "template": "Nessun cookie trovato per {1} in Chrome.",
+      "sample": "No cookies found for X in Chrome."
+    },
+    {
+      "id": "w52_",
+      "pattern": "^Could not import cookies for ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "Impossibile importare i cookie per {1}.",
+      "sample": "Could not import cookies for X."
+    },
+    {
+      "id": "w14__",
+      "pattern": "^([^a-z\\s].*?|\\S+?) cookies for ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} cookie per {2}",
+      "sample": "X cookies for X"
+    },
+    {
+      "id": "w15__",
+      "pattern": "^Configure global network secrets and environment variables for your (.+?) environments\\.$",
+      "template": "Configura i segreti di rete globali e le variabili di ambiente per i tuoi ambienti {1}.",
+      "sample": "Configure global network secrets and environment variables for your X environments."
+    },
+    {
+      "id": "w16__",
+      "pattern": "^Configure global network secrets for your (.+?) environments\\.$",
+      "template": "Configura i segreti di rete globali per i tuoi ambienti {1}.",
+      "sample": "Configure global network secrets for your X environments."
+    },
+    {
+      "id": "w17__",
+      "pattern": "^Changes take effect after restarting (.+?)\\.$",
+      "template": "Le modifiche hanno effetto dopo il riavvio di {1}.",
+      "sample": "Changes take effect after restarting X."
+    },
+    {
+      "id": "w18___",
+      "pattern": "^Saved Gemini API key ending in (.+?)$",
+      "template": "Chiave API Gemini che termina con {1} salvata",
+      "sample": "Saved Gemini API key ending in X"
+    },
+    {
+      "id": "w19__",
+      "pattern": "^([^a-z\\s].*?|\\S+?) banked resets$",
+      "templates": {
+        "one": "{1} ripristino accumulato",
+        "other": "{1} ripristini accumulati"
+      },
+      "sample": "X banked resets"
+    },
+    {
+      "id": "w20__",
+      "pattern": "^· Expires ([^a-z\\s].*?|\\S+?) \\((.+?)d left\\)$",
+      "template": "· Scade il {1} ({2} g rimanenti)",
+      "sample": "· Expires X (Xd left)"
+    },
+    {
+      "id": "w21_",
+      "pattern": "^Configure what the agent can do in local and (.+?) conversations\\.$",
+      "template": "Configura ciò che l'agente può fare nelle conversazioni locali e {1}.",
+      "sample": "Configure what the agent can do in local and X conversations."
+    },
+    {
+      "id": "w22__",
+      "pattern": "^Controls permissions for (.+?) conversations\\.$",
+      "template": "Controlla le autorizzazioni per le conversazioni {1}.",
+      "sample": "Controls permissions for X conversations."
+    },
+    {
+      "id": "w24__",
+      "pattern": "^Click again in ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "Fai di nuovo clic tra {1}.",
+      "sample": "Click again in X."
+    },
+    {
+      "id": "w25__",
+      "pattern": "^Relaunch ([^a-z\\s].*?|\\S+?) for ([^a-z\\s].*?|\\S+?)$",
+      "template": "Riavvia {1} per {2}",
+      "sample": "Relaunch X for X"
+    },
+    {
+      "id": "w26__",
+      "pattern": "^Invalid skill folder name \"(.+?)\"\\.$",
+      "template": "Nome cartella competenza non valido: \"{1}\".",
+      "sample": "Invalid skill folder name \"X\"."
+    },
+    {
+      "id": "w27_",
+      "pattern": "^Trust folders in ([^a-z\\s].*?|\\S+?)\\?$",
+      "template": "Considerare attendibili le cartelle in {1}?",
+      "sample": "Trust folders in X?"
+    },
+    {
+      "id": "w28_",
+      "pattern": "^Use banked reset \\((.+?) left\\)$",
+      "template": "Usa ripristino accumulato ({1} rimanenti)",
+      "sample": "Use banked reset (X left)"
+    },
+    {
+      "id": "w29_",
+      "pattern": "^([^a-z\\s].*?|\\S+?) agents are busy$",
+      "templates": {
+        "one": "{1} agente è occupato",
+        "other": "{1} agenti sono occupati"
+      },
+      "sample": "X agents are busy"
+    },
+    {
+      "id": "w30_",
+      "pattern": "^Show ([^a-z\\s].*?|\\S+?) more$",
+      "template": "Mostra altri {1}",
+      "sample": "Show X more"
+    },
+    {
+      "id": "w31_",
+      "pattern": "^Show ([^a-z\\s].*?|\\S+?) more \\((.+?) remaining\\)$",
+      "template": "Mostra altri {1} ({2} rimanenti)",
+      "sample": "Show X more (X remaining)"
+    },
+    {
+      "id": "w32_",
+      "pattern": "^Already saved in ([^a-z\\s].*?|\\S+?)$",
+      "template": "Già salvato in {1}",
+      "sample": "Already saved in X"
+    },
+    {
+      "id": "w33_",
+      "pattern": "^Always allow (.+?) \\(still asks before deleting or sending\\)$",
+      "template": "Consenti sempre {1} (chiede comunque conferma prima di eliminare o inviare)",
+      "sample": "Always allow X (still asks before deleting or sending)"
+    },
+    {
+      "id": "w34_",
+      "pattern": "^Never allow ([^a-z\\s].*?|\\S+?)$",
+      "template": "Non consentire mai {1}",
+      "sample": "Never allow X"
+    },
+    {
+      "id": "w35_",
+      "pattern": "^· verified by ([^a-z\\s].*?|\\S+?)$",
+      "template": "· verificato da {1}",
+      "sample": "· verified by X"
+    },
+    {
+      "id": "w36_",
+      "pattern": "^Verified by ([^a-z\\s].*?|\\S+?)$",
+      "template": "Verificato da {1}",
+      "sample": "Verified by X"
+    },
+    {
+      "id": "w37_",
+      "pattern": "^Screenshot of ([^a-z\\s].*?|\\S+?) in ([^a-z\\s].*?|\\S+?)$",
+      "template": "Screenshot di {1} in {2}",
+      "sample": "Screenshot of X in X"
+    },
+    {
+      "id": "w38_",
+      "pattern": "^Your connection expired\\. Enter your (.+?) to reconnect\\.$",
+      "template": "La tua connessione è scaduta. Inserisci {1} per riconnetterti.",
+      "sample": "Your connection expired. Enter your X to reconnect."
+    },
+    {
+      "id": "w39_",
+      "pattern": "^Enter your (.+?) to connect an account\\.$",
+      "template": "Inserisci {1} per connettere un account.",
+      "sample": "Enter your X to connect an account."
+    },
+    {
+      "id": "w40_",
+      "pattern": "^Enter your (.+?) to continue to OAuth sign-in\\.$",
+      "template": "Inserisci {1} per continuare l'accesso OAuth.",
+      "sample": "Enter your X to continue to OAuth sign-in."
+    },
+    {
+      "id": "w42_",
+      "pattern": "^Clone from ([^a-z\\s].*?|\\S+?)$",
+      "template": "Clona da {1}",
+      "sample": "Clone from X"
+    },
+    {
+      "id": "w43_",
+      "pattern": "^Context window about (.+?)% full, compacted since the last response$",
+      "template": "Finestra di contesto piena per circa il {1}%, compattata dall'ultima risposta",
+      "sample": "Context window about X% full, compacted since the last response"
+    },
+    {
+      "id": "w44_",
+      "pattern": "^Context window ([^a-z\\s].*?|\\S+?)% full$",
+      "template": "Finestra di contesto piena al {1}%",
+      "sample": "Context window X% full"
+    },
+    {
+      "id": "w45_",
+      "pattern": "^([^a-z\\s].*?|\\S+?)% of the context window used$",
+      "template": "{1}% della finestra di contesto utilizzata",
+      "sample": "X% of the context window used"
+    },
+    {
+      "id": "w46_",
+      "pattern": "^Upload ([^a-z\\s].*?|\\S+?) to Remote$",
+      "template": "Carica {1} su Remoto",
+      "sample": "Upload X to Remote"
+    },
+    {
+      "id": "w47_",
+      "pattern": "^Upload all local \\((.+?)\\)$",
+      "template": "Carica tutti gli elementi locali ({1})",
+      "sample": "Upload all local (X)"
+    },
+    {
+      "id": "w48_",
+      "pattern": "^Connect an account for (.+?) so the agent can run automations while you're offline\\.$",
+      "template": "Connetti un account per {1} affinché l'agente possa eseguire automazioni mentre sei offline.",
+      "sample": "Connect an account for X so the agent can run automations while you're offline."
+    },
+    {
+      "id": "w49_",
+      "pattern": "^Stopped (\\d+) agents? · Always-allowed apps unchanged$",
+      "templates": {
+        "one": "{1} agente arrestato · App sempre consentite invariate",
+        "other": "{1} agenti arrestati · App sempre consentite invariate"
+      },
+      "sample": "Stopped 2 agents · Always-allowed apps unchanged"
+    },
+    {
+      "id": "w50_",
+      "pattern": "^Live tab of ([^a-z\\s].*?|\\S+?)$",
+      "template": "Scheda live di {1}",
+      "sample": "Live tab of X"
+    },
+    {
+      "id": "w51_",
+      "pattern": "^Keyboard input for ([^a-z\\s].*?|\\S+?)$",
+      "template": "Input da tastiera per {1}",
+      "sample": "Keyboard input for X"
+    },
+    {
+      "id": "w53_",
+      "pattern": "^Imported ([^a-z\\s].*?|\\S+?) ([^a-z\\s].*?|\\S+?) from ([^a-z\\s].*?|\\S+?) and reloaded ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "Importati {1} {2} da {3} e ricaricato {4}.",
+      "sample": "Imported X X from X and reloaded X."
+    },
+    {
+      "id": "w54_",
+      "pattern": "^Managed by ([^a-z\\s].*?|\\S+?)$",
+      "template": "Gestito da {1}",
+      "sample": "Managed by X"
+    },
+    {
+      "id": "w55_",
+      "pattern": "^Redeemed ([^a-z\\s].*?|\\S+?)! ([^a-z\\s].*?|\\S+?) (?:is|are) back to 100%\\.$",
+      "template": "{1} riscattato! {2} è tornato al 100%.",
+      "sample": "Redeemed X! X is back to 100%."
+    },
+    {
+      "id": "w56_",
+      "pattern": "^Trusted through ([^a-z\\s].*?|\\S+?)$",
+      "template": "Attendibile fino a {1}",
+      "sample": "Trusted through X"
+    },
+    {
+      "id": "w57_",
+      "pattern": "^Failed to upload ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "Impossibile caricare {1}.",
+      "sample": "Failed to upload X."
+    },
+    {
+      "id": "w58_",
+      "pattern": "^Allow stays disabled until (.+?) verifies this app\\. You can wait, retry, or deny\\.$",
+      "template": "Consenti rimane disabilitato finché {1} non verifica questa app. Puoi attendere, riprovare o negare.",
+      "sample": "Allow stays disabled until X verifies this app. You can wait, retry, or deny."
+    },
+    {
+      "id": "w59_",
+      "pattern": "^Couldn’t verify this app with (.+?)\\. Allow stays disabled — retry or deny\\.$",
+      "template": "Impossibile verificare questa app con {1}. Consenti rimane disabilitato: riprova o nega.",
+      "sample": "Couldn’t verify this app with X. Allow stays disabled — retry or deny."
+    },
+    {
+      "id": "w60_",
+      "pattern": "^Couldn’t verify this app with (.+?)\\. Allow stays disabled — deny this request\\.$",
+      "template": "Impossibile verificare questa app con {1}. Consenti rimane disabilitato: nega questa richiesta.",
+      "sample": "Couldn’t verify this app with X. Allow stays disabled — deny this request."
+    },
+    {
+      "id": "w61_",
+      "pattern": "^Your ([^a-z\\s].*?|\\S+?) setting$",
+      "template": "La tua impostazione {1}",
+      "sample": "Your X setting"
+    },
+    {
+      "id": "w62_",
+      "pattern": "^Messaging subagents isn't supported in (.+?) conversations yet\\.$",
+      "template": "L'invio di messaggi ai subagenti non è ancora supportato nelle conversazioni {1}.",
+      "sample": "Messaging subagents isn't supported in X conversations yet."
+    },
+    {
+      "id": "w63_",
+      "pattern": "^Its (.+?) appear when it reconnects\\.$",
+      "template": "I relativi {1} appariranno al momento della riconnessione.",
+      "sample": "Its X appear when it reconnects."
+    },
+    {
       "id": "s11",
       "pattern": "^Clear(\\s*[^A-Za-z\\s].*?)$",
       "template": "Cancella{1}",
@@ -4979,6 +5489,30 @@
       "template": "Destinazione{1}",
       "sample": "Target1",
       "scope": "sentence"
+    },
+    {
+      "id": "s173",
+      "pattern": "^([^a-z\\s].*?|\\S+?) available$",
+      "templates": {
+        "one": "{1} disponibile",
+        "other": "{1} disponibili"
+      },
+      "sample": "1 available",
+      "scope": "sentence"
+    },
+    {
+      "id": "s181",
+      "pattern": "^([^a-z\\s].*?|\\S+?)% used$",
+      "template": "{1}% utilizzato",
+      "sample": "1% used",
+      "scope": "sentence"
+    },
+    {
+      "id": "s182",
+      "pattern": "^([^a-z\\s].*?|\\S+?) of ([^a-z\\s].*?|\\S+?) tokens$",
+      "template": "{1} di {2} token",
+      "sample": "1 of 1 tokens",
+      "scope": "sentence"
     }
   ],
   "valueMaps": {
@@ -5048,6 +5582,33 @@
     "requiredAction": {
       "save": "salvare",
       "create": "creare"
+    },
+    "s_agents": {
+      "remote agents": "agenti remoti"
+    },
+    "s_agentsLower": {
+      "remote agents": "agenti remoti"
+    },
+    "s_screenRecording": {
+      "screen recording": "registrazione dello schermo"
+    },
+    "s_175_1": {
+      "you have a banked reset": "hai un ripristino accumulato"
+    },
+    "s_178_1": {
+      "the app": "l'app"
+    },
+    "s_179_1": {
+      "a sensitive action is waiting.": "un'azione sensibile è in attesa."
+    },
+    "s_179_2": {
+      "the app": "l'app"
+    },
+    "s_project": {
+      "remote project": "progetto remoto"
+    },
+    "s_surfaceLower": {
+      "remote": "remote"
     }
   },
   "valueRules": {
@@ -5123,7 +5684,12 @@
     "Cut": "Taglia",
     "Copy": "Copia",
     "Paste": "Incolla",
-    "Select All": "Seleziona tutto"
+    "Select All": "Seleziona tutto",
+    "Maximize": "Ingrandisci",
+    "Stop": "Interrompi",
+    "Review in Hub": "Rivedi in Hub",
+    "Deny && Stop": "Nega e interrompi",
+    "Stop all agents": "Interrompi tutti gli agenti"
   },
   "dialogs": {
     "Confirm Quit": "Conferma uscita",
@@ -5261,7 +5827,11 @@
     "Question from {0}": "Domanda da {0}",
     "Verification code for {0}": "Codice di verifica per {0}",
     "Password for {0}": "Password per {0}",
-    "PIN for {0}": "PIN per {0}"
+    "PIN for {0}": "PIN per {0}",
+    "{0} · Needs confirmation": "{0} · Conferma richiesta",
+    "{0} · Needs permission": "{0} · Autorizzazione richiesta",
+    "{0} · You're in control": "{0} · Hai il controllo",
+    "{0} · Working": "{0} · In corso"
   },
   "text": {
     "Run": "Esegui",
@@ -9944,6 +10514,333 @@
     "<>Required": "<>Obbligatorio",
     "Instructions<>": "Istruzioni<>",
     "Trigger<>": "Trigger<>",
-    "When should it run?<>": "Quando deve essere eseguito?<>"
+    "When should it run?<>": "Quando deve essere eseguito?<>",
+    "Approved Sites": "Siti approvati",
+    "Trust": "Considera attendibile",
+    "Hide Seasonal Touches": "Nascondi effetti stagionali",
+    "Open to review and confirm": "Apri per rivedere e confermare",
+    "Chrome profile": "Profilo Chrome",
+    "Chrome blocked cookie access while running. Open": "Chrome ha bloccato l'accesso ai cookie durante l'esecuzione. Apri",
+    "in Chrome, turn on remote debugging, then try again.": "in Chrome, attiva il debug remoto e riprova.",
+    "This app is blocked for computer use.": "Questa app è bloccata per l'uso del computer.",
+    "Gemini API Key": "Chiave API Gemini",
+    "Delete key": "Elimina chiave",
+    "Gemini limits": "Limiti Gemini",
+    "Delivered to agent": "Consegnato all'agente",
+    "This project is in Restricted Mode because it contains an untrusted folder. Customizations from this project (MCP servers, hooks, agents, plugins, environment variables) are blocked until all of its folders are trusted.": "Questo progetto è in Modalità con restrizioni perché contiene una cartella non attendibile. Le personalizzazioni di questo progetto (server MCP, hook, agenti, plugin, variabili di ambiente) sono bloccate finché tutte le relative cartelle non saranno considerate attendibili.",
+    "the app": "l'app",
+    "Available Locally": "Disponibile in locale",
+    "Available in Remote": "Disponibile in remoto",
+    "Add Skill": "Aggiungi competenza",
+    "· Offline": "· Offline",
+    "Runs in": "Eseguito in",
+    "The page shows here once the agent opens one.": "La pagina viene mostrata qui non appena l'agente ne apre una.",
+    "Gemini API key status is unavailable.": "Lo stato della chiave API Gemini non è disponibile.",
+    "Sensitive action confirmation": "Conferma azione sensibile",
+    "Computer app access": "Accesso alle app del computer",
+    "Workspace Trust is not available": "L'attendibilità dell'area di lavoro non è disponibile",
+    "You can open its conversations when it reconnects.": "Potrai aprire le relative conversazioni quando si riconnetterà.",
+    "This conversation isn't available here right now.": "Questa conversazione non è disponibile qui al momento.",
+    "Permission was denied. Allow microphone access in your browser or system settings and try again.": "Autorizzazione negata. Consenti l'accesso al microfono nelle impostazioni del browser o di sistema e riprova.",
+    "No microphone was found. Connect or enable an audio input device and try again.": "Nessun microfono trovato. Collega o abilita un dispositivo di input audio e riprova.",
+    "Could not access your microphone. Make sure no other app is using it and try again.": "Impossibile accedere al microfono. Assicurati che nessun'altra app lo stia utilizzando e riprova.",
+    "Your sign-in session expired. Sign in again to use voice dictation.": "La sessione di accesso è scaduta. Accedi di nuovo per usare la dettatura vocale.",
+    "Voice dictation is temporarily busy or another session is active. Close other dictation sessions or try again in a moment.": "La dettatura vocale è temporaneamente occupata o è attiva un'altra sessione. Chiudi le altre sessioni di dettatura o riprova tra poco.",
+    "Voice dictation is unavailable right now. Check your permissions or try again later.": "La dettatura vocale non è disponibile al momento. Controlla le autorizzazioni o riprova più tardi.",
+    "Voice dictation timed out. Please try again.": "Timeout della dettatura vocale. Riprova.",
+    "Voice dictation lost connection. Check your network and try again.": "Connessione alla dettatura vocale persa. Controlla la rete e riprova.",
+    "Voice dictation failed. Please try again.": "Dettatura vocale non riuscita. Riprova.",
+    "Finalizing transcription…": "Finalizzazione della trascrizione…",
+    "Finalizing…": "Finalizzazione…",
+    "Dismiss voice dictation error": "Ignora errore di dettatura vocale",
+    "Send after the current tool call.": "Invia dopo la chiamata allo strumento corrente.",
+    "Hide name and email": "Nascondi nome ed email",
+    "Hide your name, email, and profile photo from the greeting, settings, and feedback screens.": "Nascondi il tuo nome, l'indirizzo email e la foto del profilo nelle schermate di benvenuto, impostazioni e feedback.",
+    "Sign in directly on Google.": "Accedi direttamente su Google.",
+    "Checking Chrome profiles...": "Controllo dei profili Chrome in corso...",
+    "Import cookies from Chrome (": "Importa cookie da Chrome (",
+    "Copied Chrome remote debugging link": "Link per il debug remoto di Chrome copiato",
+    "Copy Chrome remote debugging link": "Copia link per il debug remoto di Chrome",
+    "This permanently deletes all of your": "Questa azione elimina definitivamente tutti i tuoi",
+    "conversations, projects, scheduled tasks, connected plugins and settings, and stops any running": "conversazioni, progetti, attività pianificate, plugin connessi e impostazioni, e interrompe qualsiasi",
+    ". It can't be undone. Data in the desktop app and your Google account are not affected, and you can keep using": ". L'operazione non può essere annullata. I dati nell'app desktop e il tuo account Google non sono interessati e puoi continuare a usare",
+    "Hidden": "Nascosto",
+    "Take a moment to read the request, then choose again.": "Prenditi un momento per leggere la richiesta, poi scegli di nuovo.",
+    "Click the button in this window to choose.": "Fai clic sul pulsante in questa finestra per scegliere.",
+    "Always isn't available for this app. Allow it for this task or conversation instead.": "L'opzione \"Sempre\" non è disponibile per questa app. Consentila invece per questa attività o conversazione.",
+    "Couldn't save this choice. Choose an option below instead.": "Impossibile salvare questa scelta. Scegli invece un'opzione qui sotto.",
+    "Choose again.": "Scegli di nuovo.",
+    "Click in this window, then choose again.": "Fai clic in questa finestra, poi scegli di nuovo.",
+    "Always isn't available for this app.": "L'opzione \"Sempre\" non è disponibile per questa app.",
+    "Too many apps are set. Remove one first.": "Sono impostate troppe app. Rimuovine prima una.",
+    "Couldn't save this change. Try again.": "Impossibile salvare questa modifica. Riprova.",
+    "Always": "Sempre",
+    "Never used": "Mai usato",
+    "Computer use: app permissions": "Uso del computer: autorizzazioni app",
+    "Revoke all Always": "Revoca tutti i \"Sempre\"",
+    "App permissions were reset: every app asks again.": "Le autorizzazioni delle app sono state reimpostate: ogni app chiederà di nuovo.",
+    "App permissions are unavailable right now.": "Le autorizzazioni delle app non sono disponibili al momento.",
+    "No apps are set to Always or Never. Choose one when the agent asks to control an app.": "Nessuna app è impostata su \"Sempre\" o \"Mai\". Scegli un'opzione quando l'agente chiede di controllare un'app.",
+    "Wildcard (*) sites are not supported. Enter a specific site like example.com.": "I siti con carattere jolly (*) non sono supportati. Inserisci un sito specifico come example.com.",
+    "One list for all websites the agent can visit or read. Accessible from both General → Permissions and Browser.": "Un unico elenco per tutti i siti web che l'agente può visitare o leggere. Accessibile sia da Generali → Autorizzazioni sia da Browser.",
+    "Site Access": "Accesso ai siti",
+    "Websites allowed, asked, or blocked for the agent. Clicking \"Always allow\" on a prompt adds the site here.": "Siti web consentiti, con richiesta di conferma o bloccati per l'agente. Facendo clic su \"Consenti sempre\" in una richiesta, il sito viene aggiunto qui.",
+    "Browser File Downloads": "Download di file dal browser",
+    "Allow or block sites from saving files to your computer through the built-in browser.": "Consenti o blocca il salvataggio di file sul computer da parte dei siti tramite il browser integrato.",
+    "Opened from": "Aperto da",
+    "— edits here update the single shared list.": "— le modifiche qui aggiornano l'unico elenco condiviso.",
+    "No cookies found for the selected sites in Chrome.": "Nessun cookie trovato in Chrome per i siti selezionati.",
+    "Chrome blocked cookie access while running. Open chrome://inspect/#remote-debugging in Chrome, turn on remote debugging, then try again.": "Chrome ha bloccato l'accesso ai cookie mentre è in esecuzione. Apri chrome://inspect/#remote-debugging in Chrome, attiva il debug remoto e riprova.",
+    "No local Chrome profile available. Managed and work profiles are excluded.": "Nessun profilo locale di Chrome disponibile. I profili gestiti e di lavoro sono esclusi.",
+    "No sites have cookies in this Chrome profile.": "Nessun sito contiene cookie in questo profilo Chrome.",
+    "Couldn't load Chrome profiles.": "Impossibile caricare i profili Chrome.",
+    "Couldn't load Chrome sites.": "Impossibile caricare i siti Chrome.",
+    "Sites in Chrome": "Siti in Chrome",
+    "Choose sites to sign into using your Chrome sessions. Nothing is selected until you choose it.": "Scegli i siti a cui accedere usando le tue sessioni di Chrome. Non viene selezionato nulla finché non scegli.",
+    "Search Chrome sites": "Cerca siti di Chrome",
+    "Import from Chrome": "Importa da Chrome",
+    "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as General → Permissions). Browser subagent requires": "Consenti, chiedi conferma o blocca i siti web che l'agente può visitare nel browser o leggere direttamente (stesso elenco di Generali → Autorizzazioni). Il subagente del browser richiede",
+    "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as General → Permissions). Browser subagent runs in the built-in browser, so no separate browser install is needed.": "Consenti, chiedi conferma o blocca i siti web che l'agente può visitare nel browser o leggere direttamente (stesso elenco di Generali → Autorizzazioni). Il subagente del browser viene eseguito nel browser integrato, quindi non è necessaria alcuna installazione separata del browser.",
+    "Never exposed inside your environment. The proxy injects this secret only on requests to allowed hosts.": "Non viene mai esposto nel tuo ambiente. Il proxy inserisce questo segreto solo nelle richieste verso host consentiti.",
+    "At least one host is required (comma-separated). Leaving this empty does not allow all hosts.": "È richiesto almeno un host (separati da virgola). Lasciare questo campo vuoto non consente tutti gli host.",
+    "Your environment gets a fake placeholder value under this name. The proxy swaps in the real secret only on requests to allowed hosts.": "Il tuo ambiente riceve un valore segnaposto fittizio con questo nome. Il proxy lo sostituisce con il segreto reale solo nelle richieste verso host consentiti.",
+    "Never exposed inside your environment. Injected by the proxy only on requests to allowed hosts.": "Non viene mai esposto nel tuo ambiente. Inserito dal proxy solo nelle richieste verso host consentiti.",
+    "Electron (Gemini App, Browser Enabled)": "Electron (app Gemini, browser abilitato)",
+    "Send feedback with your account": "Invia feedback con il tuo account",
+    "your Google AI Studio key": "la tua chiave Google AI Studio",
+    "API Keys": "Chiavi API",
+    "to use Gemini models at API pricing for chats on this computer.": "per usare i modelli Gemini alle tariffe API per le chat su questo computer.",
+    "Saved Gemini API key": "Chiave API Gemini salvata",
+    "Gemini API key": "Chiave API Gemini",
+    "Enter API key": "Inserisci chiave API",
+    "Hide API key": "Nascondi chiave API",
+    "Show API key": "Mostra chiave API",
+    "1 banked reset": "1 ripristino accumulato",
+    "Gemini quota reset": "Ripristino della quota Gemini",
+    "Reset Gemini usage": "Ripristina utilizzo di Gemini",
+    "no banked resets": "nessun ripristino accumulato",
+    "This will restore your": "Questo ripristinerà il tuo",
+    "back to 100% using your": "al 100% usando il tuo",
+    "banked reset": "ripristino accumulato",
+    "). You will have": "). Avrai",
+    "remaining afterwards.": "rimanente dopo.",
+    "You still have at least 20% quota remaining. Unused quota won't carry over.": "Hai ancora almeno il 20% di quota rimanente. La quota inutilizzata non viene riportata.",
+    "Banked Resets": "Ripristini accumulati",
+    "Refill your Gemini limits to 100%. The soonest-expiring reset is used first.": "Ricarica i tuoi limiti Gemini al 100%. Viene usato per primo il ripristino con la scadenza più vicina.",
+    "Covered by Banked Resets": "Coperto dai ripristini accumulati",
+    "Configure the websites the agent can visit or read.": "Configura i siti web che l'agente può visitare o leggere.",
+    "Couldn't trust this folder.": "Impossibile considerare attendibile questa cartella.",
+    "Couldn't untrust this folder.": "Impossibile rimuovere l'attendibilità di questa cartella.",
+    "Trusted (inherited)": "Attendibile (ereditato)",
+    "Trusted": "Attendibile",
+    "Not trusted": "Non attendibile",
+    "Untrust": "Rimuovi attendibilità",
+    "Add your Google AI Studio key to use Gemini models at API pricing for chats on this computer.": "Aggiungi la tua chiave Google AI Studio per usare i modelli Gemini alle tariffe API nelle chat su questo computer.",
+    "Queued for delivery to the agent": "In coda per l'invio all'agente",
+    "Queued": "In coda",
+    "Message delivery failed": "Invio del messaggio non riuscito",
+    "Retrying…": "Nuovo tentativo…",
+    "Take a moment to review, then try again.": "Prenditi un momento per rivedere, poi riprova.",
+    "Click again in the app.": "Fai di nuovo clic nell'app.",
+    "This action can't be approved here. Take over or deny.": "Questa azione non può essere approvata qui. Prendi il controllo o nega.",
+    "Already answered — nothing was performed.": "Già risposto: non è stata eseguita alcuna azione.",
+    "Skill folder name cannot be empty.": "Il nome della cartella della competenza non può essere vuoto.",
+    "Trusting a folder also allows customizations in its parent folders, up to the root of its repository.": "Considerare attendibile una cartella consente anche le personalizzazioni nelle cartelle padre, fino alla radice del repository.",
+    "Trusting applies from your next message.": "L'attendibilità si applica dal tuo prossimo messaggio.",
+    "Untrusted folders": "Cartelle non attendibili",
+    "Stay restricted": "Mantieni limitato",
+    "You have": "Hai",
+    "You have a banked reset": "Hai un ripristino salvato",
+    "— use it now to restore 100%.": "— usalo ora per ripristinare al 100%.",
+    "Gemini quota restored to 100%!": "Quota Gemini ripristinata al 100%!",
+    "Your banked reset was applied. You can continue your conversation immediately.": "Il tuo ripristino salvato è stato applicato. Puoi continuare subito la tua conversazione.",
+    "Personal Agents": "Agenti personali",
+    "Team Agents": "Agenti del team",
+    "Waiting for you to confirm a sensitive action": "In attesa della tua conferma per un'azione sensibile",
+    "Waiting for you to approve computer app access": "In attesa della tua approvazione per l'accesso alle app del computer",
+    "Could not load the plugin panel.": "Impossibile caricare il pannello del plugin.",
+    "AI Credits are used when you've exceeded your model quota.": "I crediti IA vengono usati quando superi la quota del modello.",
+    "Misheard me": "Non mi ha sentito bene",
+    "Made things up": "Ha inventato cose",
+    "Too wordy": "Troppo prolisso",
+    "Too slow": "Troppo lento",
+    "Didn't do it": "Non l'ha fatto",
+    "Call dropped": "Chiamata interrotta",
+    "Cut me off": "Mi ha interrotto",
+    "Got it done": "Ha completato il compito",
+    "Clear answers": "Risposte chiare",
+    "Understood me": "Mi ha capito",
+    "Accurate": "Accurato",
+    "Natural voice": "Voce naturale",
+    "Fast replies": "Risposte rapide",
+    "Thanks for the feedback": "Grazie per il feedback",
+    "Rate call": "Valuta chiamata",
+    "Good voice call": "Buona chiamata vocale",
+    "Bad voice call": "Chiamata vocale scadente",
+    "What did you like? Select any that apply (optional).": "Cosa ti è piaciuto? Seleziona tutte le opzioni pertinenti (facoltativo).",
+    "What was off? Select any that apply (optional).": "Cosa non ha funzionato? Seleziona tutte le opzioni pertinenti (facoltativo).",
+    "Additional voice call feedback": "Feedback aggiuntivo sulla chiamata vocale",
+    "What did you like about this call? (optional)": "Cosa ti è piaciuto di questa chiamata? (facoltativo)",
+    "Tell us anything else here (optional)": "Dicci qualsiasi altra cosa qui (facoltativo)",
+    "Choice already saved": "Scelta già salvata",
+    "Checking app identity…": "Verifica dell'identità dell'app…",
+    "App identity check is taking longer than expected": "La verifica dell'identità dell'app sta richiedendo più tempo del previsto",
+    "Could not verify app identity": "Impossibile verificare l'identità dell'app",
+    "Always isn't offered for": "\"Sempre\" non è disponibile per",
+    ": it can reach your messages, files or the web.": ": può accedere ai tuoi messaggi, ai file o al web.",
+    "· verified": "· verificata",
+    "· identity not verified": "· identità non verificata",
+    "Confirm before the agent continues": "Conferma prima che l'agente continui",
+    "You're in control — the agent has stopped. Finish in": "Hai tu il controllo: l'agente si è fermato. Completa l'operazione in",
+    ", then message the agent if you want it to continue.": ", poi invia un messaggio all'agente se vuoi che continui.",
+    "Loading what the agent wants to do…": "Caricamento di ciò che l'agente vuole fare…",
+    "This request is no longer available.": "Questa richiesta non è più disponibile.",
+    "A sensitive action is waiting.": "È in attesa un'azione sensibile.",
+    "to approve or take over.": "per approvare o prendere il controllo.",
+    "Agent's description (not verified)": "Descrizione dell'agente (non verificata)",
+    "Approve isn’t available: type this yourself.": "\"Approva\" non è disponibile: digitalo tu stesso.",
+    "Approve isn’t available for this action.": "\"Approva\" non è disponibile per questa azione.",
+    "Approve isn’t available: there is no screenshot of the target.": "\"Approva\" non è disponibile: non c'è alcuno screenshot della destinazione.",
+    "Take over myself": "Prendi il controllo",
+    "Deny & Stop": "Nega e interrompi",
+    "Verified": "Verificato",
+    "Action": "Azione",
+    "Element": "Elemento",
+    "Text to type": "Testo da digitare",
+    "Text to send": "Testo da inviare",
+    "To": "A",
+    "Site": "Sito",
+    "server hostname": "nome host del server",
+    "server URL": "URL del server",
+    "If your server requires an OAuth redirect URI, register:": "Se il tuo server richiede un URI di reindirizzamento OAuth, registra:",
+    "Copy OAuth redirect URI": "Copia URI di reindirizzamento OAuth",
+    "Your sign-in page was opened in a new browser tab. If your browser blocked the popup, open it directly below.": "La pagina di accesso è stata aperta in una nuova scheda del browser. Se il browser ha bloccato il popup, aprila direttamente qui sotto.",
+    "Open sign-in page": "Apri la pagina di accesso",
+    "Continue to Sign In": "Continua per accedere",
+    "Send feedback or report a problem.": "Invia feedback o segnala un problema.",
+    "Could not load plugin panels.": "Impossibile caricare i pannelli dei plugin.",
+    "Plugin panel is unavailable.": "Il pannello del plugin non è disponibile.",
+    "Could not start the plugin panel.": "Impossibile avviare il pannello del plugin.",
+    "Plugin panel is stopped.": "Il pannello del plugin è stato arrestato.",
+    "Could not load plugin panels": "Impossibile caricare i pannelli dei plugin",
+    "Waiting to confirm a sensitive action": "In attesa di conferma per un'azione sensibile",
+    "Waiting for computer app access approval": "In attesa di approvazione per l'accesso alle app del computer",
+    "Context Window": "Finestra di contesto",
+    "% used": "% utilizzato",
+    "Instructions and tools": "Istruzioni e strumenti",
+    "Free": "Libero",
+    "This project is in Restricted Mode": "Questo progetto è in modalità con restrizioni",
+    "Couldn't trust this project. Try again.": "Impossibile considerare attendibile questo progetto. Riprova.",
+    "Using your Gemini API key": "Utilizzo della tua chiave API Gemini",
+    "Manage API Key": "Gestisci chiave API",
+    "Hide snow": "Nascondi neve",
+    "Voice dictation error": "Errore di dettatura vocale",
+    "Feedback is not available here": "Il feedback non è disponibile qui",
+    "This removes it from your remote personal skills.": "Questa operazione la rimuove dalle tue competenze personali remote.",
+    "This removes it from your config directory.": "Questa operazione la rimuove dalla tua directory di configurazione.",
+    "Re-upload the folder if you want it back.": "Carica nuovamente la cartella se desideri ripristinarla.",
+    "Replace Skill": "Sostituisci competenza",
+    "A personal skill named": "Una competenza personale chiamata",
+    "already exists. Replace it with the selected folder?": "esiste già. Sostituirla con la cartella selezionata?",
+    "Upload to Remote": "Carica su remoto",
+    "Upload": "Carica",
+    "Uploading": "Caricamento in corso",
+    "Added customizations are available in new conversations": "Le personalizzazioni aggiunte sono disponibili nelle nuove conversazioni",
+    "Sign in to an app once and your agent can use it on any device. Newly connected apps are available in new conversations. Open an app to see the account it uses or to disconnect it.": "Accedi a un'app una volta e il tuo agente potrà usarla su qualsiasi dispositivo. Le app appena connesse sono disponibili nelle nuove conversazioni. Apri un'app per vedere l'account che utilizza o per disconnetterla.",
+    "Error: Artifacts from": "Errore: gli artefatti delle conversazioni",
+    "conversations are not available here.": "non sono disponibili qui.",
+    "Same conversation each run": "Stessa conversazione a ogni esecuzione",
+    "New conversation each run": "Nuova conversazione a ogni esecuzione",
+    "Change conversation": "Cambia conversazione",
+    "in the same conversation": "nella stessa conversazione",
+    "on this computer": "su questo computer",
+    "Each run continues this automation’s latest unarchived conversation, or starts one if there is none.": "Ogni esecuzione continua l'ultima conversazione non archiviata di questa automazione o ne avvia una nuova se non ce n'è alcuna.",
+    "No command.": "Nessun comando.",
+    "Connect an account so the agent can run automations while you're offline.": "Collega un account affinché l'agente possa eseguire automazioni mentre sei offline.",
+    "Someone else is controlling this tab.": "Qualcun altro sta controllando questa scheda.",
+    "Control went back to the agent: no input for two minutes.": "Il controllo è tornato all'agente: nessun input per due minuti.",
+    "Control went back to the agent: the time limit was reached.": "Il controllo è tornato all'agente: limite di tempo raggiunto.",
+    "The tab was closed.": "La scheda è stata chiusa.",
+    "Take control": "Prendi il controllo",
+    "Browser agents": "Agenti del browser",
+    "The browser was restarted. Pages that were open, text typed into them and sign-ins from before are gone.": "Il browser è stato riavviato. Le pagine aperte, il testo digitato e gli accessi precedenti non ci sono più.",
+    "Starting the browser…": "Avvio del browser…",
+    "Live browser": "Browser live",
+    "Seasonal touches": "Tocchi stagionali",
+    "Small holiday details through Jan 1": "Piccoli dettagli festivi fino al 1° gennaio",
+    "Update required": "Aggiornamento richiesto",
+    "Falcon MCP server URL": "URL del server MCP Falcon",
+    "Your CrowdStrike Falcon MCP server URL": "Il tuo URL del server MCP CrowdStrike Falcon",
+    "Failed to save API key. Please try again.": "Impossibile salvare la chiave API. Riprova.",
+    "Failed to reset API key. Please try again.": "Impossibile reimpostare la chiave API. Riprova.",
+    "Requesting your permission to open site:": "Richiesta di autorizzazione per aprire il sito:",
+    "Requesting your permission to download from:": "Richiesta di autorizzazione per scaricare da:",
+    "Confirm sensitive action": "Conferma azione sensibile",
+    "Open to review and confirm before the agent continues.": "Apri per rivedere e confermare prima che l'agente continui.",
+    "Could not check Chrome profiles.": "Impossibile verificare i profili Chrome.",
+    "Select Chrome profile": "Seleziona profilo Chrome",
+    "Back to General": "Torna a Generali",
+    "Settings → General → Permissions": "Impostazioni → Generali → Autorizzazioni",
+    "Back to Browser": "Torna a Browser",
+    "Settings → Browser → Browser Subagent": "Impostazioni → Browser → Subagente del browser",
+    "Loading Chrome profiles…": "Caricamento dei profili Chrome…",
+    "Loading Chrome sites…": "Caricamento dei siti Chrome…",
+    "Signed in here · Available in Chrome": "Accesso effettuato qui · Disponibile in Chrome",
+    "Signed in in Chrome": "Accesso effettuato in Chrome",
+    "Back to Cookies by Site": "Torna a Cookie per sito",
+    "Placeholder env var is required.": "La variabile di ambiente segnaposto è obbligatoria.",
+    "Placeholder env var": "Variabile di ambiente segnaposto",
+    "Failed to save configuration": "Impossibile salvare la configurazione",
+    "Use 1 banked reset?": "Usare 1 ripristino accumulato?",
+    "Resetting Gemini usage": "Ripristino dell'utilizzo di Gemini",
+    "Could not reset quota right now. Please try again in a moment.": "Impossibile ripristinare la quota in questo momento. Riprova tra poco.",
+    "Your Gemini usage does not need a reset right now (all covered limits are already at 100%).": "Il tuo utilizzo di Gemini non necessita di un ripristino in questo momento (tutti i limiti coperti sono già al 100%).",
+    "Only your Google One family plan manager can redeem banked resets.": "Solo il gestore del tuo piano Famiglia di Google One può riscattare i ripristini accumulati.",
+    "Banked resets cannot be used right now.": "I ripristini accumulati non possono essere utilizzati al momento.",
+    "Already turned on": "Già attivo",
+    "Skill upload is not available.": "Il caricamento delle competenze non è disponibile.",
+    "Failed to upload skill.": "Impossibile caricare la competenza.",
+    "Remote skill deletion is not available.": "L'eliminazione delle competenze remote non è disponibile.",
+    "Failed to delete remote skill.": "Impossibile eliminare la competenza remota.",
+    "Local skill upload is not available.": "Il caricamento delle competenze locali non è disponibile.",
+    "Couldn't trust these folders. Try again.": "Impossibile considerare attendibili queste cartelle. Riprova.",
+    "Gemini quota restored to 100%! Your banked reset was applied.": "Quota Gemini ripristinata al 100%! Il tuo ripristino accumulato è stato applicato.",
+    "Waiting for app identity verification": "In attesa della verifica dell'identità dell'app",
+    "Saving your choice": "Salvataggio della tua scelta",
+    "Available in a moment": "Disponibile tra un momento",
+    "Available in new conversations": "Disponibile nelle nuove conversazioni",
+    "Fewer than 1,000 users": "Meno di 1.000 utenti",
+    "Failed to start sign-in": "Impossibile avviare l'accesso",
+    "Browser tools are not available in this session.": "Gli strumenti del browser non sono disponibili in questa sessione.",
+    "The models of this machine are still loading.": "I modelli di questo computer sono ancora in fase di caricamento.",
+    "Use /feedback on its own to open the feedback form": "Usa /feedback da solo per aprire il modulo di feedback",
+    "Failed to open folder picker.": "Impossibile aprire il selettore di cartelle.",
+    "Failed to read skill folder.": "Impossibile leggere la cartella della competenza.",
+    "Failed to check existing skills.": "Impossibile verificare le competenze esistenti.",
+    "Failed to upload skills.": "Impossibile caricare le competenze.",
+    "Most relevant first": "Più pertinenti prima",
+    "Its conversations appear when it reconnects.": "Le sue conversazioni appariranno quando si riconnetterà.",
+    "New personal agent": "Nuovo agente personale",
+    "Personal Agents Options": "Opzioni agenti personali",
+    "New team agent": "Nuovo agente del team",
+    "Team Agents Options": "Opzioni agenti del team",
+    "The browser view is not available for this conversation": "La vista browser non è disponibile per questa conversazione",
+    "The environment is not running": "L'ambiente non è in esecuzione",
+    "The browser has not started yet": "Il browser non è ancora stato avviato",
+    "You’re in control": "Hai il controllo",
+    "Agent paused — interact directly with the browser tab, then click Resume when done.": "Agente in pausa: interagisci direttamente con la scheda del browser, quindi fai clic su Riprendi al termine.",
+    "Failed to start plugin panel.": "Impossibile avviare il pannello dei plugin.",
+    "Browser tools are not available in the Gemini app.": "Gli strumenti del browser non sono disponibili nell'app Gemini.",
+    "Browser tools are disabled in the Gemini app.": "Gli strumenti del browser sono disattivati nell'app Gemini.",
+    "Chrome blocked cookie access while running. Open <> in Chrome, turn on remote debugging, then try again.": "Chrome ha bloccato l'accesso ai cookie durante l'esecuzione. Apri <> in Chrome, attiva il debug remoto e riprova.",
+    "Opened from <> — edits here update the single shared list.": "Aperto da <>: le modifiche qui aggiornano l'unico elenco condiviso.",
+    "Add <> to use Gemini models at API pricing for chats on this computer.": "Aggiungi <> per utilizzare i modelli Gemini ai prezzi API per le chat su questo computer.",
+    "This project is in Restricted Mode because it contains an untrusted folder. Customizations from this project (MCP servers, hooks, agents, plugins, environment variables) are blocked until all of its folders are trusted. Trusting a folder also allows customizations in its parent folders, up to the root of its repository. Trusting applies from your next message.": "Questo progetto è in Modalità con restrizioni perché contiene una cartella non attendibile. Le personalizzazioni di questo progetto (server MCP, hook, agenti, plugin, variabili di ambiente) sono bloccate finché tutte le sue cartelle non diventano attendibili. Considerare attendibile una cartella consente anche le personalizzazioni nelle cartelle principali, fino alla radice del repository. L'impostazione si applica dal prossimo messaggio.",
+    "You have <>": "Hai <>",
+    "Open sign-in page<>": "Apri la pagina di accesso<>",
+    "A personal skill named <> already exists. Replace it with the selected folder?": "Esiste già una competenza personale chiamata <>. Sostituirla con la cartella selezionata?",
+    "<>Upload to Remote": "<>Carica su Remoto",
+    "Uploading <>...": "Caricamento di <>...",
+    "with <>": "con <>"
   }
 }

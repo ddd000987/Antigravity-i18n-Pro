@@ -826,6 +826,128 @@
       "scope": "sentence"
     },
     {
+      "id": "s166",
+      "pattern": "^Import cookies from Chrome \\((.+?)\\)$",
+      "template": "从 Chrome 导入 Cookie（{1}）",
+      "sample": "Import cookies from Chrome (1)",
+      "scope": "sentence"
+    },
+    {
+      "id": "s168",
+      "pattern": "^This permanently deletes all of your (Remote Agents) conversations, projects, scheduled tasks, connected plugins and settings, and stops any running (remote agents)\\. It can't be undone\\. Data in the desktop app and your Google account are not affected, and you can keep using (Remote Agents) afterwards\\.$",
+      "template": "这将永久删除您的所有 {1} 对话、项目、计划任务、已连接的插件和设置，并停止所有正在运行的 {2}。此操作无法撤销。桌面应用中的数据和您的 Google 账号不受影响，之后您仍可继续使用 {3}。",
+      "sample": "This permanently deletes all of your Remote Agents conversations, projects, scheduled tasks, connected plugins and settings, and stops any running remote agents. It can't be undone. Data in the desktop app and your Google account are not affected, and you can keep using Remote Agents afterwards.",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_agents",
+        "2": "s_agentsLower",
+        "3": "s_agents"
+      }
+    },
+    {
+      "id": "s169",
+      "pattern": "^Import selected([^A-Za-z].*?)$",
+      "template": "导入所选项{1}",
+      "sample": "Import selected1",
+      "scope": "sentence"
+    },
+    {
+      "id": "s170",
+      "pattern": "^Allow, ask, or block websites the agent can visit in the browser or read directly \\(same list as General → Permissions\\)\\. Browser subagent requires (.+?)\\.$",
+      "template": "允许、询问或阻止智能体在浏览器中访问或直接读取网站（与“常规 → 权限”中的列表相同）。浏览器子智能体需要 {1}。",
+      "sample": "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as General → Permissions). Browser subagent requires 1.",
+      "scope": "sentence"
+    },
+    {
+      "id": "s171",
+      "pattern": "^Configure allowed and denied URLs for the browser subagent \\(invoked with /browser\\)\\. Requires (.+?)\\.$",
+      "template": "为浏览器子智能体（通过 /browser 调用）配置允许和拒绝的 URL。需要 {1}。",
+      "sample": "Configure allowed and denied URLs for the browser subagent (invoked with /browser). Requires 1.",
+      "scope": "sentence"
+    },
+    {
+      "id": "s172",
+      "pattern": "^This will restore your <> back to 100% using your (?:soonest-expiring banked reset|banked reset) \\(<>(.+?)\\)\\. You will have <> remaining afterwards\\.$",
+      "template": "这将把您的 <> 恢复至 100%，使用的是您最快过期的已存储重置（<>{1}）。之后您还将剩余 <>。",
+      "sample": "This will restore your <> back to 100% using your soonest-expiring banked reset (<>1). You will have <> remaining afterwards.",
+      "scope": "sentence"
+    },
+    {
+      "id": "s174",
+      "pattern": "^Already turned on (Screen Recording)\\?$",
+      "template": "已经开启 {1} 了吗？",
+      "sample": "Already turned on Screen Recording?",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_screenRecording"
+      }
+    },
+    {
+      "id": "s175",
+      "pattern": "^(You have a banked reset) — use it now to restore 100%\\.$",
+      "template": "{1} — 立即使用以恢复至 100%。",
+      "sample": "You have a banked reset — use it now to restore 100%.",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_175_1"
+      }
+    },
+    {
+      "id": "s176",
+      "pattern": "^Always isn't offered for (.+?): it can reach your messages, files or the web\\.$",
+      "template": "{1} 不提供“始终”选项：它可能会访问您的消息、文件或网页。",
+      "sample": "Always isn't offered for 1: it can reach your messages, files or the web.",
+      "scope": "sentence"
+    },
+    {
+      "id": "s177",
+      "pattern": "^Confirm before the agent continues([^A-Za-z].*?)$",
+      "template": "在智能体继续之前进行确认{1}",
+      "sample": "Confirm before the agent continues1",
+      "scope": "sentence"
+    },
+    {
+      "id": "s178",
+      "pattern": "^You're in control — the agent has stopped\\. Finish in (the app), then message the agent if you want it to continue\\.$",
+      "template": "现在由您控制 — 智能体已停止。请在 {1} 中完成操作，如需智能体继续，请向其发送消息。",
+      "sample": "You're in control — the agent has stopped. Finish in the app, then message the agent if you want it to continue.",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_178_1"
+      }
+    },
+    {
+      "id": "s179",
+      "pattern": "^(A sensitive action is waiting\\.) Open (the app) to approve or take over\\.$",
+      "template": "{1} 打开 {2} 以批准或接管。",
+      "sample": "A sensitive action is waiting. Open the app to approve or take over.",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_179_1",
+        "2": "s_179_2"
+      }
+    },
+    {
+      "id": "s180",
+      "pattern": "^New (Remote Project)$",
+      "template": "新建 {1}",
+      "sample": "New Remote Project",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_project"
+      }
+    },
+    {
+      "id": "s183",
+      "pattern": "^Error: Artifacts from (remote) conversations are not available here\\.$",
+      "template": "错误：此处无法使用来自 {1} 对话的 Artifact。",
+      "sample": "Error: Artifacts from remote conversations are not available here.",
+      "scope": "sentence",
+      "replace": {
+        "1": "s_surfaceLower"
+      }
+    },
+    {
       "id": "greet1",
       "pattern": "^Hey (.+?), what should we build today\\?$",
       "template": "嗨，{1}，今天想构建点什么？",
@@ -1659,6 +1781,12 @@
       "sample": "Failed to create X."
     },
     {
+      "id": "w41_",
+      "pattern": "^Failed to create ([^a-z\\s].*?|\\S+?) project$",
+      "template": "创建 {1} 项目失败",
+      "sample": "Failed to create X project"
+    },
+    {
       "id": "ui101",
       "pattern": "^Failed to create ([^a-z\\s].*?|\\S+?)$",
       "template": "无法创建 {1}",
@@ -2401,6 +2529,12 @@
       "pattern": "^Sign in to ([^a-z\\s].*?|\\S+?) remotely$",
       "template": "远程登录到 {1}",
       "sample": "Sign in to X remotely"
+    },
+    {
+      "id": "w23_",
+      "pattern": "^Sign in to ([^a-z\\s].*?|\\S+?) \\((.+?)\\)$",
+      "template": "登录到 {1}（{2}）",
+      "sample": "Sign in to X (X)"
     },
     {
       "id": "ui229",
@@ -4463,6 +4597,372 @@
       "sample": "Required to save: Name, Trigger"
     },
     {
+      "id": "w1____",
+      "pattern": "^([^a-z\\s].*?|\\S+?) is offline$",
+      "template": "{1} 处于离线状态",
+      "sample": "X is offline"
+    },
+    {
+      "id": "w2____",
+      "pattern": "^The ([^a-z\\s].*?|\\S+?) workspace is not running$",
+      "template": "{1} 工作区未运行",
+      "sample": "The X workspace is not running"
+    },
+    {
+      "id": "w3___",
+      "pattern": "^No server is listening on port (.+?) inside the (.+?) workspace\\. Start it, or ask the agent to, then retry\\.$",
+      "template": "{2} 工作区中没有服务器在端口 {1} 上侦听。请启动它或让智能体启动，然后重试。",
+      "sample": "No server is listening on port X inside the X workspace. Start it, or ask the agent to, then retry."
+    },
+    {
+      "id": "w4__",
+      "pattern": "^Delete all ([^a-z\\s].*?|\\S+?) data$",
+      "template": "删除所有 {1} 数据",
+      "sample": "Delete all X data"
+    },
+    {
+      "id": "w5____",
+      "pattern": "^Permanently delete your (.+?) conversations, projects, scheduled tasks, connected plugins and settings\\. Data in the desktop app and your Google account are not affected\\.$",
+      "template": "永久删除您的 {1} 对话、项目、计划任务、已连接的插件和设置。桌面应用中的数据和您的 Google 账号不受影响。",
+      "sample": "Permanently delete your X conversations, projects, scheduled tasks, connected plugins and settings. Data in the desktop app and your Google account are not affected."
+    },
+    {
+      "id": "w6____",
+      "pattern": "^Delete All ([^a-z\\s].*?|\\S+?) Data\\?$",
+      "template": "删除所有 {1} 数据？",
+      "sample": "Delete All X Data?"
+    },
+    {
+      "id": "w7____",
+      "pattern": "^(.+?) couldn't save this choice\\. Choose an option below instead\\.$",
+      "template": "{1} 无法保存此选择。请改为从下方选择一个选项。",
+      "sample": "X couldn't save this choice. Choose an option below instead."
+    },
+    {
+      "id": "w8___",
+      "pattern": "^(.+?) couldn't save this change\\. Try again\\.$",
+      "template": "{1} 无法保存此更改。请重试。",
+      "sample": "X couldn't save this change. Try again."
+    },
+    {
+      "id": "w9__",
+      "pattern": "^Last used ([^a-z\\s].*?|\\S+?)$",
+      "template": "上次使用：{1}",
+      "sample": "Last used X"
+    },
+    {
+      "id": "w10___",
+      "pattern": "^Permission for ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} 的权限",
+      "sample": "Permission for X"
+    },
+    {
+      "id": "w11___",
+      "pattern": "^Imported ([^a-z\\s].*?|\\S+?) for ([^a-z\\s].*?|\\S+?) from ([^a-z\\s].*?|\\S+?)\\.([^a-z\\s].*?|\\S+?)$",
+      "template": "已从 {3} 为 {2} 导入 {1}。{4}",
+      "sample": "Imported X for X from X.X"
+    },
+    {
+      "id": "w12___",
+      "pattern": "^Couldn't import cookies for (.+?)\\. Try again\\.$",
+      "template": "无法为 {1} 导入 Cookie。请重试。",
+      "sample": "Couldn't import cookies for X. Try again."
+    },
+    {
+      "id": "w13__",
+      "pattern": "^No cookies found for (.+?) in Chrome\\.$",
+      "template": "在 Chrome 中未找到 {1} 的 Cookie。",
+      "sample": "No cookies found for X in Chrome."
+    },
+    {
+      "id": "w52_",
+      "pattern": "^Could not import cookies for ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "无法为 {1} 导入 Cookie。",
+      "sample": "Could not import cookies for X."
+    },
+    {
+      "id": "w14__",
+      "pattern": "^([^a-z\\s].*?|\\S+?) cookies for ([^a-z\\s].*?|\\S+?)$",
+      "template": "{2} 的 {1} 个 Cookie",
+      "sample": "X cookies for X"
+    },
+    {
+      "id": "w15__",
+      "pattern": "^Configure global network secrets and environment variables for your (.+?) environments\\.$",
+      "template": "为您的 {1} 环境配置全局网络密钥和环境变量。",
+      "sample": "Configure global network secrets and environment variables for your X environments."
+    },
+    {
+      "id": "w16__",
+      "pattern": "^Configure global network secrets for your (.+?) environments\\.$",
+      "template": "为您的 {1} 环境配置全局网络密钥。",
+      "sample": "Configure global network secrets for your X environments."
+    },
+    {
+      "id": "w17__",
+      "pattern": "^Changes take effect after restarting (.+?)\\.$",
+      "template": "更改将在重启 {1} 后生效。",
+      "sample": "Changes take effect after restarting X."
+    },
+    {
+      "id": "w18___",
+      "pattern": "^Saved Gemini API key ending in (.+?)$",
+      "template": "已保存末尾为 {1} 的 Gemini API 密钥",
+      "sample": "Saved Gemini API key ending in X"
+    },
+    {
+      "id": "w19__",
+      "pattern": "^([^a-z\\s].*?|\\S+?) banked resets$",
+      "template": "{1} 次已存重置",
+      "sample": "X banked resets"
+    },
+    {
+      "id": "w20__",
+      "pattern": "^· Expires ([^a-z\\s].*?|\\S+?) \\((.+?)d left\\)$",
+      "template": "· {1} 到期（剩余 {2} 天）",
+      "sample": "· Expires X (Xd left)"
+    },
+    {
+      "id": "w21_",
+      "pattern": "^Configure what the agent can do in local and (.+?) conversations\\.$",
+      "template": "配置智能体在本地和 {1} 对话中可以执行的操作。",
+      "sample": "Configure what the agent can do in local and X conversations."
+    },
+    {
+      "id": "w22__",
+      "pattern": "^Controls permissions for (.+?) conversations\\.$",
+      "template": "控制 {1} 对话的权限。",
+      "sample": "Controls permissions for X conversations."
+    },
+    {
+      "id": "w24__",
+      "pattern": "^Click again in ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "请在 {1} 后再次点击。",
+      "sample": "Click again in X."
+    },
+    {
+      "id": "w25__",
+      "pattern": "^Relaunch ([^a-z\\s].*?|\\S+?) for ([^a-z\\s].*?|\\S+?)$",
+      "template": "为 {2} 重新启动 {1}",
+      "sample": "Relaunch X for X"
+    },
+    {
+      "id": "w26__",
+      "pattern": "^Invalid skill folder name \"(.+?)\"\\.$",
+      "template": "无效的技能文件夹名称“{1}”。",
+      "sample": "Invalid skill folder name \"X\"."
+    },
+    {
+      "id": "w27_",
+      "pattern": "^Trust folders in ([^a-z\\s].*?|\\S+?)\\?$",
+      "template": "信任 {1} 中的文件夹？",
+      "sample": "Trust folders in X?"
+    },
+    {
+      "id": "w28_",
+      "pattern": "^Use banked reset \\((.+?) left\\)$",
+      "template": "使用已存重置（剩余 {1} 次）",
+      "sample": "Use banked reset (X left)"
+    },
+    {
+      "id": "w29_",
+      "pattern": "^([^a-z\\s].*?|\\S+?) agents are busy$",
+      "template": "{1} 个智能体正忙",
+      "sample": "X agents are busy"
+    },
+    {
+      "id": "w30_",
+      "pattern": "^Show ([^a-z\\s].*?|\\S+?) more$",
+      "template": "再显示 {1} 项",
+      "sample": "Show X more"
+    },
+    {
+      "id": "w31_",
+      "pattern": "^Show ([^a-z\\s].*?|\\S+?) more \\((.+?) remaining\\)$",
+      "template": "再显示 {1} 项（剩余 {2} 项）",
+      "sample": "Show X more (X remaining)"
+    },
+    {
+      "id": "w32_",
+      "pattern": "^Already saved in ([^a-z\\s].*?|\\S+?)$",
+      "template": "已保存在 {1} 中",
+      "sample": "Already saved in X"
+    },
+    {
+      "id": "w33_",
+      "pattern": "^Always allow (.+?) \\(still asks before deleting or sending\\)$",
+      "template": "始终允许 {1}（删除或发送前仍会询问）",
+      "sample": "Always allow X (still asks before deleting or sending)"
+    },
+    {
+      "id": "w34_",
+      "pattern": "^Never allow ([^a-z\\s].*?|\\S+?)$",
+      "template": "从不允许 {1}",
+      "sample": "Never allow X"
+    },
+    {
+      "id": "w35_",
+      "pattern": "^· verified by ([^a-z\\s].*?|\\S+?)$",
+      "template": "· 由 {1} 验证",
+      "sample": "· verified by X"
+    },
+    {
+      "id": "w36_",
+      "pattern": "^Verified by ([^a-z\\s].*?|\\S+?)$",
+      "template": "由 {1} 验证",
+      "sample": "Verified by X"
+    },
+    {
+      "id": "w37_",
+      "pattern": "^Screenshot of ([^a-z\\s].*?|\\S+?) in ([^a-z\\s].*?|\\S+?)$",
+      "template": "{2} 中 {1} 的屏幕截图",
+      "sample": "Screenshot of X in X"
+    },
+    {
+      "id": "w38_",
+      "pattern": "^Your connection expired\\. Enter your (.+?) to reconnect\\.$",
+      "template": "您的连接已过期。请输入您的 {1} 以重新连接。",
+      "sample": "Your connection expired. Enter your X to reconnect."
+    },
+    {
+      "id": "w39_",
+      "pattern": "^Enter your (.+?) to connect an account\\.$",
+      "template": "请输入您的 {1} 以关联账号。",
+      "sample": "Enter your X to connect an account."
+    },
+    {
+      "id": "w40_",
+      "pattern": "^Enter your (.+?) to continue to OAuth sign-in\\.$",
+      "template": "请输入您的 {1} 以继续 OAuth 登录。",
+      "sample": "Enter your X to continue to OAuth sign-in."
+    },
+    {
+      "id": "w42_",
+      "pattern": "^Clone from ([^a-z\\s].*?|\\S+?)$",
+      "template": "从 {1} 克隆",
+      "sample": "Clone from X"
+    },
+    {
+      "id": "w43_",
+      "pattern": "^Context window about (.+?)% full, compacted since the last response$",
+      "template": "上下文窗口已使用约 {1}%，自上次回复以来已压缩",
+      "sample": "Context window about X% full, compacted since the last response"
+    },
+    {
+      "id": "w44_",
+      "pattern": "^Context window ([^a-z\\s].*?|\\S+?)% full$",
+      "template": "上下文窗口已使用 {1}%",
+      "sample": "Context window X% full"
+    },
+    {
+      "id": "w45_",
+      "pattern": "^([^a-z\\s].*?|\\S+?)% of the context window used$",
+      "template": "已使用 {1}% 的上下文窗口",
+      "sample": "X% of the context window used"
+    },
+    {
+      "id": "w46_",
+      "pattern": "^Upload ([^a-z\\s].*?|\\S+?) to Remote$",
+      "template": "将 {1} 上传到远程",
+      "sample": "Upload X to Remote"
+    },
+    {
+      "id": "w47_",
+      "pattern": "^Upload all local \\((.+?)\\)$",
+      "template": "上传所有本地项（{1}）",
+      "sample": "Upload all local (X)"
+    },
+    {
+      "id": "w48_",
+      "pattern": "^Connect an account for (.+?) so the agent can run automations while you're offline\\.$",
+      "template": "为 {1} 关联账号，以便智能体在您离线时运行自动化任务。",
+      "sample": "Connect an account for X so the agent can run automations while you're offline."
+    },
+    {
+      "id": "w49_",
+      "pattern": "^Stopped (\\d+) agents? · Always-allowed apps unchanged$",
+      "template": "已停止 {1} 个智能体 · 始终允许的应用未更改",
+      "sample": "Stopped 2 agents · Always-allowed apps unchanged"
+    },
+    {
+      "id": "w50_",
+      "pattern": "^Live tab of ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} 的实时标签页",
+      "sample": "Live tab of X"
+    },
+    {
+      "id": "w51_",
+      "pattern": "^Keyboard input for ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} 的键盘输入",
+      "sample": "Keyboard input for X"
+    },
+    {
+      "id": "w53_",
+      "pattern": "^Imported ([^a-z\\s].*?|\\S+?) ([^a-z\\s].*?|\\S+?) from ([^a-z\\s].*?|\\S+?) and reloaded ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "已从 {3} 导入 {1} {2}，并重新加载了 {4}。",
+      "sample": "Imported X X from X and reloaded X."
+    },
+    {
+      "id": "w54_",
+      "pattern": "^Managed by ([^a-z\\s].*?|\\S+?)$",
+      "template": "由 {1} 管理",
+      "sample": "Managed by X"
+    },
+    {
+      "id": "w55_",
+      "pattern": "^Redeemed ([^a-z\\s].*?|\\S+?)! ([^a-z\\s].*?|\\S+?) (?:is|are) back to 100%\\.$",
+      "template": "已兑换 {1}！{2} 已恢复至 100%。",
+      "sample": "Redeemed X! X is back to 100%."
+    },
+    {
+      "id": "w56_",
+      "pattern": "^Trusted through ([^a-z\\s].*?|\\S+?)$",
+      "template": "受信任至 {1}",
+      "sample": "Trusted through X"
+    },
+    {
+      "id": "w57_",
+      "pattern": "^Failed to upload ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "无法上传 {1}。",
+      "sample": "Failed to upload X."
+    },
+    {
+      "id": "w58_",
+      "pattern": "^Allow stays disabled until (.+?) verifies this app\\. You can wait, retry, or deny\\.$",
+      "template": "在 {1} 验证此应用之前，“允许”将保持禁用状态。您可以等待、重试或拒绝。",
+      "sample": "Allow stays disabled until X verifies this app. You can wait, retry, or deny."
+    },
+    {
+      "id": "w59_",
+      "pattern": "^Couldn’t verify this app with (.+?)\\. Allow stays disabled — retry or deny\\.$",
+      "template": "无法通过 {1} 验证此应用。“允许”将保持禁用状态——请重试或拒绝。",
+      "sample": "Couldn’t verify this app with X. Allow stays disabled — retry or deny."
+    },
+    {
+      "id": "w60_",
+      "pattern": "^Couldn’t verify this app with (.+?)\\. Allow stays disabled — deny this request\\.$",
+      "template": "无法通过 {1} 验证此应用。“允许”将保持禁用状态——请拒绝此请求。",
+      "sample": "Couldn’t verify this app with X. Allow stays disabled — deny this request."
+    },
+    {
+      "id": "w61_",
+      "pattern": "^Your ([^a-z\\s].*?|\\S+?) setting$",
+      "template": "您的 {1} 设置",
+      "sample": "Your X setting"
+    },
+    {
+      "id": "w62_",
+      "pattern": "^Messaging subagents isn't supported in (.+?) conversations yet\\.$",
+      "template": "在 {1} 对话中暂不支持向子智能体发送消息。",
+      "sample": "Messaging subagents isn't supported in X conversations yet."
+    },
+    {
+      "id": "w63_",
+      "pattern": "^Its (.+?) appear when it reconnects\\.$",
+      "template": "重新连接后将显示其 {1}。",
+      "sample": "Its X appear when it reconnects."
+    },
+    {
       "id": "s11",
       "pattern": "^Clear(\\s*[^A-Za-z\\s].*?)$",
       "template": "清除{1}",
@@ -4846,6 +5346,27 @@
       "template": "目标{1}",
       "sample": "Target1",
       "scope": "sentence"
+    },
+    {
+      "id": "s173",
+      "pattern": "^([^a-z\\s].*?|\\S+?) available$",
+      "template": "{1} 可用",
+      "sample": "1 available",
+      "scope": "sentence"
+    },
+    {
+      "id": "s181",
+      "pattern": "^([^a-z\\s].*?|\\S+?)% used$",
+      "template": "已使用 {1}%",
+      "sample": "1% used",
+      "scope": "sentence"
+    },
+    {
+      "id": "s182",
+      "pattern": "^([^a-z\\s].*?|\\S+?) of ([^a-z\\s].*?|\\S+?) tokens$",
+      "template": "{1} / {2} Token",
+      "sample": "1 of 1 tokens",
+      "scope": "sentence"
     }
   ],
   "valueMaps": {
@@ -4915,6 +5436,33 @@
     "requiredAction": {
       "save": "保存",
       "create": "创建"
+    },
+    "s_agents": {
+      "remote agents": "远程智能体"
+    },
+    "s_agentsLower": {
+      "remote agents": "远程智能体"
+    },
+    "s_screenRecording": {
+      "screen recording": "屏幕录制"
+    },
+    "s_175_1": {
+      "you have a banked reset": "您有一次已存储的重置机会"
+    },
+    "s_178_1": {
+      "the app": "应用"
+    },
+    "s_179_1": {
+      "a sensitive action is waiting.": "有一项敏感操作正在等待处理。"
+    },
+    "s_179_2": {
+      "the app": "应用"
+    },
+    "s_project": {
+      "remote project": "远程项目"
+    },
+    "s_surfaceLower": {
+      "remote": "远程"
     }
   },
   "valueRules": {
@@ -4990,7 +5538,12 @@
     "Cut": "剪切",
     "Copy": "复制",
     "Paste": "粘贴",
-    "Select All": "全选"
+    "Select All": "全选",
+    "Maximize": "最大化",
+    "Stop": "停止",
+    "Review in Hub": "在 Hub 中审查",
+    "Deny && Stop": "拒绝并停止",
+    "Stop all agents": "停止所有智能体"
   },
   "dialogs": {
     "Confirm Quit": "确认退出",
@@ -5128,7 +5681,11 @@
     "Question from {0}": "来自 {0} 的问题",
     "Verification code for {0}": "{0} 的验证码",
     "Password for {0}": "{0} 的密码",
-    "PIN for {0}": "{0} 的 PIN"
+    "PIN for {0}": "{0} 的 PIN",
+    "{0} · Needs confirmation": "{0} · 需要确认",
+    "{0} · Needs permission": "{0} · 需要权限",
+    "{0} · You're in control": "{0} · 由您控制",
+    "{0} · Working": "{0} · 正在处理"
   },
   "text": {
     "Run": "运行",
@@ -9811,6 +10368,333 @@
     "<>Required": "<>必填",
     "Instructions<>": "指令<>",
     "Trigger<>": "触发器<>",
-    "When should it run?<>": "何时运行？<>"
+    "When should it run?<>": "何时运行？<>",
+    "Approved Sites": "已批准的网站",
+    "Trust": "信任",
+    "Hide Seasonal Touches": "隐藏节日装饰",
+    "Open to review and confirm": "打开以审查并确认",
+    "Chrome profile": "Chrome 配置文件",
+    "Chrome blocked cookie access while running. Open": "Chrome 在运行时阻止了 Cookie 访问。请打开",
+    "in Chrome, turn on remote debugging, then try again.": "以在 Chrome 中开启远程调试，然后重试。",
+    "This app is blocked for computer use.": "此应用已被阻止用于计算机操作。",
+    "Gemini API Key": "Gemini API 密钥",
+    "Delete key": "删除密钥",
+    "Gemini limits": "Gemini 限额",
+    "Delivered to agent": "已送达智能体",
+    "This project is in Restricted Mode because it contains an untrusted folder. Customizations from this project (MCP servers, hooks, agents, plugins, environment variables) are blocked until all of its folders are trusted.": "由于包含不受信任的文件夹，此项目处于受限模式。在信任其所有文件夹之前，此项目的自定义项（MCP 服务器、钩子、智能体、插件、环境变量）将被阻止。",
+    "the app": "该应用",
+    "Available Locally": "本地可用",
+    "Available in Remote": "远程可用",
+    "Add Skill": "添加技能",
+    "· Offline": "· 离线",
+    "Runs in": "运行位置",
+    "The page shows here once the agent opens one.": "智能体打开页面后，页面将显示在此处。",
+    "Gemini API key status is unavailable.": "Gemini API 密钥状态不可用。",
+    "Sensitive action confirmation": "敏感操作确认",
+    "Computer app access": "计算机应用访问权限",
+    "Workspace Trust is not available": "工作区信任不可用",
+    "You can open its conversations when it reconnects.": "重新连接后，您可以打开其中的对话。",
+    "This conversation isn't available here right now.": "此对话目前在此处不可用。",
+    "Permission was denied. Allow microphone access in your browser or system settings and try again.": "权限被拒绝。请在浏览器或系统设置中允许麦克风访问，然后重试。",
+    "No microphone was found. Connect or enable an audio input device and try again.": "未找到麦克风。请连接或启用音频输入设备，然后重试。",
+    "Could not access your microphone. Make sure no other app is using it and try again.": "无法访问您的麦克风。请确保没有其他应用正在使用它，然后重试。",
+    "Your sign-in session expired. Sign in again to use voice dictation.": "您的登录会话已过期。请重新登录以使用语音听写。",
+    "Voice dictation is temporarily busy or another session is active. Close other dictation sessions or try again in a moment.": "语音听写暂时繁忙或已有其他会话处于活动状态。请关闭其他听写会话或稍后重试。",
+    "Voice dictation is unavailable right now. Check your permissions or try again later.": "语音听写目前不可用。请检查您的权限或稍后重试。",
+    "Voice dictation timed out. Please try again.": "语音听写超时。请重试。",
+    "Voice dictation lost connection. Check your network and try again.": "语音听写连接已断开。请检查您的网络并重试。",
+    "Voice dictation failed. Please try again.": "语音听写失败。请重试。",
+    "Finalizing transcription…": "正在完成转录…",
+    "Finalizing…": "正在完成…",
+    "Dismiss voice dictation error": "关闭语音听写错误",
+    "Send after the current tool call.": "在当前工具调用完成后发送。",
+    "Hide name and email": "隐藏姓名和电子邮件",
+    "Hide your name, email, and profile photo from the greeting, settings, and feedback screens.": "在欢迎页、设置和反馈界面中隐藏您的姓名、电子邮件和个人资料照片。",
+    "Sign in directly on Google.": "直接在 Google 上登录。",
+    "Checking Chrome profiles...": "正在检查 Chrome 配置文件...",
+    "Import cookies from Chrome (": "从 Chrome 导入 Cookie（",
+    "Copied Chrome remote debugging link": "已复制 Chrome 远程调试链接",
+    "Copy Chrome remote debugging link": "复制 Chrome 远程调试链接",
+    "This permanently deletes all of your": "这将永久删除您的所有",
+    "conversations, projects, scheduled tasks, connected plugins and settings, and stops any running": "对话、项目、定时任务、已连接的插件和设置，并停止所有正在运行的",
+    ". It can't be undone. Data in the desktop app and your Google account are not affected, and you can keep using": "。此操作无法撤销。桌面应用中的数据和您的 Google 账号不会受影响，您可以继续使用",
+    "Hidden": "已隐藏",
+    "Take a moment to read the request, then choose again.": "请花点时间阅读该请求，然后重新选择。",
+    "Click the button in this window to choose.": "点击此窗口中的按钮进行选择。",
+    "Always isn't available for this app. Allow it for this task or conversation instead.": "此应用不支持“始终”选项。请改为仅在当前任务或对话中允许。",
+    "Couldn't save this choice. Choose an option below instead.": "无法保存此选择。请改为从下方选择一个选项。",
+    "Choose again.": "请重新选择。",
+    "Click in this window, then choose again.": "请点击此窗口，然后重新选择。",
+    "Always isn't available for this app.": "此应用不支持“始终”选项。",
+    "Too many apps are set. Remove one first.": "已设置的应用过多。请先移除一个。",
+    "Couldn't save this change. Try again.": "无法保存此更改。请重试。",
+    "Always": "始终",
+    "Never used": "从未使用",
+    "Computer use: app permissions": "计算机使用：应用权限",
+    "Revoke all Always": "撤销所有“始终”权限",
+    "App permissions were reset: every app asks again.": "应用权限已重置：每个应用都将重新询问。",
+    "App permissions are unavailable right now.": "应用权限当前不可用。",
+    "No apps are set to Always or Never. Choose one when the agent asks to control an app.": "尚未有应用设为“始终”或“从不”。当智能体请求控制应用时，您可以选择其中一项。",
+    "Wildcard (*) sites are not supported. Enter a specific site like example.com.": "不支持通配符 (*) 网站。请输入具体网站，例如 example.com。",
+    "One list for all websites the agent can visit or read. Accessible from both General → Permissions and Browser.": "用于管理智能体可访问或读取的所有网站的统一列表。可从“常规 → 权限”和“浏览器”两处访问。",
+    "Site Access": "网站访问",
+    "Websites allowed, asked, or blocked for the agent. Clicking \"Always allow\" on a prompt adds the site here.": "为智能体设为允许、询问或阻止的网站。在提示中点击“始终允许”会将该网站添加到此处。",
+    "Browser File Downloads": "浏览器文件下载",
+    "Allow or block sites from saving files to your computer through the built-in browser.": "允许或阻止网站通过内置浏览器将文件保存到您的计算机。",
+    "Opened from": "打开自",
+    "— edits here update the single shared list.": "— 此处的编辑会更新同一共享列表。",
+    "No cookies found for the selected sites in Chrome.": "在 Chrome 中未找到所选网站的 Cookie。",
+    "Chrome blocked cookie access while running. Open chrome://inspect/#remote-debugging in Chrome, turn on remote debugging, then try again.": "Chrome 在运行时阻止了 Cookie 访问。请在 Chrome 中打开 chrome://inspect/#remote-debugging，开启远程调试，然后重试。",
+    "No local Chrome profile available. Managed and work profiles are excluded.": "没有可用的本地 Chrome 配置文件。已排除受管配置文件和工作配置文件。",
+    "No sites have cookies in this Chrome profile.": "此 Chrome 配置文件中没有包含 Cookie 的网站。",
+    "Couldn't load Chrome profiles.": "无法加载 Chrome 配置文件。",
+    "Couldn't load Chrome sites.": "无法加载 Chrome 网站。",
+    "Sites in Chrome": "Chrome 中的网站",
+    "Choose sites to sign into using your Chrome sessions. Nothing is selected until you choose it.": "选择要使用您的 Chrome 会话登录的网站。在您选择之前，不会选中任何内容。",
+    "Search Chrome sites": "搜索 Chrome 网站",
+    "Import from Chrome": "从 Chrome 导入",
+    "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as General → Permissions). Browser subagent requires": "允许、询问或阻止智能体可在浏览器中访问或直接读取的网站（与“通用 → 权限”中的列表相同）。浏览器子智能体需要",
+    "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as General → Permissions). Browser subagent runs in the built-in browser, so no separate browser install is needed.": "允许、询问或阻止智能体可在浏览器中访问或直接读取的网站（与“通用 → 权限”中的列表相同）。浏览器子智能体在内置浏览器中运行，因此无需单独安装浏览器。",
+    "Never exposed inside your environment. The proxy injects this secret only on requests to allowed hosts.": "绝不会在您的环境中暴露。代理仅在发往允许主机的请求中注入此密钥。",
+    "At least one host is required (comma-separated). Leaving this empty does not allow all hosts.": "至少需要一个主机（以逗号分隔）。留空并不表示允许所有主机。",
+    "Your environment gets a fake placeholder value under this name. The proxy swaps in the real secret only on requests to allowed hosts.": "您的环境会在此名称下获取一个模拟占位符值。代理仅在发往允许主机的请求中将其替换为真实密钥。",
+    "Never exposed inside your environment. Injected by the proxy only on requests to allowed hosts.": "绝不会在您的环境中暴露。仅由代理在发往允许主机的请求中注入。",
+    "Electron (Gemini App, Browser Enabled)": "Electron（Gemini 应用，已启用浏览器）",
+    "Send feedback with your account": "使用您的账号发送反馈",
+    "your Google AI Studio key": "您的 Google AI Studio 密钥",
+    "API Keys": "API 密钥",
+    "to use Gemini models at API pricing for chats on this computer.": "以按 API 定价在此计算机的对话中使用 Gemini 模型。",
+    "Saved Gemini API key": "已保存的 Gemini API 密钥",
+    "Gemini API key": "Gemini API 密钥",
+    "Enter API key": "输入 API 密钥",
+    "Hide API key": "隐藏 API 密钥",
+    "Show API key": "显示 API 密钥",
+    "1 banked reset": "1 次储备重置",
+    "Gemini quota reset": "Gemini 配额重置",
+    "Reset Gemini usage": "重置 Gemini 用量",
+    "no banked resets": "没有储备重置",
+    "This will restore your": "这将恢复您的",
+    "back to 100% using your": "至 100%，消耗您的",
+    "banked reset": "储备重置",
+    "). You will have": "）。之后您将有",
+    "remaining afterwards.": "剩余。",
+    "You still have at least 20% quota remaining. Unused quota won't carry over.": "您仍剩余至少 20% 的配额。未使用的配额不会结转。",
+    "Banked Resets": "储备重置",
+    "Refill your Gemini limits to 100%. The soonest-expiring reset is used first.": "将您的 Gemini 限额补充至 100%。将优先使用最早到期的重置。",
+    "Covered by Banked Resets": "由储备重置覆盖",
+    "Configure the websites the agent can visit or read.": "配置智能体可访问或读取的网站。",
+    "Couldn't trust this folder.": "无法信任此文件夹。",
+    "Couldn't untrust this folder.": "无法取消信任此文件夹。",
+    "Trusted (inherited)": "已信任（继承）",
+    "Trusted": "已信任",
+    "Not trusted": "未信任",
+    "Untrust": "取消信任",
+    "Add your Google AI Studio key to use Gemini models at API pricing for chats on this computer.": "添加您的 Google AI Studio 密钥，即可在此计算机上的对话中按 API 定价使用 Gemini 模型。",
+    "Queued for delivery to the agent": "已排队等待发送给智能体",
+    "Queued": "已排队",
+    "Message delivery failed": "消息发送失败",
+    "Retrying…": "正在重试…",
+    "Take a moment to review, then try again.": "请花点时间审查，然后再试一次。",
+    "Click again in the app.": "请在应用中再次点击。",
+    "This action can't be approved here. Take over or deny.": "此操作无法在此处批准。请接管或拒绝。",
+    "Already answered — nothing was performed.": "已回应——未执行任何操作。",
+    "Skill folder name cannot be empty.": "技能文件夹名称不能为空。",
+    "Trusting a folder also allows customizations in its parent folders, up to the root of its repository.": "信任文件夹后，系统还将允许其父文件夹（直至所属仓库根目录）中的自定义项。",
+    "Trusting applies from your next message.": "信任设置将从您的下一条消息起生效。",
+    "Untrusted folders": "不受信任的文件夹",
+    "Stay restricted": "保持受限",
+    "You have": "您有",
+    "You have a banked reset": "您有一次预留重置",
+    "— use it now to restore 100%.": "——立即使用以恢复至 100%。",
+    "Gemini quota restored to 100%!": "Gemini 配额已恢复至 100%！",
+    "Your banked reset was applied. You can continue your conversation immediately.": "您的预留重置已应用。您可以立即继续对话。",
+    "Personal Agents": "个人智能体",
+    "Team Agents": "团队智能体",
+    "Waiting for you to confirm a sensitive action": "等待您确认敏感操作",
+    "Waiting for you to approve computer app access": "等待您批准访问计算机应用",
+    "Could not load the plugin panel.": "无法加载插件面板。",
+    "AI Credits are used when you've exceeded your model quota.": "当您超出模型配额时，将消耗 AI 额度。",
+    "Misheard me": "听错了我的话",
+    "Made things up": "编造内容",
+    "Too wordy": "过于啰嗦",
+    "Too slow": "太慢了",
+    "Didn't do it": "没有执行",
+    "Call dropped": "通话中断",
+    "Cut me off": "打断了我说话",
+    "Got it done": "顺利完成",
+    "Clear answers": "回答清晰",
+    "Understood me": "理解我的意思",
+    "Accurate": "准确",
+    "Natural voice": "声音自然",
+    "Fast replies": "回复迅速",
+    "Thanks for the feedback": "感谢您的反馈",
+    "Rate call": "评价通话",
+    "Good voice call": "语音通话体验良好",
+    "Bad voice call": "语音通话体验不佳",
+    "What did you like? Select any that apply (optional).": "您喜欢哪些方面？请选择所有适用项（可选）。",
+    "What was off? Select any that apply (optional).": "哪些方面有问题？请选择所有适用项（可选）。",
+    "Additional voice call feedback": "更多语音通话反馈",
+    "What did you like about this call? (optional)": "您喜欢这次通话的哪些方面？（可选）",
+    "Tell us anything else here (optional)": "在此告诉我们其他想法（可选）",
+    "Choice already saved": "选择已保存",
+    "Checking app identity…": "正在检查应用身份…",
+    "App identity check is taking longer than expected": "应用身份检查耗时超出预期",
+    "Could not verify app identity": "无法验证应用身份",
+    "Always isn't offered for": "“始终”不适用于",
+    ": it can reach your messages, files or the web.": "：它可以访问您的消息、文件或网络。",
+    "· verified": "· 已验证",
+    "· identity not verified": "· 身份未验证",
+    "Confirm before the agent continues": "在智能体继续之前进行确认",
+    "You're in control — the agent has stopped. Finish in": "由您掌控——智能体已停止。请在以下应用中完成操作：",
+    ", then message the agent if you want it to continue.": "，之后如果您希望智能体继续，请向其发送消息。",
+    "Loading what the agent wants to do…": "正在加载智能体计划执行的操作…",
+    "This request is no longer available.": "此请求已不再可用。",
+    "A sensitive action is waiting.": "有一项敏感操作正在等待处理。",
+    "to approve or take over.": "以批准或接管。",
+    "Agent's description (not verified)": "智能体的描述（未验证）",
+    "Approve isn’t available: type this yourself.": "“批准”不可用：请自行输入。",
+    "Approve isn’t available for this action.": "此操作不可使用“批准”。",
+    "Approve isn’t available: there is no screenshot of the target.": "“批准”不可用：没有目标的屏幕截图。",
+    "Take over myself": "亲自接管",
+    "Deny & Stop": "拒绝并停止",
+    "Verified": "已验证",
+    "Action": "操作",
+    "Element": "元素",
+    "Text to type": "要输入的文本",
+    "Text to send": "要发送的文本",
+    "To": "收件人",
+    "Site": "网站",
+    "server hostname": "服务器主机名",
+    "server URL": "服务器 URL",
+    "If your server requires an OAuth redirect URI, register:": "如果您的服务器需要 OAuth 重定向 URI，请注册：",
+    "Copy OAuth redirect URI": "复制 OAuth 重定向 URI",
+    "Your sign-in page was opened in a new browser tab. If your browser blocked the popup, open it directly below.": "您的登录页面已在新的浏览器标签页中打开。如果浏览器拦截了弹出窗口，请直接在下方打开。",
+    "Open sign-in page": "打开登录页面",
+    "Continue to Sign In": "继续登录",
+    "Send feedback or report a problem.": "发送反馈或报告问题。",
+    "Could not load plugin panels.": "无法加载插件面板。",
+    "Plugin panel is unavailable.": "插件面板不可用。",
+    "Could not start the plugin panel.": "无法启动插件面板。",
+    "Plugin panel is stopped.": "插件面板已停止。",
+    "Could not load plugin panels": "无法加载插件面板",
+    "Waiting to confirm a sensitive action": "等待确认敏感操作",
+    "Waiting for computer app access approval": "等待批准计算机应用访问权限",
+    "Context Window": "上下文窗口",
+    "% used": "% 已使用",
+    "Instructions and tools": "指令和工具",
+    "Free": "空闲",
+    "This project is in Restricted Mode": "此项目处于受限模式",
+    "Couldn't trust this project. Try again.": "无法信任此项目。请重试。",
+    "Using your Gemini API key": "正在使用您的 Gemini API 密钥",
+    "Manage API Key": "管理 API 密钥",
+    "Hide snow": "隐藏雪花",
+    "Voice dictation error": "语音听写错误",
+    "Feedback is not available here": "此处无法提供反馈",
+    "This removes it from your remote personal skills.": "这会将其从您的远程个人技能中移除。",
+    "This removes it from your config directory.": "这会将其从您的配置目录中移除。",
+    "Re-upload the folder if you want it back.": "如需恢复，请重新上传该文件夹。",
+    "Replace Skill": "替换技能",
+    "A personal skill named": "名为",
+    "already exists. Replace it with the selected folder?": "的个人技能已存在。是否用所选文件夹替换它？",
+    "Upload to Remote": "上传到远程",
+    "Upload": "上传",
+    "Uploading": "正在上传",
+    "Added customizations are available in new conversations": "添加的自定义项将在新对话中可用",
+    "Sign in to an app once and your agent can use it on any device. Newly connected apps are available in new conversations. Open an app to see the account it uses or to disconnect it.": "只需登录应用一次，您的智能体即可在任意设备上使用该应用。新连接的应用将在新对话中可用。打开应用可查看其使用的账号或断开连接。",
+    "Error: Artifacts from": "错误：来自",
+    "conversations are not available here.": "对话的 Artifact 在此处不可用。",
+    "Same conversation each run": "每次运行使用同一对话",
+    "New conversation each run": "每次运行使用新对话",
+    "Change conversation": "更改对话",
+    "in the same conversation": "在同一对话中",
+    "on this computer": "在此计算机上",
+    "Each run continues this automation’s latest unarchived conversation, or starts one if there is none.": "每次运行都会继续此自动化的最新未归档对话；如果没有，则会新建一个对话。",
+    "No command.": "无命令。",
+    "Connect an account so the agent can run automations while you're offline.": "关联账号，以便智能体在您离线时运行自动化任务。",
+    "Someone else is controlling this tab.": "其他人正在控制此标签页。",
+    "Control went back to the agent: no input for two minutes.": "控制权已交还给智能体：两分钟内无输入。",
+    "Control went back to the agent: the time limit was reached.": "控制权已交还给智能体：已达到时间限制。",
+    "The tab was closed.": "标签页已关闭。",
+    "Take control": "接管控制",
+    "Browser agents": "浏览器智能体",
+    "The browser was restarted. Pages that were open, text typed into them and sign-ins from before are gone.": "浏览器已重启。之前打开的页面、在页面中输入的文本以及登录状态均已清除。",
+    "Starting the browser…": "正在启动浏览器…",
+    "Live browser": "实时浏览器",
+    "Seasonal touches": "节日装饰",
+    "Small holiday details through Jan 1": "截至 1 月 1 日的节日小装饰",
+    "Update required": "需要更新",
+    "Falcon MCP server URL": "Falcon MCP 服务器 URL",
+    "Your CrowdStrike Falcon MCP server URL": "您的 CrowdStrike Falcon MCP 服务器 URL",
+    "Failed to save API key. Please try again.": "无法保存 API 密钥。请重试。",
+    "Failed to reset API key. Please try again.": "无法重置 API 密钥。请重试。",
+    "Requesting your permission to open site:": "正在请求您的权限以打开网站：",
+    "Requesting your permission to download from:": "正在请求您的权限以从以下地址下载：",
+    "Confirm sensitive action": "确认敏感操作",
+    "Open to review and confirm before the agent continues.": "打开以审查并确认，然后再让智能体继续。",
+    "Could not check Chrome profiles.": "无法检查 Chrome 配置文件。",
+    "Select Chrome profile": "选择 Chrome 配置文件",
+    "Back to General": "返回“常规”",
+    "Settings → General → Permissions": "设置 → 常规 → 权限",
+    "Back to Browser": "返回“浏览器”",
+    "Settings → Browser → Browser Subagent": "设置 → 浏览器 → 浏览器子智能体",
+    "Loading Chrome profiles…": "正在加载 Chrome 配置文件…",
+    "Loading Chrome sites…": "正在加载 Chrome 网站…",
+    "Signed in here · Available in Chrome": "已在此登录 · Chrome 中可用",
+    "Signed in in Chrome": "已在 Chrome 中登录",
+    "Back to Cookies by Site": "返回“按网站分类的 Cookie”",
+    "Placeholder env var is required.": "必须填写占位符环境变量。",
+    "Placeholder env var": "占位符环境变量",
+    "Failed to save configuration": "无法保存配置",
+    "Use 1 banked reset?": "使用 1 次预存重置？",
+    "Resetting Gemini usage": "正在重置 Gemini 用量",
+    "Could not reset quota right now. Please try again in a moment.": "目前无法重置配额。请稍后重试。",
+    "Your Gemini usage does not need a reset right now (all covered limits are already at 100%).": "您的 Gemini 用量目前不需要重置（所有涵盖的限额均已为 100%）。",
+    "Only your Google One family plan manager can redeem banked resets.": "只有您的 Google One 家庭套餐管理员才能兑换预存的重置次数。",
+    "Banked resets cannot be used right now.": "目前无法使用预存的重置次数。",
+    "Already turned on": "已开启",
+    "Skill upload is not available.": "无法上传技能。",
+    "Failed to upload skill.": "上传技能失败。",
+    "Remote skill deletion is not available.": "无法删除远程技能。",
+    "Failed to delete remote skill.": "删除远程技能失败。",
+    "Local skill upload is not available.": "无法上传本地技能。",
+    "Couldn't trust these folders. Try again.": "无法信任这些文件夹。请重试。",
+    "Gemini quota restored to 100%! Your banked reset was applied.": "Gemini 配额已恢复至 100%！您的预存重置已生效。",
+    "Waiting for app identity verification": "正在等待应用身份验证",
+    "Saving your choice": "正在保存您的选择",
+    "Available in a moment": "稍后可用",
+    "Available in new conversations": "在新对话中可用",
+    "Fewer than 1,000 users": "少于 1,000 位用户",
+    "Failed to start sign-in": "无法启动登录",
+    "Browser tools are not available in this session.": "此会话中无法使用浏览器工具。",
+    "The models of this machine are still loading.": "此机器的模型仍在加载中。",
+    "Use /feedback on its own to open the feedback form": "单独使用 /feedback 以打开反馈表单",
+    "Failed to open folder picker.": "无法打开文件夹选择器。",
+    "Failed to read skill folder.": "读取技能文件夹失败。",
+    "Failed to check existing skills.": "检查现有技能失败。",
+    "Failed to upload skills.": "上传技能失败。",
+    "Most relevant first": "按相关性排序",
+    "Its conversations appear when it reconnects.": "重新连接后将显示其对话。",
+    "New personal agent": "新建个人智能体",
+    "Personal Agents Options": "个人智能体选项",
+    "New team agent": "新建团队智能体",
+    "Team Agents Options": "团队智能体选项",
+    "The browser view is not available for this conversation": "此对话无法使用浏览器视图",
+    "The environment is not running": "环境未运行",
+    "The browser has not started yet": "浏览器尚未启动",
+    "You’re in control": "已由您接管控制",
+    "Agent paused — interact directly with the browser tab, then click Resume when done.": "智能体已暂停 — 请直接在浏览器标签页中操作，完成后点击“继续”。",
+    "Failed to start plugin panel.": "启动插件面板失败。",
+    "Browser tools are not available in the Gemini app.": "Gemini 应用中无法使用浏览器工具。",
+    "Browser tools are disabled in the Gemini app.": "Gemini 应用中已禁用浏览器工具。",
+    "Chrome blocked cookie access while running. Open <> in Chrome, turn on remote debugging, then try again.": "Chrome 在运行时阻止了 Cookie 访问。请在 Chrome 中打开 <>，开启远程调试，然后重试。",
+    "Opened from <> — edits here update the single shared list.": "已从 <> 打开 — 此处的编辑会更新同一共享列表。",
+    "Add <> to use Gemini models at API pricing for chats on this computer.": "添加 <> 以按 API 定价在此计算机的聊天中使用 Gemini 模型。",
+    "This project is in Restricted Mode because it contains an untrusted folder. Customizations from this project (MCP servers, hooks, agents, plugins, environment variables) are blocked until all of its folders are trusted. Trusting a folder also allows customizations in its parent folders, up to the root of its repository. Trusting applies from your next message.": "此项目处于受限模式，因为它包含不受信任的文件夹。在信任其所有文件夹之前，来自此项目的自定义项（MCP 服务器、钩子、智能体、插件、环境变量）将被阻止。信任某个文件夹也会允许其父文件夹中的自定义项，直至其仓库根目录。信任将从您的下一条消息起生效。",
+    "You have <>": "您有 <>",
+    "Open sign-in page<>": "打开登录页面<>",
+    "A personal skill named <> already exists. Replace it with the selected folder?": "名为 <> 的个人技能已存在。是否用所选文件夹替换？",
+    "<>Upload to Remote": "<>上传到远程",
+    "Uploading <>...": "正在上传 <>...",
+    "with <>": "使用 <>"
   }
 }
