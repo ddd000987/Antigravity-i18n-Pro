@@ -1065,7 +1065,7 @@
       "id": "resetsIn",
       "pattern": "^Resets in (.+)$",
       "flags": "i",
-      "template": "將在 {1} 後重設",
+      "template": "將在 {1}後重設",
       "replace": {
         "1": "compactDuration"
       },
@@ -4960,6 +4960,63 @@
       "sample": "Its X appear when it reconnects."
     },
     {
+      "id": "w1_____",
+      "pattern": "^You need (.+?) AI Credits to send messages\\. To continue using (.+?) now, purchase more AI Credits\\.$",
+      "template": "您需要 {1} AI 額度才能傳送訊息。若要立即繼續使用 {2}，請購買更多 AI 額度。",
+      "sample": "You need X AI Credits to send messages. To continue using X now, purchase more AI Credits."
+    },
+    {
+      "id": "w2_____",
+      "pattern": "^No matching languages for \"(.+?)\"$",
+      "template": "找不到符合「{1}」的語言",
+      "sample": "No matching languages for \"X\""
+    },
+    {
+      "id": "w3____",
+      "pattern": "^Thinking for ([^a-z\\s].*?|\\S+?)s…$",
+      "template": "已思考 {1} 秒…",
+      "sample": "Thinking for Xs…"
+    },
+    {
+      "id": "w4___",
+      "pattern": "^Retry loading sign-in for ([^a-z\\s].*?|\\S+?)$",
+      "template": "重試載入 {1} 的登入",
+      "sample": "Retry loading sign-in for X"
+    },
+    {
+      "id": "w5_____",
+      "pattern": "^Added ([^a-z\\s].*?|\\S+?) and installed ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "已新增 {1} 並安裝 {2}。",
+      "sample": "Added X and installed X."
+    },
+    {
+      "id": "w6_____",
+      "pattern": "^Edit ([^a-z\\s].*?|\\S+?) in chat$",
+      "template": "在聊天中編輯 {1}",
+      "sample": "Edit X in chat"
+    },
+    {
+      "id": "w7_____",
+      "pattern": "^Step at index ([^a-z\\s].*?|\\S+?) not found$",
+      "template": "找不到索引 {1} 處的步驟",
+      "sample": "Step at index X not found"
+    },
+    {
+      "id": "w8____",
+      "pattern": "^Failed to load trajectory: (.+?)$",
+      "template": "無法載入軌跡：{1}",
+      "sample": "Failed to load trajectory: X"
+    },
+    {
+      "id": "limitWindow",
+      "pattern": "^(\\d+)([smhd]) limit$",
+      "template": "{1} {2}限額",
+      "sample": "5h limit",
+      "replace": {
+        "2": "durationUnit"
+      }
+    },
+    {
       "id": "s173",
       "pattern": "^([^a-z\\s].*?|\\S+?) available$",
       "template": "{1} 可用",
@@ -5371,7 +5428,8 @@
       "ms": "毫秒",
       "s": "秒",
       "m": "分鐘",
-      "h": "小時"
+      "h": "小時",
+      "d": "天"
     },
     "limitType": {
       "weekly limit": "每週限額",
@@ -10692,6 +10750,78 @@
     "A personal skill named <> already exists. Replace it with the selected folder?": "已存在名為 <> 的個人技能。要以選取的資料夾取代它嗎？",
     "<>Upload to Remote": "<>上傳至遠端",
     "Uploading <>...": "正在上傳 <>...",
-    "with <>": "使用 <>"
+    "with <>": "使用 <>",
+    "Thread link copied": "已複製討論串連結",
+    "Copy thread link": "複製討論串連結",
+    "Copied thread link": "已複製討論串連結",
+    "Too much output to announce, navigate to rows manually to read": "輸出內容過多無法朗讀，請手動移至各列閱讀",
+    "Sign-in is currently unavailable.": "目前無法登入。",
+    "File system provider not available": "檔案系統提供者無法使用",
+    "Higher limits on AI Pro": "AI Pro 享有更高上限",
+    "Start paid Pro for Argon & Neon": "開始付費 Pro 方案以使用 Argon 與 Neon",
+    "Higher limits on AI Ultra": "AI Ultra 享有更高上限",
+    "Upgrade to AI Ultra": "升級至 AI Ultra",
+    "Upgrade for highest rate limits": "升級以享有最高速率上限",
+    "You can follow the workers in the Dashboard, and I'll post an update when something finishes or needs you.": "您可以在儀表板中追蹤工作代理程式，當有任務完成或需要您處理時，我會發佈更新。",
+    "No matching identities": "找不到相符的身分",
+    "Unbalanced parentheses or brackets": "括號未成對",
+    "Unclosed string literal": "字串常值未閉合",
+    "Empty \"in []\" list literal is not allowed": "不允許空的 \"in []\" 清單常值",
+    "Incomplete operator at end of expression": "運算式結尾的運算子不完整",
+    "Unexpected leading binary operator": "開頭出現非預期的二元運算子",
+    "Edit in chat": "在聊天中編輯",
+    "Set up remote automation in chat": "在聊天中設定遠端自動化",
+    "Set up or change a remote automation in chat": "在聊天中設定或變更遠端自動化",
+    "Describe what should run and when — the agent will ask any follow-up questions and configure the schedule for you.": "描述應執行的內容與時間 — 代理程式會詢問後續問題並為您設定排程。",
+    "Set up in chat": "在聊天中設定",
+    "No trajectory found in response": "回應中找不到軌跡",
+    "Unnamed": "未命名",
+    "1 person": "1 人",
+    "Quoted message": "引用的訊息",
+    "Add & apply": "新增並套用",
+    "Enable & apply": "啟用並套用",
+    "Readme": "讀我檔案",
+    "12:00 AM": "上午 12:00",
+    "12:00 PM": "下午 12:00",
+    "Approved": "已核准",
+    "Merged": "已合併",
+    "Abandoned": "已放棄",
+    "Draft": "草稿",
+    "Closed": "已關閉",
+    "Today": "今天",
+    "Yesterday": "昨天",
+    "Remote Agents": "遠端代理程式",
+    "Remote Conversations": "遠端對話",
+    "Remote Project": "遠端專案",
+    "Google Search": "Google 搜尋",
+    "Add site": "新增網站",
+    "Prototype": "原型",
+    "Image viewer": "圖片檢視器",
+    "Video player": "影片播放器",
+    "Audio player": "音訊播放器",
+    "HTML viewer": "HTML 檢視器",
+    "Notebook viewer": "Notebook 檢視器",
+    "PDF viewer": "PDF 檢視器",
+    "Sidecar disabled": "Sidecar 已停用",
+    "Project General": "專案一般設定",
+    "Project Folders": "專案資料夾",
+    "Project Agent": "專案代理程式",
+    "Read": "讀取",
+    "Write": "寫入",
+    "Results": "結果",
+    "Purchase": "購買",
+    "Sensitive action": "敏感動作",
+    "From settings": "來自設定",
+    "Clear category": "清除類別",
+    "Earlier": "更早",
+    "Cancelled": "已取消",
+    "Google Sheet": "Google 試算表",
+    "Scheduled automation": "排程自動化作業",
+    "Cloud trigger": "雲端觸發條件",
+    "Scheduled run": "排程執行",
+    "Web": "網頁",
+    "User": "使用者",
+    "Fullscreen": "全螢幕",
+    "Download location": "下載位置"
   }
 }

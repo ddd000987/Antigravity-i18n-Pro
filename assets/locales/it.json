@@ -80,7 +80,9 @@
     "Screenshot",
     "Worker",
     "Trigger<>",
-    "· Offline"
+    "· Offline",
+    "Readme",
+    "Web"
   ],
   "patterns": [
     {
@@ -5073,6 +5075,66 @@
       "sample": "Its X appear when it reconnects."
     },
     {
+      "id": "w1_____",
+      "pattern": "^You need (.+?) AI Credits to send messages\\. To continue using (.+?) now, purchase more AI Credits\\.$",
+      "templates": {
+        "one": "Ti serve {1} credito IA per inviare messaggi. Per continuare a usare {2} ora, acquista altri crediti IA.",
+        "other": "Ti servono {1} crediti IA per inviare messaggi. Per continuare a usare {2} ora, acquista altri crediti IA."
+      },
+      "sample": "You need X AI Credits to send messages. To continue using X now, purchase more AI Credits."
+    },
+    {
+      "id": "w2_____",
+      "pattern": "^No matching languages for \"(.+?)\"$",
+      "template": "Nessuna lingua corrispondente per \"{1}\"",
+      "sample": "No matching languages for \"X\""
+    },
+    {
+      "id": "w3____",
+      "pattern": "^Thinking for ([^a-z\\s].*?|\\S+?)s…$",
+      "template": "Ragionamento da {1} s…",
+      "sample": "Thinking for Xs…"
+    },
+    {
+      "id": "w4___",
+      "pattern": "^Retry loading sign-in for ([^a-z\\s].*?|\\S+?)$",
+      "template": "Riprova a caricare l'accesso per {1}",
+      "sample": "Retry loading sign-in for X"
+    },
+    {
+      "id": "w5_____",
+      "pattern": "^Added ([^a-z\\s].*?|\\S+?) and installed ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "Aggiunto {1} e installato {2}.",
+      "sample": "Added X and installed X."
+    },
+    {
+      "id": "w6_____",
+      "pattern": "^Edit ([^a-z\\s].*?|\\S+?) in chat$",
+      "template": "Modifica {1} nella chat",
+      "sample": "Edit X in chat"
+    },
+    {
+      "id": "w7_____",
+      "pattern": "^Step at index ([^a-z\\s].*?|\\S+?) not found$",
+      "template": "Passaggio all'indice {1} non trovato",
+      "sample": "Step at index X not found"
+    },
+    {
+      "id": "w8____",
+      "pattern": "^Failed to load trajectory: (.+?)$",
+      "template": "Impossibile caricare la traiettoria: {1}",
+      "sample": "Failed to load trajectory: X"
+    },
+    {
+      "id": "limitWindow",
+      "pattern": "^(\\d+)([smhd]) limit$",
+      "template": "Limite di {1}{2}",
+      "sample": "5h limit",
+      "replace": {
+        "2": "durationUnit"
+      }
+    },
+    {
       "id": "s11",
       "pattern": "^Clear(\\s*[^A-Za-z\\s].*?)$",
       "template": "Cancella{1}",
@@ -5520,7 +5582,8 @@
       "ms": "ms",
       "s": "s",
       "m": "m",
-      "h": "h"
+      "h": "h",
+      "d": "g"
     },
     "limitType": {
       "weekly limit": "limite settimanale",
@@ -10841,6 +10904,78 @@
     "A personal skill named <> already exists. Replace it with the selected folder?": "Esiste già una competenza personale chiamata <>. Sostituirla con la cartella selezionata?",
     "<>Upload to Remote": "<>Carica su Remoto",
     "Uploading <>...": "Caricamento di <>...",
-    "with <>": "con <>"
+    "with <>": "con <>",
+    "Thread link copied": "Link del thread copiato",
+    "Copy thread link": "Copia link del thread",
+    "Copied thread link": "Link del thread copiato",
+    "Too much output to announce, navigate to rows manually to read": "Troppo output da annunciare, spostati manualmente sulle righe per leggere",
+    "Sign-in is currently unavailable.": "L'accesso non è al momento disponibile.",
+    "File system provider not available": "Provider del file system non disponibile",
+    "Higher limits on AI Pro": "Limiti più alti su AI Pro",
+    "Start paid Pro for Argon & Neon": "Avvia Pro a pagamento per Argon e Neon",
+    "Higher limits on AI Ultra": "Limiti più alti su AI Ultra",
+    "Upgrade to AI Ultra": "Passa a AI Ultra",
+    "Upgrade for highest rate limits": "Passa a un piano superiore per i limiti di frequenza più alti",
+    "You can follow the workers in the Dashboard, and I'll post an update when something finishes or needs you.": "Puoi seguire i worker nella Dashboard e pubblicherò un aggiornamento quando qualcosa termina o richiede il tuo intervento.",
+    "No matching identities": "Nessuna identità corrispondente",
+    "Unbalanced parentheses or brackets": "Parentesi tonde o quadre non bilanciate",
+    "Unclosed string literal": "Valore letterale stringa non chiuso",
+    "Empty \"in []\" list literal is not allowed": "Il valore letterale di elenco \"in []\" vuoto non è consentito",
+    "Incomplete operator at end of expression": "Operatore incompleto alla fine dell'espressione",
+    "Unexpected leading binary operator": "Operatore binario iniziale imprevisto",
+    "Edit in chat": "Modifica nella chat",
+    "Set up remote automation in chat": "Configura l'automazione remota nella chat",
+    "Set up or change a remote automation in chat": "Configura o modifica un'automazione remota nella chat",
+    "Describe what should run and when — the agent will ask any follow-up questions and configure the schedule for you.": "Descrivi cosa deve essere eseguito e quando: l'agente farà eventuali domande di approfondimento e configurerà la pianificazione per te.",
+    "Set up in chat": "Configura nella chat",
+    "No trajectory found in response": "Nessuna traiettoria trovata nella risposta",
+    "Unnamed": "Senza nome",
+    "1 person": "1 persona",
+    "Quoted message": "Messaggio citato",
+    "Add & apply": "Aggiungi e applica",
+    "Enable & apply": "Abilita e applica",
+    "Readme": "Readme",
+    "12:00 AM": "00:00",
+    "12:00 PM": "12:00",
+    "Approved": "Approvato",
+    "Merged": "Unito",
+    "Abandoned": "Abbandonato",
+    "Draft": "Bozza",
+    "Closed": "Chiuso",
+    "Today": "Oggi",
+    "Yesterday": "Ieri",
+    "Remote Agents": "Agenti remoti",
+    "Remote Conversations": "Conversazioni remote",
+    "Remote Project": "Progetto remoto",
+    "Google Search": "Ricerca Google",
+    "Add site": "Aggiungi sito",
+    "Prototype": "Prototipo",
+    "Image viewer": "Visualizzatore di immagini",
+    "Video player": "Lettore video",
+    "Audio player": "Lettore audio",
+    "HTML viewer": "Visualizzatore HTML",
+    "Notebook viewer": "Visualizzatore di notebook",
+    "PDF viewer": "Visualizzatore PDF",
+    "Sidecar disabled": "Sidecar disabilitato",
+    "Project General": "Generali del progetto",
+    "Project Folders": "Cartelle del progetto",
+    "Project Agent": "Agente del progetto",
+    "Read": "Letto",
+    "Write": "Scrittura",
+    "Results": "Risultati",
+    "Purchase": "Acquista",
+    "Sensitive action": "Azione sensibile",
+    "From settings": "Dalle impostazioni",
+    "Clear category": "Cancella categoria",
+    "Earlier": "In precedenza",
+    "Cancelled": "Annullato",
+    "Google Sheet": "Foglio Google",
+    "Scheduled automation": "Automazione pianificata",
+    "Cloud trigger": "Trigger cloud",
+    "Scheduled run": "Esecuzione pianificata",
+    "Web": "Web",
+    "User": "Utente",
+    "Fullscreen": "Schermo intero",
+    "Download location": "Percorso di download"
   }
 }

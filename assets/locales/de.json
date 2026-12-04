@@ -94,7 +94,9 @@
     "Screenshot",
     "Worker",
     "· Offline",
-    "Element"
+    "Element",
+    "Readme",
+    "Web"
   ],
   "dialogs": {
     "Confirm Quit": "Beenden bestätigen",
@@ -5246,7 +5248,79 @@
     "A personal skill named <> already exists. Replace it with the selected folder?": "Ein persönlicher Skill mit dem Namen <> existiert bereits. Durch den ausgewählten Ordner ersetzen?",
     "<>Upload to Remote": "<>Auf Remote hochladen",
     "Uploading <>...": "<> wird hochgeladen...",
-    "with <>": "mit <>"
+    "with <>": "mit <>",
+    "Thread link copied": "Thread-Link kopiert",
+    "Copy thread link": "Thread-Link kopieren",
+    "Copied thread link": "Thread-Link kopiert",
+    "Too much output to announce, navigate to rows manually to read": "Zu viel Ausgabe zum Vorlesen; navigieren Sie zum Lesen manuell zu den Zeilen",
+    "Sign-in is currently unavailable.": "Die Anmeldung ist derzeit nicht verfügbar.",
+    "File system provider not available": "Dateisystemanbieter nicht verfügbar",
+    "Higher limits on AI Pro": "Höhere Limits mit AI Pro",
+    "Start paid Pro for Argon & Neon": "Kostenpflichtiges Pro für Argon & Neon starten",
+    "Higher limits on AI Ultra": "Höhere Limits mit AI Ultra",
+    "Upgrade to AI Ultra": "Auf AI Ultra upgraden",
+    "Upgrade for highest rate limits": "Für die höchsten Ratenlimits upgraden",
+    "You can follow the workers in the Dashboard, and I'll post an update when something finishes or needs you.": "Sie können die Worker im Dashboard verfolgen, und ich poste ein Update, wenn etwas fertig ist oder Sie benötigt werden.",
+    "No matching identities": "Keine übereinstimmenden Identitäten",
+    "Unbalanced parentheses or brackets": "Unausgeglichene runde oder eckige Klammern",
+    "Unclosed string literal": "Nicht geschlossenes Zeichenfolgenliteral",
+    "Empty \"in []\" list literal is not allowed": "Leeres Listenliteral \"in []\" ist nicht zulässig",
+    "Incomplete operator at end of expression": "Unvollständiger Operator am Ende des Ausdrucks",
+    "Unexpected leading binary operator": "Unerwarteter führender binärer Operator",
+    "Edit in chat": "Im Chat bearbeiten",
+    "Set up remote automation in chat": "Remote-Automatisierung im Chat einrichten",
+    "Set up or change a remote automation in chat": "Remote-Automatisierung im Chat einrichten oder ändern",
+    "Describe what should run and when — the agent will ask any follow-up questions and configure the schedule for you.": "Beschreiben Sie, was wann ausgeführt werden soll – der Agent stellt eventuelle Rückfragen und konfiguriert den Zeitplan für Sie.",
+    "Set up in chat": "Im Chat einrichten",
+    "No trajectory found in response": "Keine Trajektorie in der Antwort gefunden",
+    "Unnamed": "Unbenannt",
+    "1 person": "1 Person",
+    "Quoted message": "Zitierte Nachricht",
+    "Add & apply": "Hinzufügen & anwenden",
+    "Enable & apply": "Aktivieren & anwenden",
+    "Readme": "Readme",
+    "12:00 AM": "00:00",
+    "12:00 PM": "12:00",
+    "Approved": "Genehmigt",
+    "Merged": "Zusammengeführt",
+    "Abandoned": "Verworfen",
+    "Draft": "Entwurf",
+    "Closed": "Geschlossen",
+    "Today": "Heute",
+    "Yesterday": "Gestern",
+    "Remote Agents": "Remote-Agents",
+    "Remote Conversations": "Remote-Unterhaltungen",
+    "Remote Project": "Remote-Projekt",
+    "Google Search": "Google-Suche",
+    "Add site": "Website hinzufügen",
+    "Prototype": "Prototyp",
+    "Image viewer": "Bildbetrachter",
+    "Video player": "Videoplayer",
+    "Audio player": "Audioplayer",
+    "HTML viewer": "HTML-Viewer",
+    "Notebook viewer": "Notebook-Viewer",
+    "PDF viewer": "PDF-Viewer",
+    "Sidecar disabled": "Sidecar deaktiviert",
+    "Project General": "Projekt – Allgemein",
+    "Project Folders": "Projektordner",
+    "Project Agent": "Projekt-Agent",
+    "Read": "Gelesen",
+    "Write": "Schreiben",
+    "Results": "Ergebnisse",
+    "Purchase": "Kaufen",
+    "Sensitive action": "Sensible Aktion",
+    "From settings": "Aus den Einstellungen",
+    "Clear category": "Kategorie zurücksetzen",
+    "Earlier": "Früher",
+    "Cancelled": "Abgebrochen",
+    "Google Sheet": "Google Tabelle",
+    "Scheduled automation": "Geplante Automatisierung",
+    "Cloud trigger": "Cloud-Trigger",
+    "Scheduled run": "Geplante Ausführung",
+    "Web": "Web",
+    "User": "Benutzer",
+    "Fullscreen": "Vollbild",
+    "Download location": "Speicherort für Downloads"
   },
   "patterns": [
     {
@@ -10320,6 +10394,66 @@
       "sample": "Its X appear when it reconnects."
     },
     {
+      "id": "w1_____",
+      "pattern": "^You need (.+?) AI Credits to send messages\\. To continue using (.+?) now, purchase more AI Credits\\.$",
+      "templates": {
+        "one": "Sie benötigen {1} KI-Credit, um Nachrichten zu senden. Um {2} jetzt weiter zu verwenden, kaufen Sie weitere KI-Credits.",
+        "other": "Sie benötigen {1} KI-Credits, um Nachrichten zu senden. Um {2} jetzt weiter zu verwenden, kaufen Sie weitere KI-Credits."
+      },
+      "sample": "You need X AI Credits to send messages. To continue using X now, purchase more AI Credits."
+    },
+    {
+      "id": "w2_____",
+      "pattern": "^No matching languages for \"(.+?)\"$",
+      "template": "Keine passenden Sprachen für „{1}“",
+      "sample": "No matching languages for \"X\""
+    },
+    {
+      "id": "w3____",
+      "pattern": "^Thinking for ([^a-z\\s].*?|\\S+?)s…$",
+      "template": "Denkt seit {1} s nach…",
+      "sample": "Thinking for Xs…"
+    },
+    {
+      "id": "w4___",
+      "pattern": "^Retry loading sign-in for ([^a-z\\s].*?|\\S+?)$",
+      "template": "Laden der Anmeldung für {1} erneut versuchen",
+      "sample": "Retry loading sign-in for X"
+    },
+    {
+      "id": "w5_____",
+      "pattern": "^Added ([^a-z\\s].*?|\\S+?) and installed ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "{1} hinzugefügt und {2} installiert.",
+      "sample": "Added X and installed X."
+    },
+    {
+      "id": "w6_____",
+      "pattern": "^Edit ([^a-z\\s].*?|\\S+?) in chat$",
+      "template": "{1} im Chat bearbeiten",
+      "sample": "Edit X in chat"
+    },
+    {
+      "id": "w7_____",
+      "pattern": "^Step at index ([^a-z\\s].*?|\\S+?) not found$",
+      "template": "Schritt an Index {1} nicht gefunden",
+      "sample": "Step at index X not found"
+    },
+    {
+      "id": "w8____",
+      "pattern": "^Failed to load trajectory: (.+?)$",
+      "template": "Trajektorie konnte nicht geladen werden: {1}",
+      "sample": "Failed to load trajectory: X"
+    },
+    {
+      "id": "limitWindow",
+      "pattern": "^(\\d+)([smhd]) limit$",
+      "template": "{1}{2}-Limit",
+      "sample": "5h limit",
+      "replace": {
+        "2": "durationUnit"
+      }
+    },
+    {
       "id": "s11",
       "pattern": "^Clear(\\s*[^A-Za-z\\s].*?)$",
       "scope": "sentence",
@@ -10798,7 +10932,8 @@
       "ms": "ms",
       "s": "s",
       "m": "min",
-      "h": "h"
+      "h": "h",
+      "d": "T"
     },
     "limitType": {
       "weekly limit": "Wochenlimits",

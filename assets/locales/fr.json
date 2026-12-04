@@ -28,7 +28,10 @@
     "Google Doc",
     "Instructions<>",
     "Action",
-    "Site"
+    "Site",
+    "Readme",
+    "Prototype",
+    "Web"
   ],
   "dialogs": {
     "Confirm Quit": "Confirmer la fermeture",
@@ -5180,7 +5183,79 @@
     "A personal skill named <> already exists. Replace it with the selected folder?": "Une compétence personnelle nommée <> existe déjà. La remplacer par le dossier sélectionné ?",
     "<>Upload to Remote": "<>Téléverser à distance",
     "Uploading <>...": "Téléversement de <>...",
-    "with <>": "avec <>"
+    "with <>": "avec <>",
+    "Thread link copied": "Lien du fil copié",
+    "Copy thread link": "Copier le lien du fil",
+    "Copied thread link": "Lien du fil copié",
+    "Too much output to announce, navigate to rows manually to read": "Trop de sortie à annoncer, accédez manuellement aux lignes pour la lire",
+    "Sign-in is currently unavailable.": "La connexion est actuellement indisponible.",
+    "File system provider not available": "Fournisseur de système de fichiers indisponible",
+    "Higher limits on AI Pro": "Limites plus élevées avec AI Pro",
+    "Start paid Pro for Argon & Neon": "Passez à Pro payant pour Argon et Neon",
+    "Higher limits on AI Ultra": "Limites plus élevées avec AI Ultra",
+    "Upgrade to AI Ultra": "Passer à AI Ultra",
+    "Upgrade for highest rate limits": "Passez au niveau supérieur pour bénéficier des limites de débit les plus élevées",
+    "You can follow the workers in the Dashboard, and I'll post an update when something finishes or needs you.": "Vous pouvez suivre les workers dans le tableau de bord, et je publierai une mise à jour lorsqu'une tâche se terminera ou nécessitera votre attention.",
+    "No matching identities": "Aucune identité correspondante",
+    "Unbalanced parentheses or brackets": "Parenthèses ou crochets non équilibrés",
+    "Unclosed string literal": "Littéral de chaîne non fermé",
+    "Empty \"in []\" list literal is not allowed": "Un littéral de liste \"in []\" vide n'est pas autorisé",
+    "Incomplete operator at end of expression": "Opérateur incomplet à la fin de l'expression",
+    "Unexpected leading binary operator": "Opérateur binaire initial inattendu",
+    "Edit in chat": "Modifier dans le chat",
+    "Set up remote automation in chat": "Configurer une automatisation à distance dans le chat",
+    "Set up or change a remote automation in chat": "Configurer ou modifier une automatisation à distance dans le chat",
+    "Describe what should run and when — the agent will ask any follow-up questions and configure the schedule for you.": "Décrivez ce qui doit s'exécuter et quand : l'agent posera des questions complémentaires et configurera la planification pour vous.",
+    "Set up in chat": "Configurer dans le chat",
+    "No trajectory found in response": "Aucune trajectoire trouvée dans la réponse",
+    "Unnamed": "Sans nom",
+    "1 person": "1 personne",
+    "Quoted message": "Message cité",
+    "Add & apply": "Ajouter et appliquer",
+    "Enable & apply": "Activer et appliquer",
+    "Readme": "Readme",
+    "12:00 AM": "00:00",
+    "12:00 PM": "12:00",
+    "Approved": "Approuvé",
+    "Merged": "Fusionné",
+    "Abandoned": "Abandonné",
+    "Draft": "Brouillon",
+    "Closed": "Fermé",
+    "Today": "Aujourd'hui",
+    "Yesterday": "Hier",
+    "Remote Agents": "Agents à distance",
+    "Remote Conversations": "Conversations à distance",
+    "Remote Project": "Projet à distance",
+    "Google Search": "Recherche Google",
+    "Add site": "Ajouter un site",
+    "Prototype": "Prototype",
+    "Image viewer": "Visionneuse d'images",
+    "Video player": "Lecteur vidéo",
+    "Audio player": "Lecteur audio",
+    "HTML viewer": "Visionneuse HTML",
+    "Notebook viewer": "Visionneuse de notebooks",
+    "PDF viewer": "Visionneuse PDF",
+    "Sidecar disabled": "Sidecar désactivé",
+    "Project General": "Général du projet",
+    "Project Folders": "Dossiers du projet",
+    "Project Agent": "Agent du projet",
+    "Read": "Lu",
+    "Write": "Écriture",
+    "Results": "Résultats",
+    "Purchase": "Acheter",
+    "Sensitive action": "Action sensible",
+    "From settings": "Depuis les paramètres",
+    "Clear category": "Effacer la catégorie",
+    "Earlier": "Plus tôt",
+    "Cancelled": "Annulé",
+    "Google Sheet": "Feuille de calcul Google",
+    "Scheduled automation": "Automatisation planifiée",
+    "Cloud trigger": "Déclencheur cloud",
+    "Scheduled run": "Exécution planifiée",
+    "Web": "Web",
+    "User": "Utilisateur",
+    "Fullscreen": "Plein écran",
+    "Download location": "Emplacement de téléchargement"
   },
   "patterns": [
     {
@@ -10285,6 +10360,66 @@
       "sample": "Its X appear when it reconnects."
     },
     {
+      "id": "w1_____",
+      "pattern": "^You need (.+?) AI Credits to send messages\\. To continue using (.+?) now, purchase more AI Credits\\.$",
+      "templates": {
+        "one": "Vous avez besoin de {1} crédit IA pour envoyer des messages. Pour continuer à utiliser {2} maintenant, achetez plus de crédits IA.",
+        "other": "Vous avez besoin de {1} crédits IA pour envoyer des messages. Pour continuer à utiliser {2} maintenant, achetez plus de crédits IA."
+      },
+      "sample": "You need X AI Credits to send messages. To continue using X now, purchase more AI Credits."
+    },
+    {
+      "id": "w2_____",
+      "pattern": "^No matching languages for \"(.+?)\"$",
+      "template": "Aucune langue ne correspond à « {1} »",
+      "sample": "No matching languages for \"X\""
+    },
+    {
+      "id": "w3____",
+      "pattern": "^Thinking for ([^a-z\\s].*?|\\S+?)s…$",
+      "template": "Réflexion depuis {1} s…",
+      "sample": "Thinking for Xs…"
+    },
+    {
+      "id": "w4___",
+      "pattern": "^Retry loading sign-in for ([^a-z\\s].*?|\\S+?)$",
+      "template": "Réessayer de charger la connexion pour {1}",
+      "sample": "Retry loading sign-in for X"
+    },
+    {
+      "id": "w5_____",
+      "pattern": "^Added ([^a-z\\s].*?|\\S+?) and installed ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "{1} ajouté et {2} installé.",
+      "sample": "Added X and installed X."
+    },
+    {
+      "id": "w6_____",
+      "pattern": "^Edit ([^a-z\\s].*?|\\S+?) in chat$",
+      "template": "Modifier {1} dans le chat",
+      "sample": "Edit X in chat"
+    },
+    {
+      "id": "w7_____",
+      "pattern": "^Step at index ([^a-z\\s].*?|\\S+?) not found$",
+      "template": "Étape à l'index {1} introuvable",
+      "sample": "Step at index X not found"
+    },
+    {
+      "id": "w8____",
+      "pattern": "^Failed to load trajectory: (.+?)$",
+      "template": "Échec du chargement de la trajectoire: {1}",
+      "sample": "Failed to load trajectory: X"
+    },
+    {
+      "id": "limitWindow",
+      "pattern": "^(\\d+)([smhd]) limit$",
+      "template": "Limite de {1}{2}",
+      "sample": "5h limit",
+      "replace": {
+        "2": "durationUnit"
+      }
+    },
+    {
       "id": "s11",
       "pattern": "^Clear(\\s*[^A-Za-z\\s].*?)$",
       "template": "Effacer{1}",
@@ -10782,7 +10917,8 @@
       "ms": "ms",
       "s": "s",
       "m": "min",
-      "h": "h"
+      "h": "h",
+      "d": "j"
     },
     "limitType": {
       "weekly limit": "limite hebdomadaire",

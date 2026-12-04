@@ -13,7 +13,9 @@
     "Marketplace",
     "Hooks",
     "Feeds",
-    "Idea"
+    "Idea",
+    "Readme",
+    "Web"
   ],
   "dialogs": {
     "Confirm Quit": "Confirmar salida",
@@ -5165,7 +5167,79 @@
     "A personal skill named <> already exists. Replace it with the selected folder?": "Ya existe una habilidad personal llamada <>. ¿Quieres reemplazarla con la carpeta seleccionada?",
     "<>Upload to Remote": "<>Subir a Remoto",
     "Uploading <>...": "Subiendo <>...",
-    "with <>": "con <>"
+    "with <>": "con <>",
+    "Thread link copied": "Enlace del hilo copiado",
+    "Copy thread link": "Copiar enlace del hilo",
+    "Copied thread link": "Enlace del hilo copiado",
+    "Too much output to announce, navigate to rows manually to read": "Demasiada salida para anunciar; navega manualmente a las filas para leerla",
+    "Sign-in is currently unavailable.": "El inicio de sesión no está disponible en este momento.",
+    "File system provider not available": "Proveedor del sistema de archivos no disponible",
+    "Higher limits on AI Pro": "Límites más altos en AI Pro",
+    "Start paid Pro for Argon & Neon": "Inicia Pro de pago para Argon y Neon",
+    "Higher limits on AI Ultra": "Límites más altos en AI Ultra",
+    "Upgrade to AI Ultra": "Actualizar a AI Ultra",
+    "Upgrade for highest rate limits": "Actualiza para obtener los límites de frecuencia más altos",
+    "You can follow the workers in the Dashboard, and I'll post an update when something finishes or needs you.": "Puedes seguir a los trabajadores en el Panel y publicaré una actualización cuando algo termine o te necesite.",
+    "No matching identities": "No hay identidades coincidentes",
+    "Unbalanced parentheses or brackets": "Paréntesis o corchetes sin emparejar",
+    "Unclosed string literal": "Literal de cadena sin cerrar",
+    "Empty \"in []\" list literal is not allowed": "No se permite un literal de lista \"in []\" vacío",
+    "Incomplete operator at end of expression": "Operador incompleto al final de la expresión",
+    "Unexpected leading binary operator": "Operador binario inicial inesperado",
+    "Edit in chat": "Editar en el chat",
+    "Set up remote automation in chat": "Configurar automatización remota en el chat",
+    "Set up or change a remote automation in chat": "Configurar o cambiar una automatización remota en el chat",
+    "Describe what should run and when — the agent will ask any follow-up questions and configure the schedule for you.": "Describe qué debe ejecutarse y cuándo; el agente hará las preguntas de seguimiento necesarias y configurará la programación por ti.",
+    "Set up in chat": "Configurar en el chat",
+    "No trajectory found in response": "No se encontró ninguna trayectoria en la respuesta",
+    "Unnamed": "Sin nombre",
+    "1 person": "1 persona",
+    "Quoted message": "Mensaje citado",
+    "Add & apply": "Añadir y aplicar",
+    "Enable & apply": "Habilitar y aplicar",
+    "Readme": "Readme",
+    "12:00 AM": "00:00",
+    "12:00 PM": "12:00",
+    "Approved": "Aprobado",
+    "Merged": "Fusionado",
+    "Abandoned": "Abandonado",
+    "Draft": "Borrador",
+    "Closed": "Cerrado",
+    "Today": "Hoy",
+    "Yesterday": "Ayer",
+    "Remote Agents": "Agentes remotos",
+    "Remote Conversations": "Conversaciones remotas",
+    "Remote Project": "Proyecto remoto",
+    "Google Search": "Búsqueda de Google",
+    "Add site": "Agregar sitio",
+    "Prototype": "Prototipo",
+    "Image viewer": "Visor de imágenes",
+    "Video player": "Reproductor de video",
+    "Audio player": "Reproductor de audio",
+    "HTML viewer": "Visor de HTML",
+    "Notebook viewer": "Visor de notebooks",
+    "PDF viewer": "Visor de PDF",
+    "Sidecar disabled": "Sidecar desactivado",
+    "Project General": "General del proyecto",
+    "Project Folders": "Carpetas del proyecto",
+    "Project Agent": "Agente del proyecto",
+    "Read": "Leído",
+    "Write": "Escritura",
+    "Results": "Resultados",
+    "Purchase": "Comprar",
+    "Sensitive action": "Acción sensible",
+    "From settings": "Desde la configuración",
+    "Clear category": "Borrar categoría",
+    "Earlier": "Anteriormente",
+    "Cancelled": "Cancelado",
+    "Google Sheet": "Hoja de cálculo de Google",
+    "Scheduled automation": "Automatización programada",
+    "Cloud trigger": "Activador en la nube",
+    "Scheduled run": "Ejecución programada",
+    "Web": "Web",
+    "User": "Usuario",
+    "Fullscreen": "Pantalla completa",
+    "Download location": "Ubicación de descarga"
   },
   "patterns": [
     {
@@ -10245,6 +10319,66 @@
       "sample": "Its X appear when it reconnects."
     },
     {
+      "id": "w1_____",
+      "pattern": "^You need (.+?) AI Credits to send messages\\. To continue using (.+?) now, purchase more AI Credits\\.$",
+      "templates": {
+        "one": "Necesitas {1} crédito de IA para enviar mensajes. Para seguir usando {2} ahora, compra más créditos de IA.",
+        "other": "Necesitas {1} créditos de IA para enviar mensajes. Para seguir usando {2} ahora, compra más créditos de IA."
+      },
+      "sample": "You need X AI Credits to send messages. To continue using X now, purchase more AI Credits."
+    },
+    {
+      "id": "w2_____",
+      "pattern": "^No matching languages for \"(.+?)\"$",
+      "template": "No hay idiomas que coincidan con \"{1}\"",
+      "sample": "No matching languages for \"X\""
+    },
+    {
+      "id": "w3____",
+      "pattern": "^Thinking for ([^a-z\\s].*?|\\S+?)s…$",
+      "template": "Pensando durante {1} s…",
+      "sample": "Thinking for Xs…"
+    },
+    {
+      "id": "w4___",
+      "pattern": "^Retry loading sign-in for ([^a-z\\s].*?|\\S+?)$",
+      "template": "Reintentar cargar el inicio de sesión de {1}",
+      "sample": "Retry loading sign-in for X"
+    },
+    {
+      "id": "w5_____",
+      "pattern": "^Added ([^a-z\\s].*?|\\S+?) and installed ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "Se agregó {1} y se instaló {2}.",
+      "sample": "Added X and installed X."
+    },
+    {
+      "id": "w6_____",
+      "pattern": "^Edit ([^a-z\\s].*?|\\S+?) in chat$",
+      "template": "Editar {1} en el chat",
+      "sample": "Edit X in chat"
+    },
+    {
+      "id": "w7_____",
+      "pattern": "^Step at index ([^a-z\\s].*?|\\S+?) not found$",
+      "template": "No se encontró el paso en el índice {1}",
+      "sample": "Step at index X not found"
+    },
+    {
+      "id": "w8____",
+      "pattern": "^Failed to load trajectory: (.+?)$",
+      "template": "No se pudo cargar la trayectoria: {1}",
+      "sample": "Failed to load trajectory: X"
+    },
+    {
+      "id": "limitWindow",
+      "pattern": "^(\\d+)([smhd]) limit$",
+      "template": "Límite de {1}{2}",
+      "sample": "5h limit",
+      "replace": {
+        "2": "durationUnit"
+      }
+    },
+    {
       "id": "s11",
       "pattern": "^Clear(\\s*[^A-Za-z\\s].*?)$",
       "template": "Borrar{1}",
@@ -10726,7 +10860,8 @@
       "ms": "ms",
       "s": "s",
       "m": "min",
-      "h": "h"
+      "h": "h",
+      "d": "d"
     },
     "limitType": {
       "weekly limit": "límite semanal",

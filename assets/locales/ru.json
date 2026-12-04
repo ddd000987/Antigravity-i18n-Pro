@@ -14,7 +14,8 @@
     "Google Docs",
     "Google Drive",
     "Google Sheets",
-    "Google Slides"
+    "Google Slides",
+    "Readme"
   ],
   "dialogs": {
     "Confirm Quit": "Подтверждение выхода",
@@ -5166,7 +5167,79 @@
     "A personal skill named <> already exists. Replace it with the selected folder?": "Личный навык с именем <> уже существует. Заменить его выбранной папкой?",
     "<>Upload to Remote": "<>Загрузить на удалённый сервер",
     "Uploading <>...": "Загрузка <>...",
-    "with <>": "с <>"
+    "with <>": "с <>",
+    "Thread link copied": "Ссылка на ветку скопирована",
+    "Copy thread link": "Копировать ссылку на ветку",
+    "Copied thread link": "Ссылка на ветку скопирована",
+    "Too much output to announce, navigate to rows manually to read": "Слишком большой объём вывода для озвучивания, перейдите к строкам вручную для чтения",
+    "Sign-in is currently unavailable.": "Вход сейчас недоступен.",
+    "File system provider not available": "Поставщик файловой системы недоступен",
+    "Higher limits on AI Pro": "Более высокие лимиты в AI Pro",
+    "Start paid Pro for Argon & Neon": "Подключите платный Pro для Argon и Neon",
+    "Higher limits on AI Ultra": "Более высокие лимиты в AI Ultra",
+    "Upgrade to AI Ultra": "Перейти на AI Ultra",
+    "Upgrade for highest rate limits": "Перейдите на более высокий тариф для максимальных лимитов",
+    "You can follow the workers in the Dashboard, and I'll post an update when something finishes or needs you.": "Вы можете отслеживать воркеры на панели управления, а я опубликую обновление, когда задача завершится или потребуется ваше участие.",
+    "No matching identities": "Нет подходящих учётных записей",
+    "Unbalanced parentheses or brackets": "Несбалансированные круглые или квадратные скобки",
+    "Unclosed string literal": "Незакрытый строковый литерал",
+    "Empty \"in []\" list literal is not allowed": "Пустой литерал списка \"in []\" не допускается",
+    "Incomplete operator at end of expression": "Незавершённый оператор в конце выражения",
+    "Unexpected leading binary operator": "Неожиданный начальный бинарный оператор",
+    "Edit in chat": "Редактировать в чате",
+    "Set up remote automation in chat": "Настроить удалённую автоматизацию в чате",
+    "Set up or change a remote automation in chat": "Настроить или изменить удалённую автоматизацию в чате",
+    "Describe what should run and when — the agent will ask any follow-up questions and configure the schedule for you.": "Опишите, что и когда должно запускаться — агент задаст уточняющие вопросы и настроит расписание за вас.",
+    "Set up in chat": "Настроить в чате",
+    "No trajectory found in response": "Траектория не найдена в ответе",
+    "Unnamed": "Без названия",
+    "1 person": "1 человек",
+    "Quoted message": "Цитируемое сообщение",
+    "Add & apply": "Добавить и применить",
+    "Enable & apply": "Включить и применить",
+    "Readme": "Readme",
+    "12:00 AM": "00:00",
+    "12:00 PM": "12:00",
+    "Approved": "Одобрено",
+    "Merged": "Слито",
+    "Abandoned": "Отменено",
+    "Draft": "Черновик",
+    "Closed": "Закрыто",
+    "Today": "Сегодня",
+    "Yesterday": "Вчера",
+    "Remote Agents": "Удалённые агенты",
+    "Remote Conversations": "Удалённые диалоги",
+    "Remote Project": "Удалённый проект",
+    "Google Search": "Google Поиск",
+    "Add site": "Добавить сайт",
+    "Prototype": "Прототип",
+    "Image viewer": "Просмотр изображений",
+    "Video player": "Видеоплеер",
+    "Audio player": "Аудиоплеер",
+    "HTML viewer": "Просмотр HTML",
+    "Notebook viewer": "Просмотр блокнотов",
+    "PDF viewer": "Просмотр PDF",
+    "Sidecar disabled": "Sidecar отключён",
+    "Project General": "Проект: общие",
+    "Project Folders": "Папки проекта",
+    "Project Agent": "Агент проекта",
+    "Read": "Прочитано",
+    "Write": "Запись",
+    "Results": "Результаты",
+    "Purchase": "Купить",
+    "Sensitive action": "Конфиденциальное действие",
+    "From settings": "Из настроек",
+    "Clear category": "Сбросить категорию",
+    "Earlier": "Ранее",
+    "Cancelled": "Отменено",
+    "Google Sheet": "Google Таблица",
+    "Scheduled automation": "Запланированная автоматизация",
+    "Cloud trigger": "Облачный триггер",
+    "Scheduled run": "Запланированный запуск",
+    "Web": "Веб",
+    "User": "Пользователь",
+    "Fullscreen": "На весь экран",
+    "Download location": "Папка для загрузок"
   },
   "patterns": [
     {
@@ -10352,6 +10425,68 @@
       "sample": "Its X appear when it reconnects."
     },
     {
+      "id": "w1_____",
+      "pattern": "^You need (.+?) AI Credits to send messages\\. To continue using (.+?) now, purchase more AI Credits\\.$",
+      "templates": {
+        "one": "Для отправки сообщений вам нужен {1} кредит ИИ. Чтобы продолжить использовать {2} сейчас, купите дополнительные кредиты ИИ.",
+        "few": "Для отправки сообщений вам нужно {1} кредита ИИ. Чтобы продолжить использовать {2} сейчас, купите дополнительные кредиты ИИ.",
+        "many": "Для отправки сообщений вам нужно {1} кредитов ИИ. Чтобы продолжить использовать {2} сейчас, купите дополнительные кредиты ИИ.",
+        "other": "Для отправки сообщений вам нужно {1} кредита ИИ. Чтобы продолжить использовать {2} сейчас, купите дополнительные кредиты ИИ."
+      },
+      "sample": "You need X AI Credits to send messages. To continue using X now, purchase more AI Credits."
+    },
+    {
+      "id": "w2_____",
+      "pattern": "^No matching languages for \"(.+?)\"$",
+      "template": "Нет языков, соответствующих «{1}»",
+      "sample": "No matching languages for \"X\""
+    },
+    {
+      "id": "w3____",
+      "pattern": "^Thinking for ([^a-z\\s].*?|\\S+?)s…$",
+      "template": "Размышляет {1} с…",
+      "sample": "Thinking for Xs…"
+    },
+    {
+      "id": "w4___",
+      "pattern": "^Retry loading sign-in for ([^a-z\\s].*?|\\S+?)$",
+      "template": "Повторить загрузку входа для {1}",
+      "sample": "Retry loading sign-in for X"
+    },
+    {
+      "id": "w5_____",
+      "pattern": "^Added ([^a-z\\s].*?|\\S+?) and installed ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "Добавлено {1} и установлено {2}.",
+      "sample": "Added X and installed X."
+    },
+    {
+      "id": "w6_____",
+      "pattern": "^Edit ([^a-z\\s].*?|\\S+?) in chat$",
+      "template": "Изменить {1} в чате",
+      "sample": "Edit X in chat"
+    },
+    {
+      "id": "w7_____",
+      "pattern": "^Step at index ([^a-z\\s].*?|\\S+?) not found$",
+      "template": "Шаг с индексом {1} не найден",
+      "sample": "Step at index X not found"
+    },
+    {
+      "id": "w8____",
+      "pattern": "^Failed to load trajectory: (.+?)$",
+      "template": "Не удалось загрузить траекторию: {1}",
+      "sample": "Failed to load trajectory: X"
+    },
+    {
+      "id": "limitWindow",
+      "pattern": "^(\\d+)([smhd]) limit$",
+      "template": "Лимит на {1}{2}",
+      "sample": "5h limit",
+      "replace": {
+        "2": "durationUnit"
+      }
+    },
+    {
       "id": "s11",
       "pattern": "^Clear(\\s*[^A-Za-z\\s].*?)$",
       "scope": "sentence",
@@ -10852,7 +10987,8 @@
       "ms": "мс",
       "s": "с",
       "m": "мин",
-      "h": "ч"
+      "h": "ч",
+      "d": "д"
     },
     "limitType": {
       "weekly limit": "недельного лимита",

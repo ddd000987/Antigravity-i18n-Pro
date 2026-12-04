@@ -30,7 +30,9 @@
     "Google Sheets",
     "Google Slides",
     "Git commit",
-    "Site"
+    "Site",
+    "Readme",
+    "Web"
   ],
   "patterns": [
     {
@@ -4975,6 +4977,63 @@
       "sample": "Its X appear when it reconnects."
     },
     {
+      "id": "w1_____",
+      "pattern": "^You need (.+?) AI Credits to send messages\\. To continue using (.+?) now, purchase more AI Credits\\.$",
+      "template": "Mesaj göndermek için {1} yapay zeka kredisine ihtiyacınız var. {2} kullanmaya hemen devam etmek için daha fazla yapay zeka kredisi satın alın.",
+      "sample": "You need X AI Credits to send messages. To continue using X now, purchase more AI Credits."
+    },
+    {
+      "id": "w2_____",
+      "pattern": "^No matching languages for \"(.+?)\"$",
+      "template": "\"{1}\" ile eşleşen dil yok",
+      "sample": "No matching languages for \"X\""
+    },
+    {
+      "id": "w3____",
+      "pattern": "^Thinking for ([^a-z\\s].*?|\\S+?)s…$",
+      "template": "Düşünme ({1} sn)…",
+      "sample": "Thinking for Xs…"
+    },
+    {
+      "id": "w4___",
+      "pattern": "^Retry loading sign-in for ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} için oturum açma yüklemesini yeniden dene",
+      "sample": "Retry loading sign-in for X"
+    },
+    {
+      "id": "w5_____",
+      "pattern": "^Added ([^a-z\\s].*?|\\S+?) and installed ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "{1} eklendi ve {2} yüklendi.",
+      "sample": "Added X and installed X."
+    },
+    {
+      "id": "w6_____",
+      "pattern": "^Edit ([^a-z\\s].*?|\\S+?) in chat$",
+      "template": "{1} öğesini sohbette düzenle",
+      "sample": "Edit X in chat"
+    },
+    {
+      "id": "w7_____",
+      "pattern": "^Step at index ([^a-z\\s].*?|\\S+?) not found$",
+      "template": "{1} dizinindeki adım bulunamadı",
+      "sample": "Step at index X not found"
+    },
+    {
+      "id": "w8____",
+      "pattern": "^Failed to load trajectory: (.+?)$",
+      "template": "Yörünge yüklenemedi: {1}",
+      "sample": "Failed to load trajectory: X"
+    },
+    {
+      "id": "limitWindow",
+      "pattern": "^(\\d+)([smhd]) limit$",
+      "template": "{1}{2} sınırı",
+      "sample": "5h limit",
+      "replace": {
+        "2": "durationUnit"
+      }
+    },
+    {
       "id": "s11",
       "pattern": "^Clear(\\s*[^A-Za-z\\s].*?)$",
       "template": "Temizle{1}",
@@ -5386,7 +5445,8 @@
       "ms": "ms",
       "s": "sn",
       "m": "dk",
-      "h": "sa"
+      "h": "sa",
+      "d": "g"
     },
     "limitType": {
       "weekly limit": "haftalık sınır",
@@ -10707,6 +10767,78 @@
     "A personal skill named <> already exists. Replace it with the selected folder?": "<> adlı kişisel beceri zaten var. Seçilen klasörle değiştirilsin mi?",
     "<>Upload to Remote": "<>Uzağa yükle",
     "Uploading <>...": "<> yükleniyor...",
-    "with <>": "şununla: <>"
+    "with <>": "şununla: <>",
+    "Thread link copied": "Konu bağlantısı kopyalandı",
+    "Copy thread link": "Konu bağlantısını kopyala",
+    "Copied thread link": "Konu bağlantısı kopyalandı",
+    "Too much output to announce, navigate to rows manually to read": "Seslendirilemeyecek kadar fazla çıktı var, okumak için satırlara manuel olarak gidin",
+    "Sign-in is currently unavailable.": "Oturum açma şu anda kullanılamıyor.",
+    "File system provider not available": "Dosya sistemi sağlayıcısı kullanılamıyor",
+    "Higher limits on AI Pro": "AI Pro'da daha yüksek limitler",
+    "Start paid Pro for Argon & Neon": "Argon ve Neon için ücretli Pro'yu başlatın",
+    "Higher limits on AI Ultra": "AI Ultra'da daha yüksek limitler",
+    "Upgrade to AI Ultra": "AI Ultra'ya yükselt",
+    "Upgrade for highest rate limits": "En yüksek hız limitleri için yükseltin",
+    "You can follow the workers in the Dashboard, and I'll post an update when something finishes or needs you.": "Çalışanları Kontrol Paneli'nden takip edebilirsiniz; bir şey tamamlandığında veya size ihtiyaç duyulduğunda güncelleme paylaşacağım.",
+    "No matching identities": "Eşleşen kimlik yok",
+    "Unbalanced parentheses or brackets": "Eşleşmeyen parantez veya köşeli parantezler",
+    "Unclosed string literal": "Kapatılmamış dize değişmezi",
+    "Empty \"in []\" list literal is not allowed": "Boş \"in []\" liste değişmezi kullanılamaz",
+    "Incomplete operator at end of expression": "İfadenin sonunda eksik işleç",
+    "Unexpected leading binary operator": "Beklenmeyen baştaki ikili işleç",
+    "Edit in chat": "Sohbette düzenle",
+    "Set up remote automation in chat": "Sohbette uzak otomasyon kur",
+    "Set up or change a remote automation in chat": "Sohbette uzak otomasyon kur veya değiştir",
+    "Describe what should run and when — the agent will ask any follow-up questions and configure the schedule for you.": "Neyin ne zaman çalıştırılacağını açıklayın; ajan gerekli ek soruları soracak ve zamanlamayı sizin için yapılandıracaktır.",
+    "Set up in chat": "Sohbette kur",
+    "No trajectory found in response": "Yanıtta yörünge bulunamadı",
+    "Unnamed": "Adsız",
+    "1 person": "1 kişi",
+    "Quoted message": "Alıntılanan mesaj",
+    "Add & apply": "Ekle ve uygula",
+    "Enable & apply": "Etkinleştir ve uygula",
+    "Readme": "Readme",
+    "12:00 AM": "00:00",
+    "12:00 PM": "12:00",
+    "Approved": "Onaylandı",
+    "Merged": "Birleştirildi",
+    "Abandoned": "Terk edildi",
+    "Draft": "Taslak",
+    "Closed": "Kapatıldı",
+    "Today": "Bugün",
+    "Yesterday": "Dün",
+    "Remote Agents": "Uzak ajanlar",
+    "Remote Conversations": "Uzak konuşmalar",
+    "Remote Project": "Uzak proje",
+    "Google Search": "Google Arama",
+    "Add site": "Site ekle",
+    "Prototype": "Prototip",
+    "Image viewer": "Resim görüntüleyici",
+    "Video player": "Video oynatıcı",
+    "Audio player": "Ses oynatıcı",
+    "HTML viewer": "HTML görüntüleyici",
+    "Notebook viewer": "Notebook görüntüleyici",
+    "PDF viewer": "PDF görüntüleyici",
+    "Sidecar disabled": "Sidecar devre dışı",
+    "Project General": "Proje geneli",
+    "Project Folders": "Proje klasörleri",
+    "Project Agent": "Proje ajanı",
+    "Read": "Okundu",
+    "Write": "Yazma",
+    "Results": "Sonuçlar",
+    "Purchase": "Satın al",
+    "Sensitive action": "Hassas işlem",
+    "From settings": "Ayarlardan",
+    "Clear category": "Kategoriyi temizle",
+    "Earlier": "Daha önce",
+    "Cancelled": "İptal edildi",
+    "Google Sheet": "Google E-Tablosu",
+    "Scheduled automation": "Zamanlanmış otomasyon",
+    "Cloud trigger": "Bulut tetikleyicisi",
+    "Scheduled run": "Zamanlanmış çalıştırma",
+    "Web": "Web",
+    "User": "Kullanıcı",
+    "Fullscreen": "Tam ekran",
+    "Download location": "İndirme konumu"
   }
 }
