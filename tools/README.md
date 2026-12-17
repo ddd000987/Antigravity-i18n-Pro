@@ -57,6 +57,7 @@ Most of a translator's cost is fixed start-up context, so the way it is briefed 
 | Antigravity install | `%LOCALAPPDATA%\Programs\antigravity` (the patched archive is `resources\app.asar`) |
 | React UI bundle | Served by `resources\bin\language_server.exe` and cached by Chromium in `%APPDATA%\antigravity\Cache\Cache_Data`. The `f_*` files that start with a gzip header contain it; the largest decompressed one (about 12 MB) is `main.js`. `cache-js.js` extracts them all; `ungz.js` extracts the gzip members of a single file. |
 | Other UI code | The Swarm side panel is a sidecar page (plain JavaScript that builds HTML strings) whose sources are on disk in `~/.gemini/antigravity/builtin/plugins/swarm/sidecars/swarm_board` (`index.html`, `app.js`, `hive.js`); the cache also holds copies (`f_*` files that start with `/*`). `ui-notes.js` accepts them as extra bundles. The app shows it in a `plugin://` frame, where the main-process fragment runs the renderer engine, so its strings go into the same zh-TW `text` and `patterns`. Text inside `<select>` is never translated. Font files (`wOF2`) can be ignored. |
+| Message catalog (2.41+) | The UI bundle looks up its text with `chrome.i18n.getMessage("<id>")` in `/i18n/<code>.json`, served by the language server from a zip inside `resources\bin\language_server.exe`, which holds Antigravity's own translations (`en`, `en-XA`, `zh-TW`, `zh-CN`, `ja`, `ko`, `de`, `es`, `fr`, `it`, `pt-BR`, `ru`, `tr`, `vi`, `th`, `id`). A server-side flag keeps them off, so the app always loads `en.json`; the main-process fragment redirects that request to the chosen language's catalog (`UI_CATALOG` in `assets/patches/dialog.jsfrag`). The packs therefore only need what the official catalogs leave in English, plus everything outside the catalog. `messages.js` reads the catalogs straight from `language_server.exe`. |
 | Marketplace plugin descriptions | `~/.gemini/antigravity/cache/marketplaces/<name>/marketplace.json` |
 
 The cache can hold several versions of the bundle (the file modification time tells which is newest; the new release has strings the old one lacks). Open the app once after updating so the new bundle is cached.
@@ -64,6 +65,8 @@ The cache can hold several versions of the bundle (the file modification time te
 ## Typical workflow after a new Antigravity release
 
 Steps 2–8 update zh-TW, the reference catalog; step 10 brings the other packs up to it.
+
+Since 2.41 most interface text is in the message catalog (see "Where things live"), so `messages.js` replaces most of steps 2–4: `node messages.js "%LOCALAPPDATA%\Programs\antigravity\resources\bin\language_server.exe" <dir> --bundle <main.js> --resolve <main-resolved.js>` writes `sweep-N.json` files with only the messages that neither the pack nor every official catalog of the bundled languages translates; translate them with `translation-prompts/CATALOG-INSTRUCTIONS.md` and merge with `merge-sweep.js <dir> --min-words 1`. Then run the literal-based scanners (`extract.js`, `sweep.js`, `sentences.js`, `ui-notes.js`) on `main-resolved.js`, the bundle with every `getMessage` call replaced by its English text, for what lies outside the catalog.
 
 1. **Get the bundle.** Run Antigravity once, then `node cache-js.js scratch/js` extracts every distinct JavaScript file from the Chromium cache, largest first with its date. The newest file of about 12 MB is `main.js` (the cache can still hold the previous release's bundle too). Keep scratch files outside the repository.
 2. **Find the gaps.** `extract.js` (UI props and children), `sweep.js` (every sentence-like literal) and `sentences.js` (sentences split across elements) list what the locale does not cover. `splits.js`, `server-copy.js` and `server-names.js` give extra views; `gap.js`/`overlap.js` compare with another project's dictionary. The main process (native menus, dialogs, the small `data:text/html` pages) is outside the bundle: `main-strings.js` lists its new strings and the zh-TW `menu`/`dialogs` keys the release no longer has. Add new interface text to zh-TW `dialogs` and record the rest in `main-strings.json` until it reports nothing.
@@ -97,6 +100,11 @@ The batch workflow described above.
 Checks the main-process strings of a release against the menu and dialogs maps: option fields of dialogs and menu items (`title`, `message`, `detail`, `label`, `buttons`, ...), `showErrorBox`, and the text of the `data:text/html` pages, with `{n}` for the values the app fills in.
 `node main-strings.js [app.asar] [--locale zh-TW] [--json]` reads `app.asar.clean-backup` by default; right after an official update, before applying again, pass `resourcesapp.asar`, which is then the new unpatched release.
 `main-strings.json` holds `ignore` (strings never shown, or not reachable by the patch; `ignoreNotes` says why per file) and `assembled` (keys the app builds at run time, or Electron role labels, which are not searched for). `main-strings.test.js` (part of `npm test`) covers it.
+
+### messages.js
+
+Lists the message-catalog strings the locale does not translate yet, as `sweep-N.json` work files (`{ en, type, id, context }`, the `getMessage` call site as context). Each message becomes engine form: `$START_X$…$END_X$` an inline element (`<>`, its text a separate item), `$NAME$` a value (`{n}`), plural/select blocks one item per branch. An item is covered when the engine, in jsdom, changes its rendered text, or when every `--official` catalog (default: the bundled languages) translates the message.
+`node messages.js <language_server.exe|catalog.json> <outDir> [--official <codes>] [--bundle <main.js>] [--resolve <out.js>] [--size 150] [--locale zh-TW]`. `--resolve` writes the bundle with each `getMessage` call replaced by its English message, for the literal-based scanners.
 
 ### cache-js.js
 
@@ -152,6 +160,8 @@ Compare the locale with another dictionary (for example a sibling project's zh-H
 
 Merge translated files into the locale (in place), normalise terminology (zh-TW term tables), guard short generic templates, and report anything suspicious.
 `node merge.js <trDir> [--locale ...]` reads `batch-N.out.json`; `merge-sweep.js` reads `sweep-N.out.json`; `merge-gap.js` reads `gap-N.out.json`; `merge-sent.js` reads `sent-N.out.json` plus `sentences.json`.
+
+`merge-sweep.js` turns templates with a `<>` marker into sentence rules and drops templates with fewer than `--min-words` fixed words (default 2; use 1 for `messages.js` output, which is all interface text).
 
 ### order-rules.js
 
