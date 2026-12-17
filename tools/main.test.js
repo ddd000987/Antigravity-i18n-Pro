@@ -48,7 +48,11 @@ function fakeElectron() {
   // Frames are looked up by process and routing id, as with webFrameMain.fromId.
   const frames = new Map();
   const webFrameMain = { fromId: (processId, routingId) => frames.get(`${processId}:${routingId}`) };
-  return { electron: { Menu, MenuItem, dialog, app, webFrameMain }, calls, WebContents, frames };
+  // The default session records its onBeforeRequest listener; the app is ready.
+  const requests = [];
+  const session = { defaultSession: { webRequest: { onBeforeRequest: (filter, listener) => requests.push({ filter, listener }) } } };
+  app.isReady = () => true;
+  return { electron: { Menu, MenuItem, dialog, app, webFrameMain, session }, calls, WebContents, frames, requests };
 }
 
 function load(locale) {
@@ -202,6 +206,24 @@ t('plugin:// sidecar frames get the renderer engine, other frames do not', async
   assert.strictEqual(observers, 1);
   assert.strictEqual(dom.window.document.querySelector('button').textContent, zh.text.Cancel);
   assert.strictEqual(dom.window.document.documentElement.getAttribute('lang'), zh.htmlLang || zh.language);
+});
+
+t('catalog requests go to the chosen language, other requests pass', () => {
+  const fake = load({ ...testLocale, language: 'zh-TW' });
+  assert.strictEqual(fake.requests.length, 1);
+  const { filter, listener } = fake.requests[0];
+  assert.ok(filter.urls.includes('*://127.0.0.1/*'));
+  const ask = (url) => { let out; listener({ url }, (r) => { out = r; }); return out; };
+  assert.deepStrictEqual(ask('http://127.0.0.1:52054/i18n/en.json?v=2247c7df'), { redirectURL: 'http://127.0.0.1:52054/i18n/zh-TW.json?v=2247c7df' });
+  assert.deepStrictEqual(ask('http://localhost:1234/i18n/ja.json'), { redirectURL: 'http://localhost:1234/i18n/zh-TW.json' });
+  assert.deepStrictEqual(ask('http://127.0.0.1:52054/i18n/zh-TW.json?v=1'), {});
+  assert.deepStrictEqual(ask('http://127.0.0.1:52054/main.js?v=1'), {});
+  assert.deepStrictEqual(ask('http://127.0.0.1:52054/files/i18n/en.json'), {});
+});
+
+t('no catalog redirect for a language Antigravity does not ship', () => {
+  assert.strictEqual(load({ ...testLocale, language: 'nl' }).requests.length, 0);
+  assert.strictEqual(load(testLocale).requests.length, 0);
 });
 
 let failed = 0;

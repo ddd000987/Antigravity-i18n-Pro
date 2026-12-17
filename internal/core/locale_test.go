@@ -5,6 +5,7 @@ import (
 	"os"
 	"path"
 	"slices"
+	"strconv"
 	"strings"
 	"testing"
 )
@@ -140,6 +141,10 @@ func TestFragmentsBuild(t *testing.T) {
 		}
 		if err := checkJavaScriptSyntax("dist/main.js", dialog); err != nil {
 			t.Fatalf("%s dialog: %v", code, err)
+		}
+		// Every bundled language is one Antigravity ships a catalog for.
+		if want := "const UI_CATALOG = " + strconv.Quote(code) + ";"; !strings.Contains(dialog, want) {
+			t.Fatalf("%s dialog: missing %q", code, want)
 		}
 		t.Logf("OK %-8s engine=%d menu=%d dialog=%d", code, len(engine), len(menu), len(dialog))
 	}

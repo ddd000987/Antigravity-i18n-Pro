@@ -92,7 +92,26 @@ const (
 	// sidecarEnginePlaceholder is in the dialog template, where the renderer
 	// engine is embedded for sidecar frames.
 	sidecarEnginePlaceholder = "SIDECAR_ENGINE_PLACEHOLDER"
+	// uiCatalogPlaceholder is in the dialog template: the code of
+	// Antigravity's own message catalog to load, or null.
+	uiCatalogPlaceholder = "UI_CATALOG_PLACEHOLDER"
 )
+
+// uiCatalogs are the languages Antigravity's message catalog ships in
+// (2.41: the supportedLocales list of the UI bundle, without en and en-XA).
+var uiCatalogs = map[string]bool{
+	"fr": true, "de": true, "it": true, "zh-CN": true, "zh-TW": true, "vi": true, "ko": true,
+	"ja": true, "pt-BR": true, "es": true, "ru": true, "id": true, "th": true, "tr": true,
+}
+
+// uiCatalogCode is the catalog the app is pointed at for a locale: its own
+// code when Antigravity ships that language, otherwise none.
+func uiCatalogCode(loc *Locale) string {
+	if uiCatalogs[loc.Language] {
+		return loc.Language
+	}
+	return ""
+}
 
 // Locale is one language pack. Fields are decoded lazily: dictionary maps may be
 // large, and validation needs to see them deterministically ordered so error
@@ -754,6 +773,15 @@ func (s *LocaleStore) buildDialogFragment(loc *Locale) (string, error) {
 	out, n = replaceFirst(out, sidecarEnginePlaceholder, string(literal))
 	if n == 0 {
 		return "", fmt.Errorf("the dialog template has no %s", sidecarEnginePlaceholder)
+	}
+
+	catalog := "null"
+	if code := uiCatalogCode(loc); code != "" {
+		catalog = strconv.Quote(code)
+	}
+	out, n = replaceFirst(out, uiCatalogPlaceholder, catalog)
+	if n == 0 {
+		return "", fmt.Errorf("the dialog template has no %s", uiCatalogPlaceholder)
 	}
 	return out, nil
 }

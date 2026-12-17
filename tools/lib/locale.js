@@ -79,8 +79,17 @@ function buildDialogFragment(locale, templatePath = DEFAULT_DIALOG) {
   const engineAt = out.indexOf(SIDECAR_PLACEHOLDER);
   if (engineAt < 0) throw new Error(`${templatePath} has no ${SIDECAR_PLACEHOLDER}`);
   const engine = JSON.stringify(sidecarEngine(buildPreloadFragment(locale)));
-  return out.slice(0, engineAt) + engine + out.slice(engineAt + SIDECAR_PLACEHOLDER.length);
+  const withEngine = out.slice(0, engineAt) + engine + out.slice(engineAt + SIDECAR_PLACEHOLDER.length);
+  const catalogAt = withEngine.indexOf(CATALOG_PLACEHOLDER);
+  if (catalogAt < 0) throw new Error(`${templatePath} has no ${CATALOG_PLACEHOLDER}`);
+  const catalog = UI_CATALOGS.has(locale.language) ? JSON.stringify(locale.language) : 'null';
+  return withEngine.slice(0, catalogAt) + catalog + withEngine.slice(catalogAt + CATALOG_PLACEHOLDER.length);
 }
+
+// Mirrors uiCatalogs in internal/core/locale.go: the languages Antigravity's
+// own message catalog ships in.
+const CATALOG_PLACEHOLDER = 'UI_CATALOG_PLACEHOLDER';
+const UI_CATALOGS = new Set(['fr', 'de', 'it', 'zh-CN', 'zh-TW', 'vi', 'ko', 'ja', 'pt-BR', 'es', 'ru', 'id', 'th', 'tr']);
 
 // Mirrors sidecarEngine in internal/core/locale.go: the renderer engine
 // embedded in main.js, without the block sentinels.

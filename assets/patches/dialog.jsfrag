@@ -186,6 +186,37 @@
             // An unreadable frame is left untranslated.
         }
     };
+    // Antigravity 2.41 looks up most of its interface text in a message
+    // catalog that the local language server serves at /i18n/<code>.json,
+    // with translations for several languages. They are switched off by a
+    // server-side flag, which makes the app always load en.json. Requests for
+    // any catalog are sent to the chosen language's catalog instead; what it
+    // leaves in English is still translated by the DOM engine. UI_CATALOG is
+    // null for a language Antigravity has no catalog for.
+    const UI_CATALOG = UI_CATALOG_PLACEHOLDER;
+    const catalogRe = /^(https?:\/\/(?:127\.0\.0\.1|localhost)(?::\d+)?\/i18n\/)([A-Za-z]{2,3}(?:-[A-Za-z0-9]+)*)(\.json(?:[?#].*)?)$/;
+    const catalogRedirect = (url) => {
+        const m = catalogRe.exec(url);
+        return m && m[2] !== UI_CATALOG ? m[1] + UI_CATALOG + m[3] : null;
+    };
+    const installCatalogRedirect = () => {
+        try {
+            const ses = electron_1.session && electron_1.session.defaultSession;
+            if (!ses || !ses.webRequest) return;
+            ses.webRequest.onBeforeRequest({ urls: ['*://127.0.0.1/*', '*://localhost/*'] }, (details, callback) => {
+                let redirectURL = null;
+                try { redirectURL = catalogRedirect(details.url); } catch { /* leave the request alone */ }
+                callback(redirectURL ? { redirectURL } : {});
+            });
+        } catch {
+            // Without the redirect the catalog stays English and the engine translates it.
+        }
+    };
+    if (UI_CATALOG && app) {
+        if (typeof app.isReady === 'function' && app.isReady()) installCatalogRedirect();
+        else if (typeof app.whenReady === 'function') Promise.resolve(app.whenReady()).then(installCatalogRedirect, () => {});
+    }
+
     if (app && typeof app.on === 'function') {
         app.on('web-contents-created', (_event, contents) => {
             if (!contents || typeof contents.on !== 'function') return;
