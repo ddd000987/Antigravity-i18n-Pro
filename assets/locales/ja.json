@@ -61,8 +61,6 @@
     "Choose Another File…": "別のファイルを選択…",
     "{0} can't be the SSH config file": "{0} は SSH 設定ファイルとして使用できません",
     "SSH connection failed": "SSH 接続に失敗しました",
-    "Could not restart the SSH server": "SSH サーバーを再起動できませんでした",
-    "{0} still runs Antigravity server {1}.": "{0} では引き続き Antigravity サーバー {1} が実行されています。",
     "Stop SSH server": "SSH サーバーを停止",
     "Stop Server": "サーバーを停止",
     "Stop the Antigravity server on {0}?": "{0} の Antigravity サーバーを停止しますか？",
@@ -89,8 +87,6 @@
     "{0} reached {1} this time. Cancel and reconnect to try again for {2}, or take over to stop the server on {2}, and its agents, and run it on {1} instead.": "今回 {0} は {1} に接続されました。キャンセルして再接続し {2} への接続を再試行するか、引き継いで {2} 上のサーバーとそのエージェントを停止し、代わりに {1} で実行できます。",
     "{0} reached {1}. Take over to stop the server on {2}, and its agents, and run it on {1} instead. To keep it running, connect to {2}.": "{0} は {1} に接続されました。引き継ぐと {2} 上のサーバーとそのエージェントを停止し、代わりに {1} で実行します。実行を継続するには {2} に接続してください。",
     "{0} reached {1}. Take over only if that server no longer runs, for example if {2} was shut down or replaced: if it still runs, both servers would write the same files. To check, connect to {2}.": "{0} は {1} に接続されました。{2} がシャットダウンまたは交換された場合など、そのサーバーが実行されていない場合のみ引き継いでください。実行中のまま引き継ぐと、両方のサーバーが同じファイルに書き込んでしまいます。確認するには {2} に接続してください。",
-    "Restart SSH server": "SSH サーバーを再起動",
-    "{0} is running server {1}; this app is {2}. Restart the server now?": "{0} はサーバー {1} を実行中ですが、このアプリは {2} です。今すぐサーバーを再起動しますか？",
     "Any agent or task still running on it stops. The server starts again with this app's version.": "サーバー上で実行中のエージェントやタスクはすべて停止します。サーバーはこのアプリのバージョンで再起動されます。",
     "Any agent, task or terminal still running on it stops. The server starts again with this app's version.": "サーバー上で実行中のエージェント、タスク、ターミナルはすべて停止します。サーバーはこのアプリのバージョンで再起動されます。",
     "Choose a Passkey": "パスキーを選択",
@@ -160,7 +156,9 @@
     "{0} · Needs confirmation": "{0} · 確認が必要",
     "{0} · Needs permission": "{0} · 権限が必要",
     "{0} · You're in control": "{0} · ユーザーが操作中",
-    "{0} · Working": "{0} · 処理中"
+    "{0} · Working": "{0} · 処理中",
+    "Could not load {0} ({1}).": "{0}（{1}）を読み込めませんでした。",
+    "The window stopped unexpectedly ({0}).": "ウィンドウが予期せず停止しました（{0}）。"
   },
   "text": {
     "Run": "実行",
@@ -5242,7 +5240,238 @@
     "Web": "ウェブ",
     "User": "ユーザー",
     "Fullscreen": "全画面表示",
-    "Download location": "ダウンロード先"
+    "Download location": "ダウンロード先",
+    "Expand table": "テーブルを展開",
+    "Couldn't return conversation to Inbox": "会話を受信トレイに戻せませんでした",
+    "Blocked by Organization Policy": "組織のポリシーによりブロックされています",
+    "Try attaching fewer files at once or splitting large folders into smaller uploads.": "一度に添付するファイル数を減らすか、大きなフォルダを小さく分割してアップロードしてみてください。",
+    "Hooks run local commands automatically during agent lifecycle events with access to conversation context.": "フックは、エージェントのライフサイクルイベント時に会話コンテキストへアクセスしながらローカルコマンドを自動的に実行します。",
+    "Service temporarily unavailable. Please try again.": "サービスは一時的に利用できません。もう一度お試しください。",
+    "Added plugins are available in new conversations and sync with Antigravity app.": "追加したプラグインは新しい会話で利用でき、Antigravity アプリと同期されます。",
+    "Conversation Link": "会話のリンク",
+    "Default Plugins": "デフォルトのプラグイン",
+    "This will remove it from your MCP configuration.": "これにより、MCP 設定から削除されます。",
+    "Folder is nested too deeply": "フォルダのネストが深すぎます",
+    "Declining…": "辞退中…",
+    "Import": "インポート",
+    "Importing…": "インポート中…",
+    "trigger": "トリガー",
+    "Shared control": "共有コントロール",
+    "Enter a valid public https:// server URL without credentials, backslashes, or \"..\" path segments (for example, https://server.example.com/mcp).": "認証情報、バックスラッシュ、「..」パスセグメントを含まない有効な公開 https:// サーバー URL を入力してください（例：https://server.example.com/mcp）。",
+    "Add a plugin": "プラグインを追加",
+    "This environment is unavailable.": "この環境は利用できません。",
+    "<1K users": "1,000 人未満のユーザー",
+    "Session ended": "セッション終了",
+    "Loading workspace plugins...": "ワークスペースのプラグインを読み込み中...",
+    "High-stakes browser action": "リスクの高いブラウザ操作",
+    "Back to Home": "ホームに戻る",
+    "Unread mention": "未読のメンション",
+    "No organization-approved MCP servers are available": "組織によって承認された MCP サーバーはありません",
+    "Runs before tool calls": "ツール呼び出しの前に実行",
+    "Final result": "最終結果",
+    "Include Jetski default plugins": "Jetski のデフォルトプラグインを含める",
+    "Search plugins...": "プラグインを検索...",
+    "Choose model": "モデルを選択",
+    "Google Doc · Design Doc": "Google ドキュメント・デザインドキュメント",
+    "1 item": "1 件",
+    "File name cannot contain control characters": "ファイル名に制御文字を含めることはできません",
+    "FILE": "ファイル",
+    "Put large folders or batches of files in Google Drive, then sign in to your Google Drive account to reference them directly with @drive.": "大きなフォルダや大量のファイルは Google ドライブに配置し、Google ドライブのアカウントにサインインすると、@drive で直接参照できます。",
+    "MCP servers are unavailable until your organization's policy loads.": "組織のポリシーが読み込まれるまで、MCP サーバーは利用できません。",
+    "Explore other marketplace plugins": "マーケットプレイスの他のプラグインを探す",
+    "1 project invitation": "1 件のプロジェクト招待",
+    "Click an element to add it to the chat. Press Esc to cancel.": "要素をクリックしてチャットに追加します。Esc キーでキャンセルします。",
+    "Message subagent": "サブエージェントにメッセージを送信",
+    "Workspace Agent": "ワークスペース エージェント",
+    "Skills & MCP": "スキルと MCP",
+    "Reorder": "並べ替え",
+    "Configure workspace-specific permissions, resources, and plugins.": "ワークスペース固有の権限、リソース、プラグインを設定します。",
+    "Select environment": "環境を選択",
+    "Select ABFS Workspace (Beta)": "ABFS ワークスペース（ベータ版）を選択",
+    "Enter a valid public domain name without wildcards (for example, company.example.com).": "ワイルドカードを含まない有効な公開ドメイン名を入力してください（例：company.example.com）。",
+    "Server URL is too long. Enter a shorter https:// URL.": "サーバー URL が長すぎます。より短い https:// URL を入力してください。",
+    "Computer Use": "コンピュータ操作",
+    "Use Google Drive for large uploads": "大容量のアップロードには Google ドライブを使用",
+    "Expand final result screenshot": "最終結果のスクリーンショットを拡大",
+    "1 new team agent": "新しいチームエージェント 1 件",
+    "Breadcrumb": "パンくずリスト",
+    "Basic": "基本",
+    "Runs when a session ends": "セッション終了時に実行",
+    "by Organization": "組織提供",
+    "No open threads": "開いているスレッドはありません",
+    "Local Chrome": "ローカル Chrome",
+    "Floating chat input": "フローティングチャット入力欄",
+    "Kept in the cloud with your account": "アカウントとともにクラウドに保存されます",
+    "Query": "クエリ",
+    "Use @drive": "@drive を使用",
+    "Upload large folders or batches of files to Google Drive, then reference them directly in your prompt with @drive.": "大きなフォルダや大量のファイルを Google ドライブにアップロードし、プロンプト内で @drive を使って直接参照できます。",
+    "Server URL must not include query parameters or fragments.": "サーバー URL にクエリパラメータやフラグメントを含めることはできません。",
+    "Out of quota": "クォータ超過",
+    "Submit comments": "コメントを送信",
+    "Stage": "ステージ",
+    "Import complete": "インポート完了",
+    "Enter a public domain name. IP addresses, localhost, and internal hostnames are not supported.": "公開ドメイン名を入力してください。IP アドレス、localhost、内部ホスト名はサポートされていません。",
+    "No MCP servers are currently allowed by your organization.": "現在、組織で許可されている MCP サーバーはありません。",
+    "prompt": "プロンプト",
+    "Connection lost. Showing the last loaded version while reconnecting…": "接続が失われました。再接続中に最後に読み込んだバージョンを表示しています…",
+    "Hooks run local commands automatically during agent lifecycle events with access to conversation context. Review commands before installing.": "フックは、エージェントのライフサイクルイベント時に会話コンテキストへアクセスしながらローカルコマンドを自動的に実行します。インストール前にコマンドを確認してください。",
+    "Google Doc · PRD": "Google ドキュメント・PRD",
+    "Your organization's allowlist controls which MCP servers can be installed.": "組織の許可リストにより、インストール可能な MCP サーバーが制御されます。",
+    "Final result screenshot": "最終結果のスクリーンショット",
+    "Create ABFS Workspace (Beta)": "ABFS ワークスペース（ベータ版）を作成",
+    "Collapse Plugins": "プラグインを折りたたむ",
+    "Too many files to upload": "アップロードするファイルが多すぎます",
+    "Installed plugins sync with Antigravity remote.": "インストール済みのプラグインは Antigravity リモートと同期されます。",
+    "browser": "ブラウザ",
+    "1 invite": "1 件の招待",
+    "Gemini platform API": "Gemini プラットフォーム API",
+    "Hook commands could not be loaded for preview.": "プレビュー用のフックコマンドを読み込めませんでした。",
+    "Added 1 team agent to sidebar": "チームエージェント 1 件をサイドバーに追加しました",
+    "Failed to resolve conversation": "会話を解決済みにできませんでした",
+    "Refresh plan and quota": "プランとクォータを更新",
+    "daemon": "デーモン",
+    "Could not load the app view. Try again.": "アプリビューを読み込めませんでした。もう一度お試しください。",
+    "terminal": "ターミナル",
+    "Usage past limits draws from prepaid AI credits.": "上限を超えた使用量は、プリペイド AI クレジットから消費されます。",
+    "Couldn't snooze conversation": "会話をスヌーズできませんでした",
+    "Arguments": "引数",
+    "Install or enable the Google Drive plugin in Plugins to search files with @drive: or paste Drive links": "プラグインで Google ドライブプラグインをインストールまたは有効にすると、@drive: でファイルを検索したりドライブのリンクを貼り付けたりできます",
+    "Open and control tabs from your own Chrome with your sign-ins, security key, and Split View.": "ご自身の Chrome のタブを開いて操作し、サインイン状態、セキュリティキー、分割ビューをそのまま利用できます。",
+    "Plugins views": "プラグインビュー",
+    "Unable to load sandboxed HTML preview.": "サンドボックス化された HTML プレビューを読み込めませんでした。",
+    "Runs when a session starts": "セッション開始時に実行",
+    "We couldn't load your available plans. Please try again.": "利用可能なプランを読み込めませんでした。もう一度お試しください。",
+    "Signed in with Google": "Google でサインイン済み",
+    "Expand Plugins": "プラグインを展開",
+    "Failed to decline invitation.": "招待を辞退できませんでした。",
+    "Image": "画像",
+    "Normal": "標準",
+    "You can close this tab and return to your IDE.": "このタブを閉じて IDE に戻ることができます。",
+    "Workforce Identity Federation URL": "Workforce Identity 連携 URL",
+    "Image and media attachments are not supported with /btw in remote conversations": "リモート会話の /btw では画像やメディアの添付ファイルはサポートされていません",
+    "Try Knowledge Work": "知識ワークを試す",
+    "Context window indicator": "コンテキストウィンドウインジケーター",
+    "this site": "このサイト",
+    "Deleted conversation": "削除済みの会話",
+    "Just now": "たった今",
+    "Plugins are disabled by your organization. Built-in plugins remain active.": "プラグインは組織によって無効にされています。組み込みプラグインは引き続き有効です。",
+    "Previous completed app": "前の完了したアプリ",
+    "Couldn't resolve conversation": "会話を解決済みにできませんでした",
+    "A bash script run in your cloud environment after cloning repositories.": "リポジトリのクローン作成後にクラウド環境で実行される bash スクリプトです。",
+    "Reconnect this machine to view or manage its plugins, skills, and servers.": "このマシンに再接続すると、プラグイン、スキル、サーバーを表示または管理できます。",
+    "Import more": "さらにインポート",
+    "Choose plugins environment": "プラグイン環境を選択",
+    "1 result": "1 件の結果",
+    "Text": "テキスト",
+    "Signed in on this computer": "このコンピュータでサインイン済み",
+    "Couldn’t read that element. Try again.": "その要素を読み取れませんでした。もう一度お試しください。",
+    "instructions": "手順",
+    "Show a floating input bar at the bottom when the side panel is maximized.": "サイドパネルが最大化されているときに、下部にフローティング入力バーを表示します。",
+    "You can attach up to 1 file per message.": "1 件のメッセージにつき最大 1 個のファイルを添付できます。",
+    "Hide all": "すべて非表示",
+    "Runs before every agent turn": "エージェントの各ターンの前に実行",
+    "Joining…": "参加中…",
+    "Hook": "フック",
+    "Hidden 1 team agent from sidebar": "チームエージェント 1 件をサイドバーから非表示にしました",
+    "Expanded table": "展開されたテーブル",
+    "Upload exceeds size limit": "アップロードがサイズ制限を超えています",
+    "Exit split": "分割を終了",
+    "Telemetry is disabled for enterprise and Google Cloud plans.": "エンタープライズプランおよび Google Cloud プランではテレメトリが無効になっています。",
+    "Workspace General": "ワークスペース全般",
+    "Import to Antigravity": "Antigravity にインポート",
+    "Accept an invitation to add the project to your sidebar.": "招待を受け入れると、プロジェクトがサイドバーに追加されます。",
+    "Failed to reorder queued messages": "キュー内のメッセージの並べ替えに失敗しました",
+    "Available on your next message": "次のメッセージから利用可能",
+    "Show how full the context window is next to the send button. Click it for a breakdown.": "送信ボタンの横にコンテキストウィンドウの使用状況を表示します。クリックすると内訳を確認できます。",
+    "Sign in to an app once and your agent can use it on any device. Newly connected apps are available on your next message. Open an app to see the account it uses or to disconnect it.": "アプリに一度サインインすると、どのデバイスでもエージェントがそのアプリを利用できます。新しく接続したアプリは次のメッセージから利用可能です。アプリを開くと、使用中のアカウントを確認したり接続を解除したりできます。",
+    "Turbo": "ターボ",
+    "This project was created for an automation.": "このプロジェクトは自動化のために作成されました。",
+    "Runs after every agent turn": "エージェントの各ターンの後に実行",
+    "Pay-as-you-go enabled.": "従量課金が有効になっています。",
+    "Next completed app": "次の完了したアプリ",
+    "Exit side-by-side mode and restore layout": "並列モードを終了してレイアウトを復元",
+    "Yes": "はい",
+    "When enabled, the agent will include default plugins, including default skills.": "有効にすると、エージェントにデフォルトのプラグイン（デフォルトのスキルを含む）が含まれます。",
+    "Failed to accept invitation.": "招待を受け入れられませんでした。",
+    "Scan again": "再スキャン",
+    "Put large folders or batches of files in Google Drive, then set up the Google Drive plugin to reference them directly with @drive.": "大きなフォルダや大量のファイルは Google ドライブに配置し、Google ドライブプラグインを設定すると、@drive で直接参照できます。",
+    "Bring rules, skills, MCP servers, and recent local chats from other coding apps into Antigravity.": "他のコーディングアプリからルール、スキル、MCP サーバー、最近のローカルチャットを Antigravity に取り込みます。",
+    "Scanning for other coding apps…": "他のコーディングアプリをスキャン中…",
+    "Watch live": "ライブで見る",
+    "Table": "テーブル",
+    "Import could not be completed. Review your selection and try again.": "インポートを完了できませんでした。選択内容を確認してもう一度お試しください。",
+    "Your models and quota now reflect your new plan.": "モデルとクォータに新しいプランが反映されました。",
+    "Enter a URL above to open a tab here, attach an open tab from this window, or place it side-by-side with Split View.": "上にURLを入力してここにタブを開くか、このウィンドウの開いているタブを添付するか、分割ビューで並べて表示します。",
+    "Ask a side question": "サイド質問をする",
+    "Failed to return conversation to Inbox": "会話を受信トレイに戻せませんでした",
+    "Choose whether to show it in your sidebar.": "サイドバーに表示するかどうかを選択してください。",
+    "Choose which ones to show in your sidebar.": "サイドバーに表示する項目を選択してください。",
+    "You can view or manage plugins, skills, and servers once this machine is connected and available.": "このマシンが接続されて利用可能になると、プラグイン、スキル、サーバーを表示または管理できます。",
+    "Failed to load your plugins. Please try again.": "プラグインを読み込めませんでした。もう一度お試しください。",
+    "1 agent invitation": "1件のエージェント招待",
+    "Open app": "アプリを開く",
+    "Code search is only available for local workspaces.": "コード検索はローカルワークスペースでのみ利用できます。",
+    "Link copied": "リンクをコピーしました",
+    "File name is required": "ファイル名は必須です",
+    "Side question message": "サイド質問メッセージ",
+    "Close invitations popover": "招待ポップオーバーを閉じる",
+    "What to import": "インポート対象",
+    "Desktop": "デスクトップ",
+    "Blocked external navigation": "外部ナビゲーションがブロックされました",
+    "Added plugins are available on your next message and sync with Antigravity app.": "追加されたプラグインは次のメッセージから利用可能になり、Antigravityアプリと同期されます。",
+    "Refresh models": "モデルを更新",
+    "Confirmation": "確認",
+    "Accept an invitation to add the shared agent to your sidebar.": "招待を受け入れて、共有エージェントをサイドバーに追加します。",
+    "Search conversations, commands, and settings...": "会話、コマンド、設定を検索...",
+    "Video": "動画",
+    "download": "ダウンロード",
+    "Your Chrome tabs": "あなたのChromeタブ",
+    "Workflow": "ワークフロー",
+    "Local chats": "ローカルチャット",
+    "Preparing tool calls": "ツール呼び出しを準備中",
+    "Added plugins are available in new conversations": "追加されたプラグインは新しい会話で利用可能になります",
+    "Close project invitations popover": "プロジェクト招待ポップオーバーを閉じる",
+    "Could not scan local configurations. Try again.": "ローカル構成をスキャンできませんでした。もう一度お試しください。",
+    "Design Doc": "設計ドキュメント",
+    "Queued messages updated before reorder completed": "並べ替えが完了する前にキュー内のメッセージが更新されました",
+    "Workspace Folders": "ワークスペースフォルダ",
+    "Migrate your stuff?": "データを移行しますか？",
+    "Server URL must start with https:// (for example, https://server.example.com/mcp).": "サーバーURLは https:// で始まる必要があります（例：https://server.example.com/mcp）。",
+    "Zoom final result": "最終結果を拡大",
+    "Search conversations, commands, settings, and code...": "会話、コマンド、設定、コードを検索...",
+    "This request requires approval in the desktop app.": "このリクエストはデスクトップアプリでの承認が必要です。",
+    "File name must be valid UTF-8": "ファイル名は有効なUTF-8である必要があります",
+    "Back to Customizations": "カスタマイズに戻る",
+    "Powered by Gemini Live · You can change this in <> later.": "Gemini Live によって提供されています · これは後で<>で変更できます。",
+    "Open any web app or dev server in an isolated browser tab shared with the agent.": "エージェントと共有される分離されたブラウザータブで、任意のWebアプリまたは開発サーバーを開きます。",
+    "Directory": "ディレクトリ",
+    "Installed plugins sync with Antigravity app.": "インストール済みのプラグインはAntigravityアプリと同期されます。",
+    "Added plugins are available on your next message": "追加されたプラグインは次のメッセージから利用可能になります",
+    "Admin": "管理者",
+    "Pick a page element. Arrow keys move the pointer, Enter adds the element under it to the chat, and Escape cancels.": "ページ要素を選択します。矢印キーでポインターを移動し、Enterでポインターの下の要素をチャットに追加し、Escでキャンセルします。",
+    "Add a page element to chat": "ページ要素をチャットに追加",
+    "Server URL must use the default HTTPS port (443).": "サーバーURLにはデフォルトのHTTPSポート（443）を使用する必要があります。",
+    "Commits": "コミット",
+    "No arguments.": "引数はありません。",
+    "Runs after tool calls": "ツール呼び出しの後に実行",
+    "Search conversations and commands...": "会話とコマンドを検索...",
+    "Include default plugins, such as default skills.": "デフォルトスキルなどのデフォルトプラグインを含めます。",
+    "Add a skill": "スキルを追加",
+    "Close expanded screenshot": "拡大されたスクリーンショットを閉じる",
+    "Member": "メンバー",
+    "Enter only the domain name without https://, a port, a path, or query parameters (for example, company.example.com).": "https://、ポート、パス、クエリパラメーターを含めず、ドメイン名のみを入力してください（例：company.example.com）。",
+    "Failed to snooze conversation": "会話のスヌーズに失敗しました",
+    "Sections": "セクション",
+    "Workspace Browser": "ワークスペースブラウザー",
+    "No local Claude Code, OpenAI Codex, or Cursor configurations were found on this machine.": "このマシンにローカルのClaude Code、OpenAI Codex、またはCursorの構成が見つかりませんでした。",
+    "Signed in to Gemini Enterprise": "Gemini Enterpriseにサインインしました",
+    "Completed applications": "完了したアプリケーション",
+    "Checks": "チェック",
+    "MCP servers are disabled by your organization's administrator.": "MCP サーバーは組織の管理者によって無効にされています。",
+    "About thinking effort": "思考の深さについて",
+    "Runs a command, always on.": "コマンドを実行します（常時オン）。",
+    "Could not load earlier posts": "以前の投稿を読み込めませんでした",
+    "Stuck: no recent progress": "停滞中：最近の進捗がありません"
   },
   "patterns": [
     {
@@ -10244,6 +10473,908 @@
       }
     },
     {
+      "id": "w1______",
+      "pattern": "^The folder \"(.+?)\" exceeds the 1 file upload limit\\.$",
+      "template": "フォルダー「{1}」は1ファイルのアップロード制限を超えています。",
+      "sample": "The folder \"X\" exceeds the 1 file upload limit."
+    },
+    {
+      "id": "w2______",
+      "pattern": "^The folder \"(.+?)\" is nested deeper than 1 level\\.$",
+      "template": "フォルダー「{1}」のネストが1階層を超えています。",
+      "sample": "The folder \"X\" is nested deeper than 1 level."
+    },
+    {
+      "id": "w3_____",
+      "pattern": "^Moved queued message to position (\\d[\\d,.]*) of (\\d[\\d,.]*)$",
+      "template": "キュー内のメッセージを {2} 件中 {1} 番目に移動しました",
+      "sample": "Moved queued message to position 3 of 3"
+    },
+    {
+      "id": "w24___",
+      "pattern": "^Plugins environment: (.+?) \\(Offline\\)$",
+      "template": "プラグイン環境：{1}（オフライン）",
+      "sample": "Plugins environment: X (Offline)"
+    },
+    {
+      "id": "w4____",
+      "pattern": "^Plugins environment: (.+?)$",
+      "template": "プラグイン環境：{1}",
+      "sample": "Plugins environment: X"
+    },
+    {
+      "id": "w5______",
+      "pattern": "^Zoom final result of ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} の最終結果を拡大",
+      "sample": "Zoom final result of X"
+    },
+    {
+      "id": "w6______",
+      "pattern": "^Decline invitation to ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} への招待を辞退",
+      "sample": "Decline invitation to X"
+    },
+    {
+      "id": "w7______",
+      "pattern": "^([^a-z\\s].*?|\\S+?), Offline$",
+      "template": "{1}、オフライン",
+      "sample": "X, Offline"
+    },
+    {
+      "id": "w8_____",
+      "pattern": "^(\\d[\\d,.]*) item selected$",
+      "template": "{1} 件選択中",
+      "sample": "3 item selected"
+    },
+    {
+      "id": "w9___",
+      "pattern": "^(\\d[\\d,.]*) items selected$",
+      "template": "{1} 件選択中",
+      "sample": "3 items selected"
+    },
+    {
+      "id": "w10____",
+      "pattern": "^(\\d[\\d,.]*) hidden host$",
+      "template": "{1} 件の非表示ホスト",
+      "sample": "3 hidden host"
+    },
+    {
+      "id": "w11____",
+      "pattern": "^Combined attachments can't exceed (.+?) per message\\.$",
+      "template": "1件のメッセージあたりの添付ファイルの合計は {1} を超えることはできません。",
+      "sample": "Combined attachments can't exceed X per message."
+    },
+    {
+      "id": "w12____",
+      "pattern": "^Couldn't open ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} を開けませんでした",
+      "sample": "Couldn't open X"
+    },
+    {
+      "id": "w13___",
+      "pattern": "^File name must be at most (.+?) characters$",
+      "template": "ファイル名は {1} 文字以内にする必要があります",
+      "sample": "File name must be at most X characters"
+    },
+    {
+      "id": "w14___",
+      "pattern": "^File name \"(.+?)\" is not allowed$",
+      "template": "ファイル名「{1}」は許可されていません",
+      "sample": "File name \"X\" is not allowed"
+    },
+    {
+      "id": "w15___",
+      "pattern": "^Telemetry is disabled for enterprise and Google Cloud plans\\. (.+?) does not collect any of your prompts, content, or model responses, but still collects general usage patterns \\(e\\.g\\., feature adoption, active user counts\\)\\.$",
+      "template": "エンタープライズプランおよび Google Cloud プランではテレメトリが無効になっています。{1} はお客様のプロンプト、コンテンツ、またはモデルの応答を一切収集しませんが、一般的な使用パターン（機能の採用状況、アクティブユーザー数など）は引き続き収集します。",
+      "sample": "Telemetry is disabled for enterprise and Google Cloud plans. X does not collect any of your prompts, content, or model responses, but still collects general usage patterns (e.g., feature adoption, active user counts)."
+    },
+    {
+      "id": "w16___",
+      "pattern": "^The folder \"(.+?)\" exceeds the (\\d[\\d,.]*) file upload limit\\.$",
+      "template": "フォルダー「{1}」は {2} ファイルのアップロード制限を超えています。",
+      "sample": "The folder \"X\" exceeds the 3 file upload limit."
+    },
+    {
+      "id": "w17___",
+      "pattern": "^([^a-z\\s].*?|\\S+?) is no longer open$",
+      "template": "{1} はもう開かれていません",
+      "sample": "X is no longer open"
+    },
+    {
+      "id": "w18____",
+      "pattern": "^Reorder: (.+?)$",
+      "template": "並べ替え：{1}",
+      "sample": "Reorder: X"
+    },
+    {
+      "id": "w19___",
+      "pattern": "^(\\d[\\d,.]*) second$",
+      "template": "{1} 秒",
+      "sample": "3 second"
+    },
+    {
+      "id": "w20___",
+      "pattern": "^(\\d[\\d,.]*) seconds$",
+      "template": "{1} 秒",
+      "sample": "3 seconds"
+    },
+    {
+      "id": "w21__",
+      "pattern": "^([^a-z\\s].*?|\\S+?) is unavailable\\.$",
+      "template": "{1} は利用できません。",
+      "sample": "X is unavailable."
+    },
+    {
+      "id": "w22___",
+      "pattern": "^Models for ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} のモデル",
+      "sample": "Models for X"
+    },
+    {
+      "id": "w23__",
+      "pattern": "^(\\d[\\d,.]*) lines removed$",
+      "template": "{1} 行削除",
+      "sample": "3 lines removed"
+    },
+    {
+      "id": "w25___",
+      "pattern": "^Moved ([^a-z\\s].*?|\\S+?) down$",
+      "template": "{1} を下に移動しました",
+      "sample": "Moved X down"
+    },
+    {
+      "id": "w26___",
+      "pattern": "^(\\d[\\d,.]*) tool excluded$",
+      "template": "{1} 件のツールを除外",
+      "sample": "3 tool excluded"
+    },
+    {
+      "id": "w27__",
+      "pattern": "^(\\d[\\d,.]*) tools excluded$",
+      "template": "{1} 件のツールを除外",
+      "sample": "3 tools excluded"
+    },
+    {
+      "id": "w28__",
+      "pattern": "^(\\d[\\d,.]*) image$",
+      "template": "{1} 枚の画像",
+      "sample": "3 image"
+    },
+    {
+      "id": "w29__",
+      "pattern": "^(\\d[\\d,.]*) images$",
+      "template": "{1} 枚の画像",
+      "sample": "3 images"
+    },
+    {
+      "id": "w30__",
+      "pattern": "^(\\d[\\d,.]*)m ago$",
+      "template": "{1}分前",
+      "sample": "3m ago"
+    },
+    {
+      "id": "w31__",
+      "pattern": "^\"(.+?)\" exceeds the (.+?) MB file size limit$",
+      "template": "「{1}」は {2} MB のファイルサイズ制限を超えています",
+      "sample": "\"X\" exceeds the X MB file size limit"
+    },
+    {
+      "id": "w32__",
+      "pattern": "^Imported (\\d[\\d,.]*) item into Antigravity\\.$",
+      "template": "{1} 件の項目を Antigravity にインポートしました。",
+      "sample": "Imported 3 item into Antigravity."
+    },
+    {
+      "id": "w33__",
+      "pattern": "^Imported (\\d[\\d,.]*) items into Antigravity\\.$",
+      "template": "{1} 件の項目を Antigravity にインポートしました。",
+      "sample": "Imported 3 items into Antigravity."
+    },
+    {
+      "id": "w34__",
+      "pattern": "^Topic: (.+?)$",
+      "template": "トピック：{1}",
+      "sample": "Topic: X"
+    },
+    {
+      "id": "w35__",
+      "pattern": "^Video (\\d[\\d,.]*)$",
+      "template": "動画 {1}",
+      "sample": "Video 3"
+    },
+    {
+      "id": "w36__",
+      "pattern": "^(\\d[\\d,.]*) project invitations$",
+      "template": "{1} 件のプロジェクト招待",
+      "sample": "3 project invitations"
+    },
+    {
+      "id": "w37__",
+      "pattern": "^Switch to ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} に切り替え",
+      "sample": "Switch to X"
+    },
+    {
+      "id": "w38__",
+      "pattern": "^(\\d[\\d,.]*) lines added$",
+      "template": "{1} 行追加",
+      "sample": "3 lines added"
+    },
+    {
+      "id": "w39__",
+      "pattern": "^(\\d[\\d,.]*) active conversation$",
+      "template": "{1} 件のアクティブな会話",
+      "sample": "3 active conversation"
+    },
+    {
+      "id": "w40__",
+      "pattern": "^Moved ([^a-z\\s].*?|\\S+?) up$",
+      "template": "{1} を上に移動しました",
+      "sample": "Moved X up"
+    },
+    {
+      "id": "w41__",
+      "pattern": "^Couldn't load saved credentials: (.+?)$",
+      "template": "保存された認証情報を読み込めませんでした：{1}",
+      "sample": "Couldn't load saved credentials: X"
+    },
+    {
+      "id": "w42__",
+      "pattern": "^Marked (\\d[\\d,.]*) conversation as read$",
+      "template": "{1} 件の会話を既読にしました",
+      "sample": "Marked 3 conversation as read"
+    },
+    {
+      "id": "w43__",
+      "pattern": "^(\\d[\\d,.]*) new team agents$",
+      "template": "{1} 件の新しいチームエージェント",
+      "sample": "3 new team agents"
+    },
+    {
+      "id": "w45__",
+      "pattern": "^Accept invitation to ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} への招待を受け入れる",
+      "sample": "Accept invitation to X"
+    },
+    {
+      "id": "w46__",
+      "pattern": "^(\\d[\\d,.]*) left$",
+      "template": "残り {1}",
+      "sample": "3 left"
+    },
+    {
+      "id": "w47__",
+      "pattern": "^(\\d[\\d,.]*) comment$",
+      "template": "{1} 件のコメント",
+      "sample": "3 comment"
+    },
+    {
+      "id": "w48__",
+      "pattern": "^(\\d[\\d,.]*) comments$",
+      "template": "{1}件のコメント",
+      "sample": "3 comments"
+    },
+    {
+      "id": "w49__",
+      "pattern": "^Stopping (\\d[\\d,.]*) task$",
+      "template": "{1}件のタスクを停止中",
+      "sample": "Stopping 3 task"
+    },
+    {
+      "id": "w50__",
+      "pattern": "^Stopping (\\d[\\d,.]*) tasks$",
+      "template": "{1}件のタスクを停止中",
+      "sample": "Stopping 3 tasks"
+    },
+    {
+      "id": "w51__",
+      "pattern": "^The folder \"(.+?)\" is nested deeper than (\\d[\\d,.]*) levels\\.$",
+      "template": "フォルダー「{1}」のネストが{2}階層を超えています。",
+      "sample": "The folder \"X\" is nested deeper than 3 levels."
+    },
+    {
+      "id": "w52__",
+      "pattern": "^Final result screenshot of ([^a-z\\s].*?|\\S+?) — ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1}の最終結果スクリーンショット — {2}",
+      "sample": "Final result screenshot of X — X"
+    },
+    {
+      "id": "w53__",
+      "pattern": "^Expand threads for ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1}のスレッドを展開",
+      "sample": "Expand threads for X"
+    },
+    {
+      "id": "w54__",
+      "pattern": "^Server domain is not allowed for this plugin\\. Allowed domains: (.+?)\\.$",
+      "template": "このプラグインではサーバーのドメインが許可されていません。許可されているドメイン：{1}。",
+      "sample": "Server domain is not allowed for this plugin. Allowed domains: X."
+    },
+    {
+      "id": "w55__",
+      "pattern": "^(\\d[\\d,.]*) user$",
+      "template": "{1}人のユーザー",
+      "sample": "3 user"
+    },
+    {
+      "id": "w56__",
+      "pattern": "^(\\d[\\d,.]*) users$",
+      "template": "{1}人のユーザー",
+      "sample": "3 users"
+    },
+    {
+      "id": "w57__",
+      "pattern": "^(\\d[\\d,.]*) invites$",
+      "template": "{1}件の招待",
+      "sample": "3 invites"
+    },
+    {
+      "id": "w58__",
+      "pattern": "^This project was created for the (.+?) automation\\.$",
+      "template": "このプロジェクトは{1}の自動化のために作成されました。",
+      "sample": "This project was created for the X automation."
+    },
+    {
+      "id": "w59__",
+      "pattern": "^([^a-z\\s].*?|\\S+?), review agent invitations$",
+      "template": "{1}、エージェントの招待を確認",
+      "sample": "X, review agent invitations"
+    },
+    {
+      "id": "w60__",
+      "pattern": "^Blocked or slow to embed\\. Open it in (.+?) instead\\.$",
+      "template": "埋め込みがブロックされているか読み込みが遅くなっています。代わりに{1}で開いてください。",
+      "sample": "Blocked or slow to embed. Open it in X instead."
+    },
+    {
+      "id": "w61__",
+      "pattern": "^Preparing tool calls \\((\\d[\\d,.]*)\\)$",
+      "template": "ツール呼び出しを準備中（{1}）",
+      "sample": "Preparing tool calls (3)"
+    },
+    {
+      "id": "w62__",
+      "pattern": "^(.+?) blocked by organization policy$",
+      "template": "{1}は組織のポリシーによってブロックされています",
+      "sample": "X blocked by organization policy"
+    },
+    {
+      "id": "w63__",
+      "pattern": "^Thinking effort for ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1}の思考レベル",
+      "sample": "Thinking effort for X"
+    },
+    {
+      "id": "w64_",
+      "pattern": "^Tool: (.+?)$",
+      "template": "ツール：{1}",
+      "sample": "Tool: X"
+    },
+    {
+      "id": "w65_",
+      "pattern": "^(\\d[\\d,.]*) rows$",
+      "template": "{1}行",
+      "sample": "3 rows"
+    },
+    {
+      "id": "w66_",
+      "pattern": "^Plugins · ([^a-z\\s].*?|\\S+?)$",
+      "template": "プラグイン · {1}",
+      "sample": "Plugins · X"
+    },
+    {
+      "id": "w67_",
+      "pattern": "^Task completed in ([^a-z\\s].*?|\\S+?)$",
+      "template": "タスクが{1}で完了しました",
+      "sample": "Task completed in X"
+    },
+    {
+      "id": "w68_",
+      "pattern": "^Choose model for ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1}のモデルを選択",
+      "sample": "Choose model for X"
+    },
+    {
+      "id": "w69_",
+      "pattern": "^(\\d[\\d,.]*) plugin$",
+      "template": "{1}個のプラグイン",
+      "sample": "3 plugin"
+    },
+    {
+      "id": "w70_",
+      "pattern": "^(\\d[\\d,.]*) plugins$",
+      "template": "{1}個のプラグイン",
+      "sample": "3 plugins"
+    },
+    {
+      "id": "w71_",
+      "pattern": "^(\\d[\\d,.]*) rule item from selected apps$",
+      "template": "選択したアプリからの{1}件のルール項目",
+      "sample": "3 rule item from selected apps"
+    },
+    {
+      "id": "w72_",
+      "pattern": "^(\\d[\\d,.]*) rule items from selected apps$",
+      "template": "選択したアプリからの{1}件のルール項目",
+      "sample": "3 rule items from selected apps"
+    },
+    {
+      "id": "w73_",
+      "pattern": "^([^a-z\\s].*?|\\S+?) · (\\d[\\d,.]*) item ready to import$",
+      "template": "{1} · {2}件をインポート可能",
+      "sample": "X · 3 item ready to import"
+    },
+    {
+      "id": "w74_",
+      "pattern": "^([^a-z\\s].*?|\\S+?) · (\\d[\\d,.]*) items ready to import$",
+      "template": "{1} · {2}件をインポート可能",
+      "sample": "X · 3 items ready to import"
+    },
+    {
+      "id": "w75_",
+      "pattern": "^Expand final result screenshot of (.+?)$",
+      "template": "{1}の最終結果スクリーンショットを展開",
+      "sample": "Expand final result screenshot of X"
+    },
+    {
+      "id": "w76_",
+      "pattern": "^(\\d[\\d,.]*) tool disabled$",
+      "template": "{1}個のツールが無効",
+      "sample": "3 tool disabled"
+    },
+    {
+      "id": "w77_",
+      "pattern": "^(\\d[\\d,.]*) tools disabled$",
+      "template": "{1}個のツールが無効",
+      "sample": "3 tools disabled"
+    },
+    {
+      "id": "w78_",
+      "pattern": "^You are now on ([^a-z\\s].*?|\\S+?)$",
+      "template": "現在{1}を使用しています",
+      "sample": "You are now on X"
+    },
+    {
+      "id": "w79_",
+      "pattern": "^Unable to read \"(.+?)\"$",
+      "template": "「{1}」を読み込めません",
+      "sample": "Unable to read \"X\""
+    },
+    {
+      "id": "w80_",
+      "pattern": "^You can attach up to (\\d[\\d,.]*) files per message\\.$",
+      "template": "1件のメッセージにつき最大{1}個のファイルを添付できます。",
+      "sample": "You can attach up to 3 files per message."
+    },
+    {
+      "id": "w81_",
+      "pattern": "^(\\d[\\d,.]*) recent local session from the last 30 days$",
+      "template": "過去30日間の最近のローカルセッション {1}件",
+      "sample": "3 recent local session from the last 30 days"
+    },
+    {
+      "id": "w82_",
+      "pattern": "^(\\d[\\d,.]*) recent local sessions from the last 30 days$",
+      "template": "過去30日間の最近のローカルセッション {1}件",
+      "sample": "3 recent local sessions from the last 30 days"
+    },
+    {
+      "id": "w83_",
+      "pattern": "^(\\d[\\d,.]*) / (\\d[\\d,.]*) rows$",
+      "template": "{1} / {2}行",
+      "sample": "3 / 3 rows"
+    },
+    {
+      "id": "w84_",
+      "pattern": "^Payload: (.+?)$",
+      "template": "ペイロード：{1}",
+      "sample": "Payload: X"
+    },
+    {
+      "id": "w85_",
+      "pattern": "^\"(.+?)\" must be a valid UTF-8 text file$",
+      "template": "「{1}」は有効なUTF-8テキストファイルである必要があります",
+      "sample": "\"X\" must be a valid UTF-8 text file"
+    },
+    {
+      "id": "w86_",
+      "pattern": "^Joined ([^a-z\\s].*?|\\S+?)$",
+      "template": "参加：{1}",
+      "sample": "Joined X"
+    },
+    {
+      "id": "w87_",
+      "pattern": "^Tools: (.+?)$",
+      "template": "ツール：{1}",
+      "sample": "Tools: X"
+    },
+    {
+      "id": "w88_",
+      "pattern": "^([^a-z\\s].*?|\\S+?) is offline\\.$",
+      "template": "{1}はオフラインです。",
+      "sample": "X is offline."
+    },
+    {
+      "id": "w89_",
+      "pattern": "^This means (.+?) does not collect any of your prompts, content, or model responses, but will still collect general usage patterns \\(e\\.g\\., feature adoption, active user counts\\)\\.$",
+      "template": "これにより、{1}はプロンプト、コンテンツ、モデルの応答を一切収集しませんが、一般的な利用状況（機能の採用率、アクティブユーザー数など）は引き続き収集します。",
+      "sample": "This means X does not collect any of your prompts, content, or model responses, but will still collect general usage patterns (e.g., feature adoption, active user counts)."
+    },
+    {
+      "id": "s15",
+      "pattern": "^([^a-z\\s].*?|\\S+?) selected$",
+      "template": "{1}件を選択済み",
+      "sample": "1 selected",
+      "scope": "sentence"
+    },
+    {
+      "id": "w90_",
+      "pattern": "^(\\d[\\d,.]*) selected$",
+      "template": "{1}件を選択中",
+      "sample": "3 selected"
+    },
+    {
+      "id": "w91_",
+      "pattern": "^(\\d[\\d,.]*) reference$",
+      "template": "{1}件の参照",
+      "sample": "3 reference"
+    },
+    {
+      "id": "w92_",
+      "pattern": "^(\\d[\\d,.]*) references$",
+      "template": "{1}件の参照",
+      "sample": "3 references"
+    },
+    {
+      "id": "w93_",
+      "pattern": "^File name \"(.+?)\" cannot contain path separators$",
+      "template": "ファイル名「{1}」にパス区切り文字を含めることはできません",
+      "sample": "File name \"X\" cannot contain path separators"
+    },
+    {
+      "id": "w94_",
+      "pattern": "^Final result screenshot of ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1}の最終結果スクリーンショット",
+      "sample": "Final result screenshot of X"
+    },
+    {
+      "id": "w95_",
+      "pattern": "^Open video (\\d[\\d,.]*) of (\\d[\\d,.]*), ([^a-z\\s].*?|\\S+?), (\\d[\\d,.]*) more$",
+      "template": "動画を開く（{1}/{2}）、{3}、他{4}件",
+      "sample": "Open video 3 of 3, X, 3 more"
+    },
+    {
+      "id": "w96_",
+      "pattern": "^Open video (\\d[\\d,.]*) of (\\d[\\d,.]*)$",
+      "template": "動画を開く（{1}/{2}）",
+      "sample": "Open video 3 of 3"
+    },
+    {
+      "id": "w97_",
+      "pattern": "^(\\d[\\d,.]*) agent invitations$",
+      "template": "{1}件のエージェント招待",
+      "sample": "3 agent invitations"
+    },
+    {
+      "id": "w98_",
+      "pattern": "^(\\d[\\d,.]*) file changed$",
+      "template": "{1}件のファイルが変更されました",
+      "sample": "3 file changed"
+    },
+    {
+      "id": "w99_",
+      "pattern": "^(\\d[\\d,.]*) files changed$",
+      "template": "{1}件のファイルが変更されました",
+      "sample": "3 files changed"
+    },
+    {
+      "id": "w100_",
+      "pattern": "^Direct upload limits: up to 1 file and (\\d[\\d,.]*) per message, or (.+?) files per folder\\.$",
+      "template": "直接アップロードの上限：1メッセージあたり最大1ファイルかつ{1}、または1フォルダーあたり{2}ファイル。",
+      "sample": "Direct upload limits: up to 1 file and 3 per message, or X files per folder."
+    },
+    {
+      "id": "w101_",
+      "pattern": "^(\\d[\\d,.]*) call · ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1}回の呼び出し · {2}",
+      "sample": "3 call · X"
+    },
+    {
+      "id": "w102_",
+      "pattern": "^(\\d[\\d,.]*) calls · ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1}回の呼び出し · {2}",
+      "sample": "3 calls · X"
+    },
+    {
+      "id": "w103_",
+      "pattern": "^(\\d[\\d,.]*) chat was already imported and was skipped\\.$",
+      "template": "{1}件のチャットはインポート済みのためスキップされました。",
+      "sample": "3 chat was already imported and was skipped."
+    },
+    {
+      "id": "w104_",
+      "pattern": "^(\\d[\\d,.]*) chats were already imported and were skipped\\.$",
+      "template": "{1}件のチャットはインポート済みのためスキップされました。",
+      "sample": "3 chats were already imported and were skipped."
+    },
+    {
+      "id": "w105_",
+      "pattern": "^URL: (.+?)$",
+      "template": "URL：{1}",
+      "sample": "URL: X"
+    },
+    {
+      "id": "w106_",
+      "pattern": "^(\\d[\\d,.]*) line above hidden$",
+      "template": "上の{1}行を非表示",
+      "sample": "3 line above hidden"
+    },
+    {
+      "id": "w107_",
+      "pattern": "^(\\d[\\d,.]*) lines above hidden$",
+      "template": "上の{1}行を非表示",
+      "sample": "3 lines above hidden"
+    },
+    {
+      "id": "w108_",
+      "pattern": "^Back to modes, choose model for (.+?)$",
+      "template": "モードに戻る、{1}のモデルを選択",
+      "sample": "Back to modes, choose model for X"
+    },
+    {
+      "id": "w109_",
+      "pattern": "^(\\d[\\d,.]*) skill, MCP server, or tool from selected apps$",
+      "template": "選択したアプリからの{1}件のスキル、MCP サーバー、またはツール",
+      "sample": "3 skill, MCP server, or tool from selected apps"
+    },
+    {
+      "id": "w110_",
+      "pattern": "^(\\d[\\d,.]*) skills, MCP servers, and tools from selected apps$",
+      "template": "選択したアプリからの{1}件のスキル、MCP サーバー、ツール",
+      "sample": "3 skills, MCP servers, and tools from selected apps"
+    },
+    {
+      "id": "w111_",
+      "pattern": "^([^a-z\\s].*?|\\S+?), review project invitations$",
+      "template": "{1}、プロジェクトの招待を確認",
+      "sample": "X, review project invitations"
+    },
+    {
+      "id": "w112_",
+      "pattern": "^Proceed with implementation plan and (\\d[\\d,.]*) comment$",
+      "template": "実装計画と{1}件のコメントで続行",
+      "sample": "Proceed with implementation plan and 3 comment"
+    },
+    {
+      "id": "w113_",
+      "pattern": "^Proceed with implementation plan and (\\d[\\d,.]*) comments$",
+      "template": "実装計画と{1}件のコメントで続行",
+      "sample": "Proceed with implementation plan and 3 comments"
+    },
+    {
+      "id": "w114_",
+      "pattern": "^(\\d[\\d,.]*) item could not be stopped: (.+?)$",
+      "template": "{1}件を停止できませんでした：{2}",
+      "sample": "3 item could not be stopped: X"
+    },
+    {
+      "id": "w115_",
+      "pattern": "^(\\d[\\d,.]*) items could not be stopped: (.+?)$",
+      "template": "{1}件を停止できませんでした：{2}",
+      "sample": "3 items could not be stopped: X"
+    },
+    {
+      "id": "w116_",
+      "pattern": "^(\\d[\\d,.]*) tokens$",
+      "template": "{1}トークン",
+      "sample": "3 tokens"
+    },
+    {
+      "id": "w117_",
+      "pattern": "^Declined invite to ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1}への招待を辞退しました",
+      "sample": "Declined invite to X"
+    },
+    {
+      "id": "w118_",
+      "pattern": "^Pages load without iframe restrictions\\. Take control at any time to pause the agent, or open a (.+?) tab when a site needs your personal sign-in or security key\\.$",
+      "template": "ページはiframeの制限なしで読み込まれます。いつでも操作を引き継いでエージェントを一時停止できます。また、個人でのログインやセキュリティキーが必要なサイトでは{1}タブを開いてください。",
+      "sample": "Pages load without iframe restrictions. Take control at any time to pause the agent, or open a X tab when a site needs your personal sign-in or security key."
+    },
+    {
+      "id": "w119_",
+      "pattern": "^([^a-z\\s].*?|\\S+?), error$",
+      "template": "{1}、エラー",
+      "sample": "X, error"
+    },
+    {
+      "id": "w120_",
+      "pattern": "^Checkpoint #(\\d[\\d,.]*)$",
+      "template": "チェックポイント #{1}",
+      "sample": "Checkpoint #3"
+    },
+    {
+      "id": "w121_",
+      "pattern": "^Added \"(.+?)\"\\. Please continue\\.$",
+      "template": "「{1}」を追加しました。続行してください。",
+      "sample": "Added \"X\". Please continue."
+    },
+    {
+      "id": "w122_",
+      "pattern": "^Collapse threads for ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1}のスレッドを折りたたむ",
+      "sample": "Collapse threads for X"
+    },
+    {
+      "id": "w123_",
+      "pattern": "^The folder \"(.+?)\" exceeds the (.+?) upload limit\\.$",
+      "template": "フォルダー「{1}」はアップロード上限（{2}）を超えています。",
+      "sample": "The folder \"X\" exceeds the X upload limit."
+    },
+    {
+      "id": "w124_",
+      "pattern": "^(\\d[\\d,.]*) project$",
+      "template": "{1}件のプロジェクト",
+      "sample": "3 project"
+    },
+    {
+      "id": "w125_",
+      "pattern": "^Open video (\\d[\\d,.]*) of (\\d[\\d,.]*), (\\d[\\d,.]*) more$",
+      "template": "動画を開く（{1}/{2}）、他{3}件",
+      "sample": "Open video 3 of 3, 3 more"
+    },
+    {
+      "id": "w126_",
+      "pattern": "^Connected \"(.+?)\"\\. Please continue\\.$",
+      "template": "「{1}」に接続しました。続行してください。",
+      "sample": "Connected \"X\". Please continue."
+    },
+    {
+      "id": "w127_",
+      "pattern": "^\"(.+?)\" is corrupted or not a valid file$",
+      "template": "「{1}」は破損しているか、有効なファイルではありません",
+      "sample": "\"X\" is corrupted or not a valid file"
+    },
+    {
+      "id": "s107",
+      "pattern": "^([^a-z\\s].*?|\\S+?) on$",
+      "template": "{1}がオン",
+      "sample": "1 on",
+      "scope": "sentence"
+    },
+    {
+      "id": "w128_",
+      "pattern": "^(\\d[\\d,.]*) on$",
+      "template": "{1}件オン",
+      "sample": "3 on"
+    },
+    {
+      "id": "w129_",
+      "pattern": "^\\((\\d[\\d,.]*) step\\)$",
+      "template": "（{1}ステップ）",
+      "sample": "(3 step)"
+    },
+    {
+      "id": "w130_",
+      "pattern": "^\\((\\d[\\d,.]*) steps\\)$",
+      "template": "（{1}ステップ）",
+      "sample": "(3 steps)"
+    },
+    {
+      "id": "w131_",
+      "pattern": "^(\\d[\\d,.]*) account$",
+      "template": "{1}件のアカウント",
+      "sample": "3 account"
+    },
+    {
+      "id": "w132_",
+      "pattern": "^(\\d[\\d,.]*) accounts$",
+      "template": "{1}件のアカウント",
+      "sample": "3 accounts"
+    },
+    {
+      "id": "w133_",
+      "pattern": "^(\\d[\\d,.]*) tool in this MCP server \\((\\d[\\d,.]*) tokens\\) exceeded the customization budget and were excluded from context\\.$",
+      "template": "この MCP サーバー内の{1}個のツール（{2}トークン）がカスタマイズの上限を超えたため、コンテキストから除外されました。",
+      "sample": "3 tool in this MCP server (3 tokens) exceeded the customization budget and were excluded from context."
+    },
+    {
+      "id": "w134_",
+      "pattern": "^(\\d[\\d,.]*) tools in this MCP server \\((\\d[\\d,.]*) tokens\\) exceeded the customization budget and were excluded from context\\.$",
+      "template": "この MCP サーバー内の{1}個のツール（{2}トークン）がカスタマイズの上限を超えたため、コンテキストから除外されました。",
+      "sample": "3 tools in this MCP server (3 tokens) exceeded the customization budget and were excluded from context."
+    },
+    {
+      "id": "w135_",
+      "pattern": "^(\\d[\\d,.]*) archived conversation$",
+      "template": "{1}件のアーカイブ済み会話",
+      "sample": "3 archived conversation"
+    },
+    {
+      "id": "w136_",
+      "pattern": "^(\\d[\\d,.]*) archived conversations$",
+      "template": "{1}件のアーカイブ済み会話",
+      "sample": "3 archived conversations"
+    },
+    {
+      "id": "w137_",
+      "pattern": "^Take control of ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1}の操作を引き継ぐ",
+      "sample": "Take control of X"
+    },
+    {
+      "id": "w138_",
+      "pattern": "^Open video (\\d[\\d,.]*) of (\\d[\\d,.]*), ([^a-z\\s].*?|\\S+?)$",
+      "template": "動画を開く（{1}/{2}）、{3}",
+      "sample": "Open video 3 of 3, X"
+    },
+    {
+      "id": "w139_",
+      "pattern": "^This file exceeds the (.+?) upload limit\\.$",
+      "template": "このファイルはアップロード上限（{1}）を超えています。",
+      "sample": "This file exceeds the X upload limit."
+    },
+    {
+      "id": "w140_",
+      "pattern": "^Invited by ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1}から招待",
+      "sample": "Invited by X"
+    },
+    {
+      "id": "w141_",
+      "pattern": "^Direct upload limits: up to (\\d[\\d,.]*) files and (\\d[\\d,.]*) per message, or (.+?) files per folder\\.$",
+      "template": "直接アップロードの上限：1メッセージあたり最大{1}ファイルかつ{2}、または1フォルダーあたり{3}ファイル。",
+      "sample": "Direct upload limits: up to 3 files and 3 per message, or X files per folder."
+    },
+    {
+      "id": "w142_",
+      "pattern": "^Out of quota · resets in ([^a-z\\s].*?|\\S+?)$",
+      "template": "クォータ上限に達しました · {1}後にリセット",
+      "sample": "Out of quota · resets in X"
+    },
+    {
+      "id": "w143_",
+      "pattern": "^(\\d[\\d,.]*) tools$",
+      "template": "{1}個のツール",
+      "sample": "3 tools"
+    },
+    {
+      "id": "w144_",
+      "pattern": "^Loading earlier posts… \\((.+?) older\\)$",
+      "template": "以前の投稿を読み込み中…（さらに{1}件）",
+      "sample": "Loading earlier posts… (X older)"
+    },
+    {
+      "id": "w145_",
+      "pattern": "^Retry loading ([^a-z\\s].*?|\\S+?) earlier posts$",
+      "template": "以前の投稿{1}件の読み込みを再試行",
+      "sample": "Retry loading X earlier posts"
+    },
+    {
+      "id": "w146_",
+      "pattern": "^Retry loading ([^a-z\\s].*?|\\S+?) earlier post$",
+      "template": "以前の投稿{1}件の読み込みを再試行",
+      "sample": "Retry loading X earlier post"
+    },
+    {
+      "id": "w147_",
+      "pattern": "^Show ([^a-z\\s].*?|\\S+?) earlier posts \\((.+?) older\\)$",
+      "template": "以前の投稿を{1}件表示（さらに{2}件）",
+      "sample": "Show X earlier posts (X older)"
+    },
+    {
+      "id": "w148_",
+      "pattern": "^Show ([^a-z\\s].*?|\\S+?) earlier post \\((.+?) older\\)$",
+      "template": "以前の投稿を{1}件表示（さらに{2}件）",
+      "sample": "Show X earlier post (X older)"
+    },
+    {
+      "id": "w149_",
+      "pattern": "^Exported ([^a-z\\s].*?|\\S+?) \\((.+?)\\)$",
+      "template": "{1}（{2}）をエクスポートしました",
+      "sample": "Exported X (X)"
+    },
+    {
       "id": "s11",
       "pattern": "^Clear(\\s*[^A-Za-z\\s].*?)$",
       "template": "クリア{1}",
@@ -10297,13 +11428,6 @@
       "pattern": "^Open ([^a-z\\s].*?|\\S+?) panel$",
       "template": "{1}パネルを開く",
       "sample": "Open 1 panel",
-      "scope": "sentence"
-    },
-    {
-      "id": "s15",
-      "pattern": "^([^a-z\\s].*?|\\S+?) selected$",
-      "template": "{1}件を選択済み",
-      "sample": "1 selected",
       "scope": "sentence"
     },
     {
@@ -10531,13 +11655,6 @@
       "scope": "sentence"
     },
     {
-      "id": "s107",
-      "pattern": "^([^a-z\\s].*?|\\S+?) on$",
-      "template": "{1}がオン",
-      "sample": "1 on",
-      "scope": "sentence"
-    },
-    {
       "id": "s113",
       "pattern": "^([^a-z\\s].*?|\\S+?)% left$",
       "template": "残り{1}%",
@@ -10648,6 +11765,13 @@
       "template": "{1} / {2} トークン",
       "sample": "1 of 1 tokens",
       "scope": "sentence"
+    },
+    {
+      "id": "w44__",
+      "pattern": "^<>([^a-z\\s].*?|\\S+?) of (\\d[\\d,.]*)$",
+      "template": "<>{1} / {2}",
+      "sample": "<>X of 3",
+      "scope": "sentence"
     }
   ],
   "menu": {
@@ -10682,7 +11806,7 @@
     "Stop": "停止",
     "Review in Hub": "Hub で確認",
     "Deny && Stop": "拒否して停止",
-    "Stop all agents": "すべてのエージェントを停止"
+    "Stop all desktop agents": "すべてのデスクトップエージェントを停止"
   },
   "valueMaps": {
     "durationUnit": {

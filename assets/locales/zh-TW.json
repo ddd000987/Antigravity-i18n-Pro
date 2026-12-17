@@ -5017,6 +5017,908 @@
       }
     },
     {
+      "id": "w1______",
+      "pattern": "^The folder \"(.+?)\" exceeds the 1 file upload limit\\.$",
+      "template": "資料夾「{1}」超過 1 個檔案的上傳上限。",
+      "sample": "The folder \"X\" exceeds the 1 file upload limit."
+    },
+    {
+      "id": "w2______",
+      "pattern": "^The folder \"(.+?)\" is nested deeper than 1 level\\.$",
+      "template": "資料夾「{1}」的巢狀層級超過 1 層。",
+      "sample": "The folder \"X\" is nested deeper than 1 level."
+    },
+    {
+      "id": "w3_____",
+      "pattern": "^Moved queued message to position (\\d[\\d,.]*) of (\\d[\\d,.]*)$",
+      "template": "已將佇列中的訊息移至第 {1} 個位置（共 {2} 個）",
+      "sample": "Moved queued message to position 3 of 3"
+    },
+    {
+      "id": "w24___",
+      "pattern": "^Plugins environment: (.+?) \\(Offline\\)$",
+      "template": "外掛程式環境：{1}（離線）",
+      "sample": "Plugins environment: X (Offline)"
+    },
+    {
+      "id": "w4____",
+      "pattern": "^Plugins environment: (.+?)$",
+      "template": "外掛程式環境：{1}",
+      "sample": "Plugins environment: X"
+    },
+    {
+      "id": "w5______",
+      "pattern": "^Zoom final result of ([^a-z\\s].*?|\\S+?)$",
+      "template": "放大檢視 {1} 的最終結果",
+      "sample": "Zoom final result of X"
+    },
+    {
+      "id": "w6______",
+      "pattern": "^Decline invitation to ([^a-z\\s].*?|\\S+?)$",
+      "template": "拒絕 {1} 的邀請",
+      "sample": "Decline invitation to X"
+    },
+    {
+      "id": "w7______",
+      "pattern": "^([^a-z\\s].*?|\\S+?), Offline$",
+      "template": "{1}，離線",
+      "sample": "X, Offline"
+    },
+    {
+      "id": "w8_____",
+      "pattern": "^(\\d[\\d,.]*) item selected$",
+      "template": "已選取 {1} 個項目",
+      "sample": "3 item selected"
+    },
+    {
+      "id": "w9___",
+      "pattern": "^(\\d[\\d,.]*) items selected$",
+      "template": "已選取 {1} 個項目",
+      "sample": "3 items selected"
+    },
+    {
+      "id": "w10____",
+      "pattern": "^(\\d[\\d,.]*) hidden host$",
+      "template": "{1} 個隱藏的主機",
+      "sample": "3 hidden host"
+    },
+    {
+      "id": "w11____",
+      "pattern": "^Combined attachments can't exceed (.+?) per message\\.$",
+      "template": "每則訊息的附件總大小不得超過 {1}。",
+      "sample": "Combined attachments can't exceed X per message."
+    },
+    {
+      "id": "w12____",
+      "pattern": "^Couldn't open ([^a-z\\s].*?|\\S+?)$",
+      "template": "無法開啟 {1}",
+      "sample": "Couldn't open X"
+    },
+    {
+      "id": "w13___",
+      "pattern": "^File name must be at most (.+?) characters$",
+      "template": "檔案名稱最多只能有 {1} 個字元",
+      "sample": "File name must be at most X characters"
+    },
+    {
+      "id": "w14___",
+      "pattern": "^File name \"(.+?)\" is not allowed$",
+      "template": "不允許使用檔案名稱「{1}」",
+      "sample": "File name \"X\" is not allowed"
+    },
+    {
+      "id": "w15___",
+      "pattern": "^Telemetry is disabled for enterprise and Google Cloud plans\\. (.+?) does not collect any of your prompts, content, or model responses, but still collects general usage patterns \\(e\\.g\\., feature adoption, active user counts\\)\\.$",
+      "template": "企業版和 Google Cloud 方案已停用遙測功能。{1} 不會收集您的任何提示、內容或模型回應，但仍會收集一般使用模式（例如功能採用率、活躍使用者人數）。",
+      "sample": "Telemetry is disabled for enterprise and Google Cloud plans. X does not collect any of your prompts, content, or model responses, but still collects general usage patterns (e.g., feature adoption, active user counts)."
+    },
+    {
+      "id": "w16___",
+      "pattern": "^The folder \"(.+?)\" exceeds the (\\d[\\d,.]*) file upload limit\\.$",
+      "template": "資料夾「{1}」超過 {2} 個檔案的上傳上限。",
+      "sample": "The folder \"X\" exceeds the 3 file upload limit."
+    },
+    {
+      "id": "w17___",
+      "pattern": "^([^a-z\\s].*?|\\S+?) is no longer open$",
+      "template": "{1} 已關閉",
+      "sample": "X is no longer open"
+    },
+    {
+      "id": "w18____",
+      "pattern": "^Reorder: (.+?)$",
+      "template": "重新排序：{1}",
+      "sample": "Reorder: X"
+    },
+    {
+      "id": "w19___",
+      "pattern": "^(\\d[\\d,.]*) second$",
+      "template": "{1} 秒",
+      "sample": "3 second"
+    },
+    {
+      "id": "w20___",
+      "pattern": "^(\\d[\\d,.]*) seconds$",
+      "template": "{1} 秒",
+      "sample": "3 seconds"
+    },
+    {
+      "id": "w21__",
+      "pattern": "^([^a-z\\s].*?|\\S+?) is unavailable\\.$",
+      "template": "{1} 無法使用。",
+      "sample": "X is unavailable."
+    },
+    {
+      "id": "w22___",
+      "pattern": "^Models for ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} 的模型",
+      "sample": "Models for X"
+    },
+    {
+      "id": "w23__",
+      "pattern": "^(\\d[\\d,.]*) lines removed$",
+      "template": "已移除 {1} 行",
+      "sample": "3 lines removed"
+    },
+    {
+      "id": "w25___",
+      "pattern": "^Moved ([^a-z\\s].*?|\\S+?) down$",
+      "template": "已將 {1} 下移",
+      "sample": "Moved X down"
+    },
+    {
+      "id": "w26___",
+      "pattern": "^(\\d[\\d,.]*) tool excluded$",
+      "template": "已排除 {1} 個工具",
+      "sample": "3 tool excluded"
+    },
+    {
+      "id": "w27__",
+      "pattern": "^(\\d[\\d,.]*) tools excluded$",
+      "template": "已排除 {1} 個工具",
+      "sample": "3 tools excluded"
+    },
+    {
+      "id": "w28__",
+      "pattern": "^(\\d[\\d,.]*) image$",
+      "template": "{1} 張圖片",
+      "sample": "3 image"
+    },
+    {
+      "id": "w29__",
+      "pattern": "^(\\d[\\d,.]*) images$",
+      "template": "{1} 張圖片",
+      "sample": "3 images"
+    },
+    {
+      "id": "w30__",
+      "pattern": "^(\\d[\\d,.]*)m ago$",
+      "template": "{1} 分鐘前",
+      "sample": "3m ago"
+    },
+    {
+      "id": "w31__",
+      "pattern": "^\"(.+?)\" exceeds the (.+?) MB file size limit$",
+      "template": "「{1}」超過 {2} MB 的檔案大小上限",
+      "sample": "\"X\" exceeds the X MB file size limit"
+    },
+    {
+      "id": "w32__",
+      "pattern": "^Imported (\\d[\\d,.]*) item into Antigravity\\.$",
+      "template": "已將 {1} 個項目匯入 Antigravity。",
+      "sample": "Imported 3 item into Antigravity."
+    },
+    {
+      "id": "w33__",
+      "pattern": "^Imported (\\d[\\d,.]*) items into Antigravity\\.$",
+      "template": "已將 {1} 個項目匯入 Antigravity。",
+      "sample": "Imported 3 items into Antigravity."
+    },
+    {
+      "id": "w34__",
+      "pattern": "^Topic: (.+?)$",
+      "template": "主題：{1}",
+      "sample": "Topic: X"
+    },
+    {
+      "id": "w35__",
+      "pattern": "^Video (\\d[\\d,.]*)$",
+      "template": "影片 {1}",
+      "sample": "Video 3"
+    },
+    {
+      "id": "w36__",
+      "pattern": "^(\\d[\\d,.]*) project invitations$",
+      "template": "{1} 則專案邀請",
+      "sample": "3 project invitations"
+    },
+    {
+      "id": "w37__",
+      "pattern": "^Switch to ([^a-z\\s].*?|\\S+?)$",
+      "template": "切換至 {1}",
+      "sample": "Switch to X"
+    },
+    {
+      "id": "w38__",
+      "pattern": "^(\\d[\\d,.]*) lines added$",
+      "template": "已新增 {1} 行",
+      "sample": "3 lines added"
+    },
+    {
+      "id": "w39__",
+      "pattern": "^(\\d[\\d,.]*) active conversation$",
+      "template": "{1} 個進行中的對話",
+      "sample": "3 active conversation"
+    },
+    {
+      "id": "w40__",
+      "pattern": "^Moved ([^a-z\\s].*?|\\S+?) up$",
+      "template": "已將 {1} 上移",
+      "sample": "Moved X up"
+    },
+    {
+      "id": "w41__",
+      "pattern": "^Couldn't load saved credentials: (.+?)$",
+      "template": "無法載入已儲存的憑證：{1}",
+      "sample": "Couldn't load saved credentials: X"
+    },
+    {
+      "id": "w42__",
+      "pattern": "^Marked (\\d[\\d,.]*) conversation as read$",
+      "template": "已將 {1} 個對話標示為已讀",
+      "sample": "Marked 3 conversation as read"
+    },
+    {
+      "id": "w43__",
+      "pattern": "^(\\d[\\d,.]*) new team agents$",
+      "template": "{1} 個新的團隊代理程式",
+      "sample": "3 new team agents"
+    },
+    {
+      "id": "w45__",
+      "pattern": "^Accept invitation to ([^a-z\\s].*?|\\S+?)$",
+      "template": "接受 {1} 的邀請",
+      "sample": "Accept invitation to X"
+    },
+    {
+      "id": "w46__",
+      "pattern": "^(\\d[\\d,.]*) left$",
+      "template": "剩餘 {1} 次",
+      "sample": "3 left"
+    },
+    {
+      "id": "w47__",
+      "pattern": "^(\\d[\\d,.]*) comment$",
+      "template": "{1} 則評論",
+      "sample": "3 comment"
+    },
+    {
+      "id": "w48__",
+      "pattern": "^(\\d[\\d,.]*) comments$",
+      "template": "{1} 則評論",
+      "sample": "3 comments"
+    },
+    {
+      "id": "w49__",
+      "pattern": "^Stopping (\\d[\\d,.]*) task$",
+      "template": "正在停止 {1} 項工作",
+      "sample": "Stopping 3 task"
+    },
+    {
+      "id": "w50__",
+      "pattern": "^Stopping (\\d[\\d,.]*) tasks$",
+      "template": "正在停止 {1} 項工作",
+      "sample": "Stopping 3 tasks"
+    },
+    {
+      "id": "w51__",
+      "pattern": "^The folder \"(.+?)\" is nested deeper than (\\d[\\d,.]*) levels\\.$",
+      "template": "資料夾「{1}」的巢狀層級超過 {2} 層。",
+      "sample": "The folder \"X\" is nested deeper than 3 levels."
+    },
+    {
+      "id": "w52__",
+      "pattern": "^Final result screenshot of ([^a-z\\s].*?|\\S+?) — ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} 的最終結果截圖 — {2}",
+      "sample": "Final result screenshot of X — X"
+    },
+    {
+      "id": "w53__",
+      "pattern": "^Expand threads for ([^a-z\\s].*?|\\S+?)$",
+      "template": "展開 {1} 的討論串",
+      "sample": "Expand threads for X"
+    },
+    {
+      "id": "w54__",
+      "pattern": "^Server domain is not allowed for this plugin\\. Allowed domains: (.+?)\\.$",
+      "template": "此外掛程式不允許使用該伺服器網域。允許的網域：{1}。",
+      "sample": "Server domain is not allowed for this plugin. Allowed domains: X."
+    },
+    {
+      "id": "w55__",
+      "pattern": "^(\\d[\\d,.]*) user$",
+      "template": "{1} 位使用者",
+      "sample": "3 user"
+    },
+    {
+      "id": "w56__",
+      "pattern": "^(\\d[\\d,.]*) users$",
+      "template": "{1} 位使用者",
+      "sample": "3 users"
+    },
+    {
+      "id": "w57__",
+      "pattern": "^(\\d[\\d,.]*) invites$",
+      "template": "{1} 個邀請",
+      "sample": "3 invites"
+    },
+    {
+      "id": "w58__",
+      "pattern": "^This project was created for the (.+?) automation\\.$",
+      "template": "此專案是為 {1} 自動化作業建立的。",
+      "sample": "This project was created for the X automation."
+    },
+    {
+      "id": "w59__",
+      "pattern": "^([^a-z\\s].*?|\\S+?), review agent invitations$",
+      "template": "{1}，審查代理程式邀請",
+      "sample": "X, review agent invitations"
+    },
+    {
+      "id": "w60__",
+      "pattern": "^Blocked or slow to embed\\. Open it in (.+?) instead\\.$",
+      "template": "遭到封鎖或嵌入速度過慢。請改在 {1} 中開啟。",
+      "sample": "Blocked or slow to embed. Open it in X instead."
+    },
+    {
+      "id": "w61__",
+      "pattern": "^Preparing tool calls \\((\\d[\\d,.]*)\\)$",
+      "template": "正在準備工具呼叫（{1}）",
+      "sample": "Preparing tool calls (3)"
+    },
+    {
+      "id": "w62__",
+      "pattern": "^(.+?) blocked by organization policy$",
+      "template": "{1} 已被組織政策封鎖",
+      "sample": "X blocked by organization policy"
+    },
+    {
+      "id": "w63__",
+      "pattern": "^Thinking effort for ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} 的思考強度",
+      "sample": "Thinking effort for X"
+    },
+    {
+      "id": "w64_",
+      "pattern": "^Tool: (.+?)$",
+      "template": "工具：{1}",
+      "sample": "Tool: X"
+    },
+    {
+      "id": "w65_",
+      "pattern": "^(\\d[\\d,.]*) rows$",
+      "template": "{1} 列",
+      "sample": "3 rows"
+    },
+    {
+      "id": "w66_",
+      "pattern": "^Plugins · ([^a-z\\s].*?|\\S+?)$",
+      "template": "外掛程式 · {1}",
+      "sample": "Plugins · X"
+    },
+    {
+      "id": "w67_",
+      "pattern": "^Task completed in ([^a-z\\s].*?|\\S+?)$",
+      "template": "任務完成，耗時 {1}",
+      "sample": "Task completed in X"
+    },
+    {
+      "id": "w68_",
+      "pattern": "^Choose model for ([^a-z\\s].*?|\\S+?)$",
+      "template": "為 {1} 選擇模型",
+      "sample": "Choose model for X"
+    },
+    {
+      "id": "w69_",
+      "pattern": "^(\\d[\\d,.]*) plugin$",
+      "template": "{1} 個外掛程式",
+      "sample": "3 plugin"
+    },
+    {
+      "id": "w70_",
+      "pattern": "^(\\d[\\d,.]*) plugins$",
+      "template": "{1} 個外掛程式",
+      "sample": "3 plugins"
+    },
+    {
+      "id": "w71_",
+      "pattern": "^(\\d[\\d,.]*) rule item from selected apps$",
+      "template": "來自所選應用程式的 {1} 項規則",
+      "sample": "3 rule item from selected apps"
+    },
+    {
+      "id": "w72_",
+      "pattern": "^(\\d[\\d,.]*) rule items from selected apps$",
+      "template": "來自所選應用程式的 {1} 項規則",
+      "sample": "3 rule items from selected apps"
+    },
+    {
+      "id": "w73_",
+      "pattern": "^([^a-z\\s].*?|\\S+?) · (\\d[\\d,.]*) item ready to import$",
+      "template": "{1} · {2} 個項目可匯入",
+      "sample": "X · 3 item ready to import"
+    },
+    {
+      "id": "w74_",
+      "pattern": "^([^a-z\\s].*?|\\S+?) · (\\d[\\d,.]*) items ready to import$",
+      "template": "{1} · {2} 個項目可匯入",
+      "sample": "X · 3 items ready to import"
+    },
+    {
+      "id": "w75_",
+      "pattern": "^Expand final result screenshot of (.+?)$",
+      "template": "展開 {1} 的最終結果截圖",
+      "sample": "Expand final result screenshot of X"
+    },
+    {
+      "id": "w76_",
+      "pattern": "^(\\d[\\d,.]*) tool disabled$",
+      "template": "已停用 {1} 個工具",
+      "sample": "3 tool disabled"
+    },
+    {
+      "id": "w77_",
+      "pattern": "^(\\d[\\d,.]*) tools disabled$",
+      "template": "已停用 {1} 個工具",
+      "sample": "3 tools disabled"
+    },
+    {
+      "id": "w78_",
+      "pattern": "^You are now on ([^a-z\\s].*?|\\S+?)$",
+      "template": "您目前已切換至 {1}",
+      "sample": "You are now on X"
+    },
+    {
+      "id": "w79_",
+      "pattern": "^Unable to read \"(.+?)\"$",
+      "template": "無法讀取「{1}」",
+      "sample": "Unable to read \"X\""
+    },
+    {
+      "id": "w80_",
+      "pattern": "^You can attach up to (\\d[\\d,.]*) files per message\\.$",
+      "template": "每則訊息最多只能附加 {1} 個檔案。",
+      "sample": "You can attach up to 3 files per message."
+    },
+    {
+      "id": "w81_",
+      "pattern": "^(\\d[\\d,.]*) recent local session from the last 30 days$",
+      "template": "過去 30 天內的 {1} 個近期本機工作階段",
+      "sample": "3 recent local session from the last 30 days"
+    },
+    {
+      "id": "w82_",
+      "pattern": "^(\\d[\\d,.]*) recent local sessions from the last 30 days$",
+      "template": "過去 30 天內的 {1} 個近期本機工作階段",
+      "sample": "3 recent local sessions from the last 30 days"
+    },
+    {
+      "id": "w83_",
+      "pattern": "^(\\d[\\d,.]*) / (\\d[\\d,.]*) rows$",
+      "template": "{1} / {2} 列",
+      "sample": "3 / 3 rows"
+    },
+    {
+      "id": "w84_",
+      "pattern": "^Payload: (.+?)$",
+      "template": "承載資料：{1}",
+      "sample": "Payload: X"
+    },
+    {
+      "id": "w85_",
+      "pattern": "^\"(.+?)\" must be a valid UTF-8 text file$",
+      "template": "「{1}」必須是有效的 UTF-8 文字檔案",
+      "sample": "\"X\" must be a valid UTF-8 text file"
+    },
+    {
+      "id": "w86_",
+      "pattern": "^Joined ([^a-z\\s].*?|\\S+?)$",
+      "template": "已加入 {1}",
+      "sample": "Joined X"
+    },
+    {
+      "id": "w87_",
+      "pattern": "^Tools: (.+?)$",
+      "template": "工具：{1}",
+      "sample": "Tools: X"
+    },
+    {
+      "id": "w88_",
+      "pattern": "^([^a-z\\s].*?|\\S+?) is offline\\.$",
+      "template": "{1} 目前離線。",
+      "sample": "X is offline."
+    },
+    {
+      "id": "w89_",
+      "pattern": "^This means (.+?) does not collect any of your prompts, content, or model responses, but will still collect general usage patterns \\(e\\.g\\., feature adoption, active user counts\\)\\.$",
+      "template": "這表示 {1} 不會收集您的任何提示、內容或模型回應，但仍會收集一般使用模式（例如功能採用率、活躍使用者人數）。",
+      "sample": "This means X does not collect any of your prompts, content, or model responses, but will still collect general usage patterns (e.g., feature adoption, active user counts)."
+    },
+    {
+      "id": "s15",
+      "pattern": "^([^a-z\\s].*?|\\S+?) selected$",
+      "template": "已選取 {1} 項",
+      "sample": "1 selected",
+      "scope": "sentence"
+    },
+    {
+      "id": "w90_",
+      "pattern": "^(\\d[\\d,.]*) selected$",
+      "template": "已選取 {1} 項",
+      "sample": "3 selected"
+    },
+    {
+      "id": "w91_",
+      "pattern": "^(\\d[\\d,.]*) reference$",
+      "template": "{1} 個參照",
+      "sample": "3 reference"
+    },
+    {
+      "id": "w92_",
+      "pattern": "^(\\d[\\d,.]*) references$",
+      "template": "{1} 個參照",
+      "sample": "3 references"
+    },
+    {
+      "id": "w93_",
+      "pattern": "^File name \"(.+?)\" cannot contain path separators$",
+      "template": "檔案名稱「{1}」不可包含路徑分隔符號",
+      "sample": "File name \"X\" cannot contain path separators"
+    },
+    {
+      "id": "w94_",
+      "pattern": "^Final result screenshot of ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} 的最終結果截圖",
+      "sample": "Final result screenshot of X"
+    },
+    {
+      "id": "w95_",
+      "pattern": "^Open video (\\d[\\d,.]*) of (\\d[\\d,.]*), ([^a-z\\s].*?|\\S+?), (\\d[\\d,.]*) more$",
+      "template": "開啟第 {1} 部影片（共 {2} 部），{3}，另有 {4} 部",
+      "sample": "Open video 3 of 3, X, 3 more"
+    },
+    {
+      "id": "w96_",
+      "pattern": "^Open video (\\d[\\d,.]*) of (\\d[\\d,.]*)$",
+      "template": "開啟第 {1} 部影片（共 {2} 部）",
+      "sample": "Open video 3 of 3"
+    },
+    {
+      "id": "w97_",
+      "pattern": "^(\\d[\\d,.]*) agent invitations$",
+      "template": "{1} 個代理程式邀請",
+      "sample": "3 agent invitations"
+    },
+    {
+      "id": "w98_",
+      "pattern": "^(\\d[\\d,.]*) file changed$",
+      "template": "已變更 {1} 個檔案",
+      "sample": "3 file changed"
+    },
+    {
+      "id": "w99_",
+      "pattern": "^(\\d[\\d,.]*) files changed$",
+      "template": "已變更 {1} 個檔案",
+      "sample": "3 files changed"
+    },
+    {
+      "id": "w100_",
+      "pattern": "^Direct upload limits: up to 1 file and (\\d[\\d,.]*) per message, or (.+?) files per folder\\.$",
+      "template": "直接上傳上限：每則訊息最多 1 個檔案且不超過 {1}，或每個資料夾最多 {2} 個檔案。",
+      "sample": "Direct upload limits: up to 1 file and 3 per message, or X files per folder."
+    },
+    {
+      "id": "w101_",
+      "pattern": "^(\\d[\\d,.]*) call · ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} 次呼叫 · {2}",
+      "sample": "3 call · X"
+    },
+    {
+      "id": "w102_",
+      "pattern": "^(\\d[\\d,.]*) calls · ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} 次呼叫 · {2}",
+      "sample": "3 calls · X"
+    },
+    {
+      "id": "w103_",
+      "pattern": "^(\\d[\\d,.]*) chat was already imported and was skipped\\.$",
+      "template": "{1} 個對話已匯入，因此已略過。",
+      "sample": "3 chat was already imported and was skipped."
+    },
+    {
+      "id": "w104_",
+      "pattern": "^(\\d[\\d,.]*) chats were already imported and were skipped\\.$",
+      "template": "{1} 個對話已匯入，因此已略過。",
+      "sample": "3 chats were already imported and were skipped."
+    },
+    {
+      "id": "w105_",
+      "pattern": "^URL: (.+?)$",
+      "template": "網址：{1}",
+      "sample": "URL: X"
+    },
+    {
+      "id": "w106_",
+      "pattern": "^(\\d[\\d,.]*) line above hidden$",
+      "template": "已隱藏上方 {1} 行",
+      "sample": "3 line above hidden"
+    },
+    {
+      "id": "w107_",
+      "pattern": "^(\\d[\\d,.]*) lines above hidden$",
+      "template": "已隱藏上方 {1} 行",
+      "sample": "3 lines above hidden"
+    },
+    {
+      "id": "w108_",
+      "pattern": "^Back to modes, choose model for (.+?)$",
+      "template": "返回模式，為 {1} 選擇模型",
+      "sample": "Back to modes, choose model for X"
+    },
+    {
+      "id": "w109_",
+      "pattern": "^(\\d[\\d,.]*) skill, MCP server, or tool from selected apps$",
+      "template": "來自所選應用程式的 {1} 個技能、MCP 伺服器或工具",
+      "sample": "3 skill, MCP server, or tool from selected apps"
+    },
+    {
+      "id": "w110_",
+      "pattern": "^(\\d[\\d,.]*) skills, MCP servers, and tools from selected apps$",
+      "template": "來自所選應用程式的 {1} 個技能、MCP 伺服器與工具",
+      "sample": "3 skills, MCP servers, and tools from selected apps"
+    },
+    {
+      "id": "w111_",
+      "pattern": "^([^a-z\\s].*?|\\S+?), review project invitations$",
+      "template": "{1}，審查專案邀請",
+      "sample": "X, review project invitations"
+    },
+    {
+      "id": "w112_",
+      "pattern": "^Proceed with implementation plan and (\\d[\\d,.]*) comment$",
+      "template": "繼續執行實作計畫並附上 {1} 則評論",
+      "sample": "Proceed with implementation plan and 3 comment"
+    },
+    {
+      "id": "w113_",
+      "pattern": "^Proceed with implementation plan and (\\d[\\d,.]*) comments$",
+      "template": "繼續執行實作計畫並附上 {1} 則評論",
+      "sample": "Proceed with implementation plan and 3 comments"
+    },
+    {
+      "id": "w114_",
+      "pattern": "^(\\d[\\d,.]*) item could not be stopped: (.+?)$",
+      "template": "{1} 個項目無法停止：{2}",
+      "sample": "3 item could not be stopped: X"
+    },
+    {
+      "id": "w115_",
+      "pattern": "^(\\d[\\d,.]*) items could not be stopped: (.+?)$",
+      "template": "{1} 個項目無法停止：{2}",
+      "sample": "3 items could not be stopped: X"
+    },
+    {
+      "id": "w116_",
+      "pattern": "^(\\d[\\d,.]*) tokens$",
+      "template": "{1} 個 token",
+      "sample": "3 tokens"
+    },
+    {
+      "id": "w117_",
+      "pattern": "^Declined invite to ([^a-z\\s].*?|\\S+?)$",
+      "template": "已拒絕 {1} 的邀請",
+      "sample": "Declined invite to X"
+    },
+    {
+      "id": "w118_",
+      "pattern": "^Pages load without iframe restrictions\\. Take control at any time to pause the agent, or open a (.+?) tab when a site needs your personal sign-in or security key\\.$",
+      "template": "頁面載入時不受 iframe 限制。您可以隨時接管控制權以暫停代理程式，或在網站需要您個人登入或安全金鑰時開啟 {1} 分頁。",
+      "sample": "Pages load without iframe restrictions. Take control at any time to pause the agent, or open a X tab when a site needs your personal sign-in or security key."
+    },
+    {
+      "id": "w119_",
+      "pattern": "^([^a-z\\s].*?|\\S+?), error$",
+      "template": "{1}，錯誤",
+      "sample": "X, error"
+    },
+    {
+      "id": "w120_",
+      "pattern": "^Checkpoint #(\\d[\\d,.]*)$",
+      "template": "檢查點 #{1}",
+      "sample": "Checkpoint #3"
+    },
+    {
+      "id": "w121_",
+      "pattern": "^Added \"(.+?)\"\\. Please continue\\.$",
+      "template": "已新增「{1}」。請繼續。",
+      "sample": "Added \"X\". Please continue."
+    },
+    {
+      "id": "w122_",
+      "pattern": "^Collapse threads for ([^a-z\\s].*?|\\S+?)$",
+      "template": "收合 {1} 的討論串",
+      "sample": "Collapse threads for X"
+    },
+    {
+      "id": "w123_",
+      "pattern": "^The folder \"(.+?)\" exceeds the (.+?) upload limit\\.$",
+      "template": "資料夾「{1}」超過 {2} 的上傳上限。",
+      "sample": "The folder \"X\" exceeds the X upload limit."
+    },
+    {
+      "id": "w124_",
+      "pattern": "^(\\d[\\d,.]*) project$",
+      "template": "{1} 個專案",
+      "sample": "3 project"
+    },
+    {
+      "id": "w125_",
+      "pattern": "^Open video (\\d[\\d,.]*) of (\\d[\\d,.]*), (\\d[\\d,.]*) more$",
+      "template": "開啟第 {1} 部影片（共 {2} 部，另有 {3} 部）",
+      "sample": "Open video 3 of 3, 3 more"
+    },
+    {
+      "id": "w126_",
+      "pattern": "^Connected \"(.+?)\"\\. Please continue\\.$",
+      "template": "已連線「{1}」。請繼續。",
+      "sample": "Connected \"X\". Please continue."
+    },
+    {
+      "id": "w127_",
+      "pattern": "^\"(.+?)\" is corrupted or not a valid file$",
+      "template": "「{1}」已損毀或不是有效的檔案",
+      "sample": "\"X\" is corrupted or not a valid file"
+    },
+    {
+      "id": "s107",
+      "pattern": "^([^a-z\\s].*?|\\S+?) on$",
+      "template": "已開啟 {1} 個",
+      "sample": "1 on",
+      "scope": "sentence"
+    },
+    {
+      "id": "w128_",
+      "pattern": "^(\\d[\\d,.]*) on$",
+      "template": "已啟用 {1} 個",
+      "sample": "3 on"
+    },
+    {
+      "id": "w129_",
+      "pattern": "^\\((\\d[\\d,.]*) step\\)$",
+      "template": "（{1} 個步驟）",
+      "sample": "(3 step)"
+    },
+    {
+      "id": "w130_",
+      "pattern": "^\\((\\d[\\d,.]*) steps\\)$",
+      "template": "（{1} 個步驟）",
+      "sample": "(3 steps)"
+    },
+    {
+      "id": "w131_",
+      "pattern": "^(\\d[\\d,.]*) account$",
+      "template": "{1} 個帳戶",
+      "sample": "3 account"
+    },
+    {
+      "id": "w132_",
+      "pattern": "^(\\d[\\d,.]*) accounts$",
+      "template": "{1} 個帳戶",
+      "sample": "3 accounts"
+    },
+    {
+      "id": "w133_",
+      "pattern": "^(\\d[\\d,.]*) tool in this MCP server \\((\\d[\\d,.]*) tokens\\) exceeded the customization budget and were excluded from context\\.$",
+      "template": "此 MCP 伺服器中有 {1} 個工具（{2} 個 token）超出自訂預算，已從上下文中排除。",
+      "sample": "3 tool in this MCP server (3 tokens) exceeded the customization budget and were excluded from context."
+    },
+    {
+      "id": "w134_",
+      "pattern": "^(\\d[\\d,.]*) tools in this MCP server \\((\\d[\\d,.]*) tokens\\) exceeded the customization budget and were excluded from context\\.$",
+      "template": "此 MCP 伺服器中有 {1} 個工具（{2} 個 token）超出自訂預算，已從上下文中排除。",
+      "sample": "3 tools in this MCP server (3 tokens) exceeded the customization budget and were excluded from context."
+    },
+    {
+      "id": "w135_",
+      "pattern": "^(\\d[\\d,.]*) archived conversation$",
+      "template": "{1} 個已封存的對話",
+      "sample": "3 archived conversation"
+    },
+    {
+      "id": "w136_",
+      "pattern": "^(\\d[\\d,.]*) archived conversations$",
+      "template": "{1} 個已封存的對話",
+      "sample": "3 archived conversations"
+    },
+    {
+      "id": "w137_",
+      "pattern": "^Take control of ([^a-z\\s].*?|\\S+?)$",
+      "template": "接管 {1} 的控制權",
+      "sample": "Take control of X"
+    },
+    {
+      "id": "w138_",
+      "pattern": "^Open video (\\d[\\d,.]*) of (\\d[\\d,.]*), ([^a-z\\s].*?|\\S+?)$",
+      "template": "開啟第 {1} 部影片（共 {2} 部），{3}",
+      "sample": "Open video 3 of 3, X"
+    },
+    {
+      "id": "w139_",
+      "pattern": "^This file exceeds the (.+?) upload limit\\.$",
+      "template": "此檔案超過 {1} 的上傳上限。",
+      "sample": "This file exceeds the X upload limit."
+    },
+    {
+      "id": "w140_",
+      "pattern": "^Invited by ([^a-z\\s].*?|\\S+?)$",
+      "template": "由 {1} 邀請",
+      "sample": "Invited by X"
+    },
+    {
+      "id": "w141_",
+      "pattern": "^Direct upload limits: up to (\\d[\\d,.]*) files and (\\d[\\d,.]*) per message, or (.+?) files per folder\\.$",
+      "template": "直接上傳上限：每則訊息最多 {1} 個檔案且不超過 {2}，或每個資料夾最多 {3} 個檔案。",
+      "sample": "Direct upload limits: up to 3 files and 3 per message, or X files per folder."
+    },
+    {
+      "id": "w142_",
+      "pattern": "^Out of quota · resets in ([^a-z\\s].*?|\\S+?)$",
+      "template": "配額已用盡 · 將於 {1} 後重設",
+      "sample": "Out of quota · resets in X"
+    },
+    {
+      "id": "w143_",
+      "pattern": "^(\\d[\\d,.]*) tools$",
+      "template": "{1} 個工具",
+      "sample": "3 tools"
+    },
+    {
+      "id": "w144_",
+      "pattern": "^Loading earlier posts… \\((.+?) older\\)$",
+      "template": "正在載入較早的貼文…（共 {1} 則較舊貼文）",
+      "sample": "Loading earlier posts… (X older)"
+    },
+    {
+      "id": "w145_",
+      "pattern": "^Retry loading ([^a-z\\s].*?|\\S+?) earlier posts$",
+      "template": "重新載入 {1} 則較早的貼文",
+      "sample": "Retry loading X earlier posts"
+    },
+    {
+      "id": "w146_",
+      "pattern": "^Retry loading ([^a-z\\s].*?|\\S+?) earlier post$",
+      "template": "重新載入 {1} 則較早的貼文",
+      "sample": "Retry loading X earlier post"
+    },
+    {
+      "id": "w147_",
+      "pattern": "^Show ([^a-z\\s].*?|\\S+?) earlier posts \\((.+?) older\\)$",
+      "template": "顯示 {1} 則較早的貼文（共 {2} 則較舊貼文）",
+      "sample": "Show X earlier posts (X older)"
+    },
+    {
+      "id": "w148_",
+      "pattern": "^Show ([^a-z\\s].*?|\\S+?) earlier post \\((.+?) older\\)$",
+      "template": "顯示 {1} 則較早的貼文（共 {2} 則較舊貼文）",
+      "sample": "Show X earlier post (X older)"
+    },
+    {
+      "id": "w149_",
+      "pattern": "^Exported ([^a-z\\s].*?|\\S+?) \\((.+?)\\)$",
+      "template": "已匯出 {1}（{2}）",
+      "sample": "Exported X (X)"
+    },
+    {
       "id": "s173",
       "pattern": "^([^a-z\\s].*?|\\S+?) available$",
       "template": "{1} 可用",
@@ -5126,13 +6028,6 @@
       "pattern": "^Open ([^a-z\\s].*?|\\S+?) panel$",
       "template": "開啟 {1} 面板",
       "sample": "Open 1 panel",
-      "scope": "sentence"
-    },
-    {
-      "id": "s15",
-      "pattern": "^([^a-z\\s].*?|\\S+?) selected$",
-      "template": "已選取 {1} 項",
-      "sample": "1 selected",
       "scope": "sentence"
     },
     {
@@ -5360,13 +6255,6 @@
       "scope": "sentence"
     },
     {
-      "id": "s107",
-      "pattern": "^([^a-z\\s].*?|\\S+?) on$",
-      "template": "已開啟 {1} 個",
-      "sample": "1 on",
-      "scope": "sentence"
-    },
-    {
       "id": "s113",
       "pattern": "^([^a-z\\s].*?|\\S+?)% left$",
       "template": "剩餘 {1}%",
@@ -5420,6 +6308,13 @@
       "pattern": "^ID: (.+?)$",
       "template": "ID：{1}",
       "sample": "ID: 1",
+      "scope": "sentence"
+    },
+    {
+      "id": "w44__",
+      "pattern": "^<>([^a-z\\s].*?|\\S+?) of (\\d[\\d,.]*)$",
+      "template": "<>第 {1} 項，共 {2} 項",
+      "sample": "<>X of 3",
       "scope": "sentence"
     }
   ],
@@ -5598,7 +6493,7 @@
     "Stop": "停止",
     "Review in Hub": "在 Hub 中審查",
     "Deny && Stop": "拒絕並停止",
-    "Stop all agents": "停止所有代理程式"
+    "Stop all desktop agents": "停止所有桌面代理程式"
   },
   "dialogs": {
     "Confirm Quit": "確認結束",
@@ -5641,8 +6536,6 @@
     "Choose Another File…": "選擇其他檔案…",
     "{0} can't be the SSH config file": "{0} 無法作為 SSH 設定檔",
     "SSH connection failed": "SSH 連線失敗",
-    "Could not restart the SSH server": "無法重新啟動 SSH 伺服器",
-    "{0} still runs Antigravity server {1}.": "{0} 仍在執行 Antigravity 伺服器 {1}。",
     "Stop SSH server": "停止 SSH 伺服器",
     "Stop Server": "停止伺服器",
     "Stop the Antigravity server on {0}?": "要停止 {0} 上的 Antigravity 伺服器嗎？",
@@ -5669,8 +6562,6 @@
     "{0} reached {1} this time. Cancel and reconnect to try again for {2}, or take over to stop the server on {2}, and its agents, and run it on {1} instead.": "這次 {0} 連到的是 {1}。您可以取消並重新連線，再試著連到 {2}；或選擇接手，停止 {2} 上的伺服器及其代理程式，改在 {1} 上執行。",
     "{0} reached {1}. Take over to stop the server on {2}, and its agents, and run it on {1} instead. To keep it running, connect to {2}.": "{0} 連到的是 {1}。選擇接手會停止 {2} 上的伺服器及其代理程式，改在 {1} 上執行。若要讓它繼續執行，請連線至 {2}。",
     "{0} reached {1}. Take over only if that server no longer runs, for example if {2} was shut down or replaced: if it still runs, both servers would write the same files. To check, connect to {2}.": "{0} 連到的是 {1}。請只在該伺服器已不再執行時才接手，例如 {2} 已關機或被替換；如果它仍在執行，兩個伺服器會寫入相同的檔案。若要確認，請連線至 {2}。",
-    "Restart SSH server": "重新啟動 SSH 伺服器",
-    "{0} is running server {1}; this app is {2}. Restart the server now?": "{0} 執行的伺服器版本是 {1}，此應用程式是 {2}。要立即重新啟動伺服器嗎？",
     "Any agent or task still running on it stops. The server starts again with this app's version.": "其中仍在執行的代理程式或工作都會停止。伺服器會以此應用程式的版本重新啟動。",
     "Any agent, task or terminal still running on it stops. The server starts again with this app's version.": "其中仍在執行的代理程式、工作或終端機都會停止。伺服器會以此應用程式的版本重新啟動。",
     "Choose a Passkey": "選擇密碼金鑰",
@@ -5740,7 +6631,9 @@
     "{0} · Needs confirmation": "{0} · 需要確認",
     "{0} · Needs permission": "{0} · 需要權限",
     "{0} · You're in control": "{0} · 由您控制",
-    "{0} · Working": "{0} · 處理中"
+    "{0} · Working": "{0} · 處理中",
+    "Could not load {0} ({1}).": "無法載入 {0}（{1}）。",
+    "The window stopped unexpectedly ({0}).": "視窗意外停止（{0}）。"
   },
   "text": {
     "Run": "執行",
@@ -6663,7 +7556,7 @@
     "Binary file not shown": "不顯示二進位檔案",
     "Block": "封鎖",
     "Blocked": "已封鎖",
-    "Blocked by organization policy": "已被組織原則封鎖",
+    "Blocked by organization policy": "已被組織政策封鎖",
     "Blocked, needs input": "已封鎖，需要輸入",
     "Blocked: file type not allowed": "已封鎖：不允許此檔案類型",
     "Bookmarked": "已加入書籤",
@@ -10822,6 +11715,237 @@
     "Web": "網頁",
     "User": "使用者",
     "Fullscreen": "全螢幕",
-    "Download location": "下載位置"
+    "Download location": "下載位置",
+    "Expand table": "展開表格",
+    "Couldn't return conversation to Inbox": "無法將對話移回收件匣",
+    "Blocked by Organization Policy": "已被組織政策封鎖",
+    "Try attaching fewer files at once or splitting large folders into smaller uploads.": "請嘗試一次附加較少檔案，或將大型資料夾拆分成多次上傳。",
+    "Hooks run local commands automatically during agent lifecycle events with access to conversation context.": "掛鉤會在代理程式生命週期事件期間自動執行本機指令，並可存取對話上下文。",
+    "Service temporarily unavailable. Please try again.": "服務暫時無法使用，請再試一次。",
+    "Added plugins are available in new conversations and sync with Antigravity app.": "已新增的外掛程式可用於新對話，並會與 Antigravity 應用程式同步。",
+    "Conversation Link": "對話連結",
+    "Default Plugins": "預設外掛程式",
+    "This will remove it from your MCP configuration.": "這會將其從您的 MCP 設定中移除。",
+    "Folder is nested too deeply": "資料夾巢狀層級過深",
+    "Declining…": "正在拒絕…",
+    "Import": "匯入",
+    "Importing…": "正在匯入…",
+    "trigger": "觸發條件",
+    "Shared control": "共用控制權",
+    "Enter a valid public https:// server URL without credentials, backslashes, or \"..\" path segments (for example, https://server.example.com/mcp).": "請輸入有效的公開 https:// 伺服器網址，且不得包含憑證、反斜線或「..」路徑區段（例如 https://server.example.com/mcp）。",
+    "Add a plugin": "新增外掛程式",
+    "This environment is unavailable.": "此環境無法使用。",
+    "<1K users": "<1K 位使用者",
+    "Session ended": "工作階段已結束",
+    "Loading workspace plugins...": "正在載入工作區外掛程式...",
+    "High-stakes browser action": "高風險瀏覽器動作",
+    "Back to Home": "返回首頁",
+    "Unread mention": "未讀提及",
+    "No organization-approved MCP servers are available": "沒有組織核准的 MCP 伺服器可供使用",
+    "Runs before tool calls": "在呼叫工具前執行",
+    "Final result": "最終結果",
+    "Include Jetski default plugins": "包含 Jetski 預設外掛程式",
+    "Search plugins...": "搜尋外掛程式...",
+    "Choose model": "選擇模型",
+    "Google Doc · Design Doc": "Google 文件 · 設計文件",
+    "1 item": "1 個項目",
+    "File name cannot contain control characters": "檔案名稱不得包含控制字元",
+    "FILE": "檔案",
+    "Put large folders or batches of files in Google Drive, then sign in to your Google Drive account to reference them directly with @drive.": "請將大型資料夾或大量檔案放進 Google 雲端硬碟，然後登入您的 Google 雲端硬碟帳戶，即可直接使用 @drive 參照這些內容。",
+    "MCP servers are unavailable until your organization's policy loads.": "在您組織的政策載入完成前，無法使用 MCP 伺服器。",
+    "Explore other marketplace plugins": "探索其他市集外掛程式",
+    "1 project invitation": "1 則專案邀請",
+    "Click an element to add it to the chat. Press Esc to cancel.": "按一下元素即可將其新增至對話。按 Esc 鍵即可取消。",
+    "Message subagent": "傳送訊息給子代理程式",
+    "Workspace Agent": "工作區代理程式",
+    "Skills & MCP": "技能與 MCP",
+    "Reorder": "重新排序",
+    "Configure workspace-specific permissions, resources, and plugins.": "設定工作區專屬的權限、資源與外掛程式。",
+    "Select environment": "選取環境",
+    "Select ABFS Workspace (Beta)": "選取 ABFS 工作區（Beta）",
+    "Enter a valid public domain name without wildcards (for example, company.example.com).": "請輸入不含萬用字元的有效公開網域名稱（例如 company.example.com）。",
+    "Server URL is too long. Enter a shorter https:// URL.": "伺服器網址過長，請輸入較短的 https:// 網址。",
+    "Computer Use": "電腦操作",
+    "Use Google Drive for large uploads": "使用 Google 雲端硬碟上傳大型檔案",
+    "Expand final result screenshot": "展開最終結果截圖",
+    "1 new team agent": "1 個新的團隊代理程式",
+    "Breadcrumb": "導覽路徑",
+    "Basic": "基本",
+    "Runs when a session ends": "在工作階段結束時執行",
+    "by Organization": "由組織提供",
+    "No open threads": "沒有開啟的討論串",
+    "Local Chrome": "本機 Chrome",
+    "Floating chat input": "浮動對話輸入框",
+    "Kept in the cloud with your account": "與您的帳戶一同儲存在雲端",
+    "Query": "查詢",
+    "Use @drive": "使用 @drive",
+    "Upload large folders or batches of files to Google Drive, then reference them directly in your prompt with @drive.": "請將大型資料夾或大量檔案上傳至 Google 雲端硬碟，然後在提示中直接使用 @drive 參照這些內容。",
+    "Server URL must not include query parameters or fragments.": "伺服器網址不得包含查詢參數或片段。",
+    "Out of quota": "配額已用盡",
+    "Submit comments": "送出評論",
+    "Stage": "暫存",
+    "Import complete": "匯入完成",
+    "Enter a public domain name. IP addresses, localhost, and internal hostnames are not supported.": "請輸入公開網域名稱。不支援 IP 位址、localhost 和內部主機名稱。",
+    "No MCP servers are currently allowed by your organization.": "您的組織目前未允許任何 MCP 伺服器。",
+    "prompt": "提示",
+    "Connection lost. Showing the last loaded version while reconnecting…": "連線已中斷。重新連線期間將顯示上次載入的版本…",
+    "Hooks run local commands automatically during agent lifecycle events with access to conversation context. Review commands before installing.": "掛鉤會在代理程式生命週期事件期間自動執行本機指令，並可存取對話上下文。安裝前請先審查指令。",
+    "Google Doc · PRD": "Google 文件 · PRD",
+    "Your organization's allowlist controls which MCP servers can be installed.": "您組織的允許清單會控制可安裝哪些 MCP 伺服器。",
+    "Final result screenshot": "最終結果截圖",
+    "Create ABFS Workspace (Beta)": "建立 ABFS 工作區（Beta）",
+    "Collapse Plugins": "收合外掛程式",
+    "Too many files to upload": "要上傳的檔案過多",
+    "Installed plugins sync with Antigravity remote.": "已安裝的外掛程式會與 Antigravity 遠端同步。",
+    "browser": "瀏覽器",
+    "1 invite": "1 則邀請",
+    "Gemini platform API": "Gemini 平台 API",
+    "Hook commands could not be loaded for preview.": "無法載入掛鉤指令以供預覽。",
+    "Added 1 team agent to sidebar": "已將 1 個團隊代理程式新增至側邊欄",
+    "Failed to resolve conversation": "無法將對話標示為已解決",
+    "Refresh plan and quota": "重新整理方案與配額",
+    "daemon": "常駐程式",
+    "Could not load the app view. Try again.": "無法載入應用程式檢視畫面。請再試一次。",
+    "terminal": "終端機",
+    "Usage past limits draws from prepaid AI credits.": "超過上限的使用量將從預付 AI 額度扣除。",
+    "Couldn't snooze conversation": "無法延後對話",
+    "Arguments": "引數",
+    "Install or enable the Google Drive plugin in Plugins to search files with @drive: or paste Drive links": "請在「外掛程式」中安裝或啟用 Google Drive 外掛程式，即可使用 @drive: 搜尋檔案或貼上 Drive 連結",
+    "Open and control tabs from your own Chrome with your sign-ins, security key, and Split View.": "使用您自己的 Chrome 開啟並控制分頁，沿用您的登入狀態、安全金鑰與分割檢視。",
+    "Plugins views": "外掛程式檢視",
+    "Unable to load sandboxed HTML preview.": "無法載入沙箱 HTML 預覽。",
+    "Runs when a session starts": "在工作階段開始時執行",
+    "We couldn't load your available plans. Please try again.": "無法載入可用的方案。請再試一次。",
+    "Signed in with Google": "已透過 Google 登入",
+    "Expand Plugins": "展開外掛程式",
+    "Failed to decline invitation.": "無法拒絕邀請。",
+    "Image": "圖片",
+    "Normal": "一般",
+    "You can close this tab and return to your IDE.": "您可以關閉此分頁並返回您的 IDE。",
+    "Workforce Identity Federation URL": "Workforce Identity Federation 網址",
+    "Image and media attachments are not supported with /btw in remote conversations": "遠端對話中的 /btw 不支援圖片與媒體附件",
+    "Try Knowledge Work": "試用知識工作",
+    "Context window indicator": "上下文視窗指示器",
+    "this site": "此網站",
+    "Deleted conversation": "已刪除的對話",
+    "Just now": "剛剛",
+    "Plugins are disabled by your organization. Built-in plugins remain active.": "您的組織已停用外掛程式。內建外掛程式仍會保持啟用。",
+    "Previous completed app": "上一個已完成的應用程式",
+    "Couldn't resolve conversation": "無法將對話標示為已解決",
+    "A bash script run in your cloud environment after cloning repositories.": "在複製存放庫後於您的雲端環境中執行的 bash 指令碼。",
+    "Reconnect this machine to view or manage its plugins, skills, and servers.": "重新連線至此電腦，以檢視或管理其外掛程式、技能與伺服器。",
+    "Import more": "匯入更多",
+    "Choose plugins environment": "選擇外掛程式環境",
+    "1 result": "1 筆結果",
+    "Text": "文字",
+    "Signed in on this computer": "已在此電腦上登入",
+    "Couldn’t read that element. Try again.": "無法讀取該元素。請再試一次。",
+    "instructions": "指示",
+    "Show a floating input bar at the bottom when the side panel is maximized.": "當側邊面板最大化時，在底部顯示浮動輸入列。",
+    "You can attach up to 1 file per message.": "每則訊息最多只能附加 1 個檔案。",
+    "Hide all": "全部隱藏",
+    "Runs before every agent turn": "在每次代理程式回合前執行",
+    "Joining…": "正在加入…",
+    "Hook": "掛鉤",
+    "Hidden 1 team agent from sidebar": "已從側邊欄隱藏 1 個團隊代理程式",
+    "Expanded table": "展開的表格",
+    "Upload exceeds size limit": "上傳內容超過大小上限",
+    "Exit split": "結束分割檢視",
+    "Telemetry is disabled for enterprise and Google Cloud plans.": "企業方案與 Google Cloud 方案已停用遙測功能。",
+    "Workspace General": "工作區一般設定",
+    "Import to Antigravity": "匯入至 Antigravity",
+    "Accept an invitation to add the project to your sidebar.": "接受邀請即可將此專案新增至您的側邊欄。",
+    "Failed to reorder queued messages": "無法重新排序佇列中的訊息",
+    "Available on your next message": "將於您的下一則訊息中生效",
+    "Show how full the context window is next to the send button. Click it for a breakdown.": "在傳送按鈕旁顯示上下文視窗的使用量。按一下即可查看詳細明細。",
+    "Sign in to an app once and your agent can use it on any device. Newly connected apps are available on your next message. Open an app to see the account it uses or to disconnect it.": "只要登入應用程式一次，您的代理程式就能在任何裝置上使用它。新連線的應用程式將於您的下一則訊息中生效。開啟應用程式即可檢視其使用的帳戶或中斷連線。",
+    "Turbo": "極速",
+    "This project was created for an automation.": "此專案是為自動化作業建立的。",
+    "Runs after every agent turn": "在每次代理程式回合後執行",
+    "Pay-as-you-go enabled.": "已啟用隨用隨付。",
+    "Next completed app": "下一個已完成的應用程式",
+    "Exit side-by-side mode and restore layout": "結束並排模式並還原版面",
+    "Yes": "是",
+    "When enabled, the agent will include default plugins, including default skills.": "啟用後，代理程式將包含預設外掛程式，其中包括預設技能。",
+    "Failed to accept invitation.": "無法接受邀請。",
+    "Scan again": "重新掃描",
+    "Put large folders or batches of files in Google Drive, then set up the Google Drive plugin to reference them directly with @drive.": "將大型資料夾或批次檔案放入 Google Drive，接著設定 Google Drive 外掛程式，即可直接使用 @drive 參照這些內容。",
+    "Bring rules, skills, MCP servers, and recent local chats from other coding apps into Antigravity.": "將其他程式開發應用程式中的規則、技能、MCP 伺服器與近期本機對話帶入 Antigravity。",
+    "Scanning for other coding apps…": "正在掃描其他程式開發應用程式…",
+    "Watch live": "即時觀看",
+    "Table": "表格",
+    "Import could not be completed. Review your selection and try again.": "無法完成匯入。請檢查您的選取內容並再試一次。",
+    "Your models and quota now reflect your new plan.": "您的模型與配額現已反映您的新方案。",
+    "Enter a URL above to open a tab here, attach an open tab from this window, or place it side-by-side with Split View.": "在上方輸入網址以在此開啟分頁、附加此視窗中已開啟的分頁，或使用分割檢視將其並排顯示。",
+    "Ask a side question": "提出附帶問題",
+    "Failed to return conversation to Inbox": "無法將對話移回收件匣",
+    "Choose whether to show it in your sidebar.": "選擇是否要在側邊欄中顯示它。",
+    "Choose which ones to show in your sidebar.": "選擇要在側邊欄中顯示哪些項目。",
+    "You can view or manage plugins, skills, and servers once this machine is connected and available.": "此電腦連線且可用後，您即可檢視或管理外掛程式、技能與伺服器。",
+    "Failed to load your plugins. Please try again.": "無法載入您的外掛程式。請再試一次。",
+    "1 agent invitation": "1 個代理程式邀請",
+    "Open app": "開啟應用程式",
+    "Code search is only available for local workspaces.": "程式碼搜尋僅適用於本機工作區。",
+    "Link copied": "已複製連結",
+    "File name is required": "檔案名稱為必填",
+    "Side question message": "附帶問題訊息",
+    "Close invitations popover": "關閉邀請彈出視窗",
+    "What to import": "要匯入的內容",
+    "Desktop": "桌面",
+    "Blocked external navigation": "已封鎖外部導覽",
+    "Added plugins are available on your next message and sync with Antigravity app.": "新增的外掛程式會在您的下一則訊息中生效，並與 Antigravity 應用程式同步。",
+    "Refresh models": "重新整理模型",
+    "Confirmation": "確認",
+    "Accept an invitation to add the shared agent to your sidebar.": "接受邀請即可將共用代理程式新增至您的側邊欄。",
+    "Search conversations, commands, and settings...": "搜尋對話、指令與設定...",
+    "Video": "影片",
+    "download": "下載",
+    "Your Chrome tabs": "您的 Chrome 分頁",
+    "Workflow": "工作流程",
+    "Local chats": "本機對話",
+    "Preparing tool calls": "正在準備工具呼叫",
+    "Added plugins are available in new conversations": "新增的外掛程式會在新對話中生效",
+    "Close project invitations popover": "關閉專案邀請彈出視窗",
+    "Could not scan local configurations. Try again.": "無法掃描本機設定。請再試一次。",
+    "Design Doc": "設計文件",
+    "Queued messages updated before reorder completed": "佇列中的訊息在重新排序完成前已更新",
+    "Workspace Folders": "工作區資料夾",
+    "Migrate your stuff?": "要移轉您的資料嗎？",
+    "Server URL must start with https:// (for example, https://server.example.com/mcp).": "伺服器網址必須以 https:// 開頭（例如 https://server.example.com/mcp）。",
+    "Zoom final result": "放大最終結果",
+    "Search conversations, commands, settings, and code...": "搜尋對話、指令、設定與程式碼...",
+    "This request requires approval in the desktop app.": "此要求需要在桌面應用程式中核准。",
+    "File name must be valid UTF-8": "檔案名稱必須為有效的 UTF-8",
+    "Back to Customizations": "返回自訂",
+    "Powered by Gemini Live · You can change this in <> later.": "由 Gemini Live 提供技術支援 · 您稍後可在 <> 中變更此設定。",
+    "Open any web app or dev server in an isolated browser tab shared with the agent.": "在與代理程式共用的隔離瀏覽器分頁中開啟任何網頁應用程式或開發伺服器。",
+    "Directory": "目錄",
+    "Installed plugins sync with Antigravity app.": "已安裝的外掛程式會與 Antigravity 應用程式同步。",
+    "Added plugins are available on your next message": "新增的外掛程式會在您的下一則訊息中生效",
+    "Admin": "管理員",
+    "Pick a page element. Arrow keys move the pointer, Enter adds the element under it to the chat, and Escape cancels.": "選取頁面元素。使用方向鍵移動指標，按 Enter 將指標下方的元素新增至對話，按 Escape 則可取消。",
+    "Add a page element to chat": "將頁面元素新增至對話",
+    "Server URL must use the default HTTPS port (443).": "伺服器網址必須使用預設的 HTTPS 連接埠（443）。",
+    "Commits": "提交",
+    "No arguments.": "沒有引數。",
+    "Runs after tool calls": "在工具呼叫後執行",
+    "Search conversations and commands...": "搜尋對話與指令...",
+    "Include default plugins, such as default skills.": "包含預設外掛程式，例如預設技能。",
+    "Add a skill": "新增技能",
+    "Close expanded screenshot": "關閉展開的螢幕截圖",
+    "Member": "成員",
+    "Enter only the domain name without https://, a port, a path, or query parameters (for example, company.example.com).": "請只輸入網域名稱，不要包含 https://、連接埠、路徑或查詢參數（例如 company.example.com）。",
+    "Failed to snooze conversation": "無法延後對話",
+    "Sections": "區段",
+    "Workspace Browser": "工作區瀏覽器",
+    "No local Claude Code, OpenAI Codex, or Cursor configurations were found on this machine.": "在這部電腦上找不到本機 Claude Code、OpenAI Codex 或 Cursor 設定。",
+    "Signed in to Gemini Enterprise": "已登入 Gemini Enterprise",
+    "Completed applications": "已完成的應用程式",
+    "Checks": "檢查",
+    "MCP servers are disabled by your organization's administrator.": "您組織的管理員已停用 MCP 伺服器。",
+    "About thinking effort": "關於思考強度",
+    "Runs a command, always on.": "執行指令，持續開啟。",
+    "Could not load earlier posts": "無法載入較早的貼文",
+    "Stuck: no recent progress": "卡住了：最近沒有進展"
   }
 }

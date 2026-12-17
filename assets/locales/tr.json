@@ -32,7 +32,11 @@
     "Git commit",
     "Site",
     "Readme",
-    "Web"
+    "Web",
+    "terminal",
+    "Normal",
+    "Turbo",
+    "Video"
   ],
   "patterns": [
     {
@@ -5034,6 +5038,908 @@
       }
     },
     {
+      "id": "w1______",
+      "pattern": "^The folder \"(.+?)\" exceeds the 1 file upload limit\\.$",
+      "template": "\"{1}\" klasörü 1 dosya yükleme sınırını aşıyor.",
+      "sample": "The folder \"X\" exceeds the 1 file upload limit."
+    },
+    {
+      "id": "w2______",
+      "pattern": "^The folder \"(.+?)\" is nested deeper than 1 level\\.$",
+      "template": "\"{1}\" klasörü 1 düzeyden daha derin iç içe geçmiş.",
+      "sample": "The folder \"X\" is nested deeper than 1 level."
+    },
+    {
+      "id": "w3_____",
+      "pattern": "^Moved queued message to position (\\d[\\d,.]*) of (\\d[\\d,.]*)$",
+      "template": "Sıraya alınan mesaj {2} içinden {1}. konuma taşındı",
+      "sample": "Moved queued message to position 3 of 3"
+    },
+    {
+      "id": "w24___",
+      "pattern": "^Plugins environment: (.+?) \\(Offline\\)$",
+      "template": "Eklenti ortamı: {1} (Çevrimdışı)",
+      "sample": "Plugins environment: X (Offline)"
+    },
+    {
+      "id": "w4____",
+      "pattern": "^Plugins environment: (.+?)$",
+      "template": "Eklenti ortamı: {1}",
+      "sample": "Plugins environment: X"
+    },
+    {
+      "id": "w5______",
+      "pattern": "^Zoom final result of ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} son sonucunu yakınlaştır",
+      "sample": "Zoom final result of X"
+    },
+    {
+      "id": "w6______",
+      "pattern": "^Decline invitation to ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} davetini reddet",
+      "sample": "Decline invitation to X"
+    },
+    {
+      "id": "w7______",
+      "pattern": "^([^a-z\\s].*?|\\S+?), Offline$",
+      "template": "{1}, Çevrimdışı",
+      "sample": "X, Offline"
+    },
+    {
+      "id": "w8_____",
+      "pattern": "^(\\d[\\d,.]*) item selected$",
+      "template": "{1} öğe seçildi",
+      "sample": "3 item selected"
+    },
+    {
+      "id": "w9___",
+      "pattern": "^(\\d[\\d,.]*) items selected$",
+      "template": "{1} öğe seçildi",
+      "sample": "3 items selected"
+    },
+    {
+      "id": "w10____",
+      "pattern": "^(\\d[\\d,.]*) hidden host$",
+      "template": "{1} gizli ana bilgisayar",
+      "sample": "3 hidden host"
+    },
+    {
+      "id": "w11____",
+      "pattern": "^Combined attachments can't exceed (.+?) per message\\.$",
+      "template": "Birleştirilmiş ekler mesaj başına {1} sınırını aşamaz.",
+      "sample": "Combined attachments can't exceed X per message."
+    },
+    {
+      "id": "w12____",
+      "pattern": "^Couldn't open ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} açılamadı",
+      "sample": "Couldn't open X"
+    },
+    {
+      "id": "w13___",
+      "pattern": "^File name must be at most (.+?) characters$",
+      "template": "Dosya adı en fazla {1} karakter olmalıdır",
+      "sample": "File name must be at most X characters"
+    },
+    {
+      "id": "w14___",
+      "pattern": "^File name \"(.+?)\" is not allowed$",
+      "template": "\"{1}\" dosya adına izin verilmiyor",
+      "sample": "File name \"X\" is not allowed"
+    },
+    {
+      "id": "w15___",
+      "pattern": "^Telemetry is disabled for enterprise and Google Cloud plans\\. (.+?) does not collect any of your prompts, content, or model responses, but still collects general usage patterns \\(e\\.g\\., feature adoption, active user counts\\)\\.$",
+      "template": "Kurumsal ve Google Cloud planları için telemetri devre dışıdır. {1} istemlerinizi, içeriğinizi veya model yanıtlarınızı toplamaz, ancak genel kullanım kalıplarını (ör. özellik benimseme, etkin kullanıcı sayıları) toplamaya devam eder.",
+      "sample": "Telemetry is disabled for enterprise and Google Cloud plans. X does not collect any of your prompts, content, or model responses, but still collects general usage patterns (e.g., feature adoption, active user counts)."
+    },
+    {
+      "id": "w16___",
+      "pattern": "^The folder \"(.+?)\" exceeds the (\\d[\\d,.]*) file upload limit\\.$",
+      "template": "\"{1}\" klasörü {2} dosya yükleme sınırını aşıyor.",
+      "sample": "The folder \"X\" exceeds the 3 file upload limit."
+    },
+    {
+      "id": "w17___",
+      "pattern": "^([^a-z\\s].*?|\\S+?) is no longer open$",
+      "template": "{1} artık açık değil",
+      "sample": "X is no longer open"
+    },
+    {
+      "id": "w18____",
+      "pattern": "^Reorder: (.+?)$",
+      "template": "Yeniden sırala: {1}",
+      "sample": "Reorder: X"
+    },
+    {
+      "id": "w19___",
+      "pattern": "^(\\d[\\d,.]*) second$",
+      "template": "{1} saniye",
+      "sample": "3 second"
+    },
+    {
+      "id": "w20___",
+      "pattern": "^(\\d[\\d,.]*) seconds$",
+      "template": "{1} saniye",
+      "sample": "3 seconds"
+    },
+    {
+      "id": "w21__",
+      "pattern": "^([^a-z\\s].*?|\\S+?) is unavailable\\.$",
+      "template": "{1} kullanılamıyor.",
+      "sample": "X is unavailable."
+    },
+    {
+      "id": "w22___",
+      "pattern": "^Models for ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} için modeller",
+      "sample": "Models for X"
+    },
+    {
+      "id": "w23__",
+      "pattern": "^(\\d[\\d,.]*) lines removed$",
+      "template": "{1} satır kaldırıldı",
+      "sample": "3 lines removed"
+    },
+    {
+      "id": "w25___",
+      "pattern": "^Moved ([^a-z\\s].*?|\\S+?) down$",
+      "template": "{1} aşağı taşındı",
+      "sample": "Moved X down"
+    },
+    {
+      "id": "w26___",
+      "pattern": "^(\\d[\\d,.]*) tool excluded$",
+      "template": "{1} araç hariç tutuldu",
+      "sample": "3 tool excluded"
+    },
+    {
+      "id": "w27__",
+      "pattern": "^(\\d[\\d,.]*) tools excluded$",
+      "template": "{1} araç hariç tutuldu",
+      "sample": "3 tools excluded"
+    },
+    {
+      "id": "w28__",
+      "pattern": "^(\\d[\\d,.]*) image$",
+      "template": "{1} görsel",
+      "sample": "3 image"
+    },
+    {
+      "id": "w29__",
+      "pattern": "^(\\d[\\d,.]*) images$",
+      "template": "{1} görsel",
+      "sample": "3 images"
+    },
+    {
+      "id": "w30__",
+      "pattern": "^(\\d[\\d,.]*)m ago$",
+      "template": "{1} dk önce",
+      "sample": "3m ago"
+    },
+    {
+      "id": "w31__",
+      "pattern": "^\"(.+?)\" exceeds the (.+?) MB file size limit$",
+      "template": "\"{1}\" {2} MB dosya boyutu sınırını aşıyor",
+      "sample": "\"X\" exceeds the X MB file size limit"
+    },
+    {
+      "id": "w32__",
+      "pattern": "^Imported (\\d[\\d,.]*) item into Antigravity\\.$",
+      "template": "Antigravity'ye {1} öğe içe aktarıldı.",
+      "sample": "Imported 3 item into Antigravity."
+    },
+    {
+      "id": "w33__",
+      "pattern": "^Imported (\\d[\\d,.]*) items into Antigravity\\.$",
+      "template": "Antigravity'ye {1} öğe içe aktarıldı.",
+      "sample": "Imported 3 items into Antigravity."
+    },
+    {
+      "id": "w34__",
+      "pattern": "^Topic: (.+?)$",
+      "template": "Konu: {1}",
+      "sample": "Topic: X"
+    },
+    {
+      "id": "w35__",
+      "pattern": "^Video (\\d[\\d,.]*)$",
+      "template": "Video {1}",
+      "sample": "Video 3"
+    },
+    {
+      "id": "w36__",
+      "pattern": "^(\\d[\\d,.]*) project invitations$",
+      "template": "{1} proje daveti",
+      "sample": "3 project invitations"
+    },
+    {
+      "id": "w37__",
+      "pattern": "^Switch to ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} öğesine geç",
+      "sample": "Switch to X"
+    },
+    {
+      "id": "w38__",
+      "pattern": "^(\\d[\\d,.]*) lines added$",
+      "template": "{1} satır eklendi",
+      "sample": "3 lines added"
+    },
+    {
+      "id": "w39__",
+      "pattern": "^(\\d[\\d,.]*) active conversation$",
+      "template": "{1} etkin konuşma",
+      "sample": "3 active conversation"
+    },
+    {
+      "id": "w40__",
+      "pattern": "^Moved ([^a-z\\s].*?|\\S+?) up$",
+      "template": "{1} yukarı taşındı",
+      "sample": "Moved X up"
+    },
+    {
+      "id": "w41__",
+      "pattern": "^Couldn't load saved credentials: (.+?)$",
+      "template": "Kayıtlı kimlik bilgileri yüklenemedi: {1}",
+      "sample": "Couldn't load saved credentials: X"
+    },
+    {
+      "id": "w42__",
+      "pattern": "^Marked (\\d[\\d,.]*) conversation as read$",
+      "template": "{1} konuşma okundu olarak işaretlendi",
+      "sample": "Marked 3 conversation as read"
+    },
+    {
+      "id": "w43__",
+      "pattern": "^(\\d[\\d,.]*) new team agents$",
+      "template": "{1} yeni ekip ajanı",
+      "sample": "3 new team agents"
+    },
+    {
+      "id": "w45__",
+      "pattern": "^Accept invitation to ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} davetini kabul et",
+      "sample": "Accept invitation to X"
+    },
+    {
+      "id": "w46__",
+      "pattern": "^(\\d[\\d,.]*) left$",
+      "template": "{1} kaldı",
+      "sample": "3 left"
+    },
+    {
+      "id": "w47__",
+      "pattern": "^(\\d[\\d,.]*) comment$",
+      "template": "{1} yorum",
+      "sample": "3 comment"
+    },
+    {
+      "id": "w48__",
+      "pattern": "^(\\d[\\d,.]*) comments$",
+      "template": "{1} yorum",
+      "sample": "3 comments"
+    },
+    {
+      "id": "w49__",
+      "pattern": "^Stopping (\\d[\\d,.]*) task$",
+      "template": "{1} görev durduruluyor",
+      "sample": "Stopping 3 task"
+    },
+    {
+      "id": "w50__",
+      "pattern": "^Stopping (\\d[\\d,.]*) tasks$",
+      "template": "{1} görev durduruluyor",
+      "sample": "Stopping 3 tasks"
+    },
+    {
+      "id": "w51__",
+      "pattern": "^The folder \"(.+?)\" is nested deeper than (\\d[\\d,.]*) levels\\.$",
+      "template": "\"{1}\" klasörü {2} düzeyden daha derine iç içe yerleştirilmiş.",
+      "sample": "The folder \"X\" is nested deeper than 3 levels."
+    },
+    {
+      "id": "w52__",
+      "pattern": "^Final result screenshot of ([^a-z\\s].*?|\\S+?) — ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} son sonuç ekran görüntüsü — {2}",
+      "sample": "Final result screenshot of X — X"
+    },
+    {
+      "id": "w53__",
+      "pattern": "^Expand threads for ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} için iş parçacıklarını genişlet",
+      "sample": "Expand threads for X"
+    },
+    {
+      "id": "w54__",
+      "pattern": "^Server domain is not allowed for this plugin\\. Allowed domains: (.+?)\\.$",
+      "template": "Sunucu etki alanına bu eklenti için izin verilmiyor. İzin verilen etki alanları: {1}.",
+      "sample": "Server domain is not allowed for this plugin. Allowed domains: X."
+    },
+    {
+      "id": "w55__",
+      "pattern": "^(\\d[\\d,.]*) user$",
+      "template": "{1} kullanıcı",
+      "sample": "3 user"
+    },
+    {
+      "id": "w56__",
+      "pattern": "^(\\d[\\d,.]*) users$",
+      "template": "{1} kullanıcı",
+      "sample": "3 users"
+    },
+    {
+      "id": "w57__",
+      "pattern": "^(\\d[\\d,.]*) invites$",
+      "template": "{1} davet",
+      "sample": "3 invites"
+    },
+    {
+      "id": "w58__",
+      "pattern": "^This project was created for the (.+?) automation\\.$",
+      "template": "Bu proje {1} otomasyonu için oluşturuldu.",
+      "sample": "This project was created for the X automation."
+    },
+    {
+      "id": "w59__",
+      "pattern": "^([^a-z\\s].*?|\\S+?), review agent invitations$",
+      "template": "{1}, ajan davetlerini inceleyin",
+      "sample": "X, review agent invitations"
+    },
+    {
+      "id": "w60__",
+      "pattern": "^Blocked or slow to embed\\. Open it in (.+?) instead\\.$",
+      "template": "Yerleştirme engellendi veya yavaş. Bunun yerine {1} içinde açın.",
+      "sample": "Blocked or slow to embed. Open it in X instead."
+    },
+    {
+      "id": "w61__",
+      "pattern": "^Preparing tool calls \\((\\d[\\d,.]*)\\)$",
+      "template": "Araç çağrıları hazırlanıyor ({1})",
+      "sample": "Preparing tool calls (3)"
+    },
+    {
+      "id": "w62__",
+      "pattern": "^(.+?) blocked by organization policy$",
+      "template": "{1} kuruluş ilkesi tarafından engellendi",
+      "sample": "X blocked by organization policy"
+    },
+    {
+      "id": "w63__",
+      "pattern": "^Thinking effort for ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} için düşünme düzeyi",
+      "sample": "Thinking effort for X"
+    },
+    {
+      "id": "w64_",
+      "pattern": "^Tool: (.+?)$",
+      "template": "Araç: {1}",
+      "sample": "Tool: X"
+    },
+    {
+      "id": "w65_",
+      "pattern": "^(\\d[\\d,.]*) rows$",
+      "template": "{1} satır",
+      "sample": "3 rows"
+    },
+    {
+      "id": "w66_",
+      "pattern": "^Plugins · ([^a-z\\s].*?|\\S+?)$",
+      "template": "Eklentiler · {1}",
+      "sample": "Plugins · X"
+    },
+    {
+      "id": "w67_",
+      "pattern": "^Task completed in ([^a-z\\s].*?|\\S+?)$",
+      "template": "Görev {1} içinde tamamlandı",
+      "sample": "Task completed in X"
+    },
+    {
+      "id": "w68_",
+      "pattern": "^Choose model for ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} için model seç",
+      "sample": "Choose model for X"
+    },
+    {
+      "id": "w69_",
+      "pattern": "^(\\d[\\d,.]*) plugin$",
+      "template": "{1} eklenti",
+      "sample": "3 plugin"
+    },
+    {
+      "id": "w70_",
+      "pattern": "^(\\d[\\d,.]*) plugins$",
+      "template": "{1} eklenti",
+      "sample": "3 plugins"
+    },
+    {
+      "id": "w71_",
+      "pattern": "^(\\d[\\d,.]*) rule item from selected apps$",
+      "template": "Seçili uygulamalardan {1} kural öğesi",
+      "sample": "3 rule item from selected apps"
+    },
+    {
+      "id": "w72_",
+      "pattern": "^(\\d[\\d,.]*) rule items from selected apps$",
+      "template": "Seçili uygulamalardan {1} kural öğesi",
+      "sample": "3 rule items from selected apps"
+    },
+    {
+      "id": "w73_",
+      "pattern": "^([^a-z\\s].*?|\\S+?) · (\\d[\\d,.]*) item ready to import$",
+      "template": "{1} · {2} öğe içe aktarmaya hazır",
+      "sample": "X · 3 item ready to import"
+    },
+    {
+      "id": "w74_",
+      "pattern": "^([^a-z\\s].*?|\\S+?) · (\\d[\\d,.]*) items ready to import$",
+      "template": "{1} · {2} öğe içe aktarmaya hazır",
+      "sample": "X · 3 items ready to import"
+    },
+    {
+      "id": "w75_",
+      "pattern": "^Expand final result screenshot of (.+?)$",
+      "template": "{1} son sonuç ekran görüntüsünü genişlet",
+      "sample": "Expand final result screenshot of X"
+    },
+    {
+      "id": "w76_",
+      "pattern": "^(\\d[\\d,.]*) tool disabled$",
+      "template": "{1} araç devre dışı",
+      "sample": "3 tool disabled"
+    },
+    {
+      "id": "w77_",
+      "pattern": "^(\\d[\\d,.]*) tools disabled$",
+      "template": "{1} araç devre dışı",
+      "sample": "3 tools disabled"
+    },
+    {
+      "id": "w78_",
+      "pattern": "^You are now on ([^a-z\\s].*?|\\S+?)$",
+      "template": "Şu anda {1} üzerindesiniz",
+      "sample": "You are now on X"
+    },
+    {
+      "id": "w79_",
+      "pattern": "^Unable to read \"(.+?)\"$",
+      "template": "\"{1}\" okunamıyor",
+      "sample": "Unable to read \"X\""
+    },
+    {
+      "id": "w80_",
+      "pattern": "^You can attach up to (\\d[\\d,.]*) files per message\\.$",
+      "template": "Mesaj başına en fazla {1} dosya ekleyebilirsiniz.",
+      "sample": "You can attach up to 3 files per message."
+    },
+    {
+      "id": "w81_",
+      "pattern": "^(\\d[\\d,.]*) recent local session from the last 30 days$",
+      "template": "Son 30 güne ait {1} son yerel oturum",
+      "sample": "3 recent local session from the last 30 days"
+    },
+    {
+      "id": "w82_",
+      "pattern": "^(\\d[\\d,.]*) recent local sessions from the last 30 days$",
+      "template": "Son 30 güne ait {1} son yerel oturum",
+      "sample": "3 recent local sessions from the last 30 days"
+    },
+    {
+      "id": "w83_",
+      "pattern": "^(\\d[\\d,.]*) / (\\d[\\d,.]*) rows$",
+      "template": "{1} / {2} satır",
+      "sample": "3 / 3 rows"
+    },
+    {
+      "id": "w84_",
+      "pattern": "^Payload: (.+?)$",
+      "template": "Yük: {1}",
+      "sample": "Payload: X"
+    },
+    {
+      "id": "w85_",
+      "pattern": "^\"(.+?)\" must be a valid UTF-8 text file$",
+      "template": "\"{1}\" geçerli bir UTF-8 metin dosyası olmalıdır",
+      "sample": "\"X\" must be a valid UTF-8 text file"
+    },
+    {
+      "id": "w86_",
+      "pattern": "^Joined ([^a-z\\s].*?|\\S+?)$",
+      "template": "Katıldı: {1}",
+      "sample": "Joined X"
+    },
+    {
+      "id": "w87_",
+      "pattern": "^Tools: (.+?)$",
+      "template": "Araçlar: {1}",
+      "sample": "Tools: X"
+    },
+    {
+      "id": "w88_",
+      "pattern": "^([^a-z\\s].*?|\\S+?) is offline\\.$",
+      "template": "{1} çevrimdışı.",
+      "sample": "X is offline."
+    },
+    {
+      "id": "w89_",
+      "pattern": "^This means (.+?) does not collect any of your prompts, content, or model responses, but will still collect general usage patterns \\(e\\.g\\., feature adoption, active user counts\\)\\.$",
+      "template": "Bu, {1} ürününün istemlerinizi, içeriğinizi veya model yanıtlarınızı toplamadığı, ancak genel kullanım kalıplarını (ör. özellik benimsenme oranı, etkin kullanıcı sayısı) toplamaya devam edeceği anlamına gelir.",
+      "sample": "This means X does not collect any of your prompts, content, or model responses, but will still collect general usage patterns (e.g., feature adoption, active user counts)."
+    },
+    {
+      "id": "s15",
+      "pattern": "^([^a-z\\s].*?|\\S+?) selected$",
+      "template": "{1} seçildi",
+      "sample": "1 selected",
+      "scope": "sentence"
+    },
+    {
+      "id": "w90_",
+      "pattern": "^(\\d[\\d,.]*) selected$",
+      "template": "{1} seçili",
+      "sample": "3 selected"
+    },
+    {
+      "id": "w91_",
+      "pattern": "^(\\d[\\d,.]*) reference$",
+      "template": "{1} başvuru",
+      "sample": "3 reference"
+    },
+    {
+      "id": "w92_",
+      "pattern": "^(\\d[\\d,.]*) references$",
+      "template": "{1} başvuru",
+      "sample": "3 references"
+    },
+    {
+      "id": "w93_",
+      "pattern": "^File name \"(.+?)\" cannot contain path separators$",
+      "template": "\"{1}\" dosya adı yol ayırıcıları içeremez",
+      "sample": "File name \"X\" cannot contain path separators"
+    },
+    {
+      "id": "w94_",
+      "pattern": "^Final result screenshot of ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} son sonuç ekran görüntüsü",
+      "sample": "Final result screenshot of X"
+    },
+    {
+      "id": "w95_",
+      "pattern": "^Open video (\\d[\\d,.]*) of (\\d[\\d,.]*), ([^a-z\\s].*?|\\S+?), (\\d[\\d,.]*) more$",
+      "template": "{1} / {2} videoyu aç, {3}, {4} tane daha",
+      "sample": "Open video 3 of 3, X, 3 more"
+    },
+    {
+      "id": "w96_",
+      "pattern": "^Open video (\\d[\\d,.]*) of (\\d[\\d,.]*)$",
+      "template": "{1} / {2} videoyu aç",
+      "sample": "Open video 3 of 3"
+    },
+    {
+      "id": "w97_",
+      "pattern": "^(\\d[\\d,.]*) agent invitations$",
+      "template": "{1} ajan daveti",
+      "sample": "3 agent invitations"
+    },
+    {
+      "id": "w98_",
+      "pattern": "^(\\d[\\d,.]*) file changed$",
+      "template": "{1} dosya değiştirildi",
+      "sample": "3 file changed"
+    },
+    {
+      "id": "w99_",
+      "pattern": "^(\\d[\\d,.]*) files changed$",
+      "template": "{1} dosya değiştirildi",
+      "sample": "3 files changed"
+    },
+    {
+      "id": "w100_",
+      "pattern": "^Direct upload limits: up to 1 file and (\\d[\\d,.]*) per message, or (.+?) files per folder\\.$",
+      "template": "Doğrudan yükleme sınırları: mesaj başına en fazla 1 dosya ve {1} veya klasör başına {2} dosya.",
+      "sample": "Direct upload limits: up to 1 file and 3 per message, or X files per folder."
+    },
+    {
+      "id": "w101_",
+      "pattern": "^(\\d[\\d,.]*) call · ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} çağrı · {2}",
+      "sample": "3 call · X"
+    },
+    {
+      "id": "w102_",
+      "pattern": "^(\\d[\\d,.]*) calls · ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} çağrı · {2}",
+      "sample": "3 calls · X"
+    },
+    {
+      "id": "w103_",
+      "pattern": "^(\\d[\\d,.]*) chat was already imported and was skipped\\.$",
+      "template": "{1} sohbet zaten içe aktarıldığı için atlandı.",
+      "sample": "3 chat was already imported and was skipped."
+    },
+    {
+      "id": "w104_",
+      "pattern": "^(\\d[\\d,.]*) chats were already imported and were skipped\\.$",
+      "template": "{1} sohbet zaten içe aktarıldığı için atlandı.",
+      "sample": "3 chats were already imported and were skipped."
+    },
+    {
+      "id": "w105_",
+      "pattern": "^URL: (.+?)$",
+      "template": "URL: {1}",
+      "sample": "URL: X"
+    },
+    {
+      "id": "w106_",
+      "pattern": "^(\\d[\\d,.]*) line above hidden$",
+      "template": "Üstte {1} satır gizli",
+      "sample": "3 line above hidden"
+    },
+    {
+      "id": "w107_",
+      "pattern": "^(\\d[\\d,.]*) lines above hidden$",
+      "template": "Üstte {1} satır gizli",
+      "sample": "3 lines above hidden"
+    },
+    {
+      "id": "w108_",
+      "pattern": "^Back to modes, choose model for (.+?)$",
+      "template": "Modlara dön, {1} için model seç",
+      "sample": "Back to modes, choose model for X"
+    },
+    {
+      "id": "w109_",
+      "pattern": "^(\\d[\\d,.]*) skill, MCP server, or tool from selected apps$",
+      "template": "Seçili uygulamalardan {1} beceri, MCP sunucusu veya araç",
+      "sample": "3 skill, MCP server, or tool from selected apps"
+    },
+    {
+      "id": "w110_",
+      "pattern": "^(\\d[\\d,.]*) skills, MCP servers, and tools from selected apps$",
+      "template": "Seçili uygulamalardan {1} beceri, MCP sunucusu ve araç",
+      "sample": "3 skills, MCP servers, and tools from selected apps"
+    },
+    {
+      "id": "w111_",
+      "pattern": "^([^a-z\\s].*?|\\S+?), review project invitations$",
+      "template": "{1}, proje davetlerini inceleyin",
+      "sample": "X, review project invitations"
+    },
+    {
+      "id": "w112_",
+      "pattern": "^Proceed with implementation plan and (\\d[\\d,.]*) comment$",
+      "template": "Uygulama planı ve {1} yorumla devam et",
+      "sample": "Proceed with implementation plan and 3 comment"
+    },
+    {
+      "id": "w113_",
+      "pattern": "^Proceed with implementation plan and (\\d[\\d,.]*) comments$",
+      "template": "Uygulama planı ve {1} yorumla devam et",
+      "sample": "Proceed with implementation plan and 3 comments"
+    },
+    {
+      "id": "w114_",
+      "pattern": "^(\\d[\\d,.]*) item could not be stopped: (.+?)$",
+      "template": "{1} öğe durdurulamadı: {2}",
+      "sample": "3 item could not be stopped: X"
+    },
+    {
+      "id": "w115_",
+      "pattern": "^(\\d[\\d,.]*) items could not be stopped: (.+?)$",
+      "template": "{1} öğe durdurulamadı: {2}",
+      "sample": "3 items could not be stopped: X"
+    },
+    {
+      "id": "w116_",
+      "pattern": "^(\\d[\\d,.]*) tokens$",
+      "template": "{1} token",
+      "sample": "3 tokens"
+    },
+    {
+      "id": "w117_",
+      "pattern": "^Declined invite to ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} daveti reddedildi",
+      "sample": "Declined invite to X"
+    },
+    {
+      "id": "w118_",
+      "pattern": "^Pages load without iframe restrictions\\. Take control at any time to pause the agent, or open a (.+?) tab when a site needs your personal sign-in or security key\\.$",
+      "template": "Sayfalar iframe kısıtlaması olmadan yüklenir. Ajanı duraklatmak için istediğiniz zaman kontrolü devralın veya bir site kişisel oturum açmanızı ya da güvenlik anahtarınızı gerektirdiğinde bir {1} sekmesi açın.",
+      "sample": "Pages load without iframe restrictions. Take control at any time to pause the agent, or open a X tab when a site needs your personal sign-in or security key."
+    },
+    {
+      "id": "w119_",
+      "pattern": "^([^a-z\\s].*?|\\S+?), error$",
+      "template": "{1}, hata",
+      "sample": "X, error"
+    },
+    {
+      "id": "w120_",
+      "pattern": "^Checkpoint #(\\d[\\d,.]*)$",
+      "template": "Kontrol noktası #{1}",
+      "sample": "Checkpoint #3"
+    },
+    {
+      "id": "w121_",
+      "pattern": "^Added \"(.+?)\"\\. Please continue\\.$",
+      "template": "\"{1}\" eklendi. Lütfen devam edin.",
+      "sample": "Added \"X\". Please continue."
+    },
+    {
+      "id": "w122_",
+      "pattern": "^Collapse threads for ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} için iş parçacıklarını daralt",
+      "sample": "Collapse threads for X"
+    },
+    {
+      "id": "w123_",
+      "pattern": "^The folder \"(.+?)\" exceeds the (.+?) upload limit\\.$",
+      "template": "\"{1}\" klasörü {2} yükleme sınırını aşıyor.",
+      "sample": "The folder \"X\" exceeds the X upload limit."
+    },
+    {
+      "id": "w124_",
+      "pattern": "^(\\d[\\d,.]*) project$",
+      "template": "{1} proje",
+      "sample": "3 project"
+    },
+    {
+      "id": "w125_",
+      "pattern": "^Open video (\\d[\\d,.]*) of (\\d[\\d,.]*), (\\d[\\d,.]*) more$",
+      "template": "{1} / {2} videoyu aç, {3} tane daha",
+      "sample": "Open video 3 of 3, 3 more"
+    },
+    {
+      "id": "w126_",
+      "pattern": "^Connected \"(.+?)\"\\. Please continue\\.$",
+      "template": "\"{1}\" bağlandı. Lütfen devam edin.",
+      "sample": "Connected \"X\". Please continue."
+    },
+    {
+      "id": "w127_",
+      "pattern": "^\"(.+?)\" is corrupted or not a valid file$",
+      "template": "\"{1}\" bozuk veya geçerli bir dosya değil",
+      "sample": "\"X\" is corrupted or not a valid file"
+    },
+    {
+      "id": "s107",
+      "pattern": "^([^a-z\\s].*?|\\S+?) on$",
+      "template": "{1} açık",
+      "sample": "1 on",
+      "scope": "sentence"
+    },
+    {
+      "id": "w128_",
+      "pattern": "^(\\d[\\d,.]*) on$",
+      "template": "{1} açık",
+      "sample": "3 on"
+    },
+    {
+      "id": "w129_",
+      "pattern": "^\\((\\d[\\d,.]*) step\\)$",
+      "template": "({1} adım)",
+      "sample": "(3 step)"
+    },
+    {
+      "id": "w130_",
+      "pattern": "^\\((\\d[\\d,.]*) steps\\)$",
+      "template": "({1} adım)",
+      "sample": "(3 steps)"
+    },
+    {
+      "id": "w131_",
+      "pattern": "^(\\d[\\d,.]*) account$",
+      "template": "{1} hesap",
+      "sample": "3 account"
+    },
+    {
+      "id": "w132_",
+      "pattern": "^(\\d[\\d,.]*) accounts$",
+      "template": "{1} hesap",
+      "sample": "3 accounts"
+    },
+    {
+      "id": "w133_",
+      "pattern": "^(\\d[\\d,.]*) tool in this MCP server \\((\\d[\\d,.]*) tokens\\) exceeded the customization budget and were excluded from context\\.$",
+      "template": "Bu MCP sunucusundaki {1} araç ({2} token) özelleştirme bütçesini aştığı için bağlamdan hariç tutuldu.",
+      "sample": "3 tool in this MCP server (3 tokens) exceeded the customization budget and were excluded from context."
+    },
+    {
+      "id": "w134_",
+      "pattern": "^(\\d[\\d,.]*) tools in this MCP server \\((\\d[\\d,.]*) tokens\\) exceeded the customization budget and were excluded from context\\.$",
+      "template": "Bu MCP sunucusundaki {1} araç ({2} token) özelleştirme bütçesini aştığı için bağlamdan hariç tutuldu.",
+      "sample": "3 tools in this MCP server (3 tokens) exceeded the customization budget and were excluded from context."
+    },
+    {
+      "id": "w135_",
+      "pattern": "^(\\d[\\d,.]*) archived conversation$",
+      "template": "{1} arşivlenmiş konuşma",
+      "sample": "3 archived conversation"
+    },
+    {
+      "id": "w136_",
+      "pattern": "^(\\d[\\d,.]*) archived conversations$",
+      "template": "{1} arşivlenmiş konuşma",
+      "sample": "3 archived conversations"
+    },
+    {
+      "id": "w137_",
+      "pattern": "^Take control of ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} kontrolünü devral",
+      "sample": "Take control of X"
+    },
+    {
+      "id": "w138_",
+      "pattern": "^Open video (\\d[\\d,.]*) of (\\d[\\d,.]*), ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} / {2} videoyu aç, {3}",
+      "sample": "Open video 3 of 3, X"
+    },
+    {
+      "id": "w139_",
+      "pattern": "^This file exceeds the (.+?) upload limit\\.$",
+      "template": "Bu dosya {1} yükleme sınırını aşıyor.",
+      "sample": "This file exceeds the X upload limit."
+    },
+    {
+      "id": "w140_",
+      "pattern": "^Invited by ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} tarafından davet edildi",
+      "sample": "Invited by X"
+    },
+    {
+      "id": "w141_",
+      "pattern": "^Direct upload limits: up to (\\d[\\d,.]*) files and (\\d[\\d,.]*) per message, or (.+?) files per folder\\.$",
+      "template": "Doğrudan yükleme sınırları: mesaj başına en fazla {1} dosya ve {2} veya klasör başına {3} dosya.",
+      "sample": "Direct upload limits: up to 3 files and 3 per message, or X files per folder."
+    },
+    {
+      "id": "w142_",
+      "pattern": "^Out of quota · resets in ([^a-z\\s].*?|\\S+?)$",
+      "template": "Kota doldu · {1} içinde sıfırlanır",
+      "sample": "Out of quota · resets in X"
+    },
+    {
+      "id": "w143_",
+      "pattern": "^(\\d[\\d,.]*) tools$",
+      "template": "{1} araç",
+      "sample": "3 tools"
+    },
+    {
+      "id": "w144_",
+      "pattern": "^Loading earlier posts… \\((.+?) older\\)$",
+      "template": "Önceki gönderiler yükleniyor… ({1} daha eski)",
+      "sample": "Loading earlier posts… (X older)"
+    },
+    {
+      "id": "w145_",
+      "pattern": "^Retry loading ([^a-z\\s].*?|\\S+?) earlier posts$",
+      "template": "{1} önceki gönderiyi yüklemeyi yeniden dene",
+      "sample": "Retry loading X earlier posts"
+    },
+    {
+      "id": "w146_",
+      "pattern": "^Retry loading ([^a-z\\s].*?|\\S+?) earlier post$",
+      "template": "{1} önceki gönderiyi yüklemeyi yeniden dene",
+      "sample": "Retry loading X earlier post"
+    },
+    {
+      "id": "w147_",
+      "pattern": "^Show ([^a-z\\s].*?|\\S+?) earlier posts \\((.+?) older\\)$",
+      "template": "{1} önceki gönderiyi göster ({2} daha eski)",
+      "sample": "Show X earlier posts (X older)"
+    },
+    {
+      "id": "w148_",
+      "pattern": "^Show ([^a-z\\s].*?|\\S+?) earlier post \\((.+?) older\\)$",
+      "template": "{1} önceki gönderiyi göster ({2} daha eski)",
+      "sample": "Show X earlier post (X older)"
+    },
+    {
+      "id": "w149_",
+      "pattern": "^Exported ([^a-z\\s].*?|\\S+?) \\((.+?)\\)$",
+      "template": "{1} dışa aktarıldı ({2})",
+      "sample": "Exported X (X)"
+    },
+    {
       "id": "s11",
       "pattern": "^Clear(\\s*[^A-Za-z\\s].*?)$",
       "template": "Temizle{1}",
@@ -5087,13 +5993,6 @@
       "pattern": "^Open ([^a-z\\s].*?|\\S+?) panel$",
       "template": "{1} panelini aç",
       "sample": "Open 1 panel",
-      "scope": "sentence"
-    },
-    {
-      "id": "s15",
-      "pattern": "^([^a-z\\s].*?|\\S+?) selected$",
-      "template": "{1} seçildi",
-      "sample": "1 selected",
       "scope": "sentence"
     },
     {
@@ -5321,13 +6220,6 @@
       "scope": "sentence"
     },
     {
-      "id": "s107",
-      "pattern": "^([^a-z\\s].*?|\\S+?) on$",
-      "template": "{1} açık",
-      "sample": "1 on",
-      "scope": "sentence"
-    },
-    {
       "id": "s113",
       "pattern": "^([^a-z\\s].*?|\\S+?)% left$",
       "template": "%{1} kaldı",
@@ -5437,6 +6329,13 @@
       "pattern": "^([^a-z\\s].*?|\\S+?) of ([^a-z\\s].*?|\\S+?) tokens$",
       "template": "{1} / {2} token",
       "sample": "1 of 1 tokens",
+      "scope": "sentence"
+    },
+    {
+      "id": "w44__",
+      "pattern": "^<>([^a-z\\s].*?|\\S+?) of (\\d[\\d,.]*)$",
+      "template": "<>{1} / {2}",
+      "sample": "<>X of 3",
       "scope": "sentence"
     }
   ],
@@ -5615,7 +6514,7 @@
     "Stop": "Durdur",
     "Review in Hub": "Hub'da incele",
     "Deny && Stop": "Reddet ve durdur",
-    "Stop all agents": "Tüm ajanları durdur"
+    "Stop all desktop agents": "Tüm masaüstü ajanlarını durdur"
   },
   "dialogs": {
     "Confirm Quit": "Çıkışı Onayla",
@@ -5658,8 +6557,6 @@
     "Choose Another File…": "Başka dosya seç…",
     "{0} can't be the SSH config file": "{0} SSH yapılandırma dosyası olamaz",
     "SSH connection failed": "SSH bağlantısı başarısız oldu",
-    "Could not restart the SSH server": "SSH sunucusu yeniden başlatılamadı",
-    "{0} still runs Antigravity server {1}.": "{0} üzerinde hâlâ Antigravity sunucusu {1} çalışıyor.",
     "Stop SSH server": "SSH sunucusunu durdur",
     "Stop Server": "Sunucuyu durdur",
     "Stop the Antigravity server on {0}?": "{0} üzerindeki Antigravity sunucusu durdurulsun mu?",
@@ -5686,8 +6583,6 @@
     "{0} reached {1} this time. Cancel and reconnect to try again for {2}, or take over to stop the server on {2}, and its agents, and run it on {1} instead.": "{0} bu kez {1} makinesine ulaştı. {2} için yeniden denemek üzere iptal edip tekrar bağlanın veya {2} üzerindeki sunucuyu ve ajanlarını durdurup bunun yerine {1} üzerinde çalıştırmak için devralın.",
     "{0} reached {1}. Take over to stop the server on {2}, and its agents, and run it on {1} instead. To keep it running, connect to {2}.": "{0}, {1} makinesine ulaştı. {2} üzerindeki sunucuyu ve ajanlarını durdurup bunun yerine {1} üzerinde çalıştırmak için devralın. Çalışmaya devam etmesi için {2} makinesine bağlanın.",
     "{0} reached {1}. Take over only if that server no longer runs, for example if {2} was shut down or replaced: if it still runs, both servers would write the same files. To check, connect to {2}.": "{0}, {1} makinesine ulaştı. Yalnızca o sunucu artık çalışmıyorsa, örneğin {2} kapatıldıysa veya değiştirildiyse devralın: hâlâ çalışıyorsa her iki sunucu da aynı dosyalara yazar. Kontrol etmek için {2} makinesine bağlanın.",
-    "Restart SSH server": "SSH sunucusunu yeniden başlat",
-    "{0} is running server {1}; this app is {2}. Restart the server now?": "{0}, {1} sunucusunu çalıştırıyor; bu uygulama {2}. Sunucu şimdi yeniden başlatılsın mı?",
     "Any agent or task still running on it stops. The server starts again with this app's version.": "Üzerinde hâlâ çalışan tüm ajan veya görevler durdurulur. Sunucu bu uygulamanın sürümüyle yeniden başlar.",
     "Any agent, task or terminal still running on it stops. The server starts again with this app's version.": "Üzerinde hâlâ çalışan tüm ajan, görev veya terminaller durdurulur. Sunucu bu uygulamanın sürümüyle yeniden başlar.",
     "Choose a Passkey": "Bir Geçiş Anahtarı Seçin",
@@ -5757,7 +6652,9 @@
     "{0} · Needs confirmation": "{0} · Onay gerekiyor",
     "{0} · Needs permission": "{0} · İzin gerekiyor",
     "{0} · You're in control": "{0} · Kontrol sizde",
-    "{0} · Working": "{0} · Çalışıyor"
+    "{0} · Working": "{0} · Çalışıyor",
+    "Could not load {0} ({1}).": "{0} ({1}) yüklenemedi.",
+    "The window stopped unexpectedly ({0}).": "Pencere beklenmedik şekilde durdu ({0})."
   },
   "text": {
     "Run": "Çalıştır",
@@ -10839,6 +11736,237 @@
     "Web": "Web",
     "User": "Kullanıcı",
     "Fullscreen": "Tam ekran",
-    "Download location": "İndirme konumu"
+    "Download location": "İndirme konumu",
+    "Expand table": "Tabloyu genişlet",
+    "Couldn't return conversation to Inbox": "Konuşma Gelen Kutusu'na geri alınamadı",
+    "Blocked by Organization Policy": "Kuruluş Politikası Tarafından Engellendi",
+    "Try attaching fewer files at once or splitting large folders into smaller uploads.": "Tek seferde daha az dosya eklemeyi veya büyük klasörleri daha küçük yüklemelere bölmeyi deneyin.",
+    "Hooks run local commands automatically during agent lifecycle events with access to conversation context.": "Kancalar, konuşma bağlamına erişerek ajan yaşam döngüsü olayları sırasında yerel komutları otomatik olarak çalıştırır.",
+    "Service temporarily unavailable. Please try again.": "Hizmet geçici olarak kullanılamıyor. Lütfen tekrar deneyin.",
+    "Added plugins are available in new conversations and sync with Antigravity app.": "Eklenen eklentiler yeni konuşmalarda kullanılabilir ve Antigravity uygulamasıyla senkronize edilir.",
+    "Conversation Link": "Konuşma Bağlantısı",
+    "Default Plugins": "Varsayılan Eklentiler",
+    "This will remove it from your MCP configuration.": "Bu işlem bunu MCP yapılandırmanızdan kaldıracaktır.",
+    "Folder is nested too deeply": "Klasör çok derin iç içe geçmiş",
+    "Declining…": "Reddediliyor…",
+    "Import": "İçe aktar",
+    "Importing…": "İçe aktarılıyor…",
+    "trigger": "tetikleyici",
+    "Shared control": "Paylaşımlı kontrol",
+    "Enter a valid public https:// server URL without credentials, backslashes, or \"..\" path segments (for example, https://server.example.com/mcp).": "Kimlik bilgileri, ters eğik çizgi veya \"..\" yol segmentleri içermeyen geçerli bir genel https:// sunucu URL'si girin (örneğin, https://server.example.com/mcp).",
+    "Add a plugin": "Eklenti ekle",
+    "This environment is unavailable.": "Bu ortam kullanılamıyor.",
+    "<1K users": "<1B kullanıcı",
+    "Session ended": "Oturum sona erdi",
+    "Loading workspace plugins...": "Çalışma alanı eklentileri yükleniyor...",
+    "High-stakes browser action": "Yüksek riskli tarayıcı eylemi",
+    "Back to Home": "Ana sayfaya dön",
+    "Unread mention": "Okunmamış bahsetme",
+    "No organization-approved MCP servers are available": "Kuruluş tarafından onaylanmış kullanılabilir MCP sunucusu yok",
+    "Runs before tool calls": "Araç çağrılarından önce çalışır",
+    "Final result": "Sonuç",
+    "Include Jetski default plugins": "Jetski varsayılan eklentilerini dahil et",
+    "Search plugins...": "Eklenti ara...",
+    "Choose model": "Model seç",
+    "Google Doc · Design Doc": "Google Doküman · Tasarım Dokümanı",
+    "1 item": "1 öğe",
+    "File name cannot contain control characters": "Dosya adı kontrol karakterleri içeremez",
+    "FILE": "DOSYA",
+    "Put large folders or batches of files in Google Drive, then sign in to your Google Drive account to reference them directly with @drive.": "Büyük klasörleri veya dosya gruplarını Google Drive'a yükleyin, ardından @drive ile doğrudan referans vermek için Google Drive hesabınızda oturum açın.",
+    "MCP servers are unavailable until your organization's policy loads.": "Kuruluşunuzun politikası yüklenene kadar MCP sunucuları kullanılamaz.",
+    "Explore other marketplace plugins": "Diğer Marketplace eklentilerini keşfet",
+    "1 project invitation": "1 proje daveti",
+    "Click an element to add it to the chat. Press Esc to cancel.": "Sohbete eklemek için bir öğeye tıklayın. İptal etmek için Esc tuşuna basın.",
+    "Message subagent": "Alt ajana mesaj gönder",
+    "Workspace Agent": "Çalışma Alanı Ajanı",
+    "Skills & MCP": "Beceriler ve MCP",
+    "Reorder": "Yeniden sırala",
+    "Configure workspace-specific permissions, resources, and plugins.": "Çalışma alanına özel izinleri, kaynakları ve eklentileri yapılandırın.",
+    "Select environment": "Ortam seç",
+    "Select ABFS Workspace (Beta)": "ABFS Çalışma Alanı Seç (Beta)",
+    "Enter a valid public domain name without wildcards (for example, company.example.com).": "Joker karakterler içermeyen geçerli bir genel alan adı girin (örneğin, company.example.com).",
+    "Server URL is too long. Enter a shorter https:// URL.": "Sunucu URL'si çok uzun. Daha kısa bir https:// URL'si girin.",
+    "Computer Use": "Bilgisayar Kullanımı",
+    "Use Google Drive for large uploads": "Büyük yüklemeler için Google Drive'ı kullanın",
+    "Expand final result screenshot": "Sonuç ekran görüntüsünü genişlet",
+    "1 new team agent": "1 yeni ekip ajanı",
+    "Breadcrumb": "İçerik haritası",
+    "Basic": "Temel",
+    "Runs when a session ends": "Bir oturum sona erdiğinde çalışır",
+    "by Organization": "Kuruluş tarafından",
+    "No open threads": "Açık konu yok",
+    "Local Chrome": "Yerel Chrome",
+    "Floating chat input": "Kayan sohbet girişi",
+    "Kept in the cloud with your account": "Hesabınızla birlikte bulutta saklanır",
+    "Query": "Sorgu",
+    "Use @drive": "@drive kullan",
+    "Upload large folders or batches of files to Google Drive, then reference them directly in your prompt with @drive.": "Büyük klasörleri veya dosya gruplarını Google Drive'a yükleyin, ardından isteminizde @drive ile doğrudan referans verin.",
+    "Server URL must not include query parameters or fragments.": "Sunucu URL'si sorgu parametreleri veya parçalar içermemelidir.",
+    "Out of quota": "Kota tükendi",
+    "Submit comments": "Yorumları gönder",
+    "Stage": "Hazırla",
+    "Import complete": "İçe aktarma tamamlandı",
+    "Enter a public domain name. IP addresses, localhost, and internal hostnames are not supported.": "Genel bir alan adı girin. IP adresleri, localhost ve dahili ana bilgisayar adları desteklenmez.",
+    "No MCP servers are currently allowed by your organization.": "Kuruluşunuz şu anda hiçbir MCP sunucusuna izin vermiyor.",
+    "prompt": "istem",
+    "Connection lost. Showing the last loaded version while reconnecting…": "Bağlantı kesildi. Yeniden bağlanılırken son yüklenen sürüm gösteriliyor…",
+    "Hooks run local commands automatically during agent lifecycle events with access to conversation context. Review commands before installing.": "Kancalar, konuşma bağlamına erişerek ajan yaşam döngüsü olayları sırasında yerel komutları otomatik olarak çalıştırır. Yüklemeden önce komutları inceleyin.",
+    "Google Doc · PRD": "Google Doküman · PRD",
+    "Your organization's allowlist controls which MCP servers can be installed.": "Kuruluşunuzun izin verilenler listesi hangi MCP sunucularının yüklenebileceğini kontrol eder.",
+    "Final result screenshot": "Sonuç ekran görüntüsü",
+    "Create ABFS Workspace (Beta)": "ABFS Çalışma Alanı Oluştur (Beta)",
+    "Collapse Plugins": "Eklentileri daralt",
+    "Too many files to upload": "Yüklenecek çok fazla dosya var",
+    "Installed plugins sync with Antigravity remote.": "Yüklü eklentiler uzak Antigravity ile senkronize edilir.",
+    "browser": "tarayıcı",
+    "1 invite": "1 davet",
+    "Gemini platform API": "Gemini platform API'si",
+    "Hook commands could not be loaded for preview.": "Kanca komutları önizleme için yüklenemedi.",
+    "Added 1 team agent to sidebar": "Kenar çubuğuna 1 ekip ajanı eklendi",
+    "Failed to resolve conversation": "Konuşma çözülemedi",
+    "Refresh plan and quota": "Planı ve kotayı yenile",
+    "daemon": "arka plan programı",
+    "Could not load the app view. Try again.": "Uygulama görünümü yüklenemedi. Tekrar deneyin.",
+    "terminal": "terminal",
+    "Usage past limits draws from prepaid AI credits.": "Limitleri aşan kullanım, ön ödemeli yapay zeka kredilerinden düşülür.",
+    "Couldn't snooze conversation": "Konuşma ertelenemedi",
+    "Arguments": "Argümanlar",
+    "Install or enable the Google Drive plugin in Plugins to search files with @drive: or paste Drive links": "@drive: ile dosya aramak veya Drive bağlantılarını yapıştırmak için Eklentiler bölümünden Google Drive eklentisini yükleyin veya etkinleştirin",
+    "Open and control tabs from your own Chrome with your sign-ins, security key, and Split View.": "Oturumlarınız, güvenlik anahtarınız ve Bölünmüş Görünüm ile kendi Chrome'unuzdaki sekmeleri açın ve kontrol edin.",
+    "Plugins views": "Eklenti görünümleri",
+    "Unable to load sandboxed HTML preview.": "Korumalı alan HTML önizlemesi yüklenemedi.",
+    "Runs when a session starts": "Bir oturum başladığında çalışır",
+    "We couldn't load your available plans. Please try again.": "Kullanılabilir planlarınız yüklenemedi. Lütfen tekrar deneyin.",
+    "Signed in with Google": "Google ile oturum açıldı",
+    "Expand Plugins": "Eklentileri genişlet",
+    "Failed to decline invitation.": "Davet reddedilemedi.",
+    "Image": "Görsel",
+    "Normal": "Normal",
+    "You can close this tab and return to your IDE.": "Bu sekmeyi kapatıp IDE'nize dönebilirsiniz.",
+    "Workforce Identity Federation URL": "Workforce Identity Federation URL'si",
+    "Image and media attachments are not supported with /btw in remote conversations": "Uzak konuşmalarda /btw ile görsel ve medya ekleri desteklenmez",
+    "Try Knowledge Work": "Bilgi Çalışmasını dene",
+    "Context window indicator": "Bağlam penceresi göstergesi",
+    "this site": "bu site",
+    "Deleted conversation": "Silinen konuşma",
+    "Just now": "Az önce",
+    "Plugins are disabled by your organization. Built-in plugins remain active.": "Eklentiler kuruluşunuz tarafından devre dışı bırakıldı. Yerleşik eklentiler etkin kalmaya devam eder.",
+    "Previous completed app": "Önceki tamamlanan uygulama",
+    "Couldn't resolve conversation": "Konuşma çözülemedi",
+    "A bash script run in your cloud environment after cloning repositories.": "Depolar klonlandıktan sonra bulut ortamınızda çalıştırılan bir bash betiği.",
+    "Reconnect this machine to view or manage its plugins, skills, and servers.": "Eklentilerini, becerilerini ve sunucularını görüntülemek veya yönetmek için bu makineyi yeniden bağlayın.",
+    "Import more": "Daha fazla içe aktar",
+    "Choose plugins environment": "Eklenti ortamını seç",
+    "1 result": "1 sonuç",
+    "Text": "Metin",
+    "Signed in on this computer": "Bu bilgisayarda oturum açıldı",
+    "Couldn’t read that element. Try again.": "Bu öğe okunamadı. Tekrar deneyin.",
+    "instructions": "talimatlar",
+    "Show a floating input bar at the bottom when the side panel is maximized.": "Yan panel tam ekran yapıldığında altta kayan bir giriş çubuğu gösterir.",
+    "You can attach up to 1 file per message.": "Mesaj başına en fazla 1 dosya ekleyebilirsiniz.",
+    "Hide all": "Tümünü gizle",
+    "Runs before every agent turn": "Her ajan turundan önce çalışır",
+    "Joining…": "Katılınıyor…",
+    "Hook": "Kanca",
+    "Hidden 1 team agent from sidebar": "Kenar çubuğundan 1 ekip ajanı gizlendi",
+    "Expanded table": "Genişletilmiş tablo",
+    "Upload exceeds size limit": "Yükleme boyut sınırını aşıyor",
+    "Exit split": "Bölünmüş görünümden çık",
+    "Telemetry is disabled for enterprise and Google Cloud plans.": "Kurumsal ve Google Cloud planlarında telemetri devre dışıdır.",
+    "Workspace General": "Çalışma Alanı Genel",
+    "Import to Antigravity": "Antigravity'ye aktar",
+    "Accept an invitation to add the project to your sidebar.": "Projeyi kenar çubuğunuza eklemek için bir daveti kabul edin.",
+    "Failed to reorder queued messages": "Sıraya alınmış mesajlar yeniden sıralanamadı",
+    "Available on your next message": "Bir sonraki mesajınızda kullanılabilir",
+    "Show how full the context window is next to the send button. Click it for a breakdown.": "Gönder düğmesinin yanında bağlam penceresinin doluluk oranını gösterir. Ayrıntılar için tıklayın.",
+    "Sign in to an app once and your agent can use it on any device. Newly connected apps are available on your next message. Open an app to see the account it uses or to disconnect it.": "Bir uygulamada bir kez oturum açtığınızda ajanınız onu herhangi bir cihazda kullanabilir. Yeni bağlanan uygulamalar bir sonraki mesajınızda kullanılabilir. Kullandığı hesabı görmek veya bağlantısını kesmek için bir uygulamayı açın.",
+    "Turbo": "Turbo",
+    "This project was created for an automation.": "Bu proje bir otomasyon için oluşturuldu.",
+    "Runs after every agent turn": "Her ajan turundan sonra çalışır",
+    "Pay-as-you-go enabled.": "Kullandıkça öde etkinleştirildi.",
+    "Next completed app": "Sonraki tamamlanan uygulama",
+    "Exit side-by-side mode and restore layout": "Yan yana moddan çık ve düzeni geri yükle",
+    "Yes": "Evet",
+    "When enabled, the agent will include default plugins, including default skills.": "Etkinleştirildiğinde ajan, varsayılan beceriler dahil olmak üzere varsayılan eklentileri dahil eder.",
+    "Failed to accept invitation.": "Davet kabul edilemedi.",
+    "Scan again": "Tekrar tara",
+    "Put large folders or batches of files in Google Drive, then set up the Google Drive plugin to reference them directly with @drive.": "Büyük klasörleri veya dosya gruplarını Google Drive'a yükleyin, ardından @drive ile doğrudan referans vermek için Google Drive eklentisini kurun.",
+    "Bring rules, skills, MCP servers, and recent local chats from other coding apps into Antigravity.": "Diğer kodlama uygulamalarındaki kuralları, becerileri, MCP sunucularını ve son yerel sohbetleri Antigravity'ye getirin.",
+    "Scanning for other coding apps…": "Diğer kodlama uygulamaları taranıyor…",
+    "Watch live": "Canlı izle",
+    "Table": "Tablo",
+    "Import could not be completed. Review your selection and try again.": "İçe aktarma tamamlanamadı. Seçiminizi inceleyip tekrar deneyin.",
+    "Your models and quota now reflect your new plan.": "Modelleriniz ve kotanız artık yeni planınızı yansıtıyor.",
+    "Enter a URL above to open a tab here, attach an open tab from this window, or place it side-by-side with Split View.": "Burada bir sekme açmak için yukarıya bir URL girin, bu pencereden açık bir sekme ekleyin veya Bölünmüş Görünüm ile yan yana yerleştirin.",
+    "Ask a side question": "Yan soru sor",
+    "Failed to return conversation to Inbox": "Konuşma Gelen Kutusu'na geri döndürülemedi",
+    "Choose whether to show it in your sidebar.": "Kenar çubuğunuzda gösterilip gösterilmeyeceğini seçin.",
+    "Choose which ones to show in your sidebar.": "Kenar çubuğunuzda hangilerinin gösterileceğini seçin.",
+    "You can view or manage plugins, skills, and servers once this machine is connected and available.": "Bu makine bağlandığında ve kullanılabilir olduğunda eklentileri, becerileri ve sunucuları görüntüleyebilir veya yönetebilirsiniz.",
+    "Failed to load your plugins. Please try again.": "Eklentileriniz yüklenemedi. Lütfen tekrar deneyin.",
+    "1 agent invitation": "1 ajan daveti",
+    "Open app": "Uygulamayı aç",
+    "Code search is only available for local workspaces.": "Kod arama yalnızca yerel çalışma alanları için kullanılabilir.",
+    "Link copied": "Bağlantı kopyalandı",
+    "File name is required": "Dosya adı gereklidir",
+    "Side question message": "Yan soru mesajı",
+    "Close invitations popover": "Davet açılır penceresini kapat",
+    "What to import": "Ne içe aktarılacak",
+    "Desktop": "Masaüstü",
+    "Blocked external navigation": "Harici gezinme engellendi",
+    "Added plugins are available on your next message and sync with Antigravity app.": "Eklenen eklentiler bir sonraki mesajınızda kullanılabilir ve Antigravity uygulamasıyla eşitlenir.",
+    "Refresh models": "Modelleri yenile",
+    "Confirmation": "Onay",
+    "Accept an invitation to add the shared agent to your sidebar.": "Paylaşılan ajanı kenar çubuğunuza eklemek için bir daveti kabul edin.",
+    "Search conversations, commands, and settings...": "Konuşmaları, komutları ve ayarları ara...",
+    "Video": "Video",
+    "download": "indir",
+    "Your Chrome tabs": "Chrome sekmeleriniz",
+    "Workflow": "İş akışı",
+    "Local chats": "Yerel sohbetler",
+    "Preparing tool calls": "Araç çağrıları hazırlanıyor",
+    "Added plugins are available in new conversations": "Eklenen eklentiler yeni konuşmalarda kullanılabilir",
+    "Close project invitations popover": "Proje davetleri açılır penceresini kapat",
+    "Could not scan local configurations. Try again.": "Yerel yapılandırmalar taranamadı. Tekrar deneyin.",
+    "Design Doc": "Tasarım Belgesi",
+    "Queued messages updated before reorder completed": "Sıraya alınan mesajlar yeniden sıralama tamamlanmadan önce güncellendi",
+    "Workspace Folders": "Çalışma Alanı Klasörleri",
+    "Migrate your stuff?": "Verilerinizi taşımak ister misiniz?",
+    "Server URL must start with https:// (for example, https://server.example.com/mcp).": "Sunucu URL'si https:// ile başlamalıdır (örneğin, https://server.example.com/mcp).",
+    "Zoom final result": "Son sonucu yakınlaştır",
+    "Search conversations, commands, settings, and code...": "Konuşmaları, komutları, ayarları ve kodu ara...",
+    "This request requires approval in the desktop app.": "Bu istek masaüstü uygulamasında onay gerektirir.",
+    "File name must be valid UTF-8": "Dosya adı geçerli bir UTF-8 olmalıdır",
+    "Back to Customizations": "Özelleştirmelere dön",
+    "Powered by Gemini Live · You can change this in <> later.": "Gemini Live tarafından desteklenmektedir · Bunu daha sonra <> bölümünden değiştirebilirsiniz.",
+    "Open any web app or dev server in an isolated browser tab shared with the agent.": "Ajanla paylaşılan yalıtılmış bir tarayıcı sekmesinde herhangi bir web uygulamasını veya geliştirme sunucusunu açın.",
+    "Directory": "Dizin",
+    "Installed plugins sync with Antigravity app.": "Yüklenen eklentiler Antigravity uygulamasıyla eşitlenir.",
+    "Added plugins are available on your next message": "Eklenen eklentiler bir sonraki mesajınızda kullanılabilir",
+    "Admin": "Yönetici",
+    "Pick a page element. Arrow keys move the pointer, Enter adds the element under it to the chat, and Escape cancels.": "Bir sayfa öğesi seçin. Ok tuşları işaretçiyi hareket ettirir, Enter altındaki öğeyi sohbete ekler ve Esc iptal eder.",
+    "Add a page element to chat": "Sohbete sayfa öğesi ekle",
+    "Server URL must use the default HTTPS port (443).": "Sunucu URL'si varsayılan HTTPS bağlantı noktasını (443) kullanmalıdır.",
+    "Commits": "İşlemeler",
+    "No arguments.": "Bağımsız değişken yok.",
+    "Runs after tool calls": "Araç çağrılarından sonra çalışır",
+    "Search conversations and commands...": "Konuşmaları ve komutları ara...",
+    "Include default plugins, such as default skills.": "Varsayılan beceriler gibi varsayılan eklentileri dahil et.",
+    "Add a skill": "Beceri ekle",
+    "Close expanded screenshot": "Genişletilmiş ekran görüntüsünü kapat",
+    "Member": "Üye",
+    "Enter only the domain name without https://, a port, a path, or query parameters (for example, company.example.com).": "Yalnızca https://, bağlantı noktası, yol veya sorgu parametreleri olmadan alan adını girin (örneğin, company.example.com).",
+    "Failed to snooze conversation": "Konuşma ertelenemedi",
+    "Sections": "Bölümler",
+    "Workspace Browser": "Çalışma Alanı Tarayıcısı",
+    "No local Claude Code, OpenAI Codex, or Cursor configurations were found on this machine.": "Bu makinede yerel Claude Code, OpenAI Codex veya Cursor yapılandırması bulunamadı.",
+    "Signed in to Gemini Enterprise": "Gemini Enterprise'ta oturum açıldı",
+    "Completed applications": "Tamamlanan uygulamalar",
+    "Checks": "Kontroller",
+    "MCP servers are disabled by your organization's administrator.": "MCP sunucuları kuruluşunuzun yöneticisi tarafından devre dışı bırakıldı.",
+    "About thinking effort": "Düşünme çabası hakkında",
+    "Runs a command, always on.": "Bir komut çalıştırır, her zaman açık.",
+    "Could not load earlier posts": "Daha önceki gönderiler yüklenemedi",
+    "Stuck: no recent progress": "Takıldı: son zamanlarda ilerleme yok"
   }
 }

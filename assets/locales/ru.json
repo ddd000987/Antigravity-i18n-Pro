@@ -58,8 +58,6 @@
     "Choose Another File…": "Выбрать другой файл…",
     "{0} can't be the SSH config file": "{0} не может использоваться как файл конфигурации SSH",
     "SSH connection failed": "Сбой подключения по SSH",
-    "Could not restart the SSH server": "Не удалось перезапустить сервер SSH",
-    "{0} still runs Antigravity server {1}.": "На {0} всё ещё запущен сервер Antigravity {1}.",
     "Stop SSH server": "Остановить сервер SSH",
     "Stop Server": "Остановить сервер",
     "Stop the Antigravity server on {0}?": "Остановить сервер Antigravity на {0}?",
@@ -86,8 +84,6 @@
     "{0} reached {1} this time. Cancel and reconnect to try again for {2}, or take over to stop the server on {2}, and its agents, and run it on {1} instead.": "На этот раз {0} подключился к {1}. Отмените и переподключитесь, чтобы снова попробовать {2}, или перехватите управление, чтобы остановить сервер на {2} и его агентов и запустить его на {1}.",
     "{0} reached {1}. Take over to stop the server on {2}, and its agents, and run it on {1} instead. To keep it running, connect to {2}.": "{0} подключился к {1}. Перехватите управление, чтобы остановить сервер на {2} и его агентов и запустить его на {1}. Чтобы оставить его работать, подключитесь к {2}.",
     "{0} reached {1}. Take over only if that server no longer runs, for example if {2} was shut down or replaced: if it still runs, both servers would write the same files. To check, connect to {2}.": "{0} подключился к {1}. Перехватывайте управление, только если тот сервер больше не работает, например если {2} был выключен или заменён: если он всё ещё работает, оба сервера будут записывать в одни и те же файлы. Чтобы проверить, подключитесь к {2}.",
-    "Restart SSH server": "Перезапустить SSH-сервер",
-    "{0} is running server {1}; this app is {2}. Restart the server now?": "На {0} запущен сервер {1}; версия этого приложения — {2}. Перезапустить сервер сейчас?",
     "Any agent or task still running on it stops. The server starts again with this app's version.": "Любой агент или задача, всё ещё выполняющиеся на нём, будут остановлены. Сервер снова запустится с версией этого приложения.",
     "Any agent, task or terminal still running on it stops. The server starts again with this app's version.": "Любой агент, задача или терминал, всё ещё выполняющиеся на нём, будут остановлены. Сервер снова запустится с версией этого приложения.",
     "Choose a Passkey": "Выберите ключ доступа",
@@ -157,7 +153,9 @@
     "{0} · Needs confirmation": "{0} · Требуется подтверждение",
     "{0} · Needs permission": "{0} · Требуется разрешение",
     "{0} · You're in control": "{0} · Управление у вас",
-    "{0} · Working": "{0} · Выполняется"
+    "{0} · Working": "{0} · Выполняется",
+    "Could not load {0} ({1}).": "Не удалось загрузить {0} ({1}).",
+    "The window stopped unexpectedly ({0}).": "Работа окна неожиданно прекращена ({0})."
   },
   "text": {
     "Run": "Запустить",
@@ -5239,7 +5237,238 @@
     "Web": "Веб",
     "User": "Пользователь",
     "Fullscreen": "На весь экран",
-    "Download location": "Папка для загрузок"
+    "Download location": "Папка для загрузок",
+    "Expand table": "Развернуть таблицу",
+    "Couldn't return conversation to Inbox": "Не удалось вернуть диалог во «Входящие»",
+    "Blocked by Organization Policy": "Заблокировано политикой организации",
+    "Try attaching fewer files at once or splitting large folders into smaller uploads.": "Попробуйте прикреплять меньше файлов за раз или разбить большие папки на несколько загрузок поменьше.",
+    "Hooks run local commands automatically during agent lifecycle events with access to conversation context.": "Хуки автоматически запускают локальные команды при событиях жизненного цикла агента с доступом к контексту диалога.",
+    "Service temporarily unavailable. Please try again.": "Сервис временно недоступен. Пожалуйста, попробуйте снова.",
+    "Added plugins are available in new conversations and sync with Antigravity app.": "Добавленные плагины доступны в новых диалогах и синхронизируются с приложением Antigravity.",
+    "Conversation Link": "Ссылка на диалог",
+    "Default Plugins": "Плагины по умолчанию",
+    "This will remove it from your MCP configuration.": "Это удалит его из вашей конфигурации MCP.",
+    "Folder is nested too deeply": "Слишком глубокая вложенность папок",
+    "Declining…": "Отклонение…",
+    "Import": "Импортировать",
+    "Importing…": "Импорт…",
+    "trigger": "триггер",
+    "Shared control": "Совместное управление",
+    "Enter a valid public https:// server URL without credentials, backslashes, or \"..\" path segments (for example, https://server.example.com/mcp).": "Введите допустимый общедоступный URL-адрес сервера https:// без учётных данных, обратных слешей и сегментов пути «..» (например, https://server.example.com/mcp).",
+    "Add a plugin": "Добавить плагин",
+    "This environment is unavailable.": "Эта среда недоступна.",
+    "<1K users": "<1 тыс. пользователей",
+    "Session ended": "Сеанс завершён",
+    "Loading workspace plugins...": "Загрузка плагинов рабочей области...",
+    "High-stakes browser action": "Рискованное действие в браузере",
+    "Back to Home": "На главную",
+    "Unread mention": "Непрочитанное упоминание",
+    "No organization-approved MCP servers are available": "Нет доступных серверов MCP, одобренных организацией",
+    "Runs before tool calls": "Запускается перед вызовами инструментов",
+    "Final result": "Итоговый результат",
+    "Include Jetski default plugins": "Включить плагины Jetski по умолчанию",
+    "Search plugins...": "Поиск плагинов...",
+    "Choose model": "Выбрать модель",
+    "Google Doc · Design Doc": "Google Документ · Проектная документация",
+    "1 item": "1 элемент",
+    "File name cannot contain control characters": "Имя файла не может содержать управляющие символы",
+    "FILE": "ФАЙЛ",
+    "Put large folders or batches of files in Google Drive, then sign in to your Google Drive account to reference them directly with @drive.": "Поместите большие папки или пакеты файлов на Google Диск, а затем войдите в свою учётную запись Google Диска, чтобы ссылаться на них напрямую с помощью @drive.",
+    "MCP servers are unavailable until your organization's policy loads.": "Серверы MCP недоступны, пока не загрузится политика вашей организации.",
+    "Explore other marketplace plugins": "Посмотреть другие плагины в маркетплейсе",
+    "1 project invitation": "1 приглашение в проект",
+    "Click an element to add it to the chat. Press Esc to cancel.": "Нажмите на элемент, чтобы добавить его в чат. Нажмите Esc для отмены.",
+    "Message subagent": "Написать субагенту",
+    "Workspace Agent": "Агент рабочей области",
+    "Skills & MCP": "Навыки и MCP",
+    "Reorder": "Изменить порядок",
+    "Configure workspace-specific permissions, resources, and plugins.": "Настройте разрешения, ресурсы и плагины для этой рабочей области.",
+    "Select environment": "Выбрать среду",
+    "Select ABFS Workspace (Beta)": "Выбрать рабочую область ABFS (бета)",
+    "Enter a valid public domain name without wildcards (for example, company.example.com).": "Введите допустимое общедоступное доменное имя без подстановочных знаков (например, company.example.com).",
+    "Server URL is too long. Enter a shorter https:// URL.": "URL-адрес сервера слишком длинный. Введите более короткий URL-адрес https://.",
+    "Computer Use": "Использование компьютера",
+    "Use Google Drive for large uploads": "Используйте Google Диск для больших загрузок",
+    "Expand final result screenshot": "Развернуть снимок экрана итогового результата",
+    "1 new team agent": "1 новый командный агент",
+    "Breadcrumb": "Навигационная цепочка",
+    "Basic": "Базовая",
+    "Runs when a session ends": "Запускается при завершении сеанса",
+    "by Organization": "от организации",
+    "No open threads": "Нет открытых веток",
+    "Local Chrome": "Локальный Chrome",
+    "Floating chat input": "Плавающее поле ввода чата",
+    "Kept in the cloud with your account": "Хранится в облаке вместе с вашей учётной записью",
+    "Query": "Запрос",
+    "Use @drive": "Использовать @drive",
+    "Upload large folders or batches of files to Google Drive, then reference them directly in your prompt with @drive.": "Загрузите большие папки или пакеты файлов на Google Диск, а затем ссылайтесь на них напрямую в своём запросе с помощью @drive.",
+    "Server URL must not include query parameters or fragments.": "URL-адрес сервера не должен содержать параметры запроса или фрагменты.",
+    "Out of quota": "Квота исчерпана",
+    "Submit comments": "Отправить комментарии",
+    "Stage": "Индексировать",
+    "Import complete": "Импорт завершён",
+    "Enter a public domain name. IP addresses, localhost, and internal hostnames are not supported.": "Введите общедоступное доменное имя. IP-адреса, localhost и внутренние имена хостов не поддерживаются.",
+    "No MCP servers are currently allowed by your organization.": "Ваша организация сейчас не разрешает использование каких-либо серверов MCP.",
+    "prompt": "запрос",
+    "Connection lost. Showing the last loaded version while reconnecting…": "Соединение потеряно. Показывается последняя загруженная версия, пока выполняется переподключение…",
+    "Hooks run local commands automatically during agent lifecycle events with access to conversation context. Review commands before installing.": "Хуки автоматически запускают локальные команды при событиях жизненного цикла агента с доступом к контексту диалога. Проверьте команды перед установкой.",
+    "Google Doc · PRD": "Google Документ · PRD",
+    "Your organization's allowlist controls which MCP servers can be installed.": "Список разрешений вашей организации определяет, какие серверы MCP можно устанавливать.",
+    "Final result screenshot": "Снимок экрана итогового результата",
+    "Create ABFS Workspace (Beta)": "Создать рабочую область ABFS (бета)",
+    "Collapse Plugins": "Свернуть плагины",
+    "Too many files to upload": "Слишком много файлов для загрузки",
+    "Installed plugins sync with Antigravity remote.": "Установленные плагины синхронизируются с удалённым Antigravity.",
+    "browser": "браузер",
+    "1 invite": "1 приглашение",
+    "Gemini platform API": "API платформы Gemini",
+    "Hook commands could not be loaded for preview.": "Не удалось загрузить команды хуков для предпросмотра.",
+    "Added 1 team agent to sidebar": "1 командный агент добавлен на боковую панель",
+    "Failed to resolve conversation": "Не удалось завершить диалог",
+    "Refresh plan and quota": "Обновить тариф и квоту",
+    "daemon": "демон",
+    "Could not load the app view. Try again.": "Не удалось загрузить представление приложения. Попробуйте снова.",
+    "terminal": "терминал",
+    "Usage past limits draws from prepaid AI credits.": "Использование сверх лимитов списывается с предоплаченных кредитов ИИ.",
+    "Couldn't snooze conversation": "Не удалось отложить диалог",
+    "Arguments": "Аргументы",
+    "Install or enable the Google Drive plugin in Plugins to search files with @drive: or paste Drive links": "Установите или включите плагин Google Диска в разделе «Плагины», чтобы искать файлы с помощью @drive: или вставлять ссылки на Диск",
+    "Open and control tabs from your own Chrome with your sign-ins, security key, and Split View.": "Открывайте и управляйте вкладками в вашем собственном Chrome с вашими входами, ключом безопасности и разделённым просмотром.",
+    "Plugins views": "Представления плагинов",
+    "Unable to load sandboxed HTML preview.": "Не удалось загрузить предпросмотр HTML в песочнице.",
+    "Runs when a session starts": "Запускается при начале сеанса",
+    "We couldn't load your available plans. Please try again.": "Не удалось загрузить доступные вам тарифы. Пожалуйста, попробуйте снова.",
+    "Signed in with Google": "Выполнен вход через Google",
+    "Expand Plugins": "Развернуть плагины",
+    "Failed to decline invitation.": "Не удалось отклонить приглашение.",
+    "Image": "Изображение",
+    "Normal": "Обычный",
+    "You can close this tab and return to your IDE.": "Вы можете закрыть эту вкладку и вернуться в IDE.",
+    "Workforce Identity Federation URL": "URL-адрес Workforce Identity Federation",
+    "Image and media attachments are not supported with /btw in remote conversations": "Вложения изображений и медиафайлов не поддерживаются с /btw в удалённых диалогах",
+    "Try Knowledge Work": "Попробовать работу со знаниями",
+    "Context window indicator": "Индикатор окна контекста",
+    "this site": "этот сайт",
+    "Deleted conversation": "Удалённый диалог",
+    "Just now": "Только что",
+    "Plugins are disabled by your organization. Built-in plugins remain active.": "Плагины отключены вашей организацией. Встроенные плагины остаются активными.",
+    "Previous completed app": "Предыдущее завершённое приложение",
+    "Couldn't resolve conversation": "Не удалось завершить диалог",
+    "A bash script run in your cloud environment after cloning repositories.": "Скрипт bash, запускаемый в вашей облачной среде после клонирования репозиториев.",
+    "Reconnect this machine to view or manage its plugins, skills, and servers.": "Повторно подключите этот компьютер, чтобы просматривать или управлять его плагинами, навыками и серверами.",
+    "Import more": "Импортировать ещё",
+    "Choose plugins environment": "Выбрать среду плагинов",
+    "1 result": "1 результат",
+    "Text": "Текст",
+    "Signed in on this computer": "Вход выполнен на этом компьютере",
+    "Couldn’t read that element. Try again.": "Не удалось прочитать этот элемент. Попробуйте снова.",
+    "instructions": "инструкции",
+    "Show a floating input bar at the bottom when the side panel is maximized.": "Показывать плавающую строку ввода внизу, когда боковая панель развёрнута на максимум.",
+    "You can attach up to 1 file per message.": "К одному сообщению можно прикрепить не более 1 файла.",
+    "Hide all": "Скрыть все",
+    "Runs before every agent turn": "Запускается перед каждым ходом агента",
+    "Joining…": "Присоединение…",
+    "Hook": "Хук",
+    "Hidden 1 team agent from sidebar": "1 командный агент скрыт с боковой панели",
+    "Expanded table": "Развёрнутая таблица",
+    "Upload exceeds size limit": "Загрузка превышает ограничение по размеру",
+    "Exit split": "Выйти из разделённого режима",
+    "Telemetry is disabled for enterprise and Google Cloud plans.": "Телеметрия отключена для корпоративных тарифов и тарифов Google Cloud.",
+    "Workspace General": "Общие настройки рабочей области",
+    "Import to Antigravity": "Импортировать в Antigravity",
+    "Accept an invitation to add the project to your sidebar.": "Примите приглашение, чтобы добавить проект на боковую панель.",
+    "Failed to reorder queued messages": "Не удалось изменить порядок сообщений в очереди",
+    "Available on your next message": "Доступно со следующего сообщения",
+    "Show how full the context window is next to the send button. Click it for a breakdown.": "Показывать заполненность окна контекста рядом с кнопкой отправки. Нажмите, чтобы увидеть подробности.",
+    "Sign in to an app once and your agent can use it on any device. Newly connected apps are available on your next message. Open an app to see the account it uses or to disconnect it.": "Войдите в приложение один раз, и ваш агент сможет использовать его на любом устройстве. Новые подключённые приложения становятся доступны со следующего сообщения. Откройте приложение, чтобы посмотреть используемую учётную запись или отключить его.",
+    "Turbo": "Турбо",
+    "This project was created for an automation.": "Этот проект создан для автоматизации.",
+    "Runs after every agent turn": "Запускается после каждого хода агента",
+    "Pay-as-you-go enabled.": "Оплата по мере использования включена.",
+    "Next completed app": "Следующее завершённое приложение",
+    "Exit side-by-side mode and restore layout": "Выйти из режима «рядом» и восстановить макет",
+    "Yes": "Да",
+    "When enabled, the agent will include default plugins, including default skills.": "Если включено, агент будет использовать плагины по умолчанию, включая навыки по умолчанию.",
+    "Failed to accept invitation.": "Не удалось принять приглашение.",
+    "Scan again": "Сканировать снова",
+    "Put large folders or batches of files in Google Drive, then set up the Google Drive plugin to reference them directly with @drive.": "Поместите большие папки или пакеты файлов на Google Диск, а затем настройте плагин Google Диска, чтобы ссылаться на них напрямую с помощью @drive.",
+    "Bring rules, skills, MCP servers, and recent local chats from other coding apps into Antigravity.": "Перенесите правила, навыки, серверы MCP и недавние локальные чаты из других приложений для разработки в Antigravity.",
+    "Scanning for other coding apps…": "Поиск других приложений для разработки…",
+    "Watch live": "Смотреть в реальном времени",
+    "Table": "Таблица",
+    "Import could not be completed. Review your selection and try again.": "Не удалось завершить импорт. Проверьте выбранные элементы и попробуйте снова.",
+    "Your models and quota now reflect your new plan.": "Ваши модели и квота теперь соответствуют вашему новому тарифу.",
+    "Enter a URL above to open a tab here, attach an open tab from this window, or place it side-by-side with Split View.": "Введите URL выше, чтобы открыть вкладку здесь, прикрепите открытую вкладку из этого окна или разместите её рядом в режиме разделённого вида.",
+    "Ask a side question": "Задать боковой вопрос",
+    "Failed to return conversation to Inbox": "Не удалось вернуть диалог во входящие",
+    "Choose whether to show it in your sidebar.": "Выберите, показывать ли его в боковой панели.",
+    "Choose which ones to show in your sidebar.": "Выберите, какие из них показывать в боковой панели.",
+    "You can view or manage plugins, skills, and servers once this machine is connected and available.": "Вы сможете просматривать плагины, навыки и серверы или управлять ими, когда этот компьютер будет подключён и доступен.",
+    "Failed to load your plugins. Please try again.": "Не удалось загрузить ваши плагины. Повторите попытку.",
+    "1 agent invitation": "1 приглашение агента",
+    "Open app": "Открыть приложение",
+    "Code search is only available for local workspaces.": "Поиск по коду доступен только для локальных рабочих областей.",
+    "Link copied": "Ссылка скопирована",
+    "File name is required": "Имя файла обязательно",
+    "Side question message": "Сообщение бокового вопроса",
+    "Close invitations popover": "Закрыть всплывающее окно приглашений",
+    "What to import": "Что импортировать",
+    "Desktop": "Рабочий стол",
+    "Blocked external navigation": "Внешний переход заблокирован",
+    "Added plugins are available on your next message and sync with Antigravity app.": "Добавленные плагины станут доступны в следующем сообщении и синхронизируются с приложением Antigravity.",
+    "Refresh models": "Обновить модели",
+    "Confirmation": "Подтверждение",
+    "Accept an invitation to add the shared agent to your sidebar.": "Примите приглашение, чтобы добавить общего агента в боковую панель.",
+    "Search conversations, commands, and settings...": "Поиск диалогов, команд и настроек...",
+    "Video": "Видео",
+    "download": "скачать",
+    "Your Chrome tabs": "Ваши вкладки Chrome",
+    "Workflow": "Рабочий процесс",
+    "Local chats": "Локальные чаты",
+    "Preparing tool calls": "Подготовка вызовов инструментов",
+    "Added plugins are available in new conversations": "Добавленные плагины доступны в новых диалогах",
+    "Close project invitations popover": "Закрыть всплывающее окно приглашений в проект",
+    "Could not scan local configurations. Try again.": "Не удалось просканировать локальные конфигурации. Повторите попытку.",
+    "Design Doc": "Проектный документ",
+    "Queued messages updated before reorder completed": "Сообщения в очереди обновились до завершения переупорядочивания",
+    "Workspace Folders": "Папки рабочей области",
+    "Migrate your stuff?": "Перенести ваши данные?",
+    "Server URL must start with https:// (for example, https://server.example.com/mcp).": "URL сервера должен начинаться с https:// (например, https://server.example.com/mcp).",
+    "Zoom final result": "Увеличить итоговый результат",
+    "Search conversations, commands, settings, and code...": "Поиск диалогов, команд, настроек и кода...",
+    "This request requires approval in the desktop app.": "Этот запрос требует одобрения в приложении для рабочего стола.",
+    "File name must be valid UTF-8": "Имя файла должно быть в допустимой кодировке UTF-8",
+    "Back to Customizations": "Назад к персонализации",
+    "Powered by Gemini Live · You can change this in <> later.": "На базе Gemini Live · Вы сможете изменить это позже в <>.",
+    "Open any web app or dev server in an isolated browser tab shared with the agent.": "Откройте любое веб-приложение или сервер разработки в изолированной вкладке браузера, доступной агенту.",
+    "Directory": "Каталог",
+    "Installed plugins sync with Antigravity app.": "Установленные плагины синхронизируются с приложением Antigravity.",
+    "Added plugins are available on your next message": "Добавленные плагины станут доступны в следующем сообщении",
+    "Admin": "Администратор",
+    "Pick a page element. Arrow keys move the pointer, Enter adds the element under it to the chat, and Escape cancels.": "Выберите элемент страницы. Клавиши со стрелками перемещают указатель, Enter добавляет элемент под ним в чат, а Esc отменяет выбор.",
+    "Add a page element to chat": "Добавить элемент страницы в чат",
+    "Server URL must use the default HTTPS port (443).": "URL сервера должен использовать порт HTTPS по умолчанию (443).",
+    "Commits": "Коммиты",
+    "No arguments.": "Нет аргументов.",
+    "Runs after tool calls": "Выполняется после вызовов инструментов",
+    "Search conversations and commands...": "Поиск диалогов и команд...",
+    "Include default plugins, such as default skills.": "Включить плагины по умолчанию, например стандартные навыки.",
+    "Add a skill": "Добавить навык",
+    "Close expanded screenshot": "Закрыть увеличенный снимок экрана",
+    "Member": "Участник",
+    "Enter only the domain name without https://, a port, a path, or query parameters (for example, company.example.com).": "Введите только доменное имя без https://, порта, пути и параметров запроса (например, company.example.com).",
+    "Failed to snooze conversation": "Не удалось отложить диалог",
+    "Sections": "Разделы",
+    "Workspace Browser": "Браузер рабочей области",
+    "No local Claude Code, OpenAI Codex, or Cursor configurations were found on this machine.": "На этом компьютере не найдены локальные конфигурации Claude Code, OpenAI Codex или Cursor.",
+    "Signed in to Gemini Enterprise": "Выполнен вход в Gemini Enterprise",
+    "Completed applications": "Завершённые приложения",
+    "Checks": "Проверки",
+    "MCP servers are disabled by your organization's administrator.": "Серверы MCP отключены администратором вашей организации.",
+    "About thinking effort": "Об уровне размышлений",
+    "Runs a command, always on.": "Выполняет команду, всегда включено.",
+    "Could not load earlier posts": "Не удалось загрузить более ранние публикации",
+    "Stuck: no recent progress": "Зависание: нет недавнего прогресса"
   },
   "patterns": [
     {
@@ -10487,6 +10716,1078 @@
       }
     },
     {
+      "id": "w1______",
+      "pattern": "^The folder \"(.+?)\" exceeds the 1 file upload limit\\.$",
+      "template": "Папка «{1}» превышает ограничение на загрузку (1 файл).",
+      "sample": "The folder \"X\" exceeds the 1 file upload limit."
+    },
+    {
+      "id": "w2______",
+      "pattern": "^The folder \"(.+?)\" is nested deeper than 1 level\\.$",
+      "template": "Папка «{1}» имеет вложенность глубже 1 уровня.",
+      "sample": "The folder \"X\" is nested deeper than 1 level."
+    },
+    {
+      "id": "w3_____",
+      "pattern": "^Moved queued message to position (\\d[\\d,.]*) of (\\d[\\d,.]*)$",
+      "template": "Сообщение в очереди перемещено на позицию {1} из {2}",
+      "sample": "Moved queued message to position 3 of 3"
+    },
+    {
+      "id": "w24___",
+      "pattern": "^Plugins environment: (.+?) \\(Offline\\)$",
+      "template": "Среда плагинов: {1} (не в сети)",
+      "sample": "Plugins environment: X (Offline)"
+    },
+    {
+      "id": "w4____",
+      "pattern": "^Plugins environment: (.+?)$",
+      "template": "Среда плагинов: {1}",
+      "sample": "Plugins environment: X"
+    },
+    {
+      "id": "w5______",
+      "pattern": "^Zoom final result of ([^a-z\\s].*?|\\S+?)$",
+      "template": "Увеличить итоговый результат для {1}",
+      "sample": "Zoom final result of X"
+    },
+    {
+      "id": "w6______",
+      "pattern": "^Decline invitation to ([^a-z\\s].*?|\\S+?)$",
+      "template": "Отклонить приглашение в {1}",
+      "sample": "Decline invitation to X"
+    },
+    {
+      "id": "w7______",
+      "pattern": "^([^a-z\\s].*?|\\S+?), Offline$",
+      "template": "{1}, не в сети",
+      "sample": "X, Offline"
+    },
+    {
+      "id": "w8_____",
+      "pattern": "^(\\d[\\d,.]*) item selected$",
+      "template": "Выбран {1} элемент",
+      "sample": "3 item selected"
+    },
+    {
+      "id": "w9___",
+      "pattern": "^(\\d[\\d,.]*) items selected$",
+      "templates": {
+        "one": "Выбран {1} элемент",
+        "few": "Выбрано {1} элемента",
+        "many": "Выбрано {1} элементов",
+        "other": "Выбрано {1} элемента"
+      },
+      "sample": "3 items selected"
+    },
+    {
+      "id": "w10____",
+      "pattern": "^(\\d[\\d,.]*) hidden host$",
+      "template": "{1} скрытый хост",
+      "sample": "3 hidden host"
+    },
+    {
+      "id": "w11____",
+      "pattern": "^Combined attachments can't exceed (.+?) per message\\.$",
+      "template": "Общий объём вложений не может превышать {1} на сообщение.",
+      "sample": "Combined attachments can't exceed X per message."
+    },
+    {
+      "id": "w12____",
+      "pattern": "^Couldn't open ([^a-z\\s].*?|\\S+?)$",
+      "template": "Не удалось открыть {1}",
+      "sample": "Couldn't open X"
+    },
+    {
+      "id": "w13___",
+      "pattern": "^File name must be at most (.+?) characters$",
+      "template": "Имя файла должно содержать не более {1} символов",
+      "sample": "File name must be at most X characters"
+    },
+    {
+      "id": "w14___",
+      "pattern": "^File name \"(.+?)\" is not allowed$",
+      "template": "Имя файла «{1}» не допускается",
+      "sample": "File name \"X\" is not allowed"
+    },
+    {
+      "id": "w15___",
+      "pattern": "^Telemetry is disabled for enterprise and Google Cloud plans\\. (.+?) does not collect any of your prompts, content, or model responses, but still collects general usage patterns \\(e\\.g\\., feature adoption, active user counts\\)\\.$",
+      "template": "Телеметрия отключена для корпоративных тарифов и тарифов Google Cloud. {1} не собирает ваши запросы, контент или ответы модели, но продолжает собирать общие данные об использовании (например, внедрение функций, количество активных пользователей).",
+      "sample": "Telemetry is disabled for enterprise and Google Cloud plans. X does not collect any of your prompts, content, or model responses, but still collects general usage patterns (e.g., feature adoption, active user counts)."
+    },
+    {
+      "id": "w16___",
+      "pattern": "^The folder \"(.+?)\" exceeds the (\\d[\\d,.]*) file upload limit\\.$",
+      "template": "Папка «{1}» превышает ограничение на загрузку файлов ({2}).",
+      "sample": "The folder \"X\" exceeds the 3 file upload limit."
+    },
+    {
+      "id": "w17___",
+      "pattern": "^([^a-z\\s].*?|\\S+?) is no longer open$",
+      "template": "{1} больше не открыт",
+      "sample": "X is no longer open"
+    },
+    {
+      "id": "w18____",
+      "pattern": "^Reorder: (.+?)$",
+      "template": "Изменить порядок: {1}",
+      "sample": "Reorder: X"
+    },
+    {
+      "id": "w19___",
+      "pattern": "^(\\d[\\d,.]*) second$",
+      "template": "{1} секунда",
+      "sample": "3 second"
+    },
+    {
+      "id": "w20___",
+      "pattern": "^(\\d[\\d,.]*) seconds$",
+      "templates": {
+        "one": "{1} секунда",
+        "few": "{1} секунды",
+        "many": "{1} секунд",
+        "other": "{1} секунды"
+      },
+      "sample": "3 seconds"
+    },
+    {
+      "id": "w21__",
+      "pattern": "^([^a-z\\s].*?|\\S+?) is unavailable\\.$",
+      "template": "{1} недоступен.",
+      "sample": "X is unavailable."
+    },
+    {
+      "id": "w22___",
+      "pattern": "^Models for ([^a-z\\s].*?|\\S+?)$",
+      "template": "Модели для {1}",
+      "sample": "Models for X"
+    },
+    {
+      "id": "w23__",
+      "pattern": "^(\\d[\\d,.]*) lines removed$",
+      "templates": {
+        "one": "Удалена {1} строка",
+        "few": "Удалено {1} строки",
+        "many": "Удалено {1} строк",
+        "other": "Удалено {1} строки"
+      },
+      "sample": "3 lines removed"
+    },
+    {
+      "id": "w25___",
+      "pattern": "^Moved ([^a-z\\s].*?|\\S+?) down$",
+      "template": "{1} перемещено вниз",
+      "sample": "Moved X down"
+    },
+    {
+      "id": "w26___",
+      "pattern": "^(\\d[\\d,.]*) tool excluded$",
+      "template": "Исключён {1} инструмент",
+      "sample": "3 tool excluded"
+    },
+    {
+      "id": "w27__",
+      "pattern": "^(\\d[\\d,.]*) tools excluded$",
+      "templates": {
+        "one": "Исключён {1} инструмент",
+        "few": "Исключено {1} инструмента",
+        "many": "Исключено {1} инструментов",
+        "other": "Исключено {1} инструмента"
+      },
+      "sample": "3 tools excluded"
+    },
+    {
+      "id": "w28__",
+      "pattern": "^(\\d[\\d,.]*) image$",
+      "template": "{1} изображение",
+      "sample": "3 image"
+    },
+    {
+      "id": "w29__",
+      "pattern": "^(\\d[\\d,.]*) images$",
+      "templates": {
+        "one": "{1} изображение",
+        "few": "{1} изображения",
+        "many": "{1} изображений",
+        "other": "{1} изображения"
+      },
+      "sample": "3 images"
+    },
+    {
+      "id": "w30__",
+      "pattern": "^(\\d[\\d,.]*)m ago$",
+      "template": "{1} мин назад",
+      "sample": "3m ago"
+    },
+    {
+      "id": "w31__",
+      "pattern": "^\"(.+?)\" exceeds the (.+?) MB file size limit$",
+      "template": "«{1}» превышает ограничение на размер файла ({2} МБ)",
+      "sample": "\"X\" exceeds the X MB file size limit"
+    },
+    {
+      "id": "w32__",
+      "pattern": "^Imported (\\d[\\d,.]*) item into Antigravity\\.$",
+      "template": "В Antigravity импортирован {1} элемент.",
+      "sample": "Imported 3 item into Antigravity."
+    },
+    {
+      "id": "w33__",
+      "pattern": "^Imported (\\d[\\d,.]*) items into Antigravity\\.$",
+      "templates": {
+        "one": "В Antigravity импортирован {1} элемент.",
+        "few": "В Antigravity импортировано {1} элемента.",
+        "many": "В Antigravity импортировано {1} элементов.",
+        "other": "В Antigravity импортировано {1} элемента."
+      },
+      "sample": "Imported 3 items into Antigravity."
+    },
+    {
+      "id": "w34__",
+      "pattern": "^Topic: (.+?)$",
+      "template": "Тема: {1}",
+      "sample": "Topic: X"
+    },
+    {
+      "id": "w35__",
+      "pattern": "^Video (\\d[\\d,.]*)$",
+      "template": "Видео {1}",
+      "sample": "Video 3"
+    },
+    {
+      "id": "w36__",
+      "pattern": "^(\\d[\\d,.]*) project invitations$",
+      "templates": {
+        "one": "{1} приглашение в проект",
+        "few": "{1} приглашения в проект",
+        "many": "{1} приглашений в проект",
+        "other": "{1} приглашения в проект"
+      },
+      "sample": "3 project invitations"
+    },
+    {
+      "id": "w37__",
+      "pattern": "^Switch to ([^a-z\\s].*?|\\S+?)$",
+      "template": "Переключиться на {1}",
+      "sample": "Switch to X"
+    },
+    {
+      "id": "w38__",
+      "pattern": "^(\\d[\\d,.]*) lines added$",
+      "templates": {
+        "one": "Добавлена {1} строка",
+        "few": "Добавлено {1} строки",
+        "many": "Добавлено {1} строк",
+        "other": "Добавлено {1} строки"
+      },
+      "sample": "3 lines added"
+    },
+    {
+      "id": "w39__",
+      "pattern": "^(\\d[\\d,.]*) active conversation$",
+      "template": "{1} активный диалог",
+      "sample": "3 active conversation"
+    },
+    {
+      "id": "w40__",
+      "pattern": "^Moved ([^a-z\\s].*?|\\S+?) up$",
+      "template": "{1} перемещено вверх",
+      "sample": "Moved X up"
+    },
+    {
+      "id": "w41__",
+      "pattern": "^Couldn't load saved credentials: (.+?)$",
+      "template": "Не удалось загрузить сохранённые учётные данные: {1}",
+      "sample": "Couldn't load saved credentials: X"
+    },
+    {
+      "id": "w42__",
+      "pattern": "^Marked (\\d[\\d,.]*) conversation as read$",
+      "template": "{1} диалог отмечен как прочитанный",
+      "sample": "Marked 3 conversation as read"
+    },
+    {
+      "id": "w43__",
+      "pattern": "^(\\d[\\d,.]*) new team agents$",
+      "templates": {
+        "one": "{1} новый командный агент",
+        "few": "{1} новых командных агента",
+        "many": "{1} новых командных агентов",
+        "other": "{1} новых командных агента"
+      },
+      "sample": "3 new team agents"
+    },
+    {
+      "id": "w45__",
+      "pattern": "^Accept invitation to ([^a-z\\s].*?|\\S+?)$",
+      "template": "Принять приглашение в {1}",
+      "sample": "Accept invitation to X"
+    },
+    {
+      "id": "w46__",
+      "pattern": "^(\\d[\\d,.]*) left$",
+      "template": "Осталось: {1}",
+      "sample": "3 left"
+    },
+    {
+      "id": "w47__",
+      "pattern": "^(\\d[\\d,.]*) comment$",
+      "template": "{1} комментарий",
+      "sample": "3 comment"
+    },
+    {
+      "id": "w48__",
+      "pattern": "^(\\d[\\d,.]*) comments$",
+      "templates": {
+        "one": "{1} комментарий",
+        "few": "{1} комментария",
+        "many": "{1} комментариев",
+        "other": "{1} комментария"
+      },
+      "sample": "3 comments"
+    },
+    {
+      "id": "w49__",
+      "pattern": "^Stopping (\\d[\\d,.]*) task$",
+      "template": "Остановка {1} задачи",
+      "sample": "Stopping 3 task"
+    },
+    {
+      "id": "w50__",
+      "pattern": "^Stopping (\\d[\\d,.]*) tasks$",
+      "templates": {
+        "one": "Остановка {1} задачи",
+        "few": "Остановка {1} задач",
+        "many": "Остановка {1} задач",
+        "other": "Остановка {1} задач"
+      },
+      "sample": "Stopping 3 tasks"
+    },
+    {
+      "id": "w51__",
+      "pattern": "^The folder \"(.+?)\" is nested deeper than (\\d[\\d,.]*) levels\\.$",
+      "template": "Папка «{1}» имеет вложенность глубже {2} уровней.",
+      "sample": "The folder \"X\" is nested deeper than 3 levels."
+    },
+    {
+      "id": "w52__",
+      "pattern": "^Final result screenshot of ([^a-z\\s].*?|\\S+?) — ([^a-z\\s].*?|\\S+?)$",
+      "template": "Снимок экрана итогового результата {1} — {2}",
+      "sample": "Final result screenshot of X — X"
+    },
+    {
+      "id": "w53__",
+      "pattern": "^Expand threads for ([^a-z\\s].*?|\\S+?)$",
+      "template": "Развернуть ветки для {1}",
+      "sample": "Expand threads for X"
+    },
+    {
+      "id": "w54__",
+      "pattern": "^Server domain is not allowed for this plugin\\. Allowed domains: (.+?)\\.$",
+      "template": "Домен сервера не разрешён для этого плагина. Разрешённые домены: {1}.",
+      "sample": "Server domain is not allowed for this plugin. Allowed domains: X."
+    },
+    {
+      "id": "w55__",
+      "pattern": "^(\\d[\\d,.]*) user$",
+      "template": "{1} пользователь",
+      "sample": "3 user"
+    },
+    {
+      "id": "w56__",
+      "pattern": "^(\\d[\\d,.]*) users$",
+      "templates": {
+        "one": "{1} пользователь",
+        "few": "{1} пользователя",
+        "many": "{1} пользователей",
+        "other": "{1} пользователя"
+      },
+      "sample": "3 users"
+    },
+    {
+      "id": "w57__",
+      "pattern": "^(\\d[\\d,.]*) invites$",
+      "templates": {
+        "one": "{1} приглашение",
+        "few": "{1} приглашения",
+        "many": "{1} приглашений",
+        "other": "{1} приглашения"
+      },
+      "sample": "3 invites"
+    },
+    {
+      "id": "w58__",
+      "pattern": "^This project was created for the (.+?) automation\\.$",
+      "template": "Этот проект был создан для автоматизации {1}.",
+      "sample": "This project was created for the X automation."
+    },
+    {
+      "id": "w59__",
+      "pattern": "^([^a-z\\s].*?|\\S+?), review agent invitations$",
+      "template": "{1}, проверьте приглашения агента",
+      "sample": "X, review agent invitations"
+    },
+    {
+      "id": "w60__",
+      "pattern": "^Blocked or slow to embed\\. Open it in (.+?) instead\\.$",
+      "template": "Встраивание заблокировано или работает медленно. Откройте в {1}.",
+      "sample": "Blocked or slow to embed. Open it in X instead."
+    },
+    {
+      "id": "w61__",
+      "pattern": "^Preparing tool calls \\((\\d[\\d,.]*)\\)$",
+      "template": "Подготовка вызовов инструментов ({1})",
+      "sample": "Preparing tool calls (3)"
+    },
+    {
+      "id": "w62__",
+      "pattern": "^(.+?) blocked by organization policy$",
+      "template": "{1} заблокировано политикой организации",
+      "sample": "X blocked by organization policy"
+    },
+    {
+      "id": "w63__",
+      "pattern": "^Thinking effort for ([^a-z\\s].*?|\\S+?)$",
+      "template": "Уровень размышлений для {1}",
+      "sample": "Thinking effort for X"
+    },
+    {
+      "id": "w64_",
+      "pattern": "^Tool: (.+?)$",
+      "template": "Инструмент: {1}",
+      "sample": "Tool: X"
+    },
+    {
+      "id": "w65_",
+      "pattern": "^(\\d[\\d,.]*) rows$",
+      "templates": {
+        "one": "{1} строка",
+        "few": "{1} строки",
+        "many": "{1} строк",
+        "other": "{1} строки"
+      },
+      "sample": "3 rows"
+    },
+    {
+      "id": "w66_",
+      "pattern": "^Plugins · ([^a-z\\s].*?|\\S+?)$",
+      "template": "Плагины · {1}",
+      "sample": "Plugins · X"
+    },
+    {
+      "id": "w67_",
+      "pattern": "^Task completed in ([^a-z\\s].*?|\\S+?)$",
+      "template": "Задача выполнена за {1}",
+      "sample": "Task completed in X"
+    },
+    {
+      "id": "w68_",
+      "pattern": "^Choose model for ([^a-z\\s].*?|\\S+?)$",
+      "template": "Выбрать модель для {1}",
+      "sample": "Choose model for X"
+    },
+    {
+      "id": "w69_",
+      "pattern": "^(\\d[\\d,.]*) plugin$",
+      "template": "{1} плагин",
+      "sample": "3 plugin"
+    },
+    {
+      "id": "w70_",
+      "pattern": "^(\\d[\\d,.]*) plugins$",
+      "templates": {
+        "one": "{1} плагин",
+        "few": "{1} плагина",
+        "many": "{1} плагинов",
+        "other": "{1} плагина"
+      },
+      "sample": "3 plugins"
+    },
+    {
+      "id": "w71_",
+      "pattern": "^(\\d[\\d,.]*) rule item from selected apps$",
+      "template": "{1} элемент правила из выбранных приложений",
+      "sample": "3 rule item from selected apps"
+    },
+    {
+      "id": "w72_",
+      "pattern": "^(\\d[\\d,.]*) rule items from selected apps$",
+      "templates": {
+        "one": "{1} элемент правила из выбранных приложений",
+        "few": "{1} элемента правил из выбранных приложений",
+        "many": "{1} элементов правил из выбранных приложений",
+        "other": "{1} элемента правил из выбранных приложений"
+      },
+      "sample": "3 rule items from selected apps"
+    },
+    {
+      "id": "w73_",
+      "pattern": "^([^a-z\\s].*?|\\S+?) · (\\d[\\d,.]*) item ready to import$",
+      "template": "{1} · {2} элемент готов к импорту",
+      "sample": "X · 3 item ready to import"
+    },
+    {
+      "id": "w74_",
+      "pattern": "^([^a-z\\s].*?|\\S+?) · (\\d[\\d,.]*) items ready to import$",
+      "template": "{1} · элементов готово к импорту: {2}",
+      "sample": "X · 3 items ready to import"
+    },
+    {
+      "id": "w75_",
+      "pattern": "^Expand final result screenshot of (.+?)$",
+      "template": "Развернуть снимок экрана итогового результата {1}",
+      "sample": "Expand final result screenshot of X"
+    },
+    {
+      "id": "w76_",
+      "pattern": "^(\\d[\\d,.]*) tool disabled$",
+      "template": "{1} инструмент отключён",
+      "sample": "3 tool disabled"
+    },
+    {
+      "id": "w77_",
+      "pattern": "^(\\d[\\d,.]*) tools disabled$",
+      "templates": {
+        "one": "{1} инструмент отключён",
+        "few": "{1} инструмента отключено",
+        "many": "{1} инструментов отключено",
+        "other": "{1} инструмента отключено"
+      },
+      "sample": "3 tools disabled"
+    },
+    {
+      "id": "w78_",
+      "pattern": "^You are now on ([^a-z\\s].*?|\\S+?)$",
+      "template": "Вы перешли на {1}",
+      "sample": "You are now on X"
+    },
+    {
+      "id": "w79_",
+      "pattern": "^Unable to read \"(.+?)\"$",
+      "template": "Не удалось прочитать «{1}»",
+      "sample": "Unable to read \"X\""
+    },
+    {
+      "id": "w80_",
+      "pattern": "^You can attach up to (\\d[\\d,.]*) files per message\\.$",
+      "template": "К одному сообщению можно прикрепить до {1} файлов.",
+      "sample": "You can attach up to 3 files per message."
+    },
+    {
+      "id": "w81_",
+      "pattern": "^(\\d[\\d,.]*) recent local session from the last 30 days$",
+      "template": "{1} недавняя локальная сессия за последние 30 дней",
+      "sample": "3 recent local session from the last 30 days"
+    },
+    {
+      "id": "w82_",
+      "pattern": "^(\\d[\\d,.]*) recent local sessions from the last 30 days$",
+      "templates": {
+        "one": "{1} недавняя локальная сессия за последние 30 дней",
+        "few": "{1} недавние локальные сессии за последние 30 дней",
+        "many": "{1} недавних локальных сессий за последние 30 дней",
+        "other": "{1} недавней локальной сессии за последние 30 дней"
+      },
+      "sample": "3 recent local sessions from the last 30 days"
+    },
+    {
+      "id": "w83_",
+      "pattern": "^(\\d[\\d,.]*) / (\\d[\\d,.]*) rows$",
+      "template": "Строк: {1} / {2}",
+      "sample": "3 / 3 rows"
+    },
+    {
+      "id": "w84_",
+      "pattern": "^Payload: (.+?)$",
+      "template": "Полезная нагрузка: {1}",
+      "sample": "Payload: X"
+    },
+    {
+      "id": "w85_",
+      "pattern": "^\"(.+?)\" must be a valid UTF-8 text file$",
+      "template": "«{1}» должен быть допустимым текстовым файлом UTF-8",
+      "sample": "\"X\" must be a valid UTF-8 text file"
+    },
+    {
+      "id": "w86_",
+      "pattern": "^Joined ([^a-z\\s].*?|\\S+?)$",
+      "template": "Присоединился: {1}",
+      "sample": "Joined X"
+    },
+    {
+      "id": "w87_",
+      "pattern": "^Tools: (.+?)$",
+      "template": "Инструменты: {1}",
+      "sample": "Tools: X"
+    },
+    {
+      "id": "w88_",
+      "pattern": "^([^a-z\\s].*?|\\S+?) is offline\\.$",
+      "template": "{1} не в сети.",
+      "sample": "X is offline."
+    },
+    {
+      "id": "w89_",
+      "pattern": "^This means (.+?) does not collect any of your prompts, content, or model responses, but will still collect general usage patterns \\(e\\.g\\., feature adoption, active user counts\\)\\.$",
+      "template": "Это означает, что {1} не собирает ваши запросы, контент или ответы модели, но продолжает собирать общие данные об использовании (например, популярность функций и число активных пользователей).",
+      "sample": "This means X does not collect any of your prompts, content, or model responses, but will still collect general usage patterns (e.g., feature adoption, active user counts)."
+    },
+    {
+      "id": "s15",
+      "pattern": "^([^a-z\\s].*?|\\S+?) selected$",
+      "scope": "sentence",
+      "template": "Выбрано: {1}",
+      "sample": "1 selected"
+    },
+    {
+      "id": "w90_",
+      "pattern": "^(\\d[\\d,.]*) selected$",
+      "template": "Выбрано: {1}",
+      "sample": "3 selected"
+    },
+    {
+      "id": "w91_",
+      "pattern": "^(\\d[\\d,.]*) reference$",
+      "template": "{1} ссылка",
+      "sample": "3 reference"
+    },
+    {
+      "id": "w92_",
+      "pattern": "^(\\d[\\d,.]*) references$",
+      "templates": {
+        "one": "{1} ссылка",
+        "few": "{1} ссылки",
+        "many": "{1} ссылок",
+        "other": "{1} ссылки"
+      },
+      "sample": "3 references"
+    },
+    {
+      "id": "w93_",
+      "pattern": "^File name \"(.+?)\" cannot contain path separators$",
+      "template": "Имя файла «{1}» не может содержать разделители пути",
+      "sample": "File name \"X\" cannot contain path separators"
+    },
+    {
+      "id": "w94_",
+      "pattern": "^Final result screenshot of ([^a-z\\s].*?|\\S+?)$",
+      "template": "Снимок экрана итогового результата {1}",
+      "sample": "Final result screenshot of X"
+    },
+    {
+      "id": "w95_",
+      "pattern": "^Open video (\\d[\\d,.]*) of (\\d[\\d,.]*), ([^a-z\\s].*?|\\S+?), (\\d[\\d,.]*) more$",
+      "template": "Открыть видео {1} из {2}, {3}, ещё {4}",
+      "sample": "Open video 3 of 3, X, 3 more"
+    },
+    {
+      "id": "w96_",
+      "pattern": "^Open video (\\d[\\d,.]*) of (\\d[\\d,.]*)$",
+      "template": "Открыть видео {1} из {2}",
+      "sample": "Open video 3 of 3"
+    },
+    {
+      "id": "w97_",
+      "pattern": "^(\\d[\\d,.]*) agent invitations$",
+      "templates": {
+        "one": "{1} приглашение агента",
+        "few": "{1} приглашения агента",
+        "many": "{1} приглашений агента",
+        "other": "{1} приглашения агента"
+      },
+      "sample": "3 agent invitations"
+    },
+    {
+      "id": "w98_",
+      "pattern": "^(\\d[\\d,.]*) file changed$",
+      "template": "Изменён {1} файл",
+      "sample": "3 file changed"
+    },
+    {
+      "id": "w99_",
+      "pattern": "^(\\d[\\d,.]*) files changed$",
+      "templates": {
+        "one": "Изменён {1} файл",
+        "few": "Изменено {1} файла",
+        "many": "Изменено {1} файлов",
+        "other": "Изменено {1} файла"
+      },
+      "sample": "3 files changed"
+    },
+    {
+      "id": "w100_",
+      "pattern": "^Direct upload limits: up to 1 file and (\\d[\\d,.]*) per message, or (.+?) files per folder\\.$",
+      "template": "Ограничения прямой загрузки: до 1 файла и {1} на сообщение или до {2} файлов на папку.",
+      "sample": "Direct upload limits: up to 1 file and 3 per message, or X files per folder."
+    },
+    {
+      "id": "w101_",
+      "pattern": "^(\\d[\\d,.]*) call · ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} вызов · {2}",
+      "sample": "3 call · X"
+    },
+    {
+      "id": "w102_",
+      "pattern": "^(\\d[\\d,.]*) calls · ([^a-z\\s].*?|\\S+?)$",
+      "templates": {
+        "one": "{1} вызов · {2}",
+        "few": "{1} вызова · {2}",
+        "many": "{1} вызовов · {2}",
+        "other": "{1} вызова · {2}"
+      },
+      "sample": "3 calls · X"
+    },
+    {
+      "id": "w103_",
+      "pattern": "^(\\d[\\d,.]*) chat was already imported and was skipped\\.$",
+      "template": "{1} чат уже был импортирован и пропущен.",
+      "sample": "3 chat was already imported and was skipped."
+    },
+    {
+      "id": "w104_",
+      "pattern": "^(\\d[\\d,.]*) chats were already imported and were skipped\\.$",
+      "templates": {
+        "one": "{1} чат уже был импортирован и пропущен.",
+        "few": "{1} чата уже были импортированы и пропущены.",
+        "many": "{1} чатов уже были импортированы и пропущены.",
+        "other": "{1} чата уже были импортированы и пропущены."
+      },
+      "sample": "3 chats were already imported and were skipped."
+    },
+    {
+      "id": "w105_",
+      "pattern": "^URL: (.+?)$",
+      "template": "URL: {1}",
+      "sample": "URL: X"
+    },
+    {
+      "id": "w106_",
+      "pattern": "^(\\d[\\d,.]*) line above hidden$",
+      "template": "Скрыта {1} строка выше",
+      "sample": "3 line above hidden"
+    },
+    {
+      "id": "w107_",
+      "pattern": "^(\\d[\\d,.]*) lines above hidden$",
+      "templates": {
+        "one": "Скрыта {1} строка выше",
+        "few": "Скрыто {1} строки выше",
+        "many": "Скрыто {1} строк выше",
+        "other": "Скрыто {1} строки выше"
+      },
+      "sample": "3 lines above hidden"
+    },
+    {
+      "id": "w108_",
+      "pattern": "^Back to modes, choose model for (.+?)$",
+      "template": "Назад к режимам, выбрать модель для {1}",
+      "sample": "Back to modes, choose model for X"
+    },
+    {
+      "id": "w109_",
+      "pattern": "^(\\d[\\d,.]*) skill, MCP server, or tool from selected apps$",
+      "template": "{1} навык, сервер MCP или инструмент из выбранных приложений",
+      "sample": "3 skill, MCP server, or tool from selected apps"
+    },
+    {
+      "id": "w110_",
+      "pattern": "^(\\d[\\d,.]*) skills, MCP servers, and tools from selected apps$",
+      "template": "{1} навыков, серверов MCP и инструментов из выбранных приложений",
+      "sample": "3 skills, MCP servers, and tools from selected apps"
+    },
+    {
+      "id": "w111_",
+      "pattern": "^([^a-z\\s].*?|\\S+?), review project invitations$",
+      "template": "{1}, проверьте приглашения в проект",
+      "sample": "X, review project invitations"
+    },
+    {
+      "id": "w112_",
+      "pattern": "^Proceed with implementation plan and (\\d[\\d,.]*) comment$",
+      "template": "Продолжить с планом реализации и {1} комментарием",
+      "sample": "Proceed with implementation plan and 3 comment"
+    },
+    {
+      "id": "w113_",
+      "pattern": "^Proceed with implementation plan and (\\d[\\d,.]*) comments$",
+      "templates": {
+        "one": "Продолжить с планом реализации и {1} комментарием",
+        "few": "Продолжить с планом реализации и {1} комментариями",
+        "many": "Продолжить с планом реализации и {1} комментариями",
+        "other": "Продолжить с планом реализации и {1} комментариями"
+      },
+      "sample": "Proceed with implementation plan and 3 comments"
+    },
+    {
+      "id": "w114_",
+      "pattern": "^(\\d[\\d,.]*) item could not be stopped: (.+?)$",
+      "template": "Не удалось остановить {1} элемент: {2}",
+      "sample": "3 item could not be stopped: X"
+    },
+    {
+      "id": "w115_",
+      "pattern": "^(\\d[\\d,.]*) items could not be stopped: (.+?)$",
+      "templates": {
+        "one": "Не удалось остановить {1} элемент: {2}",
+        "few": "Не удалось остановить {1} элемента: {2}",
+        "many": "Не удалось остановить {1} элементов: {2}",
+        "other": "Не удалось остановить {1} элемента: {2}"
+      },
+      "sample": "3 items could not be stopped: X"
+    },
+    {
+      "id": "w116_",
+      "pattern": "^(\\d[\\d,.]*) tokens$",
+      "templates": {
+        "one": "{1} токен",
+        "few": "{1} токена",
+        "many": "{1} токенов",
+        "other": "{1} токена"
+      },
+      "sample": "3 tokens"
+    },
+    {
+      "id": "w117_",
+      "pattern": "^Declined invite to ([^a-z\\s].*?|\\S+?)$",
+      "template": "Приглашение в {1} отклонено",
+      "sample": "Declined invite to X"
+    },
+    {
+      "id": "w118_",
+      "pattern": "^Pages load without iframe restrictions\\. Take control at any time to pause the agent, or open a (.+?) tab when a site needs your personal sign-in or security key\\.$",
+      "template": "Страницы загружаются без ограничений iframe. Вы можете в любой момент перехватить управление, чтобы приостановить агента, или открыть вкладку {1}, если сайту требуется ваш личный вход или ключ безопасности.",
+      "sample": "Pages load without iframe restrictions. Take control at any time to pause the agent, or open a X tab when a site needs your personal sign-in or security key."
+    },
+    {
+      "id": "w119_",
+      "pattern": "^([^a-z\\s].*?|\\S+?), error$",
+      "template": "{1}, ошибка",
+      "sample": "X, error"
+    },
+    {
+      "id": "w120_",
+      "pattern": "^Checkpoint #(\\d[\\d,.]*)$",
+      "template": "Контрольная точка #{1}",
+      "sample": "Checkpoint #3"
+    },
+    {
+      "id": "w121_",
+      "pattern": "^Added \"(.+?)\"\\. Please continue\\.$",
+      "template": "Добавлено «{1}». Продолжайте.",
+      "sample": "Added \"X\". Please continue."
+    },
+    {
+      "id": "w122_",
+      "pattern": "^Collapse threads for ([^a-z\\s].*?|\\S+?)$",
+      "template": "Свернуть ветки для {1}",
+      "sample": "Collapse threads for X"
+    },
+    {
+      "id": "w123_",
+      "pattern": "^The folder \"(.+?)\" exceeds the (.+?) upload limit\\.$",
+      "template": "Папка «{1}» превышает лимит загрузки ({2}).",
+      "sample": "The folder \"X\" exceeds the X upload limit."
+    },
+    {
+      "id": "w124_",
+      "pattern": "^(\\d[\\d,.]*) project$",
+      "template": "{1} проект",
+      "sample": "3 project"
+    },
+    {
+      "id": "w125_",
+      "pattern": "^Open video (\\d[\\d,.]*) of (\\d[\\d,.]*), (\\d[\\d,.]*) more$",
+      "template": "Открыть видео {1} из {2}, ещё {3}",
+      "sample": "Open video 3 of 3, 3 more"
+    },
+    {
+      "id": "w126_",
+      "pattern": "^Connected \"(.+?)\"\\. Please continue\\.$",
+      "template": "Подключено «{1}». Продолжайте.",
+      "sample": "Connected \"X\". Please continue."
+    },
+    {
+      "id": "w127_",
+      "pattern": "^\"(.+?)\" is corrupted or not a valid file$",
+      "template": "Файл «{1}» повреждён или недействителен",
+      "sample": "\"X\" is corrupted or not a valid file"
+    },
+    {
+      "id": "s107",
+      "pattern": "^([^a-z\\s].*?|\\S+?) on$",
+      "scope": "sentence",
+      "template": "Включено: {1}",
+      "sample": "1 on"
+    },
+    {
+      "id": "w128_",
+      "pattern": "^(\\d[\\d,.]*) on$",
+      "template": "Включено: {1}",
+      "sample": "3 on"
+    },
+    {
+      "id": "w129_",
+      "pattern": "^\\((\\d[\\d,.]*) step\\)$",
+      "template": "({1} шаг)",
+      "sample": "(3 step)"
+    },
+    {
+      "id": "w130_",
+      "pattern": "^\\((\\d[\\d,.]*) steps\\)$",
+      "templates": {
+        "one": "({1} шаг)",
+        "few": "({1} шага)",
+        "many": "({1} шагов)",
+        "other": "({1} шага)"
+      },
+      "sample": "(3 steps)"
+    },
+    {
+      "id": "w131_",
+      "pattern": "^(\\d[\\d,.]*) account$",
+      "template": "{1} учётная запись",
+      "sample": "3 account"
+    },
+    {
+      "id": "w132_",
+      "pattern": "^(\\d[\\d,.]*) accounts$",
+      "templates": {
+        "one": "{1} учётная запись",
+        "few": "{1} учётные записи",
+        "many": "{1} учётных записей",
+        "other": "{1} учётной записи"
+      },
+      "sample": "3 accounts"
+    },
+    {
+      "id": "w133_",
+      "pattern": "^(\\d[\\d,.]*) tool in this MCP server \\((\\d[\\d,.]*) tokens\\) exceeded the customization budget and were excluded from context\\.$",
+      "template": "{1} инструмент на этом сервере MCP ({2} токенов) превысил лимит настройки и был исключён из контекста.",
+      "sample": "3 tool in this MCP server (3 tokens) exceeded the customization budget and were excluded from context."
+    },
+    {
+      "id": "w134_",
+      "pattern": "^(\\d[\\d,.]*) tools in this MCP server \\((\\d[\\d,.]*) tokens\\) exceeded the customization budget and were excluded from context\\.$",
+      "templates": {
+        "one": "{1} инструмент на этом сервере MCP ({2} токенов) превысил лимит настройки и был исключён из контекста.",
+        "few": "{1} инструмента на этом сервере MCP ({2} токенов) превысили лимит настройки и были исключены из контекста.",
+        "many": "{1} инструментов на этом сервере MCP ({2} токенов) превысили лимит настройки и были исключены из контекста.",
+        "other": "{1} инструмента на этом сервере MCP ({2} токенов) превысили лимит настройки и были исключены из контекста."
+      },
+      "sample": "3 tools in this MCP server (3 tokens) exceeded the customization budget and were excluded from context."
+    },
+    {
+      "id": "w135_",
+      "pattern": "^(\\d[\\d,.]*) archived conversation$",
+      "template": "{1} архивный диалог",
+      "sample": "3 archived conversation"
+    },
+    {
+      "id": "w136_",
+      "pattern": "^(\\d[\\d,.]*) archived conversations$",
+      "templates": {
+        "one": "{1} архивный диалог",
+        "few": "{1} архивных диалога",
+        "many": "{1} архивных диалогов",
+        "other": "{1} архивного диалога"
+      },
+      "sample": "3 archived conversations"
+    },
+    {
+      "id": "w137_",
+      "pattern": "^Take control of ([^a-z\\s].*?|\\S+?)$",
+      "template": "Перехватить управление {1}",
+      "sample": "Take control of X"
+    },
+    {
+      "id": "w138_",
+      "pattern": "^Open video (\\d[\\d,.]*) of (\\d[\\d,.]*), ([^a-z\\s].*?|\\S+?)$",
+      "template": "Открыть видео {1} из {2}, {3}",
+      "sample": "Open video 3 of 3, X"
+    },
+    {
+      "id": "w139_",
+      "pattern": "^This file exceeds the (.+?) upload limit\\.$",
+      "template": "Этот файл превышает лимит загрузки ({1}).",
+      "sample": "This file exceeds the X upload limit."
+    },
+    {
+      "id": "w140_",
+      "pattern": "^Invited by ([^a-z\\s].*?|\\S+?)$",
+      "template": "Пригласил: {1}",
+      "sample": "Invited by X"
+    },
+    {
+      "id": "w141_",
+      "pattern": "^Direct upload limits: up to (\\d[\\d,.]*) files and (\\d[\\d,.]*) per message, or (.+?) files per folder\\.$",
+      "template": "Ограничения прямой загрузки: до {1} файлов и {2} на сообщение или до {3} файлов на папку.",
+      "sample": "Direct upload limits: up to 3 files and 3 per message, or X files per folder."
+    },
+    {
+      "id": "w142_",
+      "pattern": "^Out of quota · resets in ([^a-z\\s].*?|\\S+?)$",
+      "template": "Квота исчерпана · сброс через {1}",
+      "sample": "Out of quota · resets in X"
+    },
+    {
+      "id": "w143_",
+      "pattern": "^(\\d[\\d,.]*) tools$",
+      "templates": {
+        "one": "{1} инструмент",
+        "few": "{1} инструмента",
+        "many": "{1} инструментов",
+        "other": "{1} инструмента"
+      },
+      "sample": "3 tools"
+    },
+    {
+      "id": "w144_",
+      "pattern": "^Loading earlier posts… \\((.+?) older\\)$",
+      "template": "Загрузка более ранних публикаций… (ещё {1})",
+      "sample": "Loading earlier posts… (X older)"
+    },
+    {
+      "id": "w145_",
+      "pattern": "^Retry loading ([^a-z\\s].*?|\\S+?) earlier posts$",
+      "templates": {
+        "one": "Повторить загрузку {1} более ранней публикации",
+        "few": "Повторить загрузку {1} более ранних публикаций",
+        "many": "Повторить загрузку {1} более ранних публикаций",
+        "other": "Повторить загрузку {1} более ранних публикаций"
+      },
+      "sample": "Retry loading X earlier posts"
+    },
+    {
+      "id": "w146_",
+      "pattern": "^Retry loading ([^a-z\\s].*?|\\S+?) earlier post$",
+      "template": "Повторить загрузку {1} более ранней публикации",
+      "sample": "Retry loading X earlier post"
+    },
+    {
+      "id": "w147_",
+      "pattern": "^Show ([^a-z\\s].*?|\\S+?) earlier posts \\((.+?) older\\)$",
+      "templates": {
+        "one": "Показать {1} более раннюю публикацию (ещё {2})",
+        "few": "Показать {1} более ранние публикации (ещё {2})",
+        "many": "Показать {1} более ранних публикаций (ещё {2})",
+        "other": "Показать {1} более ранней публикации (ещё {2})"
+      },
+      "sample": "Show X earlier posts (X older)"
+    },
+    {
+      "id": "w148_",
+      "pattern": "^Show ([^a-z\\s].*?|\\S+?) earlier post \\((.+?) older\\)$",
+      "template": "Показать {1} более раннюю публикацию (ещё {2})",
+      "sample": "Show X earlier post (X older)"
+    },
+    {
+      "id": "w149_",
+      "pattern": "^Exported ([^a-z\\s].*?|\\S+?) \\((.+?)\\)$",
+      "template": "Экспортировано: {1} ({2})",
+      "sample": "Exported X (X)"
+    },
+    {
       "id": "s11",
       "pattern": "^Clear(\\s*[^A-Za-z\\s].*?)$",
       "scope": "sentence",
@@ -10541,13 +11842,6 @@
       "scope": "sentence",
       "template": "Открыть панель {1}",
       "sample": "Open 1 panel"
-    },
-    {
-      "id": "s15",
-      "pattern": "^([^a-z\\s].*?|\\S+?) selected$",
-      "scope": "sentence",
-      "template": "Выбрано: {1}",
-      "sample": "1 selected"
     },
     {
       "id": "s16",
@@ -10824,13 +12118,6 @@
       "sample": "No 1 found"
     },
     {
-      "id": "s107",
-      "pattern": "^([^a-z\\s].*?|\\S+?) on$",
-      "scope": "sentence",
-      "template": "Включено: {1}",
-      "sample": "1 on"
-    },
-    {
       "id": "s113",
       "pattern": "^([^a-z\\s].*?|\\S+?)% left$",
       "scope": "sentence",
@@ -10946,6 +12233,13 @@
       "template": "{1} из {2} токенов",
       "sample": "1 of 1 tokens",
       "scope": "sentence"
+    },
+    {
+      "id": "w44__",
+      "pattern": "^<>([^a-z\\s].*?|\\S+?) of (\\d[\\d,.]*)$",
+      "template": "<>{1} из {2}",
+      "sample": "<>X of 3",
+      "scope": "sentence"
     }
   ],
   "menu": {
@@ -10980,7 +12274,7 @@
     "Stop": "Остановить",
     "Review in Hub": "Проверить в Hub",
     "Deny && Stop": "Запретить и остановить",
-    "Stop all agents": "Остановить всех агентов"
+    "Stop all desktop agents": "Остановить всех настольных агентов"
   },
   "valueMaps": {
     "durationUnit": {

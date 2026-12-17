@@ -5020,6 +5020,908 @@
       }
     },
     {
+      "id": "w1______",
+      "pattern": "^The folder \"(.+?)\" exceeds the 1 file upload limit\\.$",
+      "template": "文件夹“{1}”超出了 1 个文件的上传限制。",
+      "sample": "The folder \"X\" exceeds the 1 file upload limit."
+    },
+    {
+      "id": "w2______",
+      "pattern": "^The folder \"(.+?)\" is nested deeper than 1 level\\.$",
+      "template": "文件夹“{1}”的嵌套深度超过了 1 层。",
+      "sample": "The folder \"X\" is nested deeper than 1 level."
+    },
+    {
+      "id": "w3_____",
+      "pattern": "^Moved queued message to position (\\d[\\d,.]*) of (\\d[\\d,.]*)$",
+      "template": "已将排队的消息移至第 {1}/{2} 位",
+      "sample": "Moved queued message to position 3 of 3"
+    },
+    {
+      "id": "w24___",
+      "pattern": "^Plugins environment: (.+?) \\(Offline\\)$",
+      "template": "插件环境：{1}（离线）",
+      "sample": "Plugins environment: X (Offline)"
+    },
+    {
+      "id": "w4____",
+      "pattern": "^Plugins environment: (.+?)$",
+      "template": "插件环境：{1}",
+      "sample": "Plugins environment: X"
+    },
+    {
+      "id": "w5______",
+      "pattern": "^Zoom final result of ([^a-z\\s].*?|\\S+?)$",
+      "template": "放大 {1} 的最终结果",
+      "sample": "Zoom final result of X"
+    },
+    {
+      "id": "w6______",
+      "pattern": "^Decline invitation to ([^a-z\\s].*?|\\S+?)$",
+      "template": "拒绝来自 {1} 的邀请",
+      "sample": "Decline invitation to X"
+    },
+    {
+      "id": "w7______",
+      "pattern": "^([^a-z\\s].*?|\\S+?), Offline$",
+      "template": "{1}，离线",
+      "sample": "X, Offline"
+    },
+    {
+      "id": "w8_____",
+      "pattern": "^(\\d[\\d,.]*) item selected$",
+      "template": "已选择 {1} 项",
+      "sample": "3 item selected"
+    },
+    {
+      "id": "w9___",
+      "pattern": "^(\\d[\\d,.]*) items selected$",
+      "template": "已选择 {1} 项",
+      "sample": "3 items selected"
+    },
+    {
+      "id": "w10____",
+      "pattern": "^(\\d[\\d,.]*) hidden host$",
+      "template": "{1} 个隐藏主机",
+      "sample": "3 hidden host"
+    },
+    {
+      "id": "w11____",
+      "pattern": "^Combined attachments can't exceed (.+?) per message\\.$",
+      "template": "每条消息的附件总大小不能超过 {1}。",
+      "sample": "Combined attachments can't exceed X per message."
+    },
+    {
+      "id": "w12____",
+      "pattern": "^Couldn't open ([^a-z\\s].*?|\\S+?)$",
+      "template": "无法打开 {1}",
+      "sample": "Couldn't open X"
+    },
+    {
+      "id": "w13___",
+      "pattern": "^File name must be at most (.+?) characters$",
+      "template": "文件名最多只能包含 {1} 个字符",
+      "sample": "File name must be at most X characters"
+    },
+    {
+      "id": "w14___",
+      "pattern": "^File name \"(.+?)\" is not allowed$",
+      "template": "不允许使用文件名“{1}”",
+      "sample": "File name \"X\" is not allowed"
+    },
+    {
+      "id": "w15___",
+      "pattern": "^Telemetry is disabled for enterprise and Google Cloud plans\\. (.+?) does not collect any of your prompts, content, or model responses, but still collects general usage patterns \\(e\\.g\\., feature adoption, active user counts\\)\\.$",
+      "template": "企业版和 Google Cloud 方案已禁用遥测。{1} 不会收集您的任何提示词、内容或模型回复，但仍会收集一般使用模式（例如功能采用情况、活跃用户数）。",
+      "sample": "Telemetry is disabled for enterprise and Google Cloud plans. X does not collect any of your prompts, content, or model responses, but still collects general usage patterns (e.g., feature adoption, active user counts)."
+    },
+    {
+      "id": "w16___",
+      "pattern": "^The folder \"(.+?)\" exceeds the (\\d[\\d,.]*) file upload limit\\.$",
+      "template": "文件夹“{1}”超出了 {2} 个文件的上传限制。",
+      "sample": "The folder \"X\" exceeds the 3 file upload limit."
+    },
+    {
+      "id": "w17___",
+      "pattern": "^([^a-z\\s].*?|\\S+?) is no longer open$",
+      "template": "{1} 已关闭",
+      "sample": "X is no longer open"
+    },
+    {
+      "id": "w18____",
+      "pattern": "^Reorder: (.+?)$",
+      "template": "重新排序：{1}",
+      "sample": "Reorder: X"
+    },
+    {
+      "id": "w19___",
+      "pattern": "^(\\d[\\d,.]*) second$",
+      "template": "{1} 秒",
+      "sample": "3 second"
+    },
+    {
+      "id": "w20___",
+      "pattern": "^(\\d[\\d,.]*) seconds$",
+      "template": "{1} 秒",
+      "sample": "3 seconds"
+    },
+    {
+      "id": "w21__",
+      "pattern": "^([^a-z\\s].*?|\\S+?) is unavailable\\.$",
+      "template": "{1} 不可用。",
+      "sample": "X is unavailable."
+    },
+    {
+      "id": "w22___",
+      "pattern": "^Models for ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} 的模型",
+      "sample": "Models for X"
+    },
+    {
+      "id": "w23__",
+      "pattern": "^(\\d[\\d,.]*) lines removed$",
+      "template": "已删除 {1} 行",
+      "sample": "3 lines removed"
+    },
+    {
+      "id": "w25___",
+      "pattern": "^Moved ([^a-z\\s].*?|\\S+?) down$",
+      "template": "已下移 {1}",
+      "sample": "Moved X down"
+    },
+    {
+      "id": "w26___",
+      "pattern": "^(\\d[\\d,.]*) tool excluded$",
+      "template": "已排除 {1} 个工具",
+      "sample": "3 tool excluded"
+    },
+    {
+      "id": "w27__",
+      "pattern": "^(\\d[\\d,.]*) tools excluded$",
+      "template": "已排除 {1} 个工具",
+      "sample": "3 tools excluded"
+    },
+    {
+      "id": "w28__",
+      "pattern": "^(\\d[\\d,.]*) image$",
+      "template": "{1} 张图片",
+      "sample": "3 image"
+    },
+    {
+      "id": "w29__",
+      "pattern": "^(\\d[\\d,.]*) images$",
+      "template": "{1} 张图片",
+      "sample": "3 images"
+    },
+    {
+      "id": "w30__",
+      "pattern": "^(\\d[\\d,.]*)m ago$",
+      "template": "{1} 分钟前",
+      "sample": "3m ago"
+    },
+    {
+      "id": "w31__",
+      "pattern": "^\"(.+?)\" exceeds the (.+?) MB file size limit$",
+      "template": "“{1}”超出了 {2} MB 的文件大小限制",
+      "sample": "\"X\" exceeds the X MB file size limit"
+    },
+    {
+      "id": "w32__",
+      "pattern": "^Imported (\\d[\\d,.]*) item into Antigravity\\.$",
+      "template": "已将 {1} 项导入 Antigravity。",
+      "sample": "Imported 3 item into Antigravity."
+    },
+    {
+      "id": "w33__",
+      "pattern": "^Imported (\\d[\\d,.]*) items into Antigravity\\.$",
+      "template": "已将 {1} 项导入 Antigravity。",
+      "sample": "Imported 3 items into Antigravity."
+    },
+    {
+      "id": "w34__",
+      "pattern": "^Topic: (.+?)$",
+      "template": "主题：{1}",
+      "sample": "Topic: X"
+    },
+    {
+      "id": "w35__",
+      "pattern": "^Video (\\d[\\d,.]*)$",
+      "template": "视频 {1}",
+      "sample": "Video 3"
+    },
+    {
+      "id": "w36__",
+      "pattern": "^(\\d[\\d,.]*) project invitations$",
+      "template": "{1} 个项目邀请",
+      "sample": "3 project invitations"
+    },
+    {
+      "id": "w37__",
+      "pattern": "^Switch to ([^a-z\\s].*?|\\S+?)$",
+      "template": "切换到 {1}",
+      "sample": "Switch to X"
+    },
+    {
+      "id": "w38__",
+      "pattern": "^(\\d[\\d,.]*) lines added$",
+      "template": "已添加 {1} 行",
+      "sample": "3 lines added"
+    },
+    {
+      "id": "w39__",
+      "pattern": "^(\\d[\\d,.]*) active conversation$",
+      "template": "{1} 个活跃对话",
+      "sample": "3 active conversation"
+    },
+    {
+      "id": "w40__",
+      "pattern": "^Moved ([^a-z\\s].*?|\\S+?) up$",
+      "template": "已上移 {1}",
+      "sample": "Moved X up"
+    },
+    {
+      "id": "w41__",
+      "pattern": "^Couldn't load saved credentials: (.+?)$",
+      "template": "无法加载已保存的凭据：{1}",
+      "sample": "Couldn't load saved credentials: X"
+    },
+    {
+      "id": "w42__",
+      "pattern": "^Marked (\\d[\\d,.]*) conversation as read$",
+      "template": "已将 {1} 个对话标记为已读",
+      "sample": "Marked 3 conversation as read"
+    },
+    {
+      "id": "w43__",
+      "pattern": "^(\\d[\\d,.]*) new team agents$",
+      "template": "{1} 个新团队智能体",
+      "sample": "3 new team agents"
+    },
+    {
+      "id": "w45__",
+      "pattern": "^Accept invitation to ([^a-z\\s].*?|\\S+?)$",
+      "template": "接受来自 {1} 的邀请",
+      "sample": "Accept invitation to X"
+    },
+    {
+      "id": "w46__",
+      "pattern": "^(\\d[\\d,.]*) left$",
+      "template": "剩余 {1}",
+      "sample": "3 left"
+    },
+    {
+      "id": "w47__",
+      "pattern": "^(\\d[\\d,.]*) comment$",
+      "template": "{1} 条评论",
+      "sample": "3 comment"
+    },
+    {
+      "id": "w48__",
+      "pattern": "^(\\d[\\d,.]*) comments$",
+      "template": "{1} 条评论",
+      "sample": "3 comments"
+    },
+    {
+      "id": "w49__",
+      "pattern": "^Stopping (\\d[\\d,.]*) task$",
+      "template": "正在停止 {1} 个任务",
+      "sample": "Stopping 3 task"
+    },
+    {
+      "id": "w50__",
+      "pattern": "^Stopping (\\d[\\d,.]*) tasks$",
+      "template": "正在停止 {1} 个任务",
+      "sample": "Stopping 3 tasks"
+    },
+    {
+      "id": "w51__",
+      "pattern": "^The folder \"(.+?)\" is nested deeper than (\\d[\\d,.]*) levels\\.$",
+      "template": "文件夹“{1}”的嵌套层级超过 {2} 层。",
+      "sample": "The folder \"X\" is nested deeper than 3 levels."
+    },
+    {
+      "id": "w52__",
+      "pattern": "^Final result screenshot of ([^a-z\\s].*?|\\S+?) — ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} 的最终结果截图 — {2}",
+      "sample": "Final result screenshot of X — X"
+    },
+    {
+      "id": "w53__",
+      "pattern": "^Expand threads for ([^a-z\\s].*?|\\S+?)$",
+      "template": "展开 {1} 的话题",
+      "sample": "Expand threads for X"
+    },
+    {
+      "id": "w54__",
+      "pattern": "^Server domain is not allowed for this plugin\\. Allowed domains: (.+?)\\.$",
+      "template": "此插件不允许使用该服务器域名。允许的域名：{1}。",
+      "sample": "Server domain is not allowed for this plugin. Allowed domains: X."
+    },
+    {
+      "id": "w55__",
+      "pattern": "^(\\d[\\d,.]*) user$",
+      "template": "{1} 位用户",
+      "sample": "3 user"
+    },
+    {
+      "id": "w56__",
+      "pattern": "^(\\d[\\d,.]*) users$",
+      "template": "{1} 位用户",
+      "sample": "3 users"
+    },
+    {
+      "id": "w57__",
+      "pattern": "^(\\d[\\d,.]*) invites$",
+      "template": "{1} 条邀请",
+      "sample": "3 invites"
+    },
+    {
+      "id": "w58__",
+      "pattern": "^This project was created for the (.+?) automation\\.$",
+      "template": "此项目是为 {1} 自动化创建的。",
+      "sample": "This project was created for the X automation."
+    },
+    {
+      "id": "w59__",
+      "pattern": "^([^a-z\\s].*?|\\S+?), review agent invitations$",
+      "template": "{1}，审查智能体邀请",
+      "sample": "X, review agent invitations"
+    },
+    {
+      "id": "w60__",
+      "pattern": "^Blocked or slow to embed\\. Open it in (.+?) instead\\.$",
+      "template": "嵌入被阻止或加载缓慢。请改为在 {1} 中打开。",
+      "sample": "Blocked or slow to embed. Open it in X instead."
+    },
+    {
+      "id": "w61__",
+      "pattern": "^Preparing tool calls \\((\\d[\\d,.]*)\\)$",
+      "template": "正在准备工具调用（{1}）",
+      "sample": "Preparing tool calls (3)"
+    },
+    {
+      "id": "w62__",
+      "pattern": "^(.+?) blocked by organization policy$",
+      "template": "{1} 已被组织政策阻止",
+      "sample": "X blocked by organization policy"
+    },
+    {
+      "id": "w63__",
+      "pattern": "^Thinking effort for ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} 的思考力度",
+      "sample": "Thinking effort for X"
+    },
+    {
+      "id": "w64_",
+      "pattern": "^Tool: (.+?)$",
+      "template": "工具：{1}",
+      "sample": "Tool: X"
+    },
+    {
+      "id": "w65_",
+      "pattern": "^(\\d[\\d,.]*) rows$",
+      "template": "{1} 行",
+      "sample": "3 rows"
+    },
+    {
+      "id": "w66_",
+      "pattern": "^Plugins · ([^a-z\\s].*?|\\S+?)$",
+      "template": "插件 · {1}",
+      "sample": "Plugins · X"
+    },
+    {
+      "id": "w67_",
+      "pattern": "^Task completed in ([^a-z\\s].*?|\\S+?)$",
+      "template": "任务已完成，用时 {1}",
+      "sample": "Task completed in X"
+    },
+    {
+      "id": "w68_",
+      "pattern": "^Choose model for ([^a-z\\s].*?|\\S+?)$",
+      "template": "为 {1} 选择模型",
+      "sample": "Choose model for X"
+    },
+    {
+      "id": "w69_",
+      "pattern": "^(\\d[\\d,.]*) plugin$",
+      "template": "{1} 个插件",
+      "sample": "3 plugin"
+    },
+    {
+      "id": "w70_",
+      "pattern": "^(\\d[\\d,.]*) plugins$",
+      "template": "{1} 个插件",
+      "sample": "3 plugins"
+    },
+    {
+      "id": "w71_",
+      "pattern": "^(\\d[\\d,.]*) rule item from selected apps$",
+      "template": "来自所选应用的 {1} 条规则项",
+      "sample": "3 rule item from selected apps"
+    },
+    {
+      "id": "w72_",
+      "pattern": "^(\\d[\\d,.]*) rule items from selected apps$",
+      "template": "来自所选应用的 {1} 条规则项",
+      "sample": "3 rule items from selected apps"
+    },
+    {
+      "id": "w73_",
+      "pattern": "^([^a-z\\s].*?|\\S+?) · (\\d[\\d,.]*) item ready to import$",
+      "template": "{1} · {2} 项可供导入",
+      "sample": "X · 3 item ready to import"
+    },
+    {
+      "id": "w74_",
+      "pattern": "^([^a-z\\s].*?|\\S+?) · (\\d[\\d,.]*) items ready to import$",
+      "template": "{1} · {2} 项可供导入",
+      "sample": "X · 3 items ready to import"
+    },
+    {
+      "id": "w75_",
+      "pattern": "^Expand final result screenshot of (.+?)$",
+      "template": "展开 {1} 的最终结果截图",
+      "sample": "Expand final result screenshot of X"
+    },
+    {
+      "id": "w76_",
+      "pattern": "^(\\d[\\d,.]*) tool disabled$",
+      "template": "已禁用 {1} 个工具",
+      "sample": "3 tool disabled"
+    },
+    {
+      "id": "w77_",
+      "pattern": "^(\\d[\\d,.]*) tools disabled$",
+      "template": "已禁用 {1} 个工具",
+      "sample": "3 tools disabled"
+    },
+    {
+      "id": "w78_",
+      "pattern": "^You are now on ([^a-z\\s].*?|\\S+?)$",
+      "template": "您现在正在使用 {1}",
+      "sample": "You are now on X"
+    },
+    {
+      "id": "w79_",
+      "pattern": "^Unable to read \"(.+?)\"$",
+      "template": "无法读取“{1}”",
+      "sample": "Unable to read \"X\""
+    },
+    {
+      "id": "w80_",
+      "pattern": "^You can attach up to (\\d[\\d,.]*) files per message\\.$",
+      "template": "每条消息最多可附加 {1} 个文件。",
+      "sample": "You can attach up to 3 files per message."
+    },
+    {
+      "id": "w81_",
+      "pattern": "^(\\d[\\d,.]*) recent local session from the last 30 days$",
+      "template": "过去 30 天内的 {1} 个最近本地会话",
+      "sample": "3 recent local session from the last 30 days"
+    },
+    {
+      "id": "w82_",
+      "pattern": "^(\\d[\\d,.]*) recent local sessions from the last 30 days$",
+      "template": "过去 30 天内的 {1} 个最近本地会话",
+      "sample": "3 recent local sessions from the last 30 days"
+    },
+    {
+      "id": "w83_",
+      "pattern": "^(\\d[\\d,.]*) / (\\d[\\d,.]*) rows$",
+      "template": "{1} / {2} 行",
+      "sample": "3 / 3 rows"
+    },
+    {
+      "id": "w84_",
+      "pattern": "^Payload: (.+?)$",
+      "template": "负载：{1}",
+      "sample": "Payload: X"
+    },
+    {
+      "id": "w85_",
+      "pattern": "^\"(.+?)\" must be a valid UTF-8 text file$",
+      "template": "“{1}”必须是有效的 UTF-8 文本文件",
+      "sample": "\"X\" must be a valid UTF-8 text file"
+    },
+    {
+      "id": "w86_",
+      "pattern": "^Joined ([^a-z\\s].*?|\\S+?)$",
+      "template": "加入于 {1}",
+      "sample": "Joined X"
+    },
+    {
+      "id": "w87_",
+      "pattern": "^Tools: (.+?)$",
+      "template": "工具：{1}",
+      "sample": "Tools: X"
+    },
+    {
+      "id": "w88_",
+      "pattern": "^([^a-z\\s].*?|\\S+?) is offline\\.$",
+      "template": "{1} 处于离线状态。",
+      "sample": "X is offline."
+    },
+    {
+      "id": "w89_",
+      "pattern": "^This means (.+?) does not collect any of your prompts, content, or model responses, but will still collect general usage patterns \\(e\\.g\\., feature adoption, active user counts\\)\\.$",
+      "template": "这意味着 {1} 不会收集您的任何提示词、内容或模型回复，但仍会收集常规使用模式（例如功能采用率、活跃用户数）。",
+      "sample": "This means X does not collect any of your prompts, content, or model responses, but will still collect general usage patterns (e.g., feature adoption, active user counts)."
+    },
+    {
+      "id": "s15",
+      "pattern": "^([^a-z\\s].*?|\\S+?) selected$",
+      "template": "已选择 {1} 项",
+      "sample": "1 selected",
+      "scope": "sentence"
+    },
+    {
+      "id": "w90_",
+      "pattern": "^(\\d[\\d,.]*) selected$",
+      "template": "已选择 {1} 项",
+      "sample": "3 selected"
+    },
+    {
+      "id": "w91_",
+      "pattern": "^(\\d[\\d,.]*) reference$",
+      "template": "{1} 个引用",
+      "sample": "3 reference"
+    },
+    {
+      "id": "w92_",
+      "pattern": "^(\\d[\\d,.]*) references$",
+      "template": "{1} 个引用",
+      "sample": "3 references"
+    },
+    {
+      "id": "w93_",
+      "pattern": "^File name \"(.+?)\" cannot contain path separators$",
+      "template": "文件名“{1}”不能包含路径分隔符",
+      "sample": "File name \"X\" cannot contain path separators"
+    },
+    {
+      "id": "w94_",
+      "pattern": "^Final result screenshot of ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} 的最终结果截图",
+      "sample": "Final result screenshot of X"
+    },
+    {
+      "id": "w95_",
+      "pattern": "^Open video (\\d[\\d,.]*) of (\\d[\\d,.]*), ([^a-z\\s].*?|\\S+?), (\\d[\\d,.]*) more$",
+      "template": "打开第 {1} / {2} 个视频，{3}，还有 {4} 个",
+      "sample": "Open video 3 of 3, X, 3 more"
+    },
+    {
+      "id": "w96_",
+      "pattern": "^Open video (\\d[\\d,.]*) of (\\d[\\d,.]*)$",
+      "template": "打开第 {1} / {2} 个视频",
+      "sample": "Open video 3 of 3"
+    },
+    {
+      "id": "w97_",
+      "pattern": "^(\\d[\\d,.]*) agent invitations$",
+      "template": "{1} 条智能体邀请",
+      "sample": "3 agent invitations"
+    },
+    {
+      "id": "w98_",
+      "pattern": "^(\\d[\\d,.]*) file changed$",
+      "template": "已更改 {1} 个文件",
+      "sample": "3 file changed"
+    },
+    {
+      "id": "w99_",
+      "pattern": "^(\\d[\\d,.]*) files changed$",
+      "template": "已更改 {1} 个文件",
+      "sample": "3 files changed"
+    },
+    {
+      "id": "w100_",
+      "pattern": "^Direct upload limits: up to 1 file and (\\d[\\d,.]*) per message, or (.+?) files per folder\\.$",
+      "template": "直接上传限制：每条消息最多 1 个文件且不超过 {1}，或每个文件夹最多 {2} 个文件。",
+      "sample": "Direct upload limits: up to 1 file and 3 per message, or X files per folder."
+    },
+    {
+      "id": "w101_",
+      "pattern": "^(\\d[\\d,.]*) call · ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} 次调用 · {2}",
+      "sample": "3 call · X"
+    },
+    {
+      "id": "w102_",
+      "pattern": "^(\\d[\\d,.]*) calls · ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} 次调用 · {2}",
+      "sample": "3 calls · X"
+    },
+    {
+      "id": "w103_",
+      "pattern": "^(\\d[\\d,.]*) chat was already imported and was skipped\\.$",
+      "template": "已导入过 {1} 个聊天，已跳过。",
+      "sample": "3 chat was already imported and was skipped."
+    },
+    {
+      "id": "w104_",
+      "pattern": "^(\\d[\\d,.]*) chats were already imported and were skipped\\.$",
+      "template": "已导入过 {1} 个聊天，已跳过。",
+      "sample": "3 chats were already imported and were skipped."
+    },
+    {
+      "id": "w105_",
+      "pattern": "^URL: (.+?)$",
+      "template": "URL：{1}",
+      "sample": "URL: X"
+    },
+    {
+      "id": "w106_",
+      "pattern": "^(\\d[\\d,.]*) line above hidden$",
+      "template": "上方已隐藏 {1} 行",
+      "sample": "3 line above hidden"
+    },
+    {
+      "id": "w107_",
+      "pattern": "^(\\d[\\d,.]*) lines above hidden$",
+      "template": "上方已隐藏 {1} 行",
+      "sample": "3 lines above hidden"
+    },
+    {
+      "id": "w108_",
+      "pattern": "^Back to modes, choose model for (.+?)$",
+      "template": "返回模式，为 {1} 选择模型",
+      "sample": "Back to modes, choose model for X"
+    },
+    {
+      "id": "w109_",
+      "pattern": "^(\\d[\\d,.]*) skill, MCP server, or tool from selected apps$",
+      "template": "来自所选应用的 {1} 项技能、MCP 服务器或工具",
+      "sample": "3 skill, MCP server, or tool from selected apps"
+    },
+    {
+      "id": "w110_",
+      "pattern": "^(\\d[\\d,.]*) skills, MCP servers, and tools from selected apps$",
+      "template": "来自所选应用的 {1} 项技能、MCP 服务器和工具",
+      "sample": "3 skills, MCP servers, and tools from selected apps"
+    },
+    {
+      "id": "w111_",
+      "pattern": "^([^a-z\\s].*?|\\S+?), review project invitations$",
+      "template": "{1}，审查项目邀请",
+      "sample": "X, review project invitations"
+    },
+    {
+      "id": "w112_",
+      "pattern": "^Proceed with implementation plan and (\\d[\\d,.]*) comment$",
+      "template": "继续执行实施计划及 {1} 条评论",
+      "sample": "Proceed with implementation plan and 3 comment"
+    },
+    {
+      "id": "w113_",
+      "pattern": "^Proceed with implementation plan and (\\d[\\d,.]*) comments$",
+      "template": "继续执行实施计划及 {1} 条评论",
+      "sample": "Proceed with implementation plan and 3 comments"
+    },
+    {
+      "id": "w114_",
+      "pattern": "^(\\d[\\d,.]*) item could not be stopped: (.+?)$",
+      "template": "无法停止 {1} 项：{2}",
+      "sample": "3 item could not be stopped: X"
+    },
+    {
+      "id": "w115_",
+      "pattern": "^(\\d[\\d,.]*) items could not be stopped: (.+?)$",
+      "template": "无法停止 {1} 项：{2}",
+      "sample": "3 items could not be stopped: X"
+    },
+    {
+      "id": "w116_",
+      "pattern": "^(\\d[\\d,.]*) tokens$",
+      "template": "{1} 个 Token",
+      "sample": "3 tokens"
+    },
+    {
+      "id": "w117_",
+      "pattern": "^Declined invite to ([^a-z\\s].*?|\\S+?)$",
+      "template": "已拒绝加入 {1} 的邀请",
+      "sample": "Declined invite to X"
+    },
+    {
+      "id": "w118_",
+      "pattern": "^Pages load without iframe restrictions\\. Take control at any time to pause the agent, or open a (.+?) tab when a site needs your personal sign-in or security key\\.$",
+      "template": "页面加载不受 iframe 限制。您随时可以接管以暂停智能体，或在网站需要您个人登录或使用安全密钥时打开 {1} 标签页。",
+      "sample": "Pages load without iframe restrictions. Take control at any time to pause the agent, or open a X tab when a site needs your personal sign-in or security key."
+    },
+    {
+      "id": "w119_",
+      "pattern": "^([^a-z\\s].*?|\\S+?), error$",
+      "template": "{1}，错误",
+      "sample": "X, error"
+    },
+    {
+      "id": "w120_",
+      "pattern": "^Checkpoint #(\\d[\\d,.]*)$",
+      "template": "检查点 #{1}",
+      "sample": "Checkpoint #3"
+    },
+    {
+      "id": "w121_",
+      "pattern": "^Added \"(.+?)\"\\. Please continue\\.$",
+      "template": "已添加“{1}”。请继续。",
+      "sample": "Added \"X\". Please continue."
+    },
+    {
+      "id": "w122_",
+      "pattern": "^Collapse threads for ([^a-z\\s].*?|\\S+?)$",
+      "template": "折叠 {1} 的话题",
+      "sample": "Collapse threads for X"
+    },
+    {
+      "id": "w123_",
+      "pattern": "^The folder \"(.+?)\" exceeds the (.+?) upload limit\\.$",
+      "template": "文件夹“{1}”超出了 {2} 的上传限制。",
+      "sample": "The folder \"X\" exceeds the X upload limit."
+    },
+    {
+      "id": "w124_",
+      "pattern": "^(\\d[\\d,.]*) project$",
+      "template": "{1} 个项目",
+      "sample": "3 project"
+    },
+    {
+      "id": "w125_",
+      "pattern": "^Open video (\\d[\\d,.]*) of (\\d[\\d,.]*), (\\d[\\d,.]*) more$",
+      "template": "打开第 {1} / {2} 个视频，还有 {3} 个",
+      "sample": "Open video 3 of 3, 3 more"
+    },
+    {
+      "id": "w126_",
+      "pattern": "^Connected \"(.+?)\"\\. Please continue\\.$",
+      "template": "已连接“{1}”。请继续。",
+      "sample": "Connected \"X\". Please continue."
+    },
+    {
+      "id": "w127_",
+      "pattern": "^\"(.+?)\" is corrupted or not a valid file$",
+      "template": "“{1}”已损坏或不是有效文件",
+      "sample": "\"X\" is corrupted or not a valid file"
+    },
+    {
+      "id": "s107",
+      "pattern": "^([^a-z\\s].*?|\\S+?) on$",
+      "template": "已开启 {1} 个",
+      "sample": "1 on",
+      "scope": "sentence"
+    },
+    {
+      "id": "w128_",
+      "pattern": "^(\\d[\\d,.]*) on$",
+      "template": "已开启 {1} 项",
+      "sample": "3 on"
+    },
+    {
+      "id": "w129_",
+      "pattern": "^\\((\\d[\\d,.]*) step\\)$",
+      "template": "（{1} 步）",
+      "sample": "(3 step)"
+    },
+    {
+      "id": "w130_",
+      "pattern": "^\\((\\d[\\d,.]*) steps\\)$",
+      "template": "（{1} 步）",
+      "sample": "(3 steps)"
+    },
+    {
+      "id": "w131_",
+      "pattern": "^(\\d[\\d,.]*) account$",
+      "template": "{1} 个账号",
+      "sample": "3 account"
+    },
+    {
+      "id": "w132_",
+      "pattern": "^(\\d[\\d,.]*) accounts$",
+      "template": "{1} 个账号",
+      "sample": "3 accounts"
+    },
+    {
+      "id": "w133_",
+      "pattern": "^(\\d[\\d,.]*) tool in this MCP server \\((\\d[\\d,.]*) tokens\\) exceeded the customization budget and were excluded from context\\.$",
+      "template": "此 MCP 服务器中的 {1} 个工具（{2} 个 Token）超出了自定义预算，已从上下文中排除。",
+      "sample": "3 tool in this MCP server (3 tokens) exceeded the customization budget and were excluded from context."
+    },
+    {
+      "id": "w134_",
+      "pattern": "^(\\d[\\d,.]*) tools in this MCP server \\((\\d[\\d,.]*) tokens\\) exceeded the customization budget and were excluded from context\\.$",
+      "template": "此 MCP 服务器中的 {1} 个工具（{2} 个 Token）超出了自定义预算，已从上下文中排除。",
+      "sample": "3 tools in this MCP server (3 tokens) exceeded the customization budget and were excluded from context."
+    },
+    {
+      "id": "w135_",
+      "pattern": "^(\\d[\\d,.]*) archived conversation$",
+      "template": "{1} 个已归档对话",
+      "sample": "3 archived conversation"
+    },
+    {
+      "id": "w136_",
+      "pattern": "^(\\d[\\d,.]*) archived conversations$",
+      "template": "{1} 个已归档对话",
+      "sample": "3 archived conversations"
+    },
+    {
+      "id": "w137_",
+      "pattern": "^Take control of ([^a-z\\s].*?|\\S+?)$",
+      "template": "接管 {1}",
+      "sample": "Take control of X"
+    },
+    {
+      "id": "w138_",
+      "pattern": "^Open video (\\d[\\d,.]*) of (\\d[\\d,.]*), ([^a-z\\s].*?|\\S+?)$",
+      "template": "打开第 {1} / {2} 个视频，{3}",
+      "sample": "Open video 3 of 3, X"
+    },
+    {
+      "id": "w139_",
+      "pattern": "^This file exceeds the (.+?) upload limit\\.$",
+      "template": "此文件超出了 {1} 的上传限制。",
+      "sample": "This file exceeds the X upload limit."
+    },
+    {
+      "id": "w140_",
+      "pattern": "^Invited by ([^a-z\\s].*?|\\S+?)$",
+      "template": "由 {1} 邀请",
+      "sample": "Invited by X"
+    },
+    {
+      "id": "w141_",
+      "pattern": "^Direct upload limits: up to (\\d[\\d,.]*) files and (\\d[\\d,.]*) per message, or (.+?) files per folder\\.$",
+      "template": "直接上传限制：每条消息最多 {1} 个文件且不超过 {2}，或每个文件夹最多 {3} 个文件。",
+      "sample": "Direct upload limits: up to 3 files and 3 per message, or X files per folder."
+    },
+    {
+      "id": "w142_",
+      "pattern": "^Out of quota · resets in ([^a-z\\s].*?|\\S+?)$",
+      "template": "配额已用尽 · 将在 {1} 后重置",
+      "sample": "Out of quota · resets in X"
+    },
+    {
+      "id": "w143_",
+      "pattern": "^(\\d[\\d,.]*) tools$",
+      "template": "{1} 个工具",
+      "sample": "3 tools"
+    },
+    {
+      "id": "w144_",
+      "pattern": "^Loading earlier posts… \\((.+?) older\\)$",
+      "template": "正在加载更早的帖子…（还有 {1} 条更早）",
+      "sample": "Loading earlier posts… (X older)"
+    },
+    {
+      "id": "w145_",
+      "pattern": "^Retry loading ([^a-z\\s].*?|\\S+?) earlier posts$",
+      "template": "重试加载 {1} 条更早的帖子",
+      "sample": "Retry loading X earlier posts"
+    },
+    {
+      "id": "w146_",
+      "pattern": "^Retry loading ([^a-z\\s].*?|\\S+?) earlier post$",
+      "template": "重试加载 {1} 条更早的帖子",
+      "sample": "Retry loading X earlier post"
+    },
+    {
+      "id": "w147_",
+      "pattern": "^Show ([^a-z\\s].*?|\\S+?) earlier posts \\((.+?) older\\)$",
+      "template": "显示 {1} 条更早的帖子（还有 {2} 条更早）",
+      "sample": "Show X earlier posts (X older)"
+    },
+    {
+      "id": "w148_",
+      "pattern": "^Show ([^a-z\\s].*?|\\S+?) earlier post \\((.+?) older\\)$",
+      "template": "显示 {1} 条更早的帖子（还有 {2} 条更早）",
+      "sample": "Show X earlier post (X older)"
+    },
+    {
+      "id": "w149_",
+      "pattern": "^Exported ([^a-z\\s].*?|\\S+?) \\((.+?)\\)$",
+      "template": "已导出 {1}（{2}）",
+      "sample": "Exported X (X)"
+    },
+    {
       "id": "s11",
       "pattern": "^Clear(\\s*[^A-Za-z\\s].*?)$",
       "template": "清除{1}",
@@ -5073,13 +5975,6 @@
       "pattern": "^Open ([^a-z\\s].*?|\\S+?) panel$",
       "template": "打开 {1} 面板",
       "sample": "Open 1 panel",
-      "scope": "sentence"
-    },
-    {
-      "id": "s15",
-      "pattern": "^([^a-z\\s].*?|\\S+?) selected$",
-      "template": "已选择 {1} 项",
-      "sample": "1 selected",
       "scope": "sentence"
     },
     {
@@ -5307,13 +6202,6 @@
       "scope": "sentence"
     },
     {
-      "id": "s107",
-      "pattern": "^([^a-z\\s].*?|\\S+?) on$",
-      "template": "已开启 {1} 个",
-      "sample": "1 on",
-      "scope": "sentence"
-    },
-    {
       "id": "s113",
       "pattern": "^([^a-z\\s].*?|\\S+?)% left$",
       "template": "剩余 {1}%",
@@ -5423,6 +6311,13 @@
       "pattern": "^([^a-z\\s].*?|\\S+?) of ([^a-z\\s].*?|\\S+?) tokens$",
       "template": "{1} / {2} Token",
       "sample": "1 of 1 tokens",
+      "scope": "sentence"
+    },
+    {
+      "id": "w44__",
+      "pattern": "^<>([^a-z\\s].*?|\\S+?) of (\\d[\\d,.]*)$",
+      "template": "<>{1} / {2}",
+      "sample": "<>X of 3",
       "scope": "sentence"
     }
   ],
@@ -5601,7 +6496,7 @@
     "Stop": "停止",
     "Review in Hub": "在 Hub 中审查",
     "Deny && Stop": "拒绝并停止",
-    "Stop all agents": "停止所有智能体"
+    "Stop all desktop agents": "停止所有桌面智能体"
   },
   "dialogs": {
     "Confirm Quit": "确认退出",
@@ -5644,8 +6539,6 @@
     "Choose Another File…": "选择其他文件…",
     "{0} can't be the SSH config file": "{0} 不能作为 SSH 配置文件",
     "SSH connection failed": "SSH 连接失败",
-    "Could not restart the SSH server": "无法重启 SSH 服务器",
-    "{0} still runs Antigravity server {1}.": "{0} 仍在运行 Antigravity 服务器 {1}。",
     "Stop SSH server": "停止 SSH 服务器",
     "Stop Server": "停止服务器",
     "Stop the Antigravity server on {0}?": "要停止 {0} 上的 Antigravity 服务器吗？",
@@ -5672,8 +6565,6 @@
     "{0} reached {1} this time. Cancel and reconnect to try again for {2}, or take over to stop the server on {2}, and its agents, and run it on {1} instead.": "{0} 本次连接到了 {1}。您可以取消并重新连接以再次尝试连接到 {2}，或选择接管以停止 {2} 上的服务器及其智能体，改为在 {1} 上运行。",
     "{0} reached {1}. Take over to stop the server on {2}, and its agents, and run it on {1} instead. To keep it running, connect to {2}.": "{0} 连接到了 {1}。接管以停止 {2} 上的服务器及其智能体，改为在 {1} 上运行。要使其保持运行，请连接到 {2}。",
     "{0} reached {1}. Take over only if that server no longer runs, for example if {2} was shut down or replaced: if it still runs, both servers would write the same files. To check, connect to {2}.": "{0} 连接到了 {1}。仅当该服务器不再运行时才接管（例如 {2} 已关机或被替换）：如果它仍在运行，两台服务器会写入相同的文件。要检查状态，请连接到 {2}。",
-    "Restart SSH server": "重启 SSH 服务器",
-    "{0} is running server {1}; this app is {2}. Restart the server now?": "{0} 正在运行服务器版本 {1}；当前应用版本为 {2}。是否立即重启服务器？",
     "Any agent or task still running on it stops. The server starts again with this app's version.": "其上仍在运行的任何智能体或任务都将停止。服务器将以当前应用版本重新启动。",
     "Any agent, task or terminal still running on it stops. The server starts again with this app's version.": "其上仍在运行的任何智能体、任务或终端都将停止。服务器将以当前应用版本重新启动。",
     "Choose a Passkey": "选择通行密钥",
@@ -5743,7 +6634,9 @@
     "{0} · Needs confirmation": "{0} · 需要确认",
     "{0} · Needs permission": "{0} · 需要权限",
     "{0} · You're in control": "{0} · 由您控制",
-    "{0} · Working": "{0} · 正在处理"
+    "{0} · Working": "{0} · 正在处理",
+    "Could not load {0} ({1}).": "无法加载 {0}（{1}）。",
+    "The window stopped unexpectedly ({0}).": "窗口意外停止（{0}）。"
   },
   "text": {
     "Run": "运行",
@@ -10825,6 +11718,237 @@
     "Web": "网页",
     "User": "用户",
     "Fullscreen": "全屏",
-    "Download location": "下载位置"
+    "Download location": "下载位置",
+    "Expand table": "展开表格",
+    "Couldn't return conversation to Inbox": "无法将对话返回到收件箱",
+    "Blocked by Organization Policy": "已被组织策略阻止",
+    "Try attaching fewer files at once or splitting large folders into smaller uploads.": "请尝试一次附加较少的文件，或将大型文件夹拆分为较小的批次上传。",
+    "Hooks run local commands automatically during agent lifecycle events with access to conversation context.": "钩子会在智能体生命周期事件期间自动运行本地命令，并可访问对话上下文。",
+    "Service temporarily unavailable. Please try again.": "服务暂时不可用。请重试。",
+    "Added plugins are available in new conversations and sync with Antigravity app.": "已添加的插件可在新对话中使用，并与 Antigravity 应用同步。",
+    "Conversation Link": "对话链接",
+    "Default Plugins": "默认插件",
+    "This will remove it from your MCP configuration.": "这会将其从您的 MCP 配置中移除。",
+    "Folder is nested too deeply": "文件夹嵌套层级过深",
+    "Declining…": "正在拒绝…",
+    "Import": "导入",
+    "Importing…": "正在导入…",
+    "trigger": "触发器",
+    "Shared control": "共享控制",
+    "Enter a valid public https:// server URL without credentials, backslashes, or \"..\" path segments (for example, https://server.example.com/mcp).": "请输入有效的公开 https:// 服务器 URL，不能包含凭据、反斜杠或“..”路径段（例如 https://server.example.com/mcp）。",
+    "Add a plugin": "添加插件",
+    "This environment is unavailable.": "此环境不可用。",
+    "<1K users": "<1K 位用户",
+    "Session ended": "会话已结束",
+    "Loading workspace plugins...": "正在加载工作区插件...",
+    "High-stakes browser action": "高风险浏览器操作",
+    "Back to Home": "返回主页",
+    "Unread mention": "未读提及",
+    "No organization-approved MCP servers are available": "没有可用的组织批准的 MCP 服务器",
+    "Runs before tool calls": "在工具调用前运行",
+    "Final result": "最终结果",
+    "Include Jetski default plugins": "包含 Jetski 默认插件",
+    "Search plugins...": "搜索插件...",
+    "Choose model": "选择模型",
+    "Google Doc · Design Doc": "Google 文档 · 设计文档",
+    "1 item": "1 项",
+    "File name cannot contain control characters": "文件名不能包含控制字符",
+    "FILE": "文件",
+    "Put large folders or batches of files in Google Drive, then sign in to your Google Drive account to reference them directly with @drive.": "请将大型文件夹或批量文件放入 Google 云端硬盘，然后登录您的 Google 云端硬盘账号，即可使用 @drive 直接引用它们。",
+    "MCP servers are unavailable until your organization's policy loads.": "在加载您组织的策略前，MCP 服务器不可用。",
+    "Explore other marketplace plugins": "探索市场中的其他插件",
+    "1 project invitation": "1 个项目邀请",
+    "Click an element to add it to the chat. Press Esc to cancel.": "点击元素以将其添加到聊天中。按 Esc 取消。",
+    "Message subagent": "向子智能体发送消息",
+    "Workspace Agent": "工作区智能体",
+    "Skills & MCP": "技能与 MCP",
+    "Reorder": "重新排序",
+    "Configure workspace-specific permissions, resources, and plugins.": "配置特定于工作区的权限、资源和插件。",
+    "Select environment": "选择环境",
+    "Select ABFS Workspace (Beta)": "选择 ABFS 工作区（Beta 版）",
+    "Enter a valid public domain name without wildcards (for example, company.example.com).": "请输入不含通配符的有效公开域名（例如 company.example.com）。",
+    "Server URL is too long. Enter a shorter https:// URL.": "服务器 URL 过长。请输入较短的 https:// URL。",
+    "Computer Use": "计算机使用",
+    "Use Google Drive for large uploads": "使用 Google 云端硬盘进行大型上传",
+    "Expand final result screenshot": "展开最终结果屏幕截图",
+    "1 new team agent": "1 个新团队智能体",
+    "Breadcrumb": "面包屑导航",
+    "Basic": "基本",
+    "Runs when a session ends": "在会话结束时运行",
+    "by Organization": "由组织提供",
+    "No open threads": "没有打开的会话串",
+    "Local Chrome": "本地 Chrome",
+    "Floating chat input": "悬浮聊天输入框",
+    "Kept in the cloud with your account": "随您的账号保存在云端",
+    "Query": "查询",
+    "Use @drive": "使用 @drive",
+    "Upload large folders or batches of files to Google Drive, then reference them directly in your prompt with @drive.": "将大型文件夹或批量文件上传到 Google 云端硬盘，然后使用 @drive 在您的提示词中直接引用它们。",
+    "Server URL must not include query parameters or fragments.": "服务器 URL 不得包含查询参数或片段。",
+    "Out of quota": "配额已用尽",
+    "Submit comments": "提交评论",
+    "Stage": "暂存",
+    "Import complete": "导入完成",
+    "Enter a public domain name. IP addresses, localhost, and internal hostnames are not supported.": "请输入公开域名。不支持 IP 地址、localhost 和内部主机名。",
+    "No MCP servers are currently allowed by your organization.": "您的组织当前未允许任何 MCP 服务器。",
+    "prompt": "提示词",
+    "Connection lost. Showing the last loaded version while reconnecting…": "连接已断开。正在重新连接，当前显示上次加载的版本…",
+    "Hooks run local commands automatically during agent lifecycle events with access to conversation context. Review commands before installing.": "钩子会在智能体生命周期事件期间自动运行本地命令，并可访问对话上下文。请在安装前审查命令。",
+    "Google Doc · PRD": "Google 文档 · PRD",
+    "Your organization's allowlist controls which MCP servers can be installed.": "您组织的允许列表控制可安装哪些 MCP 服务器。",
+    "Final result screenshot": "最终结果屏幕截图",
+    "Create ABFS Workspace (Beta)": "创建 ABFS 工作区（Beta 版）",
+    "Collapse Plugins": "折叠插件",
+    "Too many files to upload": "要上传的文件过多",
+    "Installed plugins sync with Antigravity remote.": "已安装的插件会与 Antigravity 远程同步。",
+    "browser": "浏览器",
+    "1 invite": "1 个邀请",
+    "Gemini platform API": "Gemini 平台 API",
+    "Hook commands could not be loaded for preview.": "无法加载钩子命令以进行预览。",
+    "Added 1 team agent to sidebar": "已将 1 个团队智能体添加到侧边栏",
+    "Failed to resolve conversation": "无法解决对话",
+    "Refresh plan and quota": "刷新套餐和配额",
+    "daemon": "守护进程",
+    "Could not load the app view. Try again.": "无法加载应用视图。请重试。",
+    "terminal": "终端",
+    "Usage past limits draws from prepaid AI credits.": "超出限额的使用量将从预付 AI 额度中扣除。",
+    "Couldn't snooze conversation": "无法延后对话",
+    "Arguments": "参数",
+    "Install or enable the Google Drive plugin in Plugins to search files with @drive: or paste Drive links": "在“插件”中安装或启用 Google 云端硬盘插件，即可使用 @drive: 搜索文件或粘贴云端硬盘链接",
+    "Open and control tabs from your own Chrome with your sign-ins, security key, and Split View.": "打开并控制您自己的 Chrome 中的标签页，沿用您的登录状态、安全密钥和分屏视图。",
+    "Plugins views": "插件视图",
+    "Unable to load sandboxed HTML preview.": "无法加载沙盒 HTML 预览。",
+    "Runs when a session starts": "在会话开始时运行",
+    "We couldn't load your available plans. Please try again.": "无法加载您可用的套餐。请重试。",
+    "Signed in with Google": "已使用 Google 登录",
+    "Expand Plugins": "展开插件",
+    "Failed to decline invitation.": "无法拒绝邀请。",
+    "Image": "图片",
+    "Normal": "正常",
+    "You can close this tab and return to your IDE.": "您可以关闭此标签页并返回您的 IDE。",
+    "Workforce Identity Federation URL": "劳动力身份联合 URL",
+    "Image and media attachments are not supported with /btw in remote conversations": "远程对话中的 /btw 不支持图片和媒体附件",
+    "Try Knowledge Work": "试用知识工作",
+    "Context window indicator": "上下文窗口指示器",
+    "this site": "此网站",
+    "Deleted conversation": "已删除的对话",
+    "Just now": "刚刚",
+    "Plugins are disabled by your organization. Built-in plugins remain active.": "插件已被您的组织禁用。内置插件仍保持启用状态。",
+    "Previous completed app": "上一个已完成的应用",
+    "Couldn't resolve conversation": "无法解决对话",
+    "A bash script run in your cloud environment after cloning repositories.": "克隆仓库后在您的云环境中运行的 bash 脚本。",
+    "Reconnect this machine to view or manage its plugins, skills, and servers.": "重新连接此计算机以查看或管理其插件、技能和服务器。",
+    "Import more": "导入更多",
+    "Choose plugins environment": "选择插件环境",
+    "1 result": "1 个结果",
+    "Text": "文本",
+    "Signed in on this computer": "已在此计算机上登录",
+    "Couldn’t read that element. Try again.": "无法读取该元素。请重试。",
+    "instructions": "说明",
+    "Show a floating input bar at the bottom when the side panel is maximized.": "侧边面板最大化时，在底部显示悬浮输入栏。",
+    "You can attach up to 1 file per message.": "每条消息最多可附加 1 个文件。",
+    "Hide all": "全部隐藏",
+    "Runs before every agent turn": "在每次智能体回合前运行",
+    "Joining…": "正在加入…",
+    "Hook": "钩子",
+    "Hidden 1 team agent from sidebar": "已从侧边栏隐藏 1 个团队智能体",
+    "Expanded table": "展开的表格",
+    "Upload exceeds size limit": "上传超出大小限制",
+    "Exit split": "退出分屏",
+    "Telemetry is disabled for enterprise and Google Cloud plans.": "企业版和 Google Cloud 套餐已禁用遥测。",
+    "Workspace General": "工作区常规设置",
+    "Import to Antigravity": "导入到 Antigravity",
+    "Accept an invitation to add the project to your sidebar.": "接受邀请以将该项目添加到您的侧边栏。",
+    "Failed to reorder queued messages": "无法重新排序已排队的消息",
+    "Available on your next message": "在您的下一条消息中可用",
+    "Show how full the context window is next to the send button. Click it for a breakdown.": "在发送按钮旁显示上下文窗口的占用情况。点击可查看明细。",
+    "Sign in to an app once and your agent can use it on any device. Newly connected apps are available on your next message. Open an app to see the account it uses or to disconnect it.": "登录一次应用，您的智能体即可在任意设备上使用该应用。新连接的应用可在您的下一条消息中使用。打开应用可查看其使用的账号或断开连接。",
+    "Turbo": "极速",
+    "This project was created for an automation.": "此项目是为自动化任务创建的。",
+    "Runs after every agent turn": "在每次智能体回合后运行",
+    "Pay-as-you-go enabled.": "已启用按量付费。",
+    "Next completed app": "下一个已完成的应用",
+    "Exit side-by-side mode and restore layout": "退出并排模式并恢复布局",
+    "Yes": "是",
+    "When enabled, the agent will include default plugins, including default skills.": "启用后，智能体将包含默认插件，包括默认技能。",
+    "Failed to accept invitation.": "无法接受邀请。",
+    "Scan again": "重新扫描",
+    "Put large folders or batches of files in Google Drive, then set up the Google Drive plugin to reference them directly with @drive.": "请将大型文件夹或批量文件放入 Google 云端硬盘，然后设置 Google 云端硬盘插件，即可使用 @drive 直接引用它们。",
+    "Bring rules, skills, MCP servers, and recent local chats from other coding apps into Antigravity.": "将其他编程应用中的规则、技能、MCP 服务器和最近的本地聊天导入到 Antigravity。",
+    "Scanning for other coding apps…": "正在扫描其他编程应用…",
+    "Watch live": "实时观看",
+    "Table": "表格",
+    "Import could not be completed. Review your selection and try again.": "无法完成导入。请审查您的选择并重试。",
+    "Your models and quota now reflect your new plan.": "您的模型和配额现已反映您的新套餐。",
+    "Enter a URL above to open a tab here, attach an open tab from this window, or place it side-by-side with Split View.": "在上方输入 URL 以在此处打开标签页，附加此窗口中已打开的标签页，或使用分屏视图将其并排显示。",
+    "Ask a side question": "提出侧边问题",
+    "Failed to return conversation to Inbox": "无法将对话移回收件箱",
+    "Choose whether to show it in your sidebar.": "选择是否在您的侧边栏中显示它。",
+    "Choose which ones to show in your sidebar.": "选择要在您的侧边栏中显示的项目。",
+    "You can view or manage plugins, skills, and servers once this machine is connected and available.": "此计算机连接并可用后，您可以查看或管理插件、技能和服务器。",
+    "Failed to load your plugins. Please try again.": "无法加载您的插件。请重试。",
+    "1 agent invitation": "1 个智能体邀请",
+    "Open app": "打开应用",
+    "Code search is only available for local workspaces.": "代码搜索仅适用于本地工作区。",
+    "Link copied": "链接已复制",
+    "File name is required": "必须填写文件名",
+    "Side question message": "侧边问题消息",
+    "Close invitations popover": "关闭邀请弹出框",
+    "What to import": "要导入的内容",
+    "Desktop": "桌面",
+    "Blocked external navigation": "已阻止外部导航",
+    "Added plugins are available on your next message and sync with Antigravity app.": "添加的插件将在您的下一条消息中可用，并与 Antigravity 应用同步。",
+    "Refresh models": "刷新模型",
+    "Confirmation": "确认",
+    "Accept an invitation to add the shared agent to your sidebar.": "接受邀请以将共享智能体添加到您的侧边栏。",
+    "Search conversations, commands, and settings...": "搜索对话、命令和设置...",
+    "Video": "视频",
+    "download": "下载",
+    "Your Chrome tabs": "您的 Chrome 标签页",
+    "Workflow": "工作流",
+    "Local chats": "本地聊天",
+    "Preparing tool calls": "正在准备工具调用",
+    "Added plugins are available in new conversations": "添加的插件将在新对话中可用",
+    "Close project invitations popover": "关闭项目邀请弹出框",
+    "Could not scan local configurations. Try again.": "无法扫描本地配置。请重试。",
+    "Design Doc": "设计文档",
+    "Queued messages updated before reorder completed": "排队的消息在重新排序完成前已更新",
+    "Workspace Folders": "工作区文件夹",
+    "Migrate your stuff?": "要迁移您的内容吗？",
+    "Server URL must start with https:// (for example, https://server.example.com/mcp).": "服务器 URL 必须以 https:// 开头（例如，https://server.example.com/mcp）。",
+    "Zoom final result": "放大最终结果",
+    "Search conversations, commands, settings, and code...": "搜索对话、命令、设置和代码...",
+    "This request requires approval in the desktop app.": "此请求需要在桌面应用中批准。",
+    "File name must be valid UTF-8": "文件名必须是有效的 UTF-8",
+    "Back to Customizations": "返回自定义项",
+    "Powered by Gemini Live · You can change this in <> later.": "由 Gemini Live 提供支持 · 您稍后可以在<>中更改此设置。",
+    "Open any web app or dev server in an isolated browser tab shared with the agent.": "在与智能体共享的隔离浏览器标签页中打开任何 Web 应用或开发服务器。",
+    "Directory": "目录",
+    "Installed plugins sync with Antigravity app.": "已安装的插件将与 Antigravity 应用同步。",
+    "Added plugins are available on your next message": "添加的插件将在您的下一条消息中可用",
+    "Admin": "管理员",
+    "Pick a page element. Arrow keys move the pointer, Enter adds the element under it to the chat, and Escape cancels.": "选择一个页面元素。方向键移动指针，Enter 将指针下的元素添加到聊天，Esc 取消。",
+    "Add a page element to chat": "向聊天添加页面元素",
+    "Server URL must use the default HTTPS port (443).": "服务器 URL 必须使用默认 HTTPS 端口（443）。",
+    "Commits": "提交",
+    "No arguments.": "无参数。",
+    "Runs after tool calls": "在工具调用后运行",
+    "Search conversations and commands...": "搜索对话和命令...",
+    "Include default plugins, such as default skills.": "包含默认插件，例如默认技能。",
+    "Add a skill": "添加技能",
+    "Close expanded screenshot": "关闭放大的屏幕截图",
+    "Member": "成员",
+    "Enter only the domain name without https://, a port, a path, or query parameters (for example, company.example.com).": "仅输入域名，不要包含 https://、端口、路径或查询参数（例如，company.example.com）。",
+    "Failed to snooze conversation": "无法延后处理对话",
+    "Sections": "部分",
+    "Workspace Browser": "工作区浏览器",
+    "No local Claude Code, OpenAI Codex, or Cursor configurations were found on this machine.": "在此计算机上未找到本地 Claude Code、OpenAI Codex 或 Cursor 配置。",
+    "Signed in to Gemini Enterprise": "已登录到 Gemini Enterprise",
+    "Completed applications": "已完成的应用",
+    "Checks": "检查",
+    "MCP servers are disabled by your organization's administrator.": "贵组织的管理员已禁用 MCP 服务器。",
+    "About thinking effort": "关于思考强度",
+    "Runs a command, always on.": "运行命令，始终开启。",
+    "Could not load earlier posts": "无法加载更早的帖子",
+    "Stuck: no recent progress": "已停滞：近期无进展"
   }
 }

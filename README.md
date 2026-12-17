@@ -7,10 +7,11 @@ English | [繁體中文](./README.zh-TW.md)
 > <details>
 > <summary>Differences from the original</summary>
 >
-> - **Taiwan Traditional Chinese (`zh-TW`)** pack written with Taiwan terminology, and the default language: 5,080 strings, 849 dynamic rules and 25 value maps, made for Antigravity 2.38.0.
+> - **Taiwan Traditional Chinese (`zh-TW`)** pack written with Taiwan terminology, and the default language: 5,311 strings, 998 dynamic rules and 25 value maps, made for Antigravity 2.41.1.
 > - The original `zh-Hant` pack (Traditional characters with mainland wording) is removed; `zh-Hant`, `zh-HK` and `zh-MO` resolve to `zh-TW`.
 > - **Sentence layer** in the translation engine: sentences React splits across text pieces and inline elements (links, code, keys) are joined with `<>` markers and translated as a whole, with `scope: "sentence"` rules for the dynamic ones. Results are cached.
 > - **Antigravity 2.33+ support**: a new anchor for Chromium's `--lang` switch, which the original could no longer place.
+> - **Antigravity's own translations**: Antigravity 2.41 ships translations of most of its interface but keeps them switched off; the patch turns on the one for the chosen language, and the language pack fills in what it leaves in English.
 > - **Beyond the page**: right-click and tray menus, every message, open and save dialog, the built-in pages (SSH, WSL setup, IDE install, passkey) and the Swarm side panel are translated too; the original covers only the menu bar and the quit confirmation.
 > - **Your own language files**: export a translation template, check a file (JSON errors, `{n}` placeholders and `<>` markers, each reported with its line), apply it, and see the translation progress.
 > - **Update template**: merges the strings a new Antigravity release adds into your file and marks them, without touching what you already translated.
@@ -29,6 +30,7 @@ Interface localization tool for the [Google Antigravity](https://antigravity.goo
 - **Single executable**: GUI by default, full CLI in the same file.
 - **Byte-exact restore**: a pristine `app.asar.clean-backup` is kept before anything changes, and restoring brings back an archive identical (SHA-256) to the official release.
 - **Touches only the interface shell**: the app's own UI, native menus (app, tray and context menus), native dialogs, the small built-in pages such as the SSH disconnected page, and the Swarm side panel. The code editor (Monaco), terminals (xterm) and AI conversation content are left alone.
+- **Uses Antigravity's built-in translations**: from Antigravity 2.41 on, the translations Antigravity already contains (switched off by default) are turned on for the chosen language, and the language pack covers the rest, so new releases are mostly translated right away.
 - **Checked and transactional**: generated JavaScript is syntax-checked before it is written, and any failure rolls back.
 - **Offline**: no network access, no data collection.
 

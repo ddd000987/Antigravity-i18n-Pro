@@ -82,7 +82,21 @@
     "Trigger<>",
     "· Offline",
     "Readme",
-    "Web"
+    "Web",
+    "Hook",
+    "trigger",
+    "FILE",
+    "Breadcrumb",
+    "Basic",
+    "Query",
+    "prompt",
+    "Google Doc · PRD",
+    "browser",
+    "daemon",
+    "Turbo",
+    "Desktop",
+    "Video",
+    "Directory"
   ],
   "patterns": [
     {
@@ -5135,6 +5149,911 @@
       }
     },
     {
+      "id": "w1______",
+      "pattern": "^The folder \"(.+?)\" exceeds the 1 file upload limit\\.$",
+      "template": "La cartella \"{1}\" supera il limite di caricamento di 1 file.",
+      "sample": "The folder \"X\" exceeds the 1 file upload limit."
+    },
+    {
+      "id": "w2______",
+      "pattern": "^The folder \"(.+?)\" is nested deeper than 1 level\\.$",
+      "template": "La cartella \"{1}\" è annidata a più di 1 livello.",
+      "sample": "The folder \"X\" is nested deeper than 1 level."
+    },
+    {
+      "id": "w3_____",
+      "pattern": "^Moved queued message to position (\\d[\\d,.]*) of (\\d[\\d,.]*)$",
+      "template": "Messaggio in coda spostato nella posizione {1} di {2}",
+      "sample": "Moved queued message to position 3 of 3"
+    },
+    {
+      "id": "w24___",
+      "pattern": "^Plugins environment: (.+?) \\(Offline\\)$",
+      "template": "Ambiente plugin: {1} (Offline)",
+      "sample": "Plugins environment: X (Offline)"
+    },
+    {
+      "id": "w4____",
+      "pattern": "^Plugins environment: (.+?)$",
+      "template": "Ambiente plugin: {1}",
+      "sample": "Plugins environment: X"
+    },
+    {
+      "id": "w5______",
+      "pattern": "^Zoom final result of ([^a-z\\s].*?|\\S+?)$",
+      "template": "Ingrandisci risultato finale di {1}",
+      "sample": "Zoom final result of X"
+    },
+    {
+      "id": "w6______",
+      "pattern": "^Decline invitation to ([^a-z\\s].*?|\\S+?)$",
+      "template": "Rifiuta invito a {1}",
+      "sample": "Decline invitation to X"
+    },
+    {
+      "id": "w7______",
+      "pattern": "^([^a-z\\s].*?|\\S+?), Offline$",
+      "template": "{1}, offline",
+      "sample": "X, Offline"
+    },
+    {
+      "id": "w8_____",
+      "pattern": "^(\\d[\\d,.]*) item selected$",
+      "template": "{1} elemento selezionato",
+      "sample": "3 item selected"
+    },
+    {
+      "id": "w9___",
+      "pattern": "^(\\d[\\d,.]*) items selected$",
+      "template": "{1} elementi selezionati",
+      "sample": "3 items selected"
+    },
+    {
+      "id": "w10____",
+      "pattern": "^(\\d[\\d,.]*) hidden host$",
+      "template": "{1} host nascosto",
+      "sample": "3 hidden host"
+    },
+    {
+      "id": "w11____",
+      "pattern": "^Combined attachments can't exceed (.+?) per message\\.$",
+      "template": "Gli allegati combinati non possono superare {1} per messaggio.",
+      "sample": "Combined attachments can't exceed X per message."
+    },
+    {
+      "id": "w12____",
+      "pattern": "^Couldn't open ([^a-z\\s].*?|\\S+?)$",
+      "template": "Impossibile aprire {1}",
+      "sample": "Couldn't open X"
+    },
+    {
+      "id": "w13___",
+      "pattern": "^File name must be at most (.+?) characters$",
+      "template": "Il nome del file deve contenere al massimo {1} caratteri",
+      "sample": "File name must be at most X characters"
+    },
+    {
+      "id": "w14___",
+      "pattern": "^File name \"(.+?)\" is not allowed$",
+      "template": "Il nome del file \"{1}\" non è consentito",
+      "sample": "File name \"X\" is not allowed"
+    },
+    {
+      "id": "w15___",
+      "pattern": "^Telemetry is disabled for enterprise and Google Cloud plans\\. (.+?) does not collect any of your prompts, content, or model responses, but still collects general usage patterns \\(e\\.g\\., feature adoption, active user counts\\)\\.$",
+      "template": "La telemetria è disabilitata per i piani Enterprise e Google Cloud. {1} non raccoglie alcun prompt, contenuto o risposta del modello, ma continua a raccogliere modelli di utilizzo generali (ad esempio, adozione delle funzionalità, numero di utenti attivi).",
+      "sample": "Telemetry is disabled for enterprise and Google Cloud plans. X does not collect any of your prompts, content, or model responses, but still collects general usage patterns (e.g., feature adoption, active user counts)."
+    },
+    {
+      "id": "w16___",
+      "pattern": "^The folder \"(.+?)\" exceeds the (\\d[\\d,.]*) file upload limit\\.$",
+      "template": "La cartella \"{1}\" supera il limite di caricamento di {2} file.",
+      "sample": "The folder \"X\" exceeds the 3 file upload limit."
+    },
+    {
+      "id": "w17___",
+      "pattern": "^([^a-z\\s].*?|\\S+?) is no longer open$",
+      "template": "{1} non è più aperto",
+      "sample": "X is no longer open"
+    },
+    {
+      "id": "w18____",
+      "pattern": "^Reorder: (.+?)$",
+      "template": "Riordina: {1}",
+      "sample": "Reorder: X"
+    },
+    {
+      "id": "w19___",
+      "pattern": "^(\\d[\\d,.]*) second$",
+      "template": "{1} secondo",
+      "sample": "3 second"
+    },
+    {
+      "id": "w20___",
+      "pattern": "^(\\d[\\d,.]*) seconds$",
+      "template": "{1} secondi",
+      "sample": "3 seconds"
+    },
+    {
+      "id": "w21__",
+      "pattern": "^([^a-z\\s].*?|\\S+?) is unavailable\\.$",
+      "template": "{1} non è disponibile.",
+      "sample": "X is unavailable."
+    },
+    {
+      "id": "w22___",
+      "pattern": "^Models for ([^a-z\\s].*?|\\S+?)$",
+      "template": "Modelli per {1}",
+      "sample": "Models for X"
+    },
+    {
+      "id": "w23__",
+      "pattern": "^(\\d[\\d,.]*) lines removed$",
+      "template": "{1} righe rimosse",
+      "sample": "3 lines removed"
+    },
+    {
+      "id": "w25___",
+      "pattern": "^Moved ([^a-z\\s].*?|\\S+?) down$",
+      "template": "{1} spostato in basso",
+      "sample": "Moved X down"
+    },
+    {
+      "id": "w26___",
+      "pattern": "^(\\d[\\d,.]*) tool excluded$",
+      "template": "{1} strumento escluso",
+      "sample": "3 tool excluded"
+    },
+    {
+      "id": "w27__",
+      "pattern": "^(\\d[\\d,.]*) tools excluded$",
+      "template": "{1} strumenti esclusi",
+      "sample": "3 tools excluded"
+    },
+    {
+      "id": "w28__",
+      "pattern": "^(\\d[\\d,.]*) image$",
+      "template": "{1} immagine",
+      "sample": "3 image"
+    },
+    {
+      "id": "w29__",
+      "pattern": "^(\\d[\\d,.]*) images$",
+      "template": "{1} immagini",
+      "sample": "3 images"
+    },
+    {
+      "id": "w30__",
+      "pattern": "^(\\d[\\d,.]*)m ago$",
+      "template": "{1} min fa",
+      "sample": "3m ago"
+    },
+    {
+      "id": "w31__",
+      "pattern": "^\"(.+?)\" exceeds the (.+?) MB file size limit$",
+      "template": "\"{1}\" supera il limite di dimensione file di {2} MB",
+      "sample": "\"X\" exceeds the X MB file size limit"
+    },
+    {
+      "id": "w32__",
+      "pattern": "^Imported (\\d[\\d,.]*) item into Antigravity\\.$",
+      "template": "Importato {1} elemento in Antigravity.",
+      "sample": "Imported 3 item into Antigravity."
+    },
+    {
+      "id": "w33__",
+      "pattern": "^Imported (\\d[\\d,.]*) items into Antigravity\\.$",
+      "template": "Importati {1} elementi in Antigravity.",
+      "sample": "Imported 3 items into Antigravity."
+    },
+    {
+      "id": "w34__",
+      "pattern": "^Topic: (.+?)$",
+      "template": "Argomento: {1}",
+      "sample": "Topic: X"
+    },
+    {
+      "id": "w35__",
+      "pattern": "^Video (\\d[\\d,.]*)$",
+      "template": "Video {1}",
+      "sample": "Video 3"
+    },
+    {
+      "id": "w36__",
+      "pattern": "^(\\d[\\d,.]*) project invitations$",
+      "template": "{1} inviti al progetto",
+      "sample": "3 project invitations"
+    },
+    {
+      "id": "w37__",
+      "pattern": "^Switch to ([^a-z\\s].*?|\\S+?)$",
+      "template": "Passa a {1}",
+      "sample": "Switch to X"
+    },
+    {
+      "id": "w38__",
+      "pattern": "^(\\d[\\d,.]*) lines added$",
+      "template": "{1} righe aggiunte",
+      "sample": "3 lines added"
+    },
+    {
+      "id": "w39__",
+      "pattern": "^(\\d[\\d,.]*) active conversation$",
+      "template": "{1} conversazione attiva",
+      "sample": "3 active conversation"
+    },
+    {
+      "id": "w40__",
+      "pattern": "^Moved ([^a-z\\s].*?|\\S+?) up$",
+      "template": "{1} spostato in alto",
+      "sample": "Moved X up"
+    },
+    {
+      "id": "w41__",
+      "pattern": "^Couldn't load saved credentials: (.+?)$",
+      "template": "Impossibile caricare le credenziali salvate: {1}",
+      "sample": "Couldn't load saved credentials: X"
+    },
+    {
+      "id": "w42__",
+      "pattern": "^Marked (\\d[\\d,.]*) conversation as read$",
+      "template": "{1} conversazione contrassegnata come letta",
+      "sample": "Marked 3 conversation as read"
+    },
+    {
+      "id": "w43__",
+      "pattern": "^(\\d[\\d,.]*) new team agents$",
+      "template": "{1} nuovi agenti del team",
+      "sample": "3 new team agents"
+    },
+    {
+      "id": "w45__",
+      "pattern": "^Accept invitation to ([^a-z\\s].*?|\\S+?)$",
+      "template": "Accetta invito a {1}",
+      "sample": "Accept invitation to X"
+    },
+    {
+      "id": "w46__",
+      "pattern": "^(\\d[\\d,.]*) left$",
+      "template": "{1} rimanenti",
+      "sample": "3 left"
+    },
+    {
+      "id": "w47__",
+      "pattern": "^(\\d[\\d,.]*) comment$",
+      "template": "{1} commento",
+      "sample": "3 comment"
+    },
+    {
+      "id": "w48__",
+      "pattern": "^(\\d[\\d,.]*) comments$",
+      "template": "{1} commenti",
+      "sample": "3 comments"
+    },
+    {
+      "id": "w49__",
+      "pattern": "^Stopping (\\d[\\d,.]*) task$",
+      "template": "Arresto di {1} attività",
+      "sample": "Stopping 3 task"
+    },
+    {
+      "id": "w50__",
+      "pattern": "^Stopping (\\d[\\d,.]*) tasks$",
+      "template": "Arresto di {1} attività",
+      "sample": "Stopping 3 tasks"
+    },
+    {
+      "id": "w51__",
+      "pattern": "^The folder \"(.+?)\" is nested deeper than (\\d[\\d,.]*) levels\\.$",
+      "template": "La cartella \"{1}\" è annidata oltre {2} livelli di profondità.",
+      "sample": "The folder \"X\" is nested deeper than 3 levels."
+    },
+    {
+      "id": "w52__",
+      "pattern": "^Final result screenshot of ([^a-z\\s].*?|\\S+?) — ([^a-z\\s].*?|\\S+?)$",
+      "template": "Screenshot del risultato finale di {1} — {2}",
+      "sample": "Final result screenshot of X — X"
+    },
+    {
+      "id": "w53__",
+      "pattern": "^Expand threads for ([^a-z\\s].*?|\\S+?)$",
+      "template": "Espandi thread per {1}",
+      "sample": "Expand threads for X"
+    },
+    {
+      "id": "w54__",
+      "pattern": "^Server domain is not allowed for this plugin\\. Allowed domains: (.+?)\\.$",
+      "template": "Il dominio del server non è consentito per questo plugin. Domini consentiti: {1}.",
+      "sample": "Server domain is not allowed for this plugin. Allowed domains: X."
+    },
+    {
+      "id": "w55__",
+      "pattern": "^(\\d[\\d,.]*) user$",
+      "template": "{1} utente",
+      "sample": "3 user"
+    },
+    {
+      "id": "w56__",
+      "pattern": "^(\\d[\\d,.]*) users$",
+      "template": "{1} utenti",
+      "sample": "3 users"
+    },
+    {
+      "id": "w57__",
+      "pattern": "^(\\d[\\d,.]*) invites$",
+      "template": "{1} inviti",
+      "sample": "3 invites"
+    },
+    {
+      "id": "w58__",
+      "pattern": "^This project was created for the (.+?) automation\\.$",
+      "template": "Questo progetto è stato creato per l'automazione {1}.",
+      "sample": "This project was created for the X automation."
+    },
+    {
+      "id": "w59__",
+      "pattern": "^([^a-z\\s].*?|\\S+?), review agent invitations$",
+      "template": "{1}, rivedi gli inviti dell'agente",
+      "sample": "X, review agent invitations"
+    },
+    {
+      "id": "w60__",
+      "pattern": "^Blocked or slow to embed\\. Open it in (.+?) instead\\.$",
+      "template": "Incorporamento bloccato o lento. Aprilo invece in {1}.",
+      "sample": "Blocked or slow to embed. Open it in X instead."
+    },
+    {
+      "id": "w61__",
+      "pattern": "^Preparing tool calls \\((\\d[\\d,.]*)\\)$",
+      "template": "Preparazione delle chiamate agli strumenti ({1})",
+      "sample": "Preparing tool calls (3)"
+    },
+    {
+      "id": "w62__",
+      "pattern": "^(.+?) blocked by organization policy$",
+      "template": "{1} bloccato dai criteri dell'organizzazione",
+      "sample": "X blocked by organization policy"
+    },
+    {
+      "id": "w63__",
+      "pattern": "^Thinking effort for ([^a-z\\s].*?|\\S+?)$",
+      "template": "Livello di ragionamento per {1}",
+      "sample": "Thinking effort for X"
+    },
+    {
+      "id": "w64_",
+      "pattern": "^Tool: (.+?)$",
+      "template": "Strumento: {1}",
+      "sample": "Tool: X"
+    },
+    {
+      "id": "w65_",
+      "pattern": "^(\\d[\\d,.]*) rows$",
+      "template": "{1} righe",
+      "sample": "3 rows"
+    },
+    {
+      "id": "w66_",
+      "pattern": "^Plugins · ([^a-z\\s].*?|\\S+?)$",
+      "template": "Plugin · {1}",
+      "sample": "Plugins · X"
+    },
+    {
+      "id": "w67_",
+      "pattern": "^Task completed in ([^a-z\\s].*?|\\S+?)$",
+      "template": "Attività completata in {1}",
+      "sample": "Task completed in X"
+    },
+    {
+      "id": "w68_",
+      "pattern": "^Choose model for ([^a-z\\s].*?|\\S+?)$",
+      "template": "Scegli modello per {1}",
+      "sample": "Choose model for X"
+    },
+    {
+      "id": "w69_",
+      "pattern": "^(\\d[\\d,.]*) plugin$",
+      "template": "{1} plugin",
+      "sample": "3 plugin"
+    },
+    {
+      "id": "w70_",
+      "pattern": "^(\\d[\\d,.]*) plugins$",
+      "template": "{1} plugin",
+      "sample": "3 plugins"
+    },
+    {
+      "id": "w71_",
+      "pattern": "^(\\d[\\d,.]*) rule item from selected apps$",
+      "template": "{1} elemento di regola dalle app selezionate",
+      "sample": "3 rule item from selected apps"
+    },
+    {
+      "id": "w72_",
+      "pattern": "^(\\d[\\d,.]*) rule items from selected apps$",
+      "template": "{1} elementi di regola dalle app selezionate",
+      "sample": "3 rule items from selected apps"
+    },
+    {
+      "id": "w73_",
+      "pattern": "^([^a-z\\s].*?|\\S+?) · (\\d[\\d,.]*) item ready to import$",
+      "template": "{1} · {2} elemento pronto per l'importazione",
+      "sample": "X · 3 item ready to import"
+    },
+    {
+      "id": "w74_",
+      "pattern": "^([^a-z\\s].*?|\\S+?) · (\\d[\\d,.]*) items ready to import$",
+      "template": "{1} · {2} elementi pronti per l'importazione",
+      "sample": "X · 3 items ready to import"
+    },
+    {
+      "id": "w75_",
+      "pattern": "^Expand final result screenshot of (.+?)$",
+      "template": "Espandi screenshot del risultato finale di {1}",
+      "sample": "Expand final result screenshot of X"
+    },
+    {
+      "id": "w76_",
+      "pattern": "^(\\d[\\d,.]*) tool disabled$",
+      "template": "{1} strumento disabilitato",
+      "sample": "3 tool disabled"
+    },
+    {
+      "id": "w77_",
+      "pattern": "^(\\d[\\d,.]*) tools disabled$",
+      "template": "{1} strumenti disabilitati",
+      "sample": "3 tools disabled"
+    },
+    {
+      "id": "w78_",
+      "pattern": "^You are now on ([^a-z\\s].*?|\\S+?)$",
+      "template": "Ora sei su {1}",
+      "sample": "You are now on X"
+    },
+    {
+      "id": "w79_",
+      "pattern": "^Unable to read \"(.+?)\"$",
+      "template": "Impossibile leggere \"{1}\"",
+      "sample": "Unable to read \"X\""
+    },
+    {
+      "id": "w80_",
+      "pattern": "^You can attach up to (\\d[\\d,.]*) files per message\\.$",
+      "template": "Puoi allegare fino a {1} file per messaggio.",
+      "sample": "You can attach up to 3 files per message."
+    },
+    {
+      "id": "w81_",
+      "pattern": "^(\\d[\\d,.]*) recent local session from the last 30 days$",
+      "template": "{1} sessione locale recente degli ultimi 30 giorni",
+      "sample": "3 recent local session from the last 30 days"
+    },
+    {
+      "id": "w82_",
+      "pattern": "^(\\d[\\d,.]*) recent local sessions from the last 30 days$",
+      "template": "{1} sessioni locali recenti degli ultimi 30 giorni",
+      "sample": "3 recent local sessions from the last 30 days"
+    },
+    {
+      "id": "w83_",
+      "pattern": "^(\\d[\\d,.]*) / (\\d[\\d,.]*) rows$",
+      "template": "{1} / {2} righe",
+      "sample": "3 / 3 rows"
+    },
+    {
+      "id": "w84_",
+      "pattern": "^Payload: (.+?)$",
+      "template": "Payload: {1}",
+      "sample": "Payload: X"
+    },
+    {
+      "id": "w85_",
+      "pattern": "^\"(.+?)\" must be a valid UTF-8 text file$",
+      "template": "\"{1}\" deve essere un file di testo UTF-8 valido",
+      "sample": "\"X\" must be a valid UTF-8 text file"
+    },
+    {
+      "id": "w86_",
+      "pattern": "^Joined ([^a-z\\s].*?|\\S+?)$",
+      "template": "Iscritto: {1}",
+      "sample": "Joined X"
+    },
+    {
+      "id": "w87_",
+      "pattern": "^Tools: (.+?)$",
+      "template": "Strumenti: {1}",
+      "sample": "Tools: X"
+    },
+    {
+      "id": "w88_",
+      "pattern": "^([^a-z\\s].*?|\\S+?) is offline\\.$",
+      "template": "{1} è offline.",
+      "sample": "X is offline."
+    },
+    {
+      "id": "w89_",
+      "pattern": "^This means (.+?) does not collect any of your prompts, content, or model responses, but will still collect general usage patterns \\(e\\.g\\., feature adoption, active user counts\\)\\.$",
+      "template": "Ciò significa che {1} non raccoglie nessuno dei tuoi prompt, contenuti o risposte del modello, ma continuerà a raccogliere modelli di utilizzo generali (ad esempio, adozione delle funzionalità e numero di utenti attivi).",
+      "sample": "This means X does not collect any of your prompts, content, or model responses, but will still collect general usage patterns (e.g., feature adoption, active user counts)."
+    },
+    {
+      "id": "s15",
+      "pattern": "^([^a-z\\s].*?|\\S+?) selected$",
+      "templates": {
+        "one": "{1} selezionato",
+        "other": "{1} selezionati"
+      },
+      "sample": "1 selected",
+      "scope": "sentence"
+    },
+    {
+      "id": "w90_",
+      "pattern": "^(\\d[\\d,.]*) selected$",
+      "template": "{1} selezionati",
+      "sample": "3 selected"
+    },
+    {
+      "id": "w91_",
+      "pattern": "^(\\d[\\d,.]*) reference$",
+      "template": "{1} riferimento",
+      "sample": "3 reference"
+    },
+    {
+      "id": "w92_",
+      "pattern": "^(\\d[\\d,.]*) references$",
+      "template": "{1} riferimenti",
+      "sample": "3 references"
+    },
+    {
+      "id": "w93_",
+      "pattern": "^File name \"(.+?)\" cannot contain path separators$",
+      "template": "Il nome del file \"{1}\" non può contenere separatori di percorso",
+      "sample": "File name \"X\" cannot contain path separators"
+    },
+    {
+      "id": "w94_",
+      "pattern": "^Final result screenshot of ([^a-z\\s].*?|\\S+?)$",
+      "template": "Screenshot del risultato finale di {1}",
+      "sample": "Final result screenshot of X"
+    },
+    {
+      "id": "w95_",
+      "pattern": "^Open video (\\d[\\d,.]*) of (\\d[\\d,.]*), ([^a-z\\s].*?|\\S+?), (\\d[\\d,.]*) more$",
+      "template": "Apri video {1} di {2}, {3}, altri {4}",
+      "sample": "Open video 3 of 3, X, 3 more"
+    },
+    {
+      "id": "w96_",
+      "pattern": "^Open video (\\d[\\d,.]*) of (\\d[\\d,.]*)$",
+      "template": "Apri video {1} di {2}",
+      "sample": "Open video 3 of 3"
+    },
+    {
+      "id": "w97_",
+      "pattern": "^(\\d[\\d,.]*) agent invitations$",
+      "template": "{1} inviti dell'agente",
+      "sample": "3 agent invitations"
+    },
+    {
+      "id": "w98_",
+      "pattern": "^(\\d[\\d,.]*) file changed$",
+      "template": "{1} file modificato",
+      "sample": "3 file changed"
+    },
+    {
+      "id": "w99_",
+      "pattern": "^(\\d[\\d,.]*) files changed$",
+      "template": "{1} file modificati",
+      "sample": "3 files changed"
+    },
+    {
+      "id": "w100_",
+      "pattern": "^Direct upload limits: up to 1 file and (\\d[\\d,.]*) per message, or (.+?) files per folder\\.$",
+      "template": "Limiti di caricamento diretto: fino a 1 file e {1} per messaggio, oppure {2} file per cartella.",
+      "sample": "Direct upload limits: up to 1 file and 3 per message, or X files per folder."
+    },
+    {
+      "id": "w101_",
+      "pattern": "^(\\d[\\d,.]*) call · ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} chiamata · {2}",
+      "sample": "3 call · X"
+    },
+    {
+      "id": "w102_",
+      "pattern": "^(\\d[\\d,.]*) calls · ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} chiamate · {2}",
+      "sample": "3 calls · X"
+    },
+    {
+      "id": "w103_",
+      "pattern": "^(\\d[\\d,.]*) chat was already imported and was skipped\\.$",
+      "template": "{1} chat era già stata importata ed è stata ignorata.",
+      "sample": "3 chat was already imported and was skipped."
+    },
+    {
+      "id": "w104_",
+      "pattern": "^(\\d[\\d,.]*) chats were already imported and were skipped\\.$",
+      "template": "{1} chat erano già state importate e sono state ignorate.",
+      "sample": "3 chats were already imported and were skipped."
+    },
+    {
+      "id": "w105_",
+      "pattern": "^URL: (.+?)$",
+      "template": "URL: {1}",
+      "sample": "URL: X"
+    },
+    {
+      "id": "w106_",
+      "pattern": "^(\\d[\\d,.]*) line above hidden$",
+      "template": "{1} riga nascosta sopra",
+      "sample": "3 line above hidden"
+    },
+    {
+      "id": "w107_",
+      "pattern": "^(\\d[\\d,.]*) lines above hidden$",
+      "template": "{1} righe nascoste sopra",
+      "sample": "3 lines above hidden"
+    },
+    {
+      "id": "w108_",
+      "pattern": "^Back to modes, choose model for (.+?)$",
+      "template": "Torna alle modalità, scegli modello per {1}",
+      "sample": "Back to modes, choose model for X"
+    },
+    {
+      "id": "w109_",
+      "pattern": "^(\\d[\\d,.]*) skill, MCP server, or tool from selected apps$",
+      "template": "{1} competenza, server MCP o strumento dalle app selezionate",
+      "sample": "3 skill, MCP server, or tool from selected apps"
+    },
+    {
+      "id": "w110_",
+      "pattern": "^(\\d[\\d,.]*) skills, MCP servers, and tools from selected apps$",
+      "template": "{1} competenze, server MCP e strumenti dalle app selezionate",
+      "sample": "3 skills, MCP servers, and tools from selected apps"
+    },
+    {
+      "id": "w111_",
+      "pattern": "^([^a-z\\s].*?|\\S+?), review project invitations$",
+      "template": "{1}, rivedi gli inviti al progetto",
+      "sample": "X, review project invitations"
+    },
+    {
+      "id": "w112_",
+      "pattern": "^Proceed with implementation plan and (\\d[\\d,.]*) comment$",
+      "template": "Procedi con il piano di implementazione e {1} commento",
+      "sample": "Proceed with implementation plan and 3 comment"
+    },
+    {
+      "id": "w113_",
+      "pattern": "^Proceed with implementation plan and (\\d[\\d,.]*) comments$",
+      "template": "Procedi con il piano di implementazione e {1} commenti",
+      "sample": "Proceed with implementation plan and 3 comments"
+    },
+    {
+      "id": "w114_",
+      "pattern": "^(\\d[\\d,.]*) item could not be stopped: (.+?)$",
+      "template": "Impossibile arrestare {1} elemento: {2}",
+      "sample": "3 item could not be stopped: X"
+    },
+    {
+      "id": "w115_",
+      "pattern": "^(\\d[\\d,.]*) items could not be stopped: (.+?)$",
+      "template": "Impossibile arrestare {1} elementi: {2}",
+      "sample": "3 items could not be stopped: X"
+    },
+    {
+      "id": "w116_",
+      "pattern": "^(\\d[\\d,.]*) tokens$",
+      "template": "{1} token",
+      "sample": "3 tokens"
+    },
+    {
+      "id": "w117_",
+      "pattern": "^Declined invite to ([^a-z\\s].*?|\\S+?)$",
+      "template": "Invito a {1} rifiutato",
+      "sample": "Declined invite to X"
+    },
+    {
+      "id": "w118_",
+      "pattern": "^Pages load without iframe restrictions\\. Take control at any time to pause the agent, or open a (.+?) tab when a site needs your personal sign-in or security key\\.$",
+      "template": "Le pagine si caricano senza restrizioni iframe. Prendi il controllo in qualsiasi momento per mettere in pausa l'agente o apri una scheda {1} quando un sito richiede il tuo accesso personale o una chiave di sicurezza.",
+      "sample": "Pages load without iframe restrictions. Take control at any time to pause the agent, or open a X tab when a site needs your personal sign-in or security key."
+    },
+    {
+      "id": "w119_",
+      "pattern": "^([^a-z\\s].*?|\\S+?), error$",
+      "template": "{1}, errore",
+      "sample": "X, error"
+    },
+    {
+      "id": "w120_",
+      "pattern": "^Checkpoint #(\\d[\\d,.]*)$",
+      "template": "Checkpoint #{1}",
+      "sample": "Checkpoint #3"
+    },
+    {
+      "id": "w121_",
+      "pattern": "^Added \"(.+?)\"\\. Please continue\\.$",
+      "template": "Aggiunto \"{1}\". Continua.",
+      "sample": "Added \"X\". Please continue."
+    },
+    {
+      "id": "w122_",
+      "pattern": "^Collapse threads for ([^a-z\\s].*?|\\S+?)$",
+      "template": "Comprimi thread per {1}",
+      "sample": "Collapse threads for X"
+    },
+    {
+      "id": "w123_",
+      "pattern": "^The folder \"(.+?)\" exceeds the (.+?) upload limit\\.$",
+      "template": "La cartella \"{1}\" supera il limite di caricamento di {2}.",
+      "sample": "The folder \"X\" exceeds the X upload limit."
+    },
+    {
+      "id": "w124_",
+      "pattern": "^(\\d[\\d,.]*) project$",
+      "template": "{1} progetto",
+      "sample": "3 project"
+    },
+    {
+      "id": "w125_",
+      "pattern": "^Open video (\\d[\\d,.]*) of (\\d[\\d,.]*), (\\d[\\d,.]*) more$",
+      "template": "Apri video {1} di {2}, altri {3}",
+      "sample": "Open video 3 of 3, 3 more"
+    },
+    {
+      "id": "w126_",
+      "pattern": "^Connected \"(.+?)\"\\. Please continue\\.$",
+      "template": "Connesso \"{1}\". Continua.",
+      "sample": "Connected \"X\". Please continue."
+    },
+    {
+      "id": "w127_",
+      "pattern": "^\"(.+?)\" is corrupted or not a valid file$",
+      "template": "\"{1}\" è danneggiato o non è un file valido",
+      "sample": "\"X\" is corrupted or not a valid file"
+    },
+    {
+      "id": "s107",
+      "pattern": "^([^a-z\\s].*?|\\S+?) on$",
+      "template": "{1} attivo",
+      "sample": "1 on",
+      "scope": "sentence"
+    },
+    {
+      "id": "w128_",
+      "pattern": "^(\\d[\\d,.]*) on$",
+      "template": "{1} attivi",
+      "sample": "3 on"
+    },
+    {
+      "id": "w129_",
+      "pattern": "^\\((\\d[\\d,.]*) step\\)$",
+      "template": "({1} passaggio)",
+      "sample": "(3 step)"
+    },
+    {
+      "id": "w130_",
+      "pattern": "^\\((\\d[\\d,.]*) steps\\)$",
+      "template": "({1} passaggi)",
+      "sample": "(3 steps)"
+    },
+    {
+      "id": "w131_",
+      "pattern": "^(\\d[\\d,.]*) account$",
+      "template": "{1} account",
+      "sample": "3 account"
+    },
+    {
+      "id": "w132_",
+      "pattern": "^(\\d[\\d,.]*) accounts$",
+      "template": "{1} account",
+      "sample": "3 accounts"
+    },
+    {
+      "id": "w133_",
+      "pattern": "^(\\d[\\d,.]*) tool in this MCP server \\((\\d[\\d,.]*) tokens\\) exceeded the customization budget and were excluded from context\\.$",
+      "template": "{1} strumento in questo server MCP ({2} token) ha superato il budget di personalizzazione ed è stato escluso dal contesto.",
+      "sample": "3 tool in this MCP server (3 tokens) exceeded the customization budget and were excluded from context."
+    },
+    {
+      "id": "w134_",
+      "pattern": "^(\\d[\\d,.]*) tools in this MCP server \\((\\d[\\d,.]*) tokens\\) exceeded the customization budget and were excluded from context\\.$",
+      "template": "{1} strumenti in questo server MCP ({2} token) hanno superato il budget di personalizzazione e sono stati esclusi dal contesto.",
+      "sample": "3 tools in this MCP server (3 tokens) exceeded the customization budget and were excluded from context."
+    },
+    {
+      "id": "w135_",
+      "pattern": "^(\\d[\\d,.]*) archived conversation$",
+      "template": "{1} conversazione archiviata",
+      "sample": "3 archived conversation"
+    },
+    {
+      "id": "w136_",
+      "pattern": "^(\\d[\\d,.]*) archived conversations$",
+      "template": "{1} conversazioni archiviate",
+      "sample": "3 archived conversations"
+    },
+    {
+      "id": "w137_",
+      "pattern": "^Take control of ([^a-z\\s].*?|\\S+?)$",
+      "template": "Prendi il controllo di {1}",
+      "sample": "Take control of X"
+    },
+    {
+      "id": "w138_",
+      "pattern": "^Open video (\\d[\\d,.]*) of (\\d[\\d,.]*), ([^a-z\\s].*?|\\S+?)$",
+      "template": "Apri video {1} di {2}, {3}",
+      "sample": "Open video 3 of 3, X"
+    },
+    {
+      "id": "w139_",
+      "pattern": "^This file exceeds the (.+?) upload limit\\.$",
+      "template": "Questo file supera il limite di caricamento di {1}.",
+      "sample": "This file exceeds the X upload limit."
+    },
+    {
+      "id": "w140_",
+      "pattern": "^Invited by ([^a-z\\s].*?|\\S+?)$",
+      "template": "Invitato da {1}",
+      "sample": "Invited by X"
+    },
+    {
+      "id": "w141_",
+      "pattern": "^Direct upload limits: up to (\\d[\\d,.]*) files and (\\d[\\d,.]*) per message, or (.+?) files per folder\\.$",
+      "template": "Limiti di caricamento diretto: fino a {1} file e {2} per messaggio, oppure {3} file per cartella.",
+      "sample": "Direct upload limits: up to 3 files and 3 per message, or X files per folder."
+    },
+    {
+      "id": "w142_",
+      "pattern": "^Out of quota · resets in ([^a-z\\s].*?|\\S+?)$",
+      "template": "Quota esaurita · si reimposta tra {1}",
+      "sample": "Out of quota · resets in X"
+    },
+    {
+      "id": "w143_",
+      "pattern": "^(\\d[\\d,.]*) tools$",
+      "template": "{1} strumenti",
+      "sample": "3 tools"
+    },
+    {
+      "id": "w144_",
+      "pattern": "^Loading earlier posts… \\((.+?) older\\)$",
+      "template": "Caricamento dei post precedenti… ({1} meno recenti)",
+      "sample": "Loading earlier posts… (X older)"
+    },
+    {
+      "id": "w145_",
+      "pattern": "^Retry loading ([^a-z\\s].*?|\\S+?) earlier posts$",
+      "template": "Riprova a caricare {1} post precedenti",
+      "sample": "Retry loading X earlier posts"
+    },
+    {
+      "id": "w146_",
+      "pattern": "^Retry loading ([^a-z\\s].*?|\\S+?) earlier post$",
+      "template": "Riprova a caricare {1} post precedente",
+      "sample": "Retry loading X earlier post"
+    },
+    {
+      "id": "w147_",
+      "pattern": "^Show ([^a-z\\s].*?|\\S+?) earlier posts \\((.+?) older\\)$",
+      "template": "Mostra {1} post precedenti ({2} meno recenti)",
+      "sample": "Show X earlier posts (X older)"
+    },
+    {
+      "id": "w148_",
+      "pattern": "^Show ([^a-z\\s].*?|\\S+?) earlier post \\((.+?) older\\)$",
+      "template": "Mostra {1} post precedente ({2} meno recenti)",
+      "sample": "Show X earlier post (X older)"
+    },
+    {
+      "id": "w149_",
+      "pattern": "^Exported ([^a-z\\s].*?|\\S+?) \\((.+?)\\)$",
+      "template": "Esportato {1} ({2})",
+      "sample": "Exported X (X)"
+    },
+    {
       "id": "s11",
       "pattern": "^Clear(\\s*[^A-Za-z\\s].*?)$",
       "template": "Cancella{1}",
@@ -5188,16 +6107,6 @@
       "pattern": "^Open ([^a-z\\s].*?|\\S+?) panel$",
       "template": "Apri pannello {1}",
       "sample": "Open 1 panel",
-      "scope": "sentence"
-    },
-    {
-      "id": "s15",
-      "pattern": "^([^a-z\\s].*?|\\S+?) selected$",
-      "templates": {
-        "one": "{1} selezionato",
-        "other": "{1} selezionati"
-      },
-      "sample": "1 selected",
       "scope": "sentence"
     },
     {
@@ -5452,13 +6361,6 @@
       "scope": "sentence"
     },
     {
-      "id": "s107",
-      "pattern": "^([^a-z\\s].*?|\\S+?) on$",
-      "template": "{1} attivo",
-      "sample": "1 on",
-      "scope": "sentence"
-    },
-    {
       "id": "s113",
       "pattern": "^([^a-z\\s].*?|\\S+?)% left$",
       "template": "{1}% rimanente",
@@ -5574,6 +6476,13 @@
       "pattern": "^([^a-z\\s].*?|\\S+?) of ([^a-z\\s].*?|\\S+?) tokens$",
       "template": "{1} di {2} token",
       "sample": "1 of 1 tokens",
+      "scope": "sentence"
+    },
+    {
+      "id": "w44__",
+      "pattern": "^<>([^a-z\\s].*?|\\S+?) of (\\d[\\d,.]*)$",
+      "template": "<>{1} di {2}",
+      "sample": "<>X of 3",
       "scope": "sentence"
     }
   ],
@@ -5752,7 +6661,7 @@
     "Stop": "Interrompi",
     "Review in Hub": "Rivedi in Hub",
     "Deny && Stop": "Nega e interrompi",
-    "Stop all agents": "Interrompi tutti gli agenti"
+    "Stop all desktop agents": "Arresta tutti gli agenti desktop"
   },
   "dialogs": {
     "Confirm Quit": "Conferma uscita",
@@ -5795,8 +6704,6 @@
     "Choose Another File…": "Scegli un altro file…",
     "{0} can't be the SSH config file": "{0} non può essere il file di configurazione SSH",
     "SSH connection failed": "Connessione SSH non riuscita",
-    "Could not restart the SSH server": "Impossibile riavviare il server SSH",
-    "{0} still runs Antigravity server {1}.": "Su {0} è ancora in esecuzione il server Antigravity {1}.",
     "Stop SSH server": "Arresta server SSH",
     "Stop Server": "Arresta server",
     "Stop the Antigravity server on {0}?": "Arrestare il server Antigravity su {0}?",
@@ -5823,8 +6730,6 @@
     "{0} reached {1} this time. Cancel and reconnect to try again for {2}, or take over to stop the server on {2}, and its agents, and run it on {1} instead.": "Questa volta {0} ha raggiunto {1}. Annulla e riconnettiti per riprovare con {2}, oppure prendi il controllo per arrestare il server su {2} e i suoi agenti, ed eseguirlo su {1}.",
     "{0} reached {1}. Take over to stop the server on {2}, and its agents, and run it on {1} instead. To keep it running, connect to {2}.": "{0} ha raggiunto {1}. Prendi il controllo per arrestare il server su {2} e i suoi agenti, ed eseguirlo su {1}. Per mantenerlo in esecuzione, connettiti a {2}.",
     "{0} reached {1}. Take over only if that server no longer runs, for example if {2} was shut down or replaced: if it still runs, both servers would write the same files. To check, connect to {2}.": "{0} ha raggiunto {1}. Prendi il controllo solo se quel server non è più in esecuzione, ad esempio se {2} è stato spento o sostituito: se è ancora in esecuzione, entrambi i server scriverebbero negli stessi file. Per verificare, connettiti a {2}.",
-    "Restart SSH server": "Riavvia server SSH",
-    "{0} is running server {1}; this app is {2}. Restart the server now?": "{0} esegue il server {1}; questa app è {2}. Riavviare il server ora?",
     "Any agent or task still running on it stops. The server starts again with this app's version.": "Qualsiasi agente o attività ancora in esecuzione verrà interrotto. Il server si riavvierà con la versione di questa app.",
     "Any agent, task or terminal still running on it stops. The server starts again with this app's version.": "Qualsiasi agente, attività o terminale ancora in esecuzione verrà interrotto. Il server si riavvierà con la versione di questa app.",
     "Choose a Passkey": "Scegli una passkey",
@@ -5894,7 +6799,9 @@
     "{0} · Needs confirmation": "{0} · Conferma richiesta",
     "{0} · Needs permission": "{0} · Autorizzazione richiesta",
     "{0} · You're in control": "{0} · Hai il controllo",
-    "{0} · Working": "{0} · In corso"
+    "{0} · Working": "{0} · In corso",
+    "Could not load {0} ({1}).": "Impossibile caricare {0} ({1}).",
+    "The window stopped unexpectedly ({0}).": "La finestra si è arrestata in modo imprevisto ({0})."
   },
   "text": {
     "Run": "Esegui",
@@ -10976,6 +11883,237 @@
     "Web": "Web",
     "User": "Utente",
     "Fullscreen": "Schermo intero",
-    "Download location": "Percorso di download"
+    "Download location": "Percorso di download",
+    "Expand table": "Espandi tabella",
+    "Couldn't return conversation to Inbox": "Impossibile riportare la conversazione in Posta in arrivo",
+    "Blocked by Organization Policy": "Bloccato dal criterio dell'organizzazione",
+    "Try attaching fewer files at once or splitting large folders into smaller uploads.": "Prova ad allegare meno file alla volta o a dividere le cartelle grandi in caricamenti più piccoli.",
+    "Hooks run local commands automatically during agent lifecycle events with access to conversation context.": "Gli hook eseguono automaticamente comandi locali durante gli eventi del ciclo di vita dell'agente con accesso al contesto della conversazione.",
+    "Service temporarily unavailable. Please try again.": "Servizio temporaneamente non disponibile. Riprova.",
+    "Added plugins are available in new conversations and sync with Antigravity app.": "I plugin aggiunti sono disponibili nelle nuove conversazioni e si sincronizzano con l'app Antigravity.",
+    "Conversation Link": "Link alla conversazione",
+    "Default Plugins": "Plugin predefiniti",
+    "This will remove it from your MCP configuration.": "Questo lo rimuoverà dalla tua configurazione MCP.",
+    "Folder is nested too deeply": "La cartella è annidata troppo in profondità",
+    "Declining…": "Rifiuto in corso…",
+    "Import": "Importa",
+    "Importing…": "Importazione in corso…",
+    "trigger": "trigger",
+    "Shared control": "Controllo condiviso",
+    "Enter a valid public https:// server URL without credentials, backslashes, or \"..\" path segments (for example, https://server.example.com/mcp).": "Inserisci un URL del server https:// pubblico valido senza credenziali, barra rovesciata o segmenti di percorso \"..\" (ad esempio, https://server.example.com/mcp).",
+    "Add a plugin": "Aggiungi un plugin",
+    "This environment is unavailable.": "Questo ambiente non è disponibile.",
+    "<1K users": "<1K utenti",
+    "Session ended": "Sessione terminata",
+    "Loading workspace plugins...": "Caricamento dei plugin dell'area di lavoro...",
+    "High-stakes browser action": "Azione del browser ad alto rischio",
+    "Back to Home": "Torna alla home",
+    "Unread mention": "Menzione non letta",
+    "No organization-approved MCP servers are available": "Nessun server MCP approvato dall'organizzazione disponibile",
+    "Runs before tool calls": "Eseguito prima delle chiamate agli strumenti",
+    "Final result": "Risultato finale",
+    "Include Jetski default plugins": "Includi i plugin predefiniti di Jetski",
+    "Search plugins...": "Cerca plugin...",
+    "Choose model": "Scegli modello",
+    "Google Doc · Design Doc": "Google Doc · Documento di progettazione",
+    "1 item": "1 elemento",
+    "File name cannot contain control characters": "Il nome del file non può contenere caratteri di controllo",
+    "FILE": "FILE",
+    "Put large folders or batches of files in Google Drive, then sign in to your Google Drive account to reference them directly with @drive.": "Metti le cartelle grandi o i gruppi di file in Google Drive, quindi accedi al tuo account Google Drive per farvi riferimento direttamente con @drive.",
+    "MCP servers are unavailable until your organization's policy loads.": "I server MCP non sono disponibili finché non viene caricato il criterio della tua organizzazione.",
+    "Explore other marketplace plugins": "Esplora altri plugin del Marketplace",
+    "1 project invitation": "1 invito a un progetto",
+    "Click an element to add it to the chat. Press Esc to cancel.": "Fai clic su un elemento per aggiungerlo alla chat. Premi Esc per annullare.",
+    "Message subagent": "Invia messaggio al subagente",
+    "Workspace Agent": "Agente dell'area di lavoro",
+    "Skills & MCP": "Competenze e MCP",
+    "Reorder": "Riordina",
+    "Configure workspace-specific permissions, resources, and plugins.": "Configura autorizzazioni, risorse e plugin specifici dell'area di lavoro.",
+    "Select environment": "Seleziona ambiente",
+    "Select ABFS Workspace (Beta)": "Seleziona area di lavoro ABFS (Beta)",
+    "Enter a valid public domain name without wildcards (for example, company.example.com).": "Inserisci un nome di dominio pubblico valido senza caratteri jolly (ad esempio, company.example.com).",
+    "Server URL is too long. Enter a shorter https:// URL.": "L'URL del server è troppo lungo. Inserisci un URL https:// più breve.",
+    "Computer Use": "Uso del computer",
+    "Use Google Drive for large uploads": "Usa Google Drive per caricamenti di grandi dimensioni",
+    "Expand final result screenshot": "Espandi screenshot del risultato finale",
+    "1 new team agent": "1 nuovo agente del team",
+    "Breadcrumb": "Breadcrumb",
+    "Basic": "Basic",
+    "Runs when a session ends": "Eseguito al termine di una sessione",
+    "by Organization": "dall'organizzazione",
+    "No open threads": "Nessun thread aperto",
+    "Local Chrome": "Chrome locale",
+    "Floating chat input": "Casella di chat mobile",
+    "Kept in the cloud with your account": "Conservato nel cloud con il tuo account",
+    "Query": "Query",
+    "Use @drive": "Usa @drive",
+    "Upload large folders or batches of files to Google Drive, then reference them directly in your prompt with @drive.": "Carica cartelle grandi o gruppi di file su Google Drive, quindi fai riferimento a essi direttamente nel tuo prompt con @drive.",
+    "Server URL must not include query parameters or fragments.": "L'URL del server non deve includere parametri di query o frammenti.",
+    "Out of quota": "Quota esaurita",
+    "Submit comments": "Invia commenti",
+    "Stage": "Esegui staging",
+    "Import complete": "Importazione completata",
+    "Enter a public domain name. IP addresses, localhost, and internal hostnames are not supported.": "Inserisci un nome di dominio pubblico. Gli indirizzi IP, localhost e i nomi host interni non sono supportati.",
+    "No MCP servers are currently allowed by your organization.": "Al momento la tua organizzazione non consente alcun server MCP.",
+    "prompt": "prompt",
+    "Connection lost. Showing the last loaded version while reconnecting…": "Connessione persa. Visualizzazione dell'ultima versione caricata durante la riconnessione…",
+    "Hooks run local commands automatically during agent lifecycle events with access to conversation context. Review commands before installing.": "Gli hook eseguono automaticamente comandi locali durante gli eventi del ciclo di vita dell'agente con accesso al contesto della conversazione. Rivedi i comandi prima dell'installazione.",
+    "Google Doc · PRD": "Google Doc · PRD",
+    "Your organization's allowlist controls which MCP servers can be installed.": "L'elenco elementi consentiti della tua organizzazione controlla quali server MCP possono essere installati.",
+    "Final result screenshot": "Screenshot del risultato finale",
+    "Create ABFS Workspace (Beta)": "Crea area di lavoro ABFS (Beta)",
+    "Collapse Plugins": "Comprimi plugin",
+    "Too many files to upload": "Troppi file da caricare",
+    "Installed plugins sync with Antigravity remote.": "I plugin installati si sincronizzano con Antigravity remoto.",
+    "browser": "browser",
+    "1 invite": "1 invito",
+    "Gemini platform API": "API della piattaforma Gemini",
+    "Hook commands could not be loaded for preview.": "Impossibile caricare i comandi degli hook per l'anteprima.",
+    "Added 1 team agent to sidebar": "1 agente del team aggiunto alla barra laterale",
+    "Failed to resolve conversation": "Impossibile risolvere la conversazione",
+    "Refresh plan and quota": "Aggiorna piano e quota",
+    "daemon": "daemon",
+    "Could not load the app view. Try again.": "Impossibile caricare la vista dell'app. Riprova.",
+    "terminal": "terminale",
+    "Usage past limits draws from prepaid AI credits.": "L'utilizzo oltre i limiti viene scalato dai crediti AI prepagati.",
+    "Couldn't snooze conversation": "Impossibile posticipare la conversazione",
+    "Arguments": "Argomenti",
+    "Install or enable the Google Drive plugin in Plugins to search files with @drive: or paste Drive links": "Installa o abilita il plugin Google Drive in Plugin per cercare file con @drive: o incollare link di Drive",
+    "Open and control tabs from your own Chrome with your sign-ins, security key, and Split View.": "Apri e controlla le schede dal tuo Chrome con i tuoi accessi, la chiave di sicurezza e la vista divisa.",
+    "Plugins views": "Viste plugin",
+    "Unable to load sandboxed HTML preview.": "Impossibile caricare l'anteprima HTML in sandbox.",
+    "Runs when a session starts": "Eseguito all'avvio di una sessione",
+    "We couldn't load your available plans. Please try again.": "Impossibile caricare i piani disponibili. Riprova.",
+    "Signed in with Google": "Accesso effettuato con Google",
+    "Expand Plugins": "Espandi plugin",
+    "Failed to decline invitation.": "Impossibile rifiutare l'invito.",
+    "Image": "Immagine",
+    "Normal": "Normale",
+    "You can close this tab and return to your IDE.": "Puoi chiudere questa scheda e tornare al tuo IDE.",
+    "Workforce Identity Federation URL": "URL di Workforce Identity Federation",
+    "Image and media attachments are not supported with /btw in remote conversations": "Gli allegati di immagini e contenuti multimediali non sono supportati con /btw nelle conversazioni remote",
+    "Try Knowledge Work": "Prova lavoro di conoscenza",
+    "Context window indicator": "Indicatore della finestra di contesto",
+    "this site": "questo sito",
+    "Deleted conversation": "Conversazione eliminata",
+    "Just now": "Proprio ora",
+    "Plugins are disabled by your organization. Built-in plugins remain active.": "I plugin sono disabilitati dalla tua organizzazione. I plugin integrati rimangono attivi.",
+    "Previous completed app": "App completata precedente",
+    "Couldn't resolve conversation": "Impossibile risolvere la conversazione",
+    "A bash script run in your cloud environment after cloning repositories.": "Uno script bash eseguito nel tuo ambiente cloud dopo la clonazione dei repository.",
+    "Reconnect this machine to view or manage its plugins, skills, and servers.": "Riconnetti questa macchina per visualizzare o gestire i relativi plugin, competenze e server.",
+    "Import more": "Importa altro",
+    "Choose plugins environment": "Scegli ambiente dei plugin",
+    "1 result": "1 risultato",
+    "Text": "Testo",
+    "Signed in on this computer": "Accesso effettuato su questo computer",
+    "Couldn’t read that element. Try again.": "Impossibile leggere quell'elemento. Riprova.",
+    "instructions": "istruzioni",
+    "Show a floating input bar at the bottom when the side panel is maximized.": "Mostra una barra di inserimento mobile in basso quando il pannello laterale è ingrandito.",
+    "You can attach up to 1 file per message.": "Puoi allegare fino a 1 file per messaggio.",
+    "Hide all": "Nascondi tutto",
+    "Runs before every agent turn": "Eseguito prima di ogni turno dell'agente",
+    "Joining…": "Partecipazione in corso…",
+    "Hook": "Hook",
+    "Hidden 1 team agent from sidebar": "1 agente del team nascosto dalla barra laterale",
+    "Expanded table": "Tabella espansa",
+    "Upload exceeds size limit": "Il caricamento supera il limite di dimensioni",
+    "Exit split": "Esci dalla vista divisa",
+    "Telemetry is disabled for enterprise and Google Cloud plans.": "La telemetria è disabilitata per i piani aziendali e Google Cloud.",
+    "Workspace General": "Generali dell'area di lavoro",
+    "Import to Antigravity": "Importa in Antigravity",
+    "Accept an invitation to add the project to your sidebar.": "Accetta un invito per aggiungere il progetto alla barra laterale.",
+    "Failed to reorder queued messages": "Impossibile riordinare i messaggi in coda",
+    "Available on your next message": "Disponibile al prossimo messaggio",
+    "Show how full the context window is next to the send button. Click it for a breakdown.": "Mostra quanto è piena la finestra di contesto accanto al pulsante di invio. Fai clic per i dettagli.",
+    "Sign in to an app once and your agent can use it on any device. Newly connected apps are available on your next message. Open an app to see the account it uses or to disconnect it.": "Accedi a un'app una sola volta e il tuo agente potrà usarla su qualsiasi dispositivo. Le app appena connesse sono disponibili al prossimo messaggio. Apri un'app per vedere l'account utilizzato o per disconnetterla.",
+    "Turbo": "Turbo",
+    "This project was created for an automation.": "Questo progetto è stato creato per un'automazione.",
+    "Runs after every agent turn": "Eseguito dopo ogni turno dell'agente",
+    "Pay-as-you-go enabled.": "Pagamento a consumo abilitato.",
+    "Next completed app": "App completata successiva",
+    "Exit side-by-side mode and restore layout": "Esci dalla modalità affiancata e ripristina il layout",
+    "Yes": "Sì",
+    "When enabled, the agent will include default plugins, including default skills.": "Se abilitato, l'agente includerà i plugin predefiniti, comprese le competenze predefinite.",
+    "Failed to accept invitation.": "Impossibile accettare l'invito.",
+    "Scan again": "Esegui nuova scansione",
+    "Put large folders or batches of files in Google Drive, then set up the Google Drive plugin to reference them directly with @drive.": "Metti le cartelle grandi o i gruppi di file in Google Drive, quindi configura il plugin Google Drive per farvi riferimento direttamente con @drive.",
+    "Bring rules, skills, MCP servers, and recent local chats from other coding apps into Antigravity.": "Porta regole, competenze, server MCP e chat locali recenti da altre app di programmazione in Antigravity.",
+    "Scanning for other coding apps…": "Ricerca di altre app di programmazione…",
+    "Watch live": "Guarda dal vivo",
+    "Table": "Tabella",
+    "Import could not be completed. Review your selection and try again.": "Impossibile completare l'importazione. Rivedi la selezione e riprova.",
+    "Your models and quota now reflect your new plan.": "I tuoi modelli e la tua quota ora riflettono il tuo nuovo piano.",
+    "Enter a URL above to open a tab here, attach an open tab from this window, or place it side-by-side with Split View.": "Inserisci un URL sopra per aprire una scheda qui, allega una scheda aperta da questa finestra o affiancala con la Vista divisa.",
+    "Ask a side question": "Fai una domanda secondaria",
+    "Failed to return conversation to Inbox": "Impossibile riportare la conversazione nella posta in arrivo",
+    "Choose whether to show it in your sidebar.": "Scegli se mostrarlo nella tua barra laterale.",
+    "Choose which ones to show in your sidebar.": "Scegli quali mostrare nella tua barra laterale.",
+    "You can view or manage plugins, skills, and servers once this machine is connected and available.": "Puoi visualizzare o gestire plugin, competenze e server non appena questa macchina è connessa e disponibile.",
+    "Failed to load your plugins. Please try again.": "Impossibile caricare i tuoi plugin. Riprova.",
+    "1 agent invitation": "1 invito agente",
+    "Open app": "Apri app",
+    "Code search is only available for local workspaces.": "La ricerca nel codice è disponibile solo per le aree di lavoro locali.",
+    "Link copied": "Link copiato",
+    "File name is required": "Il nome del file è obbligatorio",
+    "Side question message": "Messaggio di domanda secondaria",
+    "Close invitations popover": "Chiudi popover degli inviti",
+    "What to import": "Cosa importare",
+    "Desktop": "Desktop",
+    "Blocked external navigation": "Navigazione esterna bloccata",
+    "Added plugins are available on your next message and sync with Antigravity app.": "I plugin aggiunti sono disponibili dal prossimo messaggio e si sincronizzano con l'app Antigravity.",
+    "Refresh models": "Aggiorna modelli",
+    "Confirmation": "Conferma",
+    "Accept an invitation to add the shared agent to your sidebar.": "Accetta un invito per aggiungere l'agente condiviso alla tua barra laterale.",
+    "Search conversations, commands, and settings...": "Cerca conversazioni, comandi e impostazioni...",
+    "Video": "Video",
+    "download": "scarica",
+    "Your Chrome tabs": "Le tue schede Chrome",
+    "Workflow": "Flusso di lavoro",
+    "Local chats": "Chat locali",
+    "Preparing tool calls": "Preparazione delle chiamate agli strumenti",
+    "Added plugins are available in new conversations": "I plugin aggiunti sono disponibili nelle nuove conversazioni",
+    "Close project invitations popover": "Chiudi popover degli inviti al progetto",
+    "Could not scan local configurations. Try again.": "Impossibile eseguire la scansione delle configurazioni locali. Riprova.",
+    "Design Doc": "Documento di progettazione",
+    "Queued messages updated before reorder completed": "I messaggi in coda sono stati aggiornati prima del completamento del riordinamento",
+    "Workspace Folders": "Cartelle dell'area di lavoro",
+    "Migrate your stuff?": "Migrare i tuoi elementi?",
+    "Server URL must start with https:// (for example, https://server.example.com/mcp).": "L'URL del server deve iniziare con https:// (ad esempio, https://server.example.com/mcp).",
+    "Zoom final result": "Ingrandisci risultato finale",
+    "Search conversations, commands, settings, and code...": "Cerca conversazioni, comandi, impostazioni e codice...",
+    "This request requires approval in the desktop app.": "Questa richiesta richiede l'approvazione nell'app desktop.",
+    "File name must be valid UTF-8": "Il nome del file deve essere UTF-8 valido",
+    "Back to Customizations": "Torna a Personalizzazioni",
+    "Powered by Gemini Live · You can change this in <> later.": "Con tecnologia Gemini Live · Puoi modificare questa impostazione in <> più tardi.",
+    "Open any web app or dev server in an isolated browser tab shared with the agent.": "Apri qualsiasi app web o server di sviluppo in una scheda del browser isolata condivisa con l'agente.",
+    "Directory": "Directory",
+    "Installed plugins sync with Antigravity app.": "I plugin installati si sincronizzano con l'app Antigravity.",
+    "Added plugins are available on your next message": "I plugin aggiunti sono disponibili dal prossimo messaggio",
+    "Admin": "Amministratore",
+    "Pick a page element. Arrow keys move the pointer, Enter adds the element under it to the chat, and Escape cancels.": "Scegli un elemento della pagina. I tasti freccia spostano il puntatore, Invio aggiunge l'elemento sottostante alla chat ed Esc annulla.",
+    "Add a page element to chat": "Aggiungi un elemento della pagina alla chat",
+    "Server URL must use the default HTTPS port (443).": "L'URL del server deve utilizzare la porta HTTPS predefinita (443).",
+    "Commits": "Commit",
+    "No arguments.": "Nessun argomento.",
+    "Runs after tool calls": "Eseguito dopo le chiamate agli strumenti",
+    "Search conversations and commands...": "Cerca conversazioni e comandi...",
+    "Include default plugins, such as default skills.": "Includi i plugin predefiniti, come le competenze predefinite.",
+    "Add a skill": "Aggiungi una competenza",
+    "Close expanded screenshot": "Chiudi screenshot ingrandito",
+    "Member": "Membro",
+    "Enter only the domain name without https://, a port, a path, or query parameters (for example, company.example.com).": "Inserisci solo il nome di dominio senza https://, porta, percorso o parametri di query (ad esempio, company.example.com).",
+    "Failed to snooze conversation": "Impossibile posticipare la conversazione",
+    "Sections": "Sezioni",
+    "Workspace Browser": "Browser dell'area di lavoro",
+    "No local Claude Code, OpenAI Codex, or Cursor configurations were found on this machine.": "Nessuna configurazione locale di Claude Code, OpenAI Codex o Cursor trovata su questa macchina.",
+    "Signed in to Gemini Enterprise": "Accesso effettuato a Gemini Enterprise",
+    "Completed applications": "Applicazioni completate",
+    "Checks": "Controlli",
+    "MCP servers are disabled by your organization's administrator.": "I server MCP sono disabilitati dall'amministratore della tua organizzazione.",
+    "About thinking effort": "Informazioni sullo sforzo di ragionamento",
+    "Runs a command, always on.": "Esegue un comando, sempre attivo.",
+    "Could not load earlier posts": "Impossibile caricare i post precedenti",
+    "Stuck: no recent progress": "Bloccato: nessun progresso recente"
   }
 }
