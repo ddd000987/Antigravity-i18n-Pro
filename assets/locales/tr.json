@@ -5940,6 +5940,318 @@
       "sample": "Exported X (X)"
     },
     {
+      "id": "w1_______",
+      "pattern": "^Using computer · ([^a-z\\s].*?|\\S+?) · ([^a-z\\s].*?|\\S+?) \\((\\d[\\d,.]*)s\\)$",
+      "template": "Bilgisayar kullanılıyor · {1} · {2} ({3}sn)",
+      "sample": "Using computer · X · X (3s)"
+    },
+    {
+      "id": "w3______",
+      "pattern": "^Expires in ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} içinde sona erecek",
+      "sample": "Expires in X"
+    },
+    {
+      "id": "w4_____",
+      "pattern": "^Using computer \\((\\d[\\d,.]*)s\\)$",
+      "template": "Bilgisayar kullanılıyor ({1}sn)",
+      "sample": "Using computer (3s)"
+    },
+    {
+      "id": "w5_______",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie from Chrome ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "Chrome {2} üzerinden {1} çerez içe aktarıldı.",
+      "sample": "Imported 3 cookie from Chrome X."
+    },
+    {
+      "id": "w6_______",
+      "pattern": "^Imported (\\d[\\d,.]*) cookies from Chrome (.+?)\\.$",
+      "template": "Chrome {2} üzerinden {1} çerez içe aktarıldı.",
+      "sample": "Imported 3 cookies from Chrome X."
+    },
+    {
+      "id": "w7_______",
+      "pattern": "^(\\d[\\d,.]*) cookie$",
+      "template": "{1} çerez",
+      "sample": "3 cookie"
+    },
+    {
+      "id": "w8______",
+      "pattern": "^(\\d[\\d,.]*) cookies$",
+      "template": "{1} çerez",
+      "sample": "3 cookies"
+    },
+    {
+      "id": "w22____",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie for (.+?) from Chrome (.+?)\\. No cookies found for (.+?) in Chrome\\.$",
+      "template": "Chrome {3} üzerinden {2} için {1} çerez içe aktarıldı. Chrome'da {4} için çerez bulunamadı.",
+      "sample": "Imported 3 cookie for X from Chrome X. No cookies found for X in Chrome."
+    },
+    {
+      "id": "w9____",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie for (.+?) from Chrome (.+?)\\.$",
+      "template": "Chrome {3} üzerinden {2} için {1} çerez içe aktarıldı.",
+      "sample": "Imported 3 cookie for X from Chrome X."
+    },
+    {
+      "id": "w10_____",
+      "pattern": "^Using computer · ([^a-z\\s].*?|\\S+?) · Thinking…$",
+      "template": "Bilgisayar kullanılıyor · {1} · Düşünme…",
+      "sample": "Using computer · X · Thinking…"
+    },
+    {
+      "id": "w11_____",
+      "pattern": "^Resuming environment to load (.+?)$",
+      "template": "{1} öğesini yüklemek için ortam sürdürülüyor",
+      "sample": "Resuming environment to load X"
+    },
+    {
+      "id": "w12_____",
+      "pattern": "^Using computer · ([^a-z\\s].*?|\\S+?) \\((\\d[\\d,.]*)s\\)$",
+      "template": "Bilgisayar kullanılıyor · {1} ({2}sn)",
+      "sample": "Using computer · X (3s)"
+    },
+    {
+      "id": "w13____",
+      "pattern": "^Automatically create a new (.+?) workspace when the conversation starts, and reuse (.+?)$",
+      "template": "Konuşma başladığında otomatik olarak yeni bir {1} çalışma alanı oluştur ve {2} öğesini yeniden kullan",
+      "sample": "Automatically create a new X workspace when the conversation starts, and reuse X"
+    },
+    {
+      "id": "w14____",
+      "pattern": "^Your network blocked voice dictation\\. Ask your admin to exempt (.+?) from TLS inspection\\.$",
+      "template": "Ağınız sesle dikteyi engelledi. Yöneticinizden {1} öğesini TLS incelemesinden muaf tutmasını isteyin.",
+      "sample": "Your network blocked voice dictation. Ask your admin to exempt X from TLS inspection."
+    },
+    {
+      "id": "w15____",
+      "pattern": "^Allow for (\\d[\\d,.]*) minute$",
+      "template": "{1} dakika boyunca izin ver",
+      "sample": "Allow for 3 minute"
+    },
+    {
+      "id": "w16____",
+      "pattern": "^Allow for (\\d[\\d,.]*) minutes$",
+      "template": "{1} dakika boyunca izin ver",
+      "sample": "Allow for 3 minutes"
+    },
+    {
+      "id": "w17____",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie for (.+?) from Chrome\\.$",
+      "template": "Chrome'dan {2} için {1} çerez içe aktarıldı.",
+      "sample": "Imported 3 cookie for X from Chrome."
+    },
+    {
+      "id": "w37___",
+      "pattern": "^Using computer · ([^a-z\\s].*?|\\S+?) · Thinking \\((\\d[\\d,.]*)s\\)…$",
+      "template": "Bilgisayar kullanılıyor · {1} · Düşünme ({2} sn.)…",
+      "sample": "Using computer · X · Thinking (3s)…"
+    },
+    {
+      "id": "w18_____",
+      "pattern": "^Using computer · ([^a-z\\s].*?|\\S+?) · ([^a-z\\s].*?|\\S+?)$",
+      "template": "Bilgisayar kullanılıyor · {1} · {2}",
+      "sample": "Using computer · X · X"
+    },
+    {
+      "id": "w19____",
+      "pattern": "^Signed by ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} tarafından imzalandı",
+      "sample": "Signed by X"
+    },
+    {
+      "id": "w20____",
+      "pattern": "^Your network's proxy blocked voice dictation\\. Ask your admin to allow connections to (.+?)\\.$",
+      "template": "Ağınızın proxy'si sesli dikteyi engelledi. Yöneticinizden {1} bağlantısına izin vermesini isteyin.",
+      "sample": "Your network's proxy blocked voice dictation. Ask your admin to allow connections to X."
+    },
+    {
+      "id": "w21___",
+      "pattern": "^Your network blocked voice dictation\\. Ask your admin to allow HTTP/2 to (.+?) and exempt it from TLS inspection\\.$",
+      "template": "Ağınız sesli dikteyi engelledi. Yöneticinizden {1} için HTTP/2'ye izin vermesini ve TLS denetiminden muaf tutmasını isteyin.",
+      "sample": "Your network blocked voice dictation. Ask your admin to allow HTTP/2 to X and exempt it from TLS inspection."
+    },
+    {
+      "id": "w23___",
+      "pattern": "^Updated (\\d[\\d,.]*) site\\.$",
+      "template": "{1} site güncellendi.",
+      "sample": "Updated 3 site."
+    },
+    {
+      "id": "w24____",
+      "pattern": "^Updated (\\d[\\d,.]*) sites\\.$",
+      "template": "{1} site güncellendi.",
+      "sample": "Updated 3 sites."
+    },
+    {
+      "id": "w25____",
+      "pattern": "^Bring rules, skills, MCP servers, and recent local chats from other coding apps into (.+?)\\.$",
+      "template": "Diğer kodlama uygulamalarındaki kuralları, becerileri, MCP sunucularını ve son yerel konuşmaları {1} içine aktarın.",
+      "sample": "Bring rules, skills, MCP servers, and recent local chats from other coding apps into X."
+    },
+    {
+      "id": "w26____",
+      "pattern": "^Unpair ([^a-z\\s].*?|\\S+?) \\((.+?)\\)$",
+      "template": "{1} ({2}) eşleşmesini kaldır",
+      "sample": "Unpair X (X)"
+    },
+    {
+      "id": "w27___",
+      "pattern": "^Configure remote control, network secrets, environment variables, and runtime settings for your local and (.+?) environments\\.$",
+      "template": "Yerel ve {1} ortamlarınız için uzak denetimi, ağ gizli anahtarlarını, ortam değişkenlerini ve çalışma zamanı ayarlarını yapılandırın.",
+      "sample": "Configure remote control, network secrets, environment variables, and runtime settings for your local and X environments."
+    },
+    {
+      "id": "w28___",
+      "pattern": "^Remote active \\((\\d[\\d,.]*)\\)$",
+      "template": "Uzak etkin ({1})",
+      "sample": "Remote active (3)"
+    },
+    {
+      "id": "w29___",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie\\.$",
+      "template": "{1} çerez içe aktarıldı.",
+      "sample": "Imported 3 cookie."
+    },
+    {
+      "id": "w30___",
+      "pattern": "^Imported (\\d[\\d,.]*) cookies\\.$",
+      "template": "{1} çerez içe aktarıldı.",
+      "sample": "Imported 3 cookies."
+    },
+    {
+      "id": "w41___",
+      "pattern": "^Using computer · Thinking \\((\\d[\\d,.]*)s\\)…$",
+      "template": "Bilgisayar kullanılıyor · Düşünme ({1} sn.)…",
+      "sample": "Using computer · Thinking (3s)…"
+    },
+    {
+      "id": "w31___",
+      "pattern": "^Using computer · ([^a-z\\s].*?|\\S+?)$",
+      "template": "Bilgisayar kullanılıyor · {1}",
+      "sample": "Using computer · X"
+    },
+    {
+      "id": "w32___",
+      "pattern": "^Resume environment to load ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} öğesini yüklemek için ortamı sürdür",
+      "sample": "Resume environment to load X"
+    },
+    {
+      "id": "w33___",
+      "pattern": "^Updated (\\d[\\d,.]*) site; couldn't import ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "{1} site güncellendi; {2} içe aktarılamadı.",
+      "sample": "Updated 3 site; couldn't import X."
+    },
+    {
+      "id": "w34___",
+      "pattern": "^Updated (\\d[\\d,.]*) sites; couldn't import (.+?)\\.$",
+      "template": "{1} site güncellendi; {2} içe aktarılamadı.",
+      "sample": "Updated 3 sites; couldn't import X."
+    },
+    {
+      "id": "w35___",
+      "pattern": "^Your network blocked voice dictation\\. Ask your admin to allow HTTP/2 to (.+?)\\.$",
+      "template": "Ağınız sesli dikteyi engelledi. Yöneticinizden {1} için HTTP/2'ye izin vermesini isteyin.",
+      "sample": "Your network blocked voice dictation. Ask your admin to allow HTTP/2 to X."
+    },
+    {
+      "id": "w36___",
+      "pattern": "^([^a-z\\s].*?|\\S+?), live$",
+      "template": "{1}, canlı",
+      "sample": "X, live"
+    },
+    {
+      "id": "w38___",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie for 1 site; couldn't import (.+?)\\.$",
+      "template": "1 site için {1} çerez içe aktarıldı; {2} içe aktarılamadı.",
+      "sample": "Imported 3 cookie for 1 site; couldn't import X."
+    },
+    {
+      "id": "w39___",
+      "pattern": "^(\\d[\\d,.]*) app$",
+      "template": "{1} uygulama",
+      "sample": "3 app"
+    },
+    {
+      "id": "w40___",
+      "pattern": "^(\\d[\\d,.]*) apps$",
+      "template": "{1} uygulama",
+      "sample": "3 apps"
+    },
+    {
+      "id": "w42___",
+      "pattern": "^Automatically create new (.+?) and (.+?) workspaces when the conversation starts$",
+      "template": "Konuşma başladığında otomatik olarak yeni {1} ve {2} çalışma alanları oluştur",
+      "sample": "Automatically create new X and X workspaces when the conversation starts"
+    },
+    {
+      "id": "w43___",
+      "pattern": "^Allow for (\\d[\\d,.]*) hour$",
+      "template": "{1} saat boyunca izin ver",
+      "sample": "Allow for 3 hour"
+    },
+    {
+      "id": "w44___",
+      "pattern": "^Allow for (\\d[\\d,.]*) hours$",
+      "template": "{1} saat boyunca izin ver",
+      "sample": "Allow for 3 hours"
+    },
+    {
+      "id": "w45___",
+      "pattern": "^Automatically create new (.+?) and (.+?) workspaces when the conversation starts, and reuse (.+?)$",
+      "template": "Konuşma başladığında otomatik olarak yeni {1} ve {2} çalışma alanları oluştur ve {3} öğesini yeniden kullan",
+      "sample": "Automatically create new X and X workspaces when the conversation starts, and reuse X"
+    },
+    {
+      "id": "w46___",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie from Chrome\\.$",
+      "template": "Chrome'dan {1} çerez içe aktarıldı.",
+      "sample": "Imported 3 cookie from Chrome."
+    },
+    {
+      "id": "w47___",
+      "pattern": "^Imported (\\d[\\d,.]*) cookies from Chrome\\.$",
+      "template": "Chrome'dan {1} çerez içe aktarıldı.",
+      "sample": "Imported 3 cookies from Chrome."
+    },
+    {
+      "id": "w48___",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie for (.+?) from Chrome\\. No cookies found for (.+?) in Chrome\\.$",
+      "template": "Chrome'dan {2} için {1} çerez içe aktarıldı. Chrome'da {3} için çerez bulunamadı.",
+      "sample": "Imported 3 cookie for X from Chrome. No cookies found for X in Chrome."
+    },
+    {
+      "id": "w49___",
+      "pattern": "^Unable to load image: (.+?)$",
+      "template": "Resim yüklenemedi: {1}",
+      "sample": "Unable to load image: X"
+    },
+    {
+      "id": "w50___",
+      "pattern": "^Updated (\\d[\\d,.]*) site\\. No cookies found for (.+?) in Chrome\\.$",
+      "template": "{1} site güncellendi. Chrome'da {2} için çerez bulunamadı.",
+      "sample": "Updated 3 site. No cookies found for X in Chrome."
+    },
+    {
+      "id": "w51___",
+      "pattern": "^Updated (\\d[\\d,.]*) sites\\. No cookies found for (.+?) in Chrome\\.$",
+      "template": "{1} site güncellendi. Chrome'da {2} için çerez bulunamadı.",
+      "sample": "Updated 3 sites. No cookies found for X in Chrome."
+    },
+    {
+      "id": "w52___",
+      "pattern": "^Include ([^a-z\\s].*?|\\S+?) in bundle$",
+      "template": "{1} öğesini pakete dahil et",
+      "sample": "Include X in bundle"
+    },
+    {
+      "id": "w53___",
+      "pattern": "^Always allow '(.+?)'$",
+      "template": "'{1}' için her zaman izin ver",
+      "sample": "Always allow 'X'"
+    },
+    {
       "id": "s11",
       "pattern": "^Clear(\\s*[^A-Za-z\\s].*?)$",
       "template": "Temizle{1}",
@@ -6654,7 +6966,11 @@
     "{0} · You're in control": "{0} · Kontrol sizde",
     "{0} · Working": "{0} · Çalışıyor",
     "Could not load {0} ({1}).": "{0} ({1}) yüklenemedi.",
-    "The window stopped unexpectedly ({0}).": "Pencere beklenmedik şekilde durdu ({0})."
+    "The window stopped unexpectedly ({0}).": "Pencere beklenmedik şekilde durdu ({0}).",
+    "Block": "Engelle",
+    "Clipboard access": "Pano erişimi",
+    "{0} wants to read your clipboard.": "{0}, panonuzu okumak istiyor.",
+    "Only allow clipboard access if you expect this site to paste text or data.": "Yalnızca bu sitenin metin veya veri yapıştırmasını bekliyorsanız pano erişimine izin verin."
   },
   "text": {
     "Run": "Çalıştır",
@@ -11967,6 +12283,107 @@
     "About thinking effort": "Düşünme çabası hakkında",
     "Runs a command, always on.": "Bir komut çalıştırır, her zaman açık.",
     "Could not load earlier posts": "Daha önceki gönderiler yüklenemedi",
-    "Stuck: no recent progress": "Takıldı: son zamanlarda ilerleme yok"
+    "Stuck: no recent progress": "Takıldı: son zamanlarda ilerleme yok",
+    "Create workspace": "Çalışma alanı oluştur",
+    "Create a workspace to set the agent and environment for its conversations.": "Konuşmaları için ajanı ve ortamı ayarlamak üzere bir çalışma alanı oluşturun.",
+    "Browser tools aren't available in this conversation.": "Tarayıcı araçları bu konuşmada kullanılamıyor.",
+    "Browser tools are disabled in this conversation.": "Tarayıcı araçları bu konuşmada devre dışı.",
+    "Terms and Privacy: <> and <>.": "Şartlar ve Gizlilik: <> ve <>.",
+    "Permission denied for sandbox port": "Korumalı alan bağlantı noktası için izin reddedildi",
+    "Safari Web App": "Safari Web Uygulaması",
+    "Safari Technology Preview Web App": "Safari Technology Preview Web Uygulaması",
+    "Orion Web App": "Orion Web Uygulaması",
+    "Chromium Web App": "Chromium Web Uygulaması",
+    "Antigravity can synthesize scientific literature, build interactive visualizations, and run workflows across biology, chemistry, and more.": "Antigravity bilimsel literatürü sentezleyebilir, etkileşimli görselleştirmeler oluşturabilir ve biyoloji, kimya ile daha birçok alanda iş akışları çalıştırabilir.",
+    "Query research databases for recent papers on a topic": "Bir konu hakkındaki güncel makaleler için araştırma veritabanlarını sorgula",
+    "Explore the proteins behind our 24-hour body clock.": "24 saatlik vücut saatimizin arkasındaki proteinleri keşfedin.",
+    "Predict the functional impact of a genomic variant": "Bir genomik varyantın işlevsel etkisini tahmin et",
+    "Explore the synthesis of aspirin.": "Aspirinin sentezini keşfedin.",
+    "This host cannot create a workspace there.": "Bu ana bilgisayar orada bir çalışma alanı oluşturamaz.",
+    "Checking Remote Control…": "Uzak Kontrol denetleniyor…",
+    "Control what the agent can access and run without asking for approval.": "Ajanın onay istemeden nelere erişebileceğini ve neleri çalıştırabileceğini denetleyin.",
+    "In": "Konum",
+    "Remote Control is still starting up. Try again in a moment.": "Uzak Kontrol hâlâ başlatılıyor. Birazdan tekrar deneyin.",
+    "Couldn't start signing in. Try again.": "Oturum açma başlatılamadı. Tekrar deneyin.",
+    "Resume it to browse this folder.": "Bu klasöre göz atmak için devam ettirin.",
+    "Open automation": "Otomasyonu aç",
+    "Stop current turn and send now": "Geçerli turu durdur ve şimdi gönder",
+    "This chat's environment is paused. Click to resume and load media.": "Bu sohbetin ortamı duraklatıldı. Devam etmek ve medyayı yüklemek için tıklayın.",
+    "Access denied: couldn't load your conversations. Check that your account has an active Gemini Enterprise license for this project, or contact your organization administrator.": "Erişim reddedildi: konuşmalarınız yüklenemedi. Hesabınızın bu proje için etkin bir Gemini Enterprise lisansına sahip olduğunu kontrol edin veya kuruluş yöneticinize başvurun.",
+    "One-time Remote Control pairing link": "Tek kullanımlık Uzak Kontrol eşleştirme bağlantısı",
+    "Resume it to load this PDF.": "Bu PDF'yi yüklemek için devam ettirin.",
+    "Your browser blocked the sign-in page. Select Sign in on the bundle's page to try again.": "Tarayıcınız oturum açma sayfasını engelledi. Tekrar denemek için paketin sayfasında Oturum aç seçeneğini belirleyin.",
+    "Resuming…": "Devam ettiriliyor…",
+    "Creating worktree": "Çalışma ağacı oluşturuluyor",
+    "Resume environment to load media": "Medyayı yüklemek için ortamı devam ettir",
+    "Using computer · Thinking…": "Bilgisayar kullanılıyor · Düşünme…",
+    "Unverified signature (may be unsigned or ad-hoc)": "Doğrulanmamış imza (imzasız veya ad-hoc olabilir)",
+    "Resuming this chat's environment to load media.": "Medyayı yüklemek için bu sohbetin ortamı devam ettiriliyor.",
+    "This plugin view runs inside a conversation. Start a new conversation, then open it again.": "Bu eklenti görünümü bir konuşma içinde çalışır. Yeni bir konuşma başlatın, ardından tekrar açın.",
+    "This chat's environment is paused. Close this preview and click a tile to resume.": "Bu sohbetin ortamı duraklatıldı. Devam etmek için bu önizlemeyi kapatın ve bir kutucuğa tıklayın.",
+    "Unpair this device? It will be disconnected and will need to pair again to connect.": "Bu cihazın eşleştirmesi kaldırılsın mı? Bağlantısı kesilecek ve bağlanmak için yeniden eşleştirilmesi gerekecektir.",
+    "Settings → Permissions": "Ayarlar → İzinler",
+    "Disabled until you review and enable this plugin.": "Bu eklentiyi inceleyip etkinleştirene kadar devre dışı.",
+    "Couldn't unpair the device. Try again, or turn off Remote Control in Settings.": "Cihazın eşleştirmesi kaldırılamadı. Tekrar deneyin veya Ayarlar'dan Uzaktan Kontrol'ü kapatın.",
+    "Open Plugins": "Eklentileri Aç",
+    "Remote devices connected": "Uzak cihazlar bağlı",
+    "Keyboard Shortcuts": "Klavye Kısayolları",
+    "Review hooks before enabling": "Etkinleştirmeden önce kancaları incele",
+    "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as Permissions). Browser subagent requires Google Chrome.": "Ajanın tarayıcıda ziyaret edebileceği veya doğrudan okuyabileceği web sitelerine izin verin, sorun veya bunları engelleyin (İzinler ile aynı liste). Tarayıcı alt ajanı için Google Chrome gerekir.",
+    "Voice dictation is busy right now. Try again in a few minutes.": "Sesle dikte şu anda meşgul. Birkaç dakika sonra tekrar deneyin.",
+    "Control": "Kontrol",
+    "Pair a new device": "Yeni cihaz eşleştir",
+    "Couldn't generate a new pairing code. Try again.": "Yeni eşleştirme kodu oluşturulamadı. Tekrar deneyin.",
+    "Configure your interface layout, chat input, application behavior, and workspace defaults.": "Arayüz düzeninizi, sohbet girişinizi, uygulama davranışınızı ve çalışma alanı varsayılanlarınızı yapılandırın.",
+    "Using browser and computer": "Tarayıcı ve bilgisayar kullanımı",
+    "Your organization's AI spending limit was reached. Ask your admin to raise it.": "Kuruluşunuzun yapay zeka harcama sınırına ulaşıldı. Yöneticinizden bu sınırı yükseltmesini isteyin.",
+    "Single-use for one device; using either the code or QR link expires both. Requests without a valid code or link are automatically denied.": "Tek bir cihaz için tek kullanımlıktır; kod veya QR bağlantısından birinin kullanılması her ikisinin de süresini doldurur. Geçerli bir kod veya bağlantı içermeyen istekler otomatik olarak reddedilir.",
+    "Resume to load": "Yüklemek için sürdür",
+    "Remote device connected": "Uzak cihaz bağlı",
+    "Scan the QR code or enter the one-time code on your other device to pair automatically.": "Otomatik olarak eşleştirmek için diğer cihazınızda QR kodunu tarayın veya tek kullanımlık kodu girin.",
+    "Failed to cancel task": "Görev iptal edilemedi",
+    "Resume it to load this recording.": "Bu kaydı yüklemek için sürdürün.",
+    "Device unpaired.": "Cihaz eşleştirmesi kaldırıldı.",
+    "Configure voice mode and speech dictation preferences.": "Ses modu ve sesle dikte tercihlerini yapılandırın.",
+    "Permissions & domains": "İzinler ve alan adları",
+    "Unpair": "Eşleştirmeyi kaldır",
+    "Marketplace installs aren't available remotely. Open this chat on the paired computer to add this plugin.": "Marketplace yüklemeleri uzaktan kullanılamaz. Bu eklentiyi eklemek için bu sohbeti eşleştirilmiş bilgisayarda açın.",
+    "Pairing code expired": "Eşleştirme kodunun süresi doldu",
+    "Resume it to load this artifact.": "Bu yapıtı yüklemek için sürdürün.",
+    "Back to Permissions": "İzinler'e dön",
+    "Voice dictation isn't available for this account. If your organization manages your account, ask your admin to check your license.": "Sesle dikte bu hesap için kullanılamıyor. Hesabınızı kuruluşunuz yönetiyorsa yöneticinizden lisansınızı kontrol etmesini isteyin.",
+    "Resume it to load this image.": "Bu görseli yüklemek için sürdürün.",
+    "This chat's environment is paused. Click to resume and load this image.": "Bu sohbetin ortamı duraklatıldı. Sürdürmek ve bu görseli yüklemek için tıklayın.",
+    "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as Permissions). Browser subagent runs in the built-in browser, so no separate browser install is needed.": "Ajanın tarayıcıda ziyaret edebileceği veya doğrudan okuyabileceği web sitelerine izin verin, sorun veya bunları engelleyin (İzinler ile aynı liste). Tarayıcı alt ajanı yerleşik tarayıcıda çalışır, bu nedenle ayrı bir tarayıcı yüklemenize gerek yoktur.",
+    "Start a conversation to open this view": "Bu görünümü açmak için bir konuşma başlatın",
+    "Billing for voice dictation needs attention. Ask your admin to check your organization's billing settings.": "Sesle dikte faturalandırması kontrol edilmelidir. Yöneticinizden kuruluşunuzun faturalandırma ayarlarını kontrol etmesini isteyin.",
+    "readDir is not supported by the file system provider": "readDir dosya sistemi sağlayıcısı tarafından desteklenmiyor",
+    "Resume it to load this media.": "Bu medyayı yüklemek için sürdürün.",
+    "Stop & send": "Durdur ve gönder",
+    "One list for all websites the agent can visit or read. Accessible from both Permissions and Browser.": "Ajanın ziyaret edebileceği veya okuyabileceği tüm web siteleri için tek bir liste. Hem İzinler'den hem de Tarayıcı'dan erişilebilir.",
+    "Resume it to load this audio file.": "Bu ses dosyasını yüklemek için sürdürün.",
+    "Generate a one-time pairing code or QR link to connect another device.": "Başka bir cihaz bağlamak için tek kullanımlık eşleştirme kodu veya QR bağlantısı oluşturun.",
+    "Accept suggestion (Tab)": "Öneriyi kabul et (Tab)",
+    "The voice dictation quota for this account is used up. Try again later.": "Bu hesabın sesle dikte kotası doldu. Daha sonra tekrar deneyin.",
+    "Input": "Girdi",
+    "Resume it to browse workspace files.": "Çalışma alanı dosyalarına göz atmak için sürdürün.",
+    "The list of remote devices is not available right now. Devices may still be connected.": "Uzak cihazların listesi şu anda kullanılamıyor. Cihazlar hâlâ bağlı olabilir.",
+    "Needs review": "İnceleme gerekiyor",
+    "One-time link — don't share in chat": "Tek kullanımlık bağlantı — sohbette paylaşmayın",
+    "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as Permissions). Browser subagent requires <>.": "Ajanın tarayıcıda ziyaret edebileceği veya doğrudan okuyabileceği web sitelerine izin verin, sorun veya bunları engelleyin (İzinler ile aynı liste). Tarayıcı alt ajanı için <> gerekir.",
+    "Preferences": "Tercihler",
+    "Path unavailable": "Yol kullanılamıyor",
+    "This plugin may be uninstalled, disabled, or unavailable in your current conversation.": "Bu eklenti kaldırılmış, devre dışı bırakılmış veya geçerli konuşmanızda kullanılamıyor olabilir.",
+    "Previous 10-digit code was replaced. Earlier unused QR links stay valid until they expire.": "Önceki 10 haneli kod değiştirildi. Daha önceki kullanılmamış QR bağlantıları süreleri dolana kadar geçerli kalır.",
+    "Resuming environment to load media": "Medyayı yüklemek için ortam sürdürülüyor",
+    "10-digit pairing code": "10 haneli eşleştirme kodu",
+    "Preparing pairing code…": "Eşleştirme kodu hazırlanıyor…",
+    "New code": "Yeni kod",
+    "Generate new code": "Yeni kod oluştur",
+    "Click to resume": "Sürdürmek için tıklayın",
+    "Unpairing…": "Eşleştirme kaldırılıyor…",
+    "Plugin view unavailable": "Eklenti görünümü kullanılamıyor",
+    "Couldn't prepare a pairing code. Try again.": "Eşleştirme kodu hazırlanamadı. Tekrar deneyin.",
+    "Your network blocked voice dictation. Ask your admin to allow HTTP/2 to the voice dictation service and exempt it from TLS inspection.": "Ağınız sesle dikteyi engelledi. Yöneticinizden sesle dikte hizmeti için HTTP/2'ye izin vermesini ve bu hizmeti TLS incelemesinden muaf tutmasını isteyin."
   }
 }

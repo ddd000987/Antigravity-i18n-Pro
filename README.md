@@ -7,7 +7,7 @@ English | [繁體中文](./README.zh-TW.md)
 > <details>
 > <summary>Differences from the original</summary>
 >
-> - **Taiwan Traditional Chinese (`zh-TW`)** pack written with Taiwan terminology, and the default language: 5,311 strings, 998 dynamic rules and 25 value maps, made for Antigravity 2.41.1.
+> - **Taiwan Traditional Chinese (`zh-TW`)** pack written with Taiwan terminology, and the default language: 5,412 strings, 1,050 dynamic rules and 25 value maps, made for Antigravity 2.42.0.
 > - The original `zh-Hant` pack (Traditional characters with mainland wording) is removed; `zh-Hant`, `zh-HK` and `zh-MO` resolve to `zh-TW`.
 > - **Sentence layer** in the translation engine: sentences React splits across text pieces and inline elements (links, code, keys) are joined with `<>` markers and translated as a whole, with `scope: "sentence"` rules for the dynamic ones. Results are cached.
 > - **Antigravity 2.33+ support**: a new anchor for Chromium's `--lang` switch, which the original could no longer place.

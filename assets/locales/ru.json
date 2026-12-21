@@ -155,7 +155,11 @@
     "{0} · You're in control": "{0} · Управление у вас",
     "{0} · Working": "{0} · Выполняется",
     "Could not load {0} ({1}).": "Не удалось загрузить {0} ({1}).",
-    "The window stopped unexpectedly ({0}).": "Работа окна неожиданно прекращена ({0})."
+    "The window stopped unexpectedly ({0}).": "Работа окна неожиданно прекращена ({0}).",
+    "Block": "Блокировать",
+    "Clipboard access": "Доступ к буферу обмена",
+    "{0} wants to read your clipboard.": "{0} запрашивает доступ к чтению буфера обмена.",
+    "Only allow clipboard access if you expect this site to paste text or data.": "Разрешайте доступ к буферу обмена, только если ожидаете, что этот сайт будет вставлять текст или данные."
   },
   "text": {
     "Run": "Запустить",
@@ -5468,7 +5472,108 @@
     "About thinking effort": "Об уровне размышлений",
     "Runs a command, always on.": "Выполняет команду, всегда включено.",
     "Could not load earlier posts": "Не удалось загрузить более ранние публикации",
-    "Stuck: no recent progress": "Зависание: нет недавнего прогресса"
+    "Stuck: no recent progress": "Зависание: нет недавнего прогресса",
+    "Create workspace": "Создать рабочую область",
+    "Create a workspace to set the agent and environment for its conversations.": "Создайте рабочую область, чтобы задать агента и среду для её диалогов.",
+    "Browser tools aren't available in this conversation.": "Инструменты браузера недоступны в этом диалоге.",
+    "Browser tools are disabled in this conversation.": "Инструменты браузера отключены в этом диалоге.",
+    "Terms and Privacy: <> and <>.": "Условия и конфиденциальность: <> и <>.",
+    "Permission denied for sandbox port": "Отказано в разрешении для порта песочницы",
+    "Safari Web App": "Веб-приложение Safari",
+    "Safari Technology Preview Web App": "Веб-приложение Safari Technology Preview",
+    "Orion Web App": "Веб-приложение Orion",
+    "Chromium Web App": "Веб-приложение Chromium",
+    "Antigravity can synthesize scientific literature, build interactive visualizations, and run workflows across biology, chemistry, and more.": "Antigravity может обобщать научную литературу, создавать интерактивные визуализации и запускать рабочие процессы в области биологии, химии и других наук.",
+    "Query research databases for recent papers on a topic": "Поиск недавних статей по теме в исследовательских базах данных",
+    "Explore the proteins behind our 24-hour body clock.": "Изучите белки, управляющие нашими 24-часовыми биологическими часами.",
+    "Predict the functional impact of a genomic variant": "Спрогнозировать функциональное влияние геномного варианта",
+    "Explore the synthesis of aspirin.": "Изучите синтез аспирина.",
+    "This host cannot create a workspace there.": "Этот хост не может создать там рабочую область.",
+    "Checking Remote Control…": "Проверка удалённого управления…",
+    "Control what the agent can access and run without asking for approval.": "Управляйте тем, к чему агент может получать доступ и что может запускать без запроса одобрения.",
+    "In": "В",
+    "Remote Control is still starting up. Try again in a moment.": "Удалённое управление всё ещё запускается. Повторите попытку через мгновение.",
+    "Couldn't start signing in. Try again.": "Не удалось начать вход. Повторите попытку.",
+    "Resume it to browse this folder.": "Возобновите его, чтобы просмотреть эту папку.",
+    "Open automation": "Открыть автоматизацию",
+    "Stop current turn and send now": "Остановить текущий ход и отправить сейчас",
+    "This chat's environment is paused. Click to resume and load media.": "Среда этого чата приостановлена. Нажмите, чтобы возобновить и загрузить медиафайлы.",
+    "Access denied: couldn't load your conversations. Check that your account has an active Gemini Enterprise license for this project, or contact your organization administrator.": "Доступ запрещён: не удалось загрузить ваши диалоги. Убедитесь, что у вашей учётной записи есть активная лицензия Gemini Enterprise для этого проекта, или обратитесь к администратору организации.",
+    "One-time Remote Control pairing link": "Одноразовая ссылка для сопряжения удалённого управления",
+    "Resume it to load this PDF.": "Возобновите его, чтобы загрузить этот PDF.",
+    "Your browser blocked the sign-in page. Select Sign in on the bundle's page to try again.": "Ваш браузер заблокировал страницу входа. Выберите «Войти» на странице пакета, чтобы повторить попытку.",
+    "Resuming…": "Возобновление…",
+    "Creating worktree": "Создание рабочего дерева",
+    "Resume environment to load media": "Возобновите среду для загрузки медиафайлов",
+    "Using computer · Thinking…": "Использование компьютера · Размышляет…",
+    "Unverified signature (may be unsigned or ad-hoc)": "Непроверенная подпись (может быть неподписанной или ad-hoc)",
+    "Resuming this chat's environment to load media.": "Возобновление среды этого чата для загрузки медиафайлов.",
+    "This plugin view runs inside a conversation. Start a new conversation, then open it again.": "Это представление плагина работает внутри диалога. Начните новый диалог, а затем откройте его снова.",
+    "This chat's environment is paused. Close this preview and click a tile to resume.": "Среда этого чата приостановлена. Закройте этот предварительный просмотр и нажмите на плитку, чтобы возобновить.",
+    "Unpair this device? It will be disconnected and will need to pair again to connect.": "Отменить сопряжение с этим устройством? Оно будет отключено, и для подключения потребуется повторное сопряжение.",
+    "Settings → Permissions": "Настройки → Разрешения",
+    "Disabled until you review and enable this plugin.": "Отключено, пока вы не проверите и не включите этот плагин.",
+    "Couldn't unpair the device. Try again, or turn off Remote Control in Settings.": "Не удалось отвязать устройство. Повторите попытку или отключите удалённое управление в настройках.",
+    "Open Plugins": "Открыть плагины",
+    "Remote devices connected": "Удалённые устройства подключены",
+    "Keyboard Shortcuts": "Сочетания клавиш",
+    "Review hooks before enabling": "Проверять хуки перед включением",
+    "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as Permissions). Browser subagent requires Google Chrome.": "Разрешайте, запрашивайте подтверждение или блокируйте веб-сайты, которые агент может посещать в браузере или читать напрямую (тот же список, что и в разделе «Разрешения»). Для субагента браузера требуется Google Chrome.",
+    "Voice dictation is busy right now. Try again in a few minutes.": "Голосовой ввод сейчас перегружен. Повторите попытку через несколько минут.",
+    "Control": "Управление",
+    "Pair a new device": "Привязать новое устройство",
+    "Couldn't generate a new pairing code. Try again.": "Не удалось создать новый код привязки. Повторите попытку.",
+    "Configure your interface layout, chat input, application behavior, and workspace defaults.": "Настройте макет интерфейса, ввод в чате, поведение приложения и параметры рабочей области по умолчанию.",
+    "Using browser and computer": "Использование браузера и компьютера",
+    "Your organization's AI spending limit was reached. Ask your admin to raise it.": "Достигнут лимит расходов на ИИ в вашей организации. Попросите администратора увеличить его.",
+    "Single-use for one device; using either the code or QR link expires both. Requests without a valid code or link are automatically denied.": "Одноразовый доступ для одного устройства; использование кода или QR-ссылки аннулирует оба варианта. Запросы без действительного кода или ссылки автоматически отклоняются.",
+    "Resume to load": "Возобновить для загрузки",
+    "Remote device connected": "Удалённое устройство подключено",
+    "Scan the QR code or enter the one-time code on your other device to pair automatically.": "Отсканируйте QR-код или введите одноразовый код на другом устройстве для автоматической привязки.",
+    "Failed to cancel task": "Не удалось отменить задачу",
+    "Resume it to load this recording.": "Возобновите, чтобы загрузить эту запись.",
+    "Device unpaired.": "Устройство отвязано.",
+    "Configure voice mode and speech dictation preferences.": "Настройте параметры голосового режима и голосового ввода.",
+    "Permissions & domains": "Разрешения и домены",
+    "Unpair": "Отвязать",
+    "Marketplace installs aren't available remotely. Open this chat on the paired computer to add this plugin.": "Установка из маркетплейса недоступна удалённо. Откройте этот чат на привязанном компьютере, чтобы добавить этот плагин.",
+    "Pairing code expired": "Срок действия кода привязки истёк",
+    "Resume it to load this artifact.": "Возобновите, чтобы загрузить этот артефакт.",
+    "Back to Permissions": "Назад к разрешениям",
+    "Voice dictation isn't available for this account. If your organization manages your account, ask your admin to check your license.": "Голосовой ввод недоступен для этой учётной записи. Если вашей учётной записью управляет организация, попросите администратора проверить вашу лицензию.",
+    "Resume it to load this image.": "Возобновите, чтобы загрузить это изображение.",
+    "This chat's environment is paused. Click to resume and load this image.": "Среда этого чата приостановлена. Нажмите, чтобы возобновить и загрузить это изображение.",
+    "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as Permissions). Browser subagent runs in the built-in browser, so no separate browser install is needed.": "Разрешайте, запрашивайте подтверждение или блокируйте веб-сайты, которые агент может посещать в браузере или читать напрямую (тот же список, что и в разделе «Разрешения»). Субагент браузера работает во встроенном браузере, поэтому устанавливать отдельный браузер не требуется.",
+    "Start a conversation to open this view": "Начните диалог, чтобы открыть это представление",
+    "Billing for voice dictation needs attention. Ask your admin to check your organization's billing settings.": "С оплатой голосового ввода возникла проблема. Попросите администратора проверить настройки оплаты в вашей организации.",
+    "readDir is not supported by the file system provider": "readDir не поддерживается поставщиком файловой системы",
+    "Resume it to load this media.": "Возобновите, чтобы загрузить этот медиафайл.",
+    "Stop & send": "Остановить и отправить",
+    "One list for all websites the agent can visit or read. Accessible from both Permissions and Browser.": "Единый список всех веб-сайтов, которые агент может посещать или читать. Доступен как в разделе «Разрешения», так и в разделе «Браузер».",
+    "Resume it to load this audio file.": "Возобновите, чтобы загрузить этот аудиофайл.",
+    "Generate a one-time pairing code or QR link to connect another device.": "Создайте одноразовый код привязки или QR-ссылку для подключения другого устройства.",
+    "Accept suggestion (Tab)": "Принять предложение (Tab)",
+    "The voice dictation quota for this account is used up. Try again later.": "Квота голосового ввода для этой учётной записи исчерпана. Повторите попытку позже.",
+    "Input": "Ввод",
+    "Resume it to browse workspace files.": "Возобновите её, чтобы просмотреть файлы рабочей области.",
+    "The list of remote devices is not available right now. Devices may still be connected.": "Список удалённых устройств сейчас недоступен. Устройства всё ещё могут быть подключены.",
+    "Needs review": "Требуется проверка",
+    "One-time link — don't share in chat": "Одноразовая ссылка — не отправляйте её в чат",
+    "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as Permissions). Browser subagent requires <>.": "Разрешайте, запрашивайте подтверждение или блокируйте сайты, которые агент может посещать в браузере или читать напрямую (тот же список, что и в «Разрешениях»). Для работы субагента браузера требуется <>.",
+    "Preferences": "Настройки",
+    "Path unavailable": "Путь недоступен",
+    "This plugin may be uninstalled, disabled, or unavailable in your current conversation.": "Этот плагин может быть удалён, отключён или недоступен в текущем диалоге.",
+    "Previous 10-digit code was replaced. Earlier unused QR links stay valid until they expire.": "Предыдущий 10-значный код был заменён. Более ранние неиспользованные QR-ссылки остаются действительными до истечения срока действия.",
+    "Resuming environment to load media": "Возобновление среды для загрузки медиафайлов",
+    "10-digit pairing code": "10-значный код сопряжения",
+    "Preparing pairing code…": "Подготовка кода сопряжения…",
+    "New code": "Новый код",
+    "Generate new code": "Создать новый код",
+    "Click to resume": "Нажмите, чтобы возобновить",
+    "Unpairing…": "Отмена сопряжения…",
+    "Plugin view unavailable": "Представление плагина недоступно",
+    "Couldn't prepare a pairing code. Try again.": "Не удалось подготовить код сопряжения. Повторите попытку.",
+    "Your network blocked voice dictation. Ask your admin to allow HTTP/2 to the voice dictation service and exempt it from TLS inspection.": "Ваша сеть заблокировала голосовой ввод. Попросите администратора разрешить HTTP/2 для службы голосового ввода и исключить её из проверки TLS."
   },
   "patterns": [
     {
@@ -11786,6 +11891,368 @@
       "pattern": "^Exported ([^a-z\\s].*?|\\S+?) \\((.+?)\\)$",
       "template": "Экспортировано: {1} ({2})",
       "sample": "Exported X (X)"
+    },
+    {
+      "id": "w1_______",
+      "pattern": "^Using computer · ([^a-z\\s].*?|\\S+?) · ([^a-z\\s].*?|\\S+?) \\((\\d[\\d,.]*)s\\)$",
+      "template": "Использование компьютера · {1} · {2} ({3} с)",
+      "sample": "Using computer · X · X (3s)"
+    },
+    {
+      "id": "w3______",
+      "pattern": "^Expires in ([^a-z\\s].*?|\\S+?)$",
+      "template": "Истекает через {1}",
+      "sample": "Expires in X"
+    },
+    {
+      "id": "w4_____",
+      "pattern": "^Using computer \\((\\d[\\d,.]*)s\\)$",
+      "template": "Использование компьютера ({1} с)",
+      "sample": "Using computer (3s)"
+    },
+    {
+      "id": "w5_______",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie from Chrome ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "Импортирован {1} файл cookie из Chrome {2}.",
+      "sample": "Imported 3 cookie from Chrome X."
+    },
+    {
+      "id": "w6_______",
+      "pattern": "^Imported (\\d[\\d,.]*) cookies from Chrome (.+?)\\.$",
+      "templates": {
+        "one": "Импортирован {1} файл cookie из Chrome {2}.",
+        "few": "Импортировано {1} файла cookie из Chrome {2}.",
+        "many": "Импортировано {1} файлов cookie из Chrome {2}.",
+        "other": "Импортировано {1} файлов cookie из Chrome {2}."
+      },
+      "sample": "Imported 3 cookies from Chrome X."
+    },
+    {
+      "id": "w7_______",
+      "pattern": "^(\\d[\\d,.]*) cookie$",
+      "template": "{1} файл cookie",
+      "sample": "3 cookie"
+    },
+    {
+      "id": "w8______",
+      "pattern": "^(\\d[\\d,.]*) cookies$",
+      "templates": {
+        "one": "{1} файл cookie",
+        "few": "{1} файла cookie",
+        "many": "{1} файлов cookie",
+        "other": "{1} файлов cookie"
+      },
+      "sample": "3 cookies"
+    },
+    {
+      "id": "w22____",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie for (.+?) from Chrome (.+?)\\. No cookies found for (.+?) in Chrome\\.$",
+      "template": "Импортирован {1} файл cookie для {2} из Chrome {3}. Файлы cookie для {4} в Chrome не найдены.",
+      "sample": "Imported 3 cookie for X from Chrome X. No cookies found for X in Chrome."
+    },
+    {
+      "id": "w9____",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie for (.+?) from Chrome (.+?)\\.$",
+      "template": "Импортирован {1} файл cookie для {2} из Chrome {3}.",
+      "sample": "Imported 3 cookie for X from Chrome X."
+    },
+    {
+      "id": "w10_____",
+      "pattern": "^Using computer · ([^a-z\\s].*?|\\S+?) · Thinking…$",
+      "template": "Использование компьютера · {1} · Размышляет…",
+      "sample": "Using computer · X · Thinking…"
+    },
+    {
+      "id": "w11_____",
+      "pattern": "^Resuming environment to load (.+?)$",
+      "template": "Возобновление среды для загрузки {1}",
+      "sample": "Resuming environment to load X"
+    },
+    {
+      "id": "w12_____",
+      "pattern": "^Using computer · ([^a-z\\s].*?|\\S+?) \\((\\d[\\d,.]*)s\\)$",
+      "template": "Использование компьютера · {1} ({2} с)",
+      "sample": "Using computer · X (3s)"
+    },
+    {
+      "id": "w13____",
+      "pattern": "^Automatically create a new (.+?) workspace when the conversation starts, and reuse (.+?)$",
+      "template": "Автоматически создавать новую рабочую область {1} при начале диалога и повторно использовать {2}",
+      "sample": "Automatically create a new X workspace when the conversation starts, and reuse X"
+    },
+    {
+      "id": "w14____",
+      "pattern": "^Your network blocked voice dictation\\. Ask your admin to exempt (.+?) from TLS inspection\\.$",
+      "template": "Ваша сеть заблокировала голосовой ввод. Попросите администратора исключить {1} из проверки TLS.",
+      "sample": "Your network blocked voice dictation. Ask your admin to exempt X from TLS inspection."
+    },
+    {
+      "id": "w15____",
+      "pattern": "^Allow for (\\d[\\d,.]*) minute$",
+      "template": "Разрешить на {1} минуту",
+      "sample": "Allow for 3 minute"
+    },
+    {
+      "id": "w16____",
+      "pattern": "^Allow for (\\d[\\d,.]*) minutes$",
+      "templates": {
+        "one": "Разрешить на {1} минуту",
+        "few": "Разрешить на {1} минуты",
+        "many": "Разрешить на {1} минут",
+        "other": "Разрешить на {1} минут"
+      },
+      "sample": "Allow for 3 minutes"
+    },
+    {
+      "id": "w17____",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie for (.+?) from Chrome\\.$",
+      "template": "Импортирован {1} файл cookie для {2} из Chrome.",
+      "sample": "Imported 3 cookie for X from Chrome."
+    },
+    {
+      "id": "w37___",
+      "pattern": "^Using computer · ([^a-z\\s].*?|\\S+?) · Thinking \\((\\d[\\d,.]*)s\\)…$",
+      "template": "Использует компьютер · {1} · Размышляет ({2} с)…",
+      "sample": "Using computer · X · Thinking (3s)…"
+    },
+    {
+      "id": "w18_____",
+      "pattern": "^Using computer · ([^a-z\\s].*?|\\S+?) · ([^a-z\\s].*?|\\S+?)$",
+      "template": "Использует компьютер · {1} · {2}",
+      "sample": "Using computer · X · X"
+    },
+    {
+      "id": "w19____",
+      "pattern": "^Signed by ([^a-z\\s].*?|\\S+?)$",
+      "template": "Подписано: {1}",
+      "sample": "Signed by X"
+    },
+    {
+      "id": "w20____",
+      "pattern": "^Your network's proxy blocked voice dictation\\. Ask your admin to allow connections to (.+?)\\.$",
+      "template": "Прокси-сервер вашей сети заблокировал голосовой ввод. Попросите администратора разрешить подключения к {1}.",
+      "sample": "Your network's proxy blocked voice dictation. Ask your admin to allow connections to X."
+    },
+    {
+      "id": "w21___",
+      "pattern": "^Your network blocked voice dictation\\. Ask your admin to allow HTTP/2 to (.+?) and exempt it from TLS inspection\\.$",
+      "template": "Ваша сеть заблокировала голосовой ввод. Попросите администратора разрешить HTTP/2 к {1} и исключить его из проверки TLS.",
+      "sample": "Your network blocked voice dictation. Ask your admin to allow HTTP/2 to X and exempt it from TLS inspection."
+    },
+    {
+      "id": "w23___",
+      "pattern": "^Updated (\\d[\\d,.]*) site\\.$",
+      "template": "Обновлён {1} сайт.",
+      "sample": "Updated 3 site."
+    },
+    {
+      "id": "w24____",
+      "pattern": "^Updated (\\d[\\d,.]*) sites\\.$",
+      "templates": {
+        "one": "Обновлён {1} сайт.",
+        "few": "Обновлено {1} сайта.",
+        "many": "Обновлено {1} сайтов.",
+        "other": "Обновлено {1} сайтов."
+      },
+      "sample": "Updated 3 sites."
+    },
+    {
+      "id": "w25____",
+      "pattern": "^Bring rules, skills, MCP servers, and recent local chats from other coding apps into (.+?)\\.$",
+      "template": "Перенесите правила, навыки, серверы MCP и недавние локальные диалоги из других приложений для программирования в {1}.",
+      "sample": "Bring rules, skills, MCP servers, and recent local chats from other coding apps into X."
+    },
+    {
+      "id": "w26____",
+      "pattern": "^Unpair ([^a-z\\s].*?|\\S+?) \\((.+?)\\)$",
+      "template": "Отменить сопряжение с {1} ({2})",
+      "sample": "Unpair X (X)"
+    },
+    {
+      "id": "w27___",
+      "pattern": "^Configure remote control, network secrets, environment variables, and runtime settings for your local and (.+?) environments\\.$",
+      "template": "Настройте удалённое управление, сетевые секреты, переменные среды и настройки среды выполнения для ваших локальных и {1} сред.",
+      "sample": "Configure remote control, network secrets, environment variables, and runtime settings for your local and X environments."
+    },
+    {
+      "id": "w28___",
+      "pattern": "^Remote active \\((\\d[\\d,.]*)\\)$",
+      "template": "Удалённый активен ({1})",
+      "sample": "Remote active (3)"
+    },
+    {
+      "id": "w29___",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie\\.$",
+      "template": "Импортирован {1} файл cookie.",
+      "sample": "Imported 3 cookie."
+    },
+    {
+      "id": "w30___",
+      "pattern": "^Imported (\\d[\\d,.]*) cookies\\.$",
+      "templates": {
+        "one": "Импортирован {1} файл cookie.",
+        "few": "Импортировано {1} файла cookie.",
+        "many": "Импортировано {1} файлов cookie.",
+        "other": "Импортировано {1} файлов cookie."
+      },
+      "sample": "Imported 3 cookies."
+    },
+    {
+      "id": "w41___",
+      "pattern": "^Using computer · Thinking \\((\\d[\\d,.]*)s\\)…$",
+      "template": "Использует компьютер · Размышляет ({1} с)…",
+      "sample": "Using computer · Thinking (3s)…"
+    },
+    {
+      "id": "w31___",
+      "pattern": "^Using computer · ([^a-z\\s].*?|\\S+?)$",
+      "template": "Использует компьютер · {1}",
+      "sample": "Using computer · X"
+    },
+    {
+      "id": "w32___",
+      "pattern": "^Resume environment to load ([^a-z\\s].*?|\\S+?)$",
+      "template": "Возобновить среду для загрузки {1}",
+      "sample": "Resume environment to load X"
+    },
+    {
+      "id": "w33___",
+      "pattern": "^Updated (\\d[\\d,.]*) site; couldn't import ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "Обновлён {1} сайт; не удалось импортировать {2}.",
+      "sample": "Updated 3 site; couldn't import X."
+    },
+    {
+      "id": "w34___",
+      "pattern": "^Updated (\\d[\\d,.]*) sites; couldn't import (.+?)\\.$",
+      "templates": {
+        "one": "Обновлён {1} сайт; не удалось импортировать {2}.",
+        "few": "Обновлено {1} сайта; не удалось импортировать {2}.",
+        "many": "Обновлено {1} сайтов; не удалось импортировать {2}.",
+        "other": "Обновлено {1} сайтов; не удалось импортировать {2}."
+      },
+      "sample": "Updated 3 sites; couldn't import X."
+    },
+    {
+      "id": "w35___",
+      "pattern": "^Your network blocked voice dictation\\. Ask your admin to allow HTTP/2 to (.+?)\\.$",
+      "template": "Ваша сеть заблокировала голосовой ввод. Попросите администратора разрешить HTTP/2 к {1}.",
+      "sample": "Your network blocked voice dictation. Ask your admin to allow HTTP/2 to X."
+    },
+    {
+      "id": "w36___",
+      "pattern": "^([^a-z\\s].*?|\\S+?), live$",
+      "template": "{1}, в реальном времени",
+      "sample": "X, live"
+    },
+    {
+      "id": "w38___",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie for 1 site; couldn't import (.+?)\\.$",
+      "template": "Импортирован {1} файл cookie для 1 сайта; не удалось импортировать {2}.",
+      "sample": "Imported 3 cookie for 1 site; couldn't import X."
+    },
+    {
+      "id": "w39___",
+      "pattern": "^(\\d[\\d,.]*) app$",
+      "template": "{1} приложение",
+      "sample": "3 app"
+    },
+    {
+      "id": "w40___",
+      "pattern": "^(\\d[\\d,.]*) apps$",
+      "templates": {
+        "one": "{1} приложение",
+        "few": "{1} приложения",
+        "many": "{1} приложений",
+        "other": "{1} приложений"
+      },
+      "sample": "3 apps"
+    },
+    {
+      "id": "w42___",
+      "pattern": "^Automatically create new (.+?) and (.+?) workspaces when the conversation starts$",
+      "template": "Автоматически создавать новые рабочие области ({1} и {2}) при начале диалога",
+      "sample": "Automatically create new X and X workspaces when the conversation starts"
+    },
+    {
+      "id": "w43___",
+      "pattern": "^Allow for (\\d[\\d,.]*) hour$",
+      "template": "Разрешить на {1} час",
+      "sample": "Allow for 3 hour"
+    },
+    {
+      "id": "w44___",
+      "pattern": "^Allow for (\\d[\\d,.]*) hours$",
+      "templates": {
+        "one": "Разрешить на {1} час",
+        "few": "Разрешить на {1} часа",
+        "many": "Разрешить на {1} часов",
+        "other": "Разрешить на {1} часов"
+      },
+      "sample": "Allow for 3 hours"
+    },
+    {
+      "id": "w45___",
+      "pattern": "^Automatically create new (.+?) and (.+?) workspaces when the conversation starts, and reuse (.+?)$",
+      "template": "Автоматически создавать новые рабочие области ({1} и {2}) при начале диалога и повторно использовать {3}",
+      "sample": "Automatically create new X and X workspaces when the conversation starts, and reuse X"
+    },
+    {
+      "id": "w46___",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie from Chrome\\.$",
+      "template": "Импортирован {1} файл cookie из Chrome.",
+      "sample": "Imported 3 cookie from Chrome."
+    },
+    {
+      "id": "w47___",
+      "pattern": "^Imported (\\d[\\d,.]*) cookies from Chrome\\.$",
+      "templates": {
+        "one": "Импортирован {1} файл cookie из Chrome.",
+        "few": "Импортировано {1} файла cookie из Chrome.",
+        "many": "Импортировано {1} файлов cookie из Chrome.",
+        "other": "Импортировано {1} файлов cookie из Chrome."
+      },
+      "sample": "Imported 3 cookies from Chrome."
+    },
+    {
+      "id": "w48___",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie for (.+?) from Chrome\\. No cookies found for (.+?) in Chrome\\.$",
+      "template": "Импортирован {1} файл cookie для {2} из Chrome. Файлы cookie для {3} в Chrome не найдены.",
+      "sample": "Imported 3 cookie for X from Chrome. No cookies found for X in Chrome."
+    },
+    {
+      "id": "w49___",
+      "pattern": "^Unable to load image: (.+?)$",
+      "template": "Не удалось загрузить изображение: {1}",
+      "sample": "Unable to load image: X"
+    },
+    {
+      "id": "w50___",
+      "pattern": "^Updated (\\d[\\d,.]*) site\\. No cookies found for (.+?) in Chrome\\.$",
+      "template": "Обновлён {1} сайт. Файлы cookie для {2} в Chrome не найдены.",
+      "sample": "Updated 3 site. No cookies found for X in Chrome."
+    },
+    {
+      "id": "w51___",
+      "pattern": "^Updated (\\d[\\d,.]*) sites\\. No cookies found for (.+?) in Chrome\\.$",
+      "templates": {
+        "one": "Обновлён {1} сайт. Файлы cookie для {2} в Chrome не найдены.",
+        "few": "Обновлено {1} сайта. Файлы cookie для {2} в Chrome не найдены.",
+        "many": "Обновлено {1} сайтов. Файлы cookie для {2} в Chrome не найдены.",
+        "other": "Обновлено {1} сайтов. Файлы cookie для {2} в Chrome не найдены."
+      },
+      "sample": "Updated 3 sites. No cookies found for X in Chrome."
+    },
+    {
+      "id": "w52___",
+      "pattern": "^Include ([^a-z\\s].*?|\\S+?) in bundle$",
+      "template": "Включить {1} в пакет",
+      "sample": "Include X in bundle"
+    },
+    {
+      "id": "w53___",
+      "pattern": "^Always allow '(.+?)'$",
+      "template": "Всегда разрешать «{1}»",
+      "sample": "Always allow 'X'"
     },
     {
       "id": "s11",

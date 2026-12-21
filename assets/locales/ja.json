@@ -158,7 +158,11 @@
     "{0} · You're in control": "{0} · ユーザーが操作中",
     "{0} · Working": "{0} · 処理中",
     "Could not load {0} ({1}).": "{0}（{1}）を読み込めませんでした。",
-    "The window stopped unexpectedly ({0}).": "ウィンドウが予期せず停止しました（{0}）。"
+    "The window stopped unexpectedly ({0}).": "ウィンドウが予期せず停止しました（{0}）。",
+    "Block": "ブロック",
+    "Clipboard access": "クリップボードへのアクセス",
+    "{0} wants to read your clipboard.": "{0} がクリップボードの読み取りを求めています。",
+    "Only allow clipboard access if you expect this site to paste text or data.": "このサイトがテキストやデータを貼り付けると想定している場合にのみ、クリップボードへのアクセスを許可してください。"
   },
   "text": {
     "Run": "実行",
@@ -5471,7 +5475,108 @@
     "About thinking effort": "思考の深さについて",
     "Runs a command, always on.": "コマンドを実行します（常時オン）。",
     "Could not load earlier posts": "以前の投稿を読み込めませんでした",
-    "Stuck: no recent progress": "停滞中：最近の進捗がありません"
+    "Stuck: no recent progress": "停滞中：最近の進捗がありません",
+    "Create workspace": "ワークスペースを作成",
+    "Create a workspace to set the agent and environment for its conversations.": "ワークスペースを作成して、会話に使用するエージェントと環境を設定します。",
+    "Browser tools aren't available in this conversation.": "この会話ではブラウザーツールを利用できません。",
+    "Browser tools are disabled in this conversation.": "この会話ではブラウザーツールが無効になっています。",
+    "Terms and Privacy: <> and <>.": "利用規約とプライバシー：<>および<>。",
+    "Permission denied for sandbox port": "サンドボックスポートの権限が拒否されました",
+    "Safari Web App": "Safari Web アプリ",
+    "Safari Technology Preview Web App": "Safari Technology Preview Web アプリ",
+    "Orion Web App": "Orion Web アプリ",
+    "Chromium Web App": "Chromium Web アプリ",
+    "Antigravity can synthesize scientific literature, build interactive visualizations, and run workflows across biology, chemistry, and more.": "Antigravity は科学文献の統合、インタラクティブな可視化の構築、生物学や化学などの分野でのワークフローの実行ができます。",
+    "Query research databases for recent papers on a topic": "研究データベースを検索してトピックに関する最近の論文を取得する",
+    "Explore the proteins behind our 24-hour body clock.": "24時間の体内時計を支えるタンパク質を調べる。",
+    "Predict the functional impact of a genomic variant": "ゲノム変異の機能的影響を予測する",
+    "Explore the synthesis of aspirin.": "アスピリンの合成過程を調べる。",
+    "This host cannot create a workspace there.": "このホストではそこにワークスペースを作成できません。",
+    "Checking Remote Control…": "リモートコントロールを確認中…",
+    "Control what the agent can access and run without asking for approval.": "承認を求めずにエージェントがアクセスおよび実行できる内容を制御します。",
+    "In": "内",
+    "Remote Control is still starting up. Try again in a moment.": "リモートコントロールはまだ起動中です。しばらくしてからもう一度お試しください。",
+    "Couldn't start signing in. Try again.": "サインインを開始できませんでした。もう一度お試しください。",
+    "Resume it to browse this folder.": "このフォルダーを参照するには再開してください。",
+    "Open automation": "オートメーションを開く",
+    "Stop current turn and send now": "現在のターンを停止して今すぐ送信",
+    "This chat's environment is paused. Click to resume and load media.": "このチャットの環境は一時停止しています。クリックして再開し、メディアを読み込みます。",
+    "Access denied: couldn't load your conversations. Check that your account has an active Gemini Enterprise license for this project, or contact your organization administrator.": "アクセスが拒否されました：会話を読み込めませんでした。このプロジェクトに対する有効な Gemini Enterprise ライセンスがアカウントにあることを確認するか、組織の管理者にお問い合わせください。",
+    "One-time Remote Control pairing link": "ワンタイムリモートコントロールペアリングリンク",
+    "Resume it to load this PDF.": "この PDF を読み込むには再開してください。",
+    "Your browser blocked the sign-in page. Select Sign in on the bundle's page to try again.": "ブラウザーがサインインページをブロックしました。バンドルのページで「サインイン」を選択してもう一度お試しください。",
+    "Resuming…": "再開中…",
+    "Creating worktree": "ワークツリーを作成中",
+    "Resume environment to load media": "環境を再開してメディアを読み込む",
+    "Using computer · Thinking…": "コンピューターを使用中 · 思考中…",
+    "Unverified signature (may be unsigned or ad-hoc)": "未検証の署名（未署名またはアドホックの可能性があります）",
+    "Resuming this chat's environment to load media.": "メディアを読み込むためにこのチャットの環境を再開しています。",
+    "This plugin view runs inside a conversation. Start a new conversation, then open it again.": "このプラグインビューは会話内で実行されます。新しい会話を開始してから、もう一度開いてください。",
+    "This chat's environment is paused. Close this preview and click a tile to resume.": "このチャットの環境は一時停止しています。このプレビューを閉じて、タイルをクリックして再開してください。",
+    "Unpair this device? It will be disconnected and will need to pair again to connect.": "このデバイスのペアリングを解除しますか？接続が切断され、再接続するには再度ペアリングする必要があります。",
+    "Settings → Permissions": "設定 → 権限",
+    "Disabled until you review and enable this plugin.": "このプラグインを確認して有効にするまで無効になります。",
+    "Couldn't unpair the device. Try again, or turn off Remote Control in Settings.": "デバイスのペアリングを解除できませんでした。もう一度お試しいただくか、設定でリモートコントロールをオフにしてください。",
+    "Open Plugins": "プラグインを開く",
+    "Remote devices connected": "接続中のリモートデバイス",
+    "Keyboard Shortcuts": "キーボードショートカット",
+    "Review hooks before enabling": "有効にする前にフックを確認",
+    "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as Permissions). Browser subagent requires Google Chrome.": "エージェントがブラウザでアクセスまたは直接読み取りできるウェブサイトを許可、確認、またはブロックします（権限と同じリスト）。ブラウザサブエージェントには Google Chrome が必要です。",
+    "Voice dictation is busy right now. Try again in a few minutes.": "音声入力は現在混み合っています。数分後にもう一度お試しください。",
+    "Control": "コントロール",
+    "Pair a new device": "新しいデバイスをペアリング",
+    "Couldn't generate a new pairing code. Try again.": "新しいペアリングコードを生成できませんでした。もう一度お試しください。",
+    "Configure your interface layout, chat input, application behavior, and workspace defaults.": "インターフェースのレイアウト、チャット入力、アプリケーションの動作、ワークスペースのデフォルト設定を構成します。",
+    "Using browser and computer": "ブラウザとコンピュータの使用",
+    "Your organization's AI spending limit was reached. Ask your admin to raise it.": "組織の AI 支出上限に達しました。管理者に上限の引き上げを依頼してください。",
+    "Single-use for one device; using either the code or QR link expires both. Requests without a valid code or link are automatically denied.": "1 台のデバイスにつき 1 回限り使用できます。コードまたは QR リンクのいずれかを使用すると、両方が無効になります。有効なコードまたはリンクがないリクエストは自動的に拒否されます。",
+    "Resume to load": "再開して読み込む",
+    "Remote device connected": "リモートデバイスが接続されました",
+    "Scan the QR code or enter the one-time code on your other device to pair automatically.": "QR コードをスキャンするか、もう一方のデバイスでワンタイムコードを入力して自動的にペアリングします。",
+    "Failed to cancel task": "タスクをキャンセルできませんでした",
+    "Resume it to load this recording.": "再開してこの録画を読み込んでください。",
+    "Device unpaired.": "デバイスのペアリングを解除しました。",
+    "Configure voice mode and speech dictation preferences.": "音声モードと音声入力の設定を構成します。",
+    "Permissions & domains": "権限とドメイン",
+    "Unpair": "ペアリング解除",
+    "Marketplace installs aren't available remotely. Open this chat on the paired computer to add this plugin.": "マーケットプレイスからのインストールはリモートでは利用できません。このプラグインを追加するには、ペアリングされたコンピュータでこのチャットを開いてください。",
+    "Pairing code expired": "ペアリングコードの有効期限が切れました",
+    "Resume it to load this artifact.": "再開してこのアーティファクトを読み込んでください。",
+    "Back to Permissions": "権限に戻る",
+    "Voice dictation isn't available for this account. If your organization manages your account, ask your admin to check your license.": "このアカウントでは音声入力を利用できません。組織がアカウントを管理している場合は、管理者にライセンスの確認を依頼してください。",
+    "Resume it to load this image.": "再開してこの画像を読み込んでください。",
+    "This chat's environment is paused. Click to resume and load this image.": "このチャットの環境は一時停止されています。クリックして再開し、この画像を読み込んでください。",
+    "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as Permissions). Browser subagent runs in the built-in browser, so no separate browser install is needed.": "エージェントがブラウザでアクセスまたは直接読み取りできるウェブサイトを許可、確認、またはブロックします（権限と同じリスト）。ブラウザサブエージェントは内蔵ブラウザで動作するため、別のブラウザをインストールする必要はありません。",
+    "Start a conversation to open this view": "このビューを開くには会話を開始してください",
+    "Billing for voice dictation needs attention. Ask your admin to check your organization's billing settings.": "音声入力の請求に確認が必要です。管理者に組織の請求設定を確認するよう依頼してください。",
+    "readDir is not supported by the file system provider": "readDir はファイルシステムプロバイダーでサポートされていません",
+    "Resume it to load this media.": "再開してこのメディアを読み込んでください。",
+    "Stop & send": "停止して送信",
+    "One list for all websites the agent can visit or read. Accessible from both Permissions and Browser.": "エージェントがアクセスまたは読み取りできるすべてのウェブサイトを 1 つのリストで管理します。権限とブラウザの両方からアクセスできます。",
+    "Resume it to load this audio file.": "再開してこの音声ファイルを読み込んでください。",
+    "Generate a one-time pairing code or QR link to connect another device.": "別のデバイスを接続するためのワンタイムペアリングコードまたは QR リンクを生成します。",
+    "Accept suggestion (Tab)": "提案を受け入れる (Tab)",
+    "The voice dictation quota for this account is used up. Try again later.": "このアカウントの音声入力クォータを使い切りました。後でもう一度お試しください。",
+    "Input": "入力",
+    "Resume it to browse workspace files.": "ワークスペースのファイルを参照するには再開してください。",
+    "The list of remote devices is not available right now. Devices may still be connected.": "リモートデバイスのリストは現在利用できません。デバイスはまだ接続されている可能性があります。",
+    "Needs review": "確認が必要",
+    "One-time link — don't share in chat": "ワンタイムリンク — チャットで共有しないでください",
+    "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as Permissions). Browser subagent requires <>.": "エージェントがブラウザでアクセスしたり直接読み取ったりできるウェブサイトを許可、確認、またはブロックします（権限と同じリスト）。ブラウザサブエージェントには<>が必要です。",
+    "Preferences": "環境設定",
+    "Path unavailable": "パスを利用できません",
+    "This plugin may be uninstalled, disabled, or unavailable in your current conversation.": "このプラグインはアンインストールされているか、無効になっているか、現在の会話では利用できない可能性があります。",
+    "Previous 10-digit code was replaced. Earlier unused QR links stay valid until they expire.": "以前の 10 桁のコードは置き換えられました。以前の未使用の QR リンクは有効期限が切れるまで有効です。",
+    "Resuming environment to load media": "メディアを読み込むために環境を再開しています",
+    "10-digit pairing code": "10 桁のペアリングコード",
+    "Preparing pairing code…": "ペアリングコードを準備しています…",
+    "New code": "新しいコード",
+    "Generate new code": "新しいコードを生成",
+    "Click to resume": "クリックして再開",
+    "Unpairing…": "ペアリングを解除しています…",
+    "Plugin view unavailable": "プラグインビューは利用できません",
+    "Couldn't prepare a pairing code. Try again.": "ペアリングコードを準備できませんでした。もう一度お試しください。",
+    "Your network blocked voice dictation. Ask your admin to allow HTTP/2 to the voice dictation service and exempt it from TLS inspection.": "ネットワークによって音声入力がブロックされました。管理者に、音声入力サービスへの HTTP/2 を許可し、TLS インスペクションから除外するよう依頼してください。"
   },
   "patterns": [
     {
@@ -11373,6 +11478,318 @@
       "pattern": "^Exported ([^a-z\\s].*?|\\S+?) \\((.+?)\\)$",
       "template": "{1}（{2}）をエクスポートしました",
       "sample": "Exported X (X)"
+    },
+    {
+      "id": "w1_______",
+      "pattern": "^Using computer · ([^a-z\\s].*?|\\S+?) · ([^a-z\\s].*?|\\S+?) \\((\\d[\\d,.]*)s\\)$",
+      "template": "コンピュータを使用中 · {1} · {2}（{3}秒）",
+      "sample": "Using computer · X · X (3s)"
+    },
+    {
+      "id": "w3______",
+      "pattern": "^Expires in ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1}後に期限切れ",
+      "sample": "Expires in X"
+    },
+    {
+      "id": "w4_____",
+      "pattern": "^Using computer \\((\\d[\\d,.]*)s\\)$",
+      "template": "コンピュータを使用中（{1}秒）",
+      "sample": "Using computer (3s)"
+    },
+    {
+      "id": "w5_______",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie from Chrome ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "Chrome {2} から {1} 件の Cookie をインポートしました。",
+      "sample": "Imported 3 cookie from Chrome X."
+    },
+    {
+      "id": "w6_______",
+      "pattern": "^Imported (\\d[\\d,.]*) cookies from Chrome (.+?)\\.$",
+      "template": "Chrome {2} から {1} 件の Cookie をインポートしました。",
+      "sample": "Imported 3 cookies from Chrome X."
+    },
+    {
+      "id": "w7_______",
+      "pattern": "^(\\d[\\d,.]*) cookie$",
+      "template": "{1} 件の Cookie",
+      "sample": "3 cookie"
+    },
+    {
+      "id": "w8______",
+      "pattern": "^(\\d[\\d,.]*) cookies$",
+      "template": "{1} 件の Cookie",
+      "sample": "3 cookies"
+    },
+    {
+      "id": "w22____",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie for (.+?) from Chrome (.+?)\\. No cookies found for (.+?) in Chrome\\.$",
+      "template": "Chrome {3} から {2} の Cookie を {1} 件インポートしました。Chrome に {4} の Cookie は見つかりませんでした。",
+      "sample": "Imported 3 cookie for X from Chrome X. No cookies found for X in Chrome."
+    },
+    {
+      "id": "w9____",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie for (.+?) from Chrome (.+?)\\.$",
+      "template": "Chrome {3} から {2} の Cookie を {1} 件インポートしました。",
+      "sample": "Imported 3 cookie for X from Chrome X."
+    },
+    {
+      "id": "w10_____",
+      "pattern": "^Using computer · ([^a-z\\s].*?|\\S+?) · Thinking…$",
+      "template": "コンピュータを使用中 · {1} · 思考中…",
+      "sample": "Using computer · X · Thinking…"
+    },
+    {
+      "id": "w11_____",
+      "pattern": "^Resuming environment to load (.+?)$",
+      "template": "{1} を読み込むために環境を再開しています",
+      "sample": "Resuming environment to load X"
+    },
+    {
+      "id": "w12_____",
+      "pattern": "^Using computer · ([^a-z\\s].*?|\\S+?) \\((\\d[\\d,.]*)s\\)$",
+      "template": "コンピュータを使用中 · {1}（{2}秒）",
+      "sample": "Using computer · X (3s)"
+    },
+    {
+      "id": "w13____",
+      "pattern": "^Automatically create a new (.+?) workspace when the conversation starts, and reuse (.+?)$",
+      "template": "会話の開始時に新しい {1} ワークスペースを自動的に作成し、{2} を再利用します",
+      "sample": "Automatically create a new X workspace when the conversation starts, and reuse X"
+    },
+    {
+      "id": "w14____",
+      "pattern": "^Your network blocked voice dictation\\. Ask your admin to exempt (.+?) from TLS inspection\\.$",
+      "template": "ネットワークによって音声入力がブロックされました。管理者に、{1} を TLS インスペクションから除外するよう依頼してください。",
+      "sample": "Your network blocked voice dictation. Ask your admin to exempt X from TLS inspection."
+    },
+    {
+      "id": "w15____",
+      "pattern": "^Allow for (\\d[\\d,.]*) minute$",
+      "template": "{1} 分間許可",
+      "sample": "Allow for 3 minute"
+    },
+    {
+      "id": "w16____",
+      "pattern": "^Allow for (\\d[\\d,.]*) minutes$",
+      "template": "{1} 分間許可",
+      "sample": "Allow for 3 minutes"
+    },
+    {
+      "id": "w17____",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie for (.+?) from Chrome\\.$",
+      "template": "Chrome から {2} の Cookie を {1} 件インポートしました。",
+      "sample": "Imported 3 cookie for X from Chrome."
+    },
+    {
+      "id": "w37___",
+      "pattern": "^Using computer · ([^a-z\\s].*?|\\S+?) · Thinking \\((\\d[\\d,.]*)s\\)…$",
+      "template": "コンピューターを使用中 · {1} · 思考中（{2}秒）…",
+      "sample": "Using computer · X · Thinking (3s)…"
+    },
+    {
+      "id": "w18_____",
+      "pattern": "^Using computer · ([^a-z\\s].*?|\\S+?) · ([^a-z\\s].*?|\\S+?)$",
+      "template": "コンピューターを使用中 · {1} · {2}",
+      "sample": "Using computer · X · X"
+    },
+    {
+      "id": "w19____",
+      "pattern": "^Signed by ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} により署名済み",
+      "sample": "Signed by X"
+    },
+    {
+      "id": "w20____",
+      "pattern": "^Your network's proxy blocked voice dictation\\. Ask your admin to allow connections to (.+?)\\.$",
+      "template": "ネットワークのプロキシにより音声入力がブロックされました。{1} への接続を許可するよう管理者に依頼してください。",
+      "sample": "Your network's proxy blocked voice dictation. Ask your admin to allow connections to X."
+    },
+    {
+      "id": "w21___",
+      "pattern": "^Your network blocked voice dictation\\. Ask your admin to allow HTTP/2 to (.+?) and exempt it from TLS inspection\\.$",
+      "template": "ネットワークにより音声入力がブロックされました。{1} への HTTP/2 を許可し、TLS インスペクションから除外するよう管理者に依頼してください。",
+      "sample": "Your network blocked voice dictation. Ask your admin to allow HTTP/2 to X and exempt it from TLS inspection."
+    },
+    {
+      "id": "w23___",
+      "pattern": "^Updated (\\d[\\d,.]*) site\\.$",
+      "template": "{1} 件のサイトを更新しました。",
+      "sample": "Updated 3 site."
+    },
+    {
+      "id": "w24____",
+      "pattern": "^Updated (\\d[\\d,.]*) sites\\.$",
+      "template": "{1} 件のサイトを更新しました。",
+      "sample": "Updated 3 sites."
+    },
+    {
+      "id": "w25____",
+      "pattern": "^Bring rules, skills, MCP servers, and recent local chats from other coding apps into (.+?)\\.$",
+      "template": "他のコーディングアプリからルール、スキル、MCP サーバー、最近のローカル会話を {1} に取り込みます。",
+      "sample": "Bring rules, skills, MCP servers, and recent local chats from other coding apps into X."
+    },
+    {
+      "id": "w26____",
+      "pattern": "^Unpair ([^a-z\\s].*?|\\S+?) \\((.+?)\\)$",
+      "template": "{1}（{2}）のペアリングを解除",
+      "sample": "Unpair X (X)"
+    },
+    {
+      "id": "w27___",
+      "pattern": "^Configure remote control, network secrets, environment variables, and runtime settings for your local and (.+?) environments\\.$",
+      "template": "ローカルおよび {1} 環境のリモート制御、ネットワークシークレット、環境変数、ランタイム設定を構成します。",
+      "sample": "Configure remote control, network secrets, environment variables, and runtime settings for your local and X environments."
+    },
+    {
+      "id": "w28___",
+      "pattern": "^Remote active \\((\\d[\\d,.]*)\\)$",
+      "template": "リモート有効（{1}）",
+      "sample": "Remote active (3)"
+    },
+    {
+      "id": "w29___",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie\\.$",
+      "template": "Cookie を {1} 件インポートしました。",
+      "sample": "Imported 3 cookie."
+    },
+    {
+      "id": "w30___",
+      "pattern": "^Imported (\\d[\\d,.]*) cookies\\.$",
+      "template": "Cookie を {1} 件インポートしました。",
+      "sample": "Imported 3 cookies."
+    },
+    {
+      "id": "w41___",
+      "pattern": "^Using computer · Thinking \\((\\d[\\d,.]*)s\\)…$",
+      "template": "コンピューターを使用中 · 思考中（{1}秒）…",
+      "sample": "Using computer · Thinking (3s)…"
+    },
+    {
+      "id": "w31___",
+      "pattern": "^Using computer · ([^a-z\\s].*?|\\S+?)$",
+      "template": "コンピューターを使用中 · {1}",
+      "sample": "Using computer · X"
+    },
+    {
+      "id": "w32___",
+      "pattern": "^Resume environment to load ([^a-z\\s].*?|\\S+?)$",
+      "template": "環境を再開して {1} を読み込む",
+      "sample": "Resume environment to load X"
+    },
+    {
+      "id": "w33___",
+      "pattern": "^Updated (\\d[\\d,.]*) site; couldn't import ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "{1} 件のサイトを更新しました。{2} をインポートできませんでした。",
+      "sample": "Updated 3 site; couldn't import X."
+    },
+    {
+      "id": "w34___",
+      "pattern": "^Updated (\\d[\\d,.]*) sites; couldn't import (.+?)\\.$",
+      "template": "{1} 件のサイトを更新しました。{2} をインポートできませんでした。",
+      "sample": "Updated 3 sites; couldn't import X."
+    },
+    {
+      "id": "w35___",
+      "pattern": "^Your network blocked voice dictation\\. Ask your admin to allow HTTP/2 to (.+?)\\.$",
+      "template": "ネットワークにより音声入力がブロックされました。{1} への HTTP/2 を許可するよう管理者に依頼してください。",
+      "sample": "Your network blocked voice dictation. Ask your admin to allow HTTP/2 to X."
+    },
+    {
+      "id": "w36___",
+      "pattern": "^([^a-z\\s].*?|\\S+?), live$",
+      "template": "{1}、ライブ",
+      "sample": "X, live"
+    },
+    {
+      "id": "w38___",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie for 1 site; couldn't import (.+?)\\.$",
+      "template": "1 件のサイトの Cookie を {1} 件インポートしました。{2} をインポートできませんでした。",
+      "sample": "Imported 3 cookie for 1 site; couldn't import X."
+    },
+    {
+      "id": "w39___",
+      "pattern": "^(\\d[\\d,.]*) app$",
+      "template": "{1} 個のアプリ",
+      "sample": "3 app"
+    },
+    {
+      "id": "w40___",
+      "pattern": "^(\\d[\\d,.]*) apps$",
+      "template": "{1} 個のアプリ",
+      "sample": "3 apps"
+    },
+    {
+      "id": "w42___",
+      "pattern": "^Automatically create new (.+?) and (.+?) workspaces when the conversation starts$",
+      "template": "会話の開始時に新しい {1} と {2} のワークスペースを自動的に作成する",
+      "sample": "Automatically create new X and X workspaces when the conversation starts"
+    },
+    {
+      "id": "w43___",
+      "pattern": "^Allow for (\\d[\\d,.]*) hour$",
+      "template": "{1} 時間許可",
+      "sample": "Allow for 3 hour"
+    },
+    {
+      "id": "w44___",
+      "pattern": "^Allow for (\\d[\\d,.]*) hours$",
+      "template": "{1} 時間許可",
+      "sample": "Allow for 3 hours"
+    },
+    {
+      "id": "w45___",
+      "pattern": "^Automatically create new (.+?) and (.+?) workspaces when the conversation starts, and reuse (.+?)$",
+      "template": "会話の開始時に新しい {1} と {2} のワークスペースを自動的に作成し、{3} を再利用する",
+      "sample": "Automatically create new X and X workspaces when the conversation starts, and reuse X"
+    },
+    {
+      "id": "w46___",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie from Chrome\\.$",
+      "template": "Chrome から Cookie を {1} 件インポートしました。",
+      "sample": "Imported 3 cookie from Chrome."
+    },
+    {
+      "id": "w47___",
+      "pattern": "^Imported (\\d[\\d,.]*) cookies from Chrome\\.$",
+      "template": "Chrome から Cookie を {1} 件インポートしました。",
+      "sample": "Imported 3 cookies from Chrome."
+    },
+    {
+      "id": "w48___",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie for (.+?) from Chrome\\. No cookies found for (.+?) in Chrome\\.$",
+      "template": "Chrome から {2} の Cookie を {1} 件インポートしました。Chrome に {3} の Cookie が見つかりませんでした。",
+      "sample": "Imported 3 cookie for X from Chrome. No cookies found for X in Chrome."
+    },
+    {
+      "id": "w49___",
+      "pattern": "^Unable to load image: (.+?)$",
+      "template": "画像を読み込めません：{1}",
+      "sample": "Unable to load image: X"
+    },
+    {
+      "id": "w50___",
+      "pattern": "^Updated (\\d[\\d,.]*) site\\. No cookies found for (.+?) in Chrome\\.$",
+      "template": "{1} 件のサイトを更新しました。Chrome に {2} の Cookie が見つかりませんでした。",
+      "sample": "Updated 3 site. No cookies found for X in Chrome."
+    },
+    {
+      "id": "w51___",
+      "pattern": "^Updated (\\d[\\d,.]*) sites\\. No cookies found for (.+?) in Chrome\\.$",
+      "template": "{1} 件のサイトを更新しました。Chrome に {2} の Cookie が見つかりませんでした。",
+      "sample": "Updated 3 sites. No cookies found for X in Chrome."
+    },
+    {
+      "id": "w52___",
+      "pattern": "^Include ([^a-z\\s].*?|\\S+?) in bundle$",
+      "template": "バンドルに {1} を含める",
+      "sample": "Include X in bundle"
+    },
+    {
+      "id": "w53___",
+      "pattern": "^Always allow '(.+?)'$",
+      "template": "常に「{1}」を許可",
+      "sample": "Always allow 'X'"
     },
     {
       "id": "s11",

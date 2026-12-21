@@ -158,7 +158,11 @@
     "{0} · You're in control": "{0} · 사용자가 제어 중",
     "{0} · Working": "{0} · 작업 중",
     "Could not load {0} ({1}).": "{0}({1})을(를) 불러올 수 없습니다.",
-    "The window stopped unexpectedly ({0}).": "창이 예기치 않게 중지되었습니다({0})."
+    "The window stopped unexpectedly ({0}).": "창이 예기치 않게 중지되었습니다({0}).",
+    "Block": "차단",
+    "Clipboard access": "클립보드 액세스",
+    "{0} wants to read your clipboard.": "{0}에서 클립보드를 읽으려고 합니다.",
+    "Only allow clipboard access if you expect this site to paste text or data.": "이 사이트에서 텍스트나 데이터를 붙여넣을 것으로 예상되는 경우에만 클립보드 액세스를 허용하세요."
   },
   "text": {
     "Run": "실행",
@@ -5471,7 +5475,108 @@
     "About thinking effort": "생각 수준 정보",
     "Runs a command, always on.": "명령을 실행하며 항상 켜져 있습니다.",
     "Could not load earlier posts": "이전 게시물을 불러올 수 없습니다",
-    "Stuck: no recent progress": "중단됨: 최근 진행 상황 없음"
+    "Stuck: no recent progress": "중단됨: 최근 진행 상황 없음",
+    "Create workspace": "작업 공간 만들기",
+    "Create a workspace to set the agent and environment for its conversations.": "대화에 사용할 에이전트와 환경을 설정하려면 작업 공간을 만드세요.",
+    "Browser tools aren't available in this conversation.": "이 대화에서는 브라우저 도구를 사용할 수 없습니다.",
+    "Browser tools are disabled in this conversation.": "이 대화에서는 브라우저 도구가 비활성화되어 있습니다.",
+    "Terms and Privacy: <> and <>.": "약관 및 개인정보 보호: <> 및 <>.",
+    "Permission denied for sandbox port": "샌드박스 포트에 대한 권한이 거부되었습니다",
+    "Safari Web App": "Safari 웹 앱",
+    "Safari Technology Preview Web App": "Safari Technology Preview 웹 앱",
+    "Orion Web App": "Orion 웹 앱",
+    "Chromium Web App": "Chromium 웹 앱",
+    "Antigravity can synthesize scientific literature, build interactive visualizations, and run workflows across biology, chemistry, and more.": "Antigravity는 과학 문헌을 종합하고, 대화형 시각화를 구축하며, 생물학 및 화학 등 다양한 분야에서 워크플로를 실행할 수 있습니다.",
+    "Query research databases for recent papers on a topic": "연구 데이터베이스에서 특정 주제의 최신 논문 조회",
+    "Explore the proteins behind our 24-hour body clock.": "24시간 생체 시계를 움직이는 단백질을 살펴보세요.",
+    "Predict the functional impact of a genomic variant": "유전체 변이의 기능적 영향 예측",
+    "Explore the synthesis of aspirin.": "아스피린의 합성 과정을 살펴보세요.",
+    "This host cannot create a workspace there.": "이 호스트는 해당 위치에 작업 공간을 만들 수 없습니다.",
+    "Checking Remote Control…": "원격 제어 확인 중…",
+    "Control what the agent can access and run without asking for approval.": "에이전트가 승인을 요청하지 않고 액세스 및 실행할 수 있는 항목을 제어합니다.",
+    "In": "위치",
+    "Remote Control is still starting up. Try again in a moment.": "원격 제어가 아직 시작 중입니다. 잠시 후 다시 시도하세요.",
+    "Couldn't start signing in. Try again.": "로그인을 시작할 수 없습니다. 다시 시도하세요.",
+    "Resume it to browse this folder.": "이 폴더를 탐색하려면 재개하세요.",
+    "Open automation": "자동화 열기",
+    "Stop current turn and send now": "현재 턴을 중지하고 지금 보내기",
+    "This chat's environment is paused. Click to resume and load media.": "이 채팅의 환경이 일시중지되었습니다. 클릭하여 재개하고 미디어를 로드하세요.",
+    "Access denied: couldn't load your conversations. Check that your account has an active Gemini Enterprise license for this project, or contact your organization administrator.": "액세스가 거부되었습니다. 대화를 로드할 수 없습니다. 계정에 이 프로젝트에 대한 유효한 Gemini Enterprise 라이선스가 있는지 확인하거나 조직 관리자에게 문의하세요.",
+    "One-time Remote Control pairing link": "일회용 원격 제어 페어링 링크",
+    "Resume it to load this PDF.": "이 PDF를 로드하려면 재개하세요.",
+    "Your browser blocked the sign-in page. Select Sign in on the bundle's page to try again.": "브라우저에서 로그인 페이지를 차단했습니다. 번들 페이지에서 로그인을 선택하여 다시 시도하세요.",
+    "Resuming…": "재개 중…",
+    "Creating worktree": "워크트리 만드는 중",
+    "Resume environment to load media": "환경을 재개하여 미디어 로드",
+    "Using computer · Thinking…": "컴퓨터 사용 중 · 생각 중…",
+    "Unverified signature (may be unsigned or ad-hoc)": "확인되지 않은 서명(서명되지 않았거나 임시 서명일 수 있음)",
+    "Resuming this chat's environment to load media.": "미디어를 로드하기 위해 이 채팅의 환경을 재개하는 중입니다.",
+    "This plugin view runs inside a conversation. Start a new conversation, then open it again.": "이 플러그인 보기는 대화 내에서 실행됩니다. 새 대화를 시작한 다음 다시 여세요.",
+    "This chat's environment is paused. Close this preview and click a tile to resume.": "이 채팅의 환경이 일시중지되었습니다. 이 미리 보기를 닫고 타일을 클릭하여 재개하세요.",
+    "Unpair this device? It will be disconnected and will need to pair again to connect.": "이 기기의 페어링을 해제하시겠습니까? 연결이 끊어지며 다시 연결하려면 다시 페어링해야 합니다.",
+    "Settings → Permissions": "설정 → 권한",
+    "Disabled until you review and enable this plugin.": "이 플러그인을 검토하고 활성화할 때까지 비활성화됩니다.",
+    "Couldn't unpair the device. Try again, or turn off Remote Control in Settings.": "기기 페어링을 해제할 수 없습니다. 다시 시도하거나 설정에서 원격 제어를 끄세요.",
+    "Open Plugins": "플러그인 열기",
+    "Remote devices connected": "원격 기기 연결됨",
+    "Keyboard Shortcuts": "키보드 단축키",
+    "Review hooks before enabling": "사용하기 전에 후크 검토",
+    "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as Permissions). Browser subagent requires Google Chrome.": "에이전트가 브라우저에서 방문하거나 직접 읽을 수 있는 웹사이트를 허용, 요청 또는 차단합니다(권한과 동일한 목록). 브라우저 하위 에이전트를 사용하려면 Google Chrome이 필요합니다.",
+    "Voice dictation is busy right now. Try again in a few minutes.": "현재 음성 받아쓰기 요청이 많습니다. 몇 분 후에 다시 시도하세요.",
+    "Control": "제어",
+    "Pair a new device": "새 기기 페어링",
+    "Couldn't generate a new pairing code. Try again.": "새 페어링 코드를 생성할 수 없습니다. 다시 시도하세요.",
+    "Configure your interface layout, chat input, application behavior, and workspace defaults.": "인터페이스 레이아웃, 채팅 입력, 애플리케이션 동작 및 작업 공간 기본값을 구성합니다.",
+    "Using browser and computer": "브라우저 및 컴퓨터 사용",
+    "Your organization's AI spending limit was reached. Ask your admin to raise it.": "조직의 AI 지출 한도에 도달했습니다. 관리자에게 한도 상향을 요청하세요.",
+    "Single-use for one device; using either the code or QR link expires both. Requests without a valid code or link are automatically denied.": "한 기기에서 한 번만 사용할 수 있으며 코드 또는 QR 링크 중 하나를 사용하면 둘 다 만료됩니다. 유효한 코드나 링크가 없는 요청은 자동으로 거부됩니다.",
+    "Resume to load": "재개하여 로드",
+    "Remote device connected": "원격 기기 연결됨",
+    "Scan the QR code or enter the one-time code on your other device to pair automatically.": "다른 기기에서 QR 코드를 스캔하거나 일회용 코드를 입력하여 자동으로 페어링하세요.",
+    "Failed to cancel task": "작업을 취소하지 못했습니다",
+    "Resume it to load this recording.": "이 녹화를 로드하려면 재개하세요.",
+    "Device unpaired.": "기기 페어링이 해제되었습니다.",
+    "Configure voice mode and speech dictation preferences.": "음성 모드 및 음성 받아쓰기 환경설정을 구성합니다.",
+    "Permissions & domains": "권한 및 도메인",
+    "Unpair": "페어링 해제",
+    "Marketplace installs aren't available remotely. Open this chat on the paired computer to add this plugin.": "원격으로는 마켓플레이스 설치를 사용할 수 없습니다. 이 플러그인을 추가하려면 페어링된 컴퓨터에서 이 채팅을 여세요.",
+    "Pairing code expired": "페어링 코드가 만료됨",
+    "Resume it to load this artifact.": "이 아티팩트를 로드하려면 재개하세요.",
+    "Back to Permissions": "권한으로 돌아가기",
+    "Voice dictation isn't available for this account. If your organization manages your account, ask your admin to check your license.": "이 계정에서는 음성 받아쓰기를 사용할 수 없습니다. 조직에서 계정을 관리하는 경우 관리자에게 라이선스 확인을 요청하세요.",
+    "Resume it to load this image.": "이 이미지를 로드하려면 재개하세요.",
+    "This chat's environment is paused. Click to resume and load this image.": "이 채팅의 환경이 일시 중지되었습니다. 클릭하여 재개하고 이 이미지를 로드하세요.",
+    "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as Permissions). Browser subagent runs in the built-in browser, so no separate browser install is needed.": "에이전트가 브라우저에서 방문하거나 직접 읽을 수 있는 웹사이트를 허용, 요청 또는 차단합니다(권한과 동일한 목록). 브라우저 하위 에이전트는 기본 제공 브라우저에서 실행되므로 별도의 브라우저를 설치할 필요가 없습니다.",
+    "Start a conversation to open this view": "이 보기를 열려면 대화를 시작하세요",
+    "Billing for voice dictation needs attention. Ask your admin to check your organization's billing settings.": "음성 받아쓰기 결제에 주의가 필요합니다. 관리자에게 조직의 결제 설정을 확인하도록 요청하세요.",
+    "readDir is not supported by the file system provider": "파일 시스템 공급자에서 readDir을 지원하지 않습니다",
+    "Resume it to load this media.": "이 미디어를 로드하려면 재개하세요.",
+    "Stop & send": "중지 및 전송",
+    "One list for all websites the agent can visit or read. Accessible from both Permissions and Browser.": "에이전트가 방문하거나 읽을 수 있는 모든 웹사이트의 단일 목록입니다. 권한과 브라우저 모두에서 액세스할 수 있습니다.",
+    "Resume it to load this audio file.": "이 오디오 파일을 로드하려면 재개하세요.",
+    "Generate a one-time pairing code or QR link to connect another device.": "다른 기기를 연결하기 위한 일회용 페어링 코드 또는 QR 링크를 생성합니다.",
+    "Accept suggestion (Tab)": "제안 수락(Tab)",
+    "The voice dictation quota for this account is used up. Try again later.": "이 계정의 음성 받아쓰기 할당량을 모두 사용했습니다. 나중에 다시 시도하세요.",
+    "Input": "입력",
+    "Resume it to browse workspace files.": "작업 공간 파일을 찾아보려면 다시 시작하세요.",
+    "The list of remote devices is not available right now. Devices may still be connected.": "지금은 원격 기기 목록을 사용할 수 없습니다. 기기는 여전히 연결되어 있을 수 있습니다.",
+    "Needs review": "검토 필요",
+    "One-time link — don't share in chat": "일회용 링크 — 채팅에 공유하지 마세요",
+    "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as Permissions). Browser subagent requires <>.": "에이전트가 브라우저에서 방문하거나 직접 읽을 수 있는 웹사이트를 허용, 확인 또는 차단합니다(권한과 동일한 목록). 브라우저 하위 에이전트에는 <>이(가) 필요합니다.",
+    "Preferences": "환경설정",
+    "Path unavailable": "경로를 사용할 수 없음",
+    "This plugin may be uninstalled, disabled, or unavailable in your current conversation.": "이 플러그인은 제거되었거나, 비활성화되었거나, 현재 대화에서 사용할 수 없을 수 있습니다.",
+    "Previous 10-digit code was replaced. Earlier unused QR links stay valid until they expire.": "이전 10자리 코드가 교체되었습니다. 이전에 사용하지 않은 QR 링크는 만료될 때까지 유효합니다.",
+    "Resuming environment to load media": "미디어를 로드하기 위해 환경을 다시 시작하는 중",
+    "10-digit pairing code": "10자리 페어링 코드",
+    "Preparing pairing code…": "페어링 코드 준비 중…",
+    "New code": "새 코드",
+    "Generate new code": "새 코드 생성",
+    "Click to resume": "클릭하여 다시 시작",
+    "Unpairing…": "페어링 해제 중…",
+    "Plugin view unavailable": "플러그인 보기를 사용할 수 없음",
+    "Couldn't prepare a pairing code. Try again.": "페어링 코드를 준비할 수 없습니다. 다시 시도하세요.",
+    "Your network blocked voice dictation. Ask your admin to allow HTTP/2 to the voice dictation service and exempt it from TLS inspection.": "네트워크에서 음성 받아쓰기를 차단했습니다. 관리자에게 음성 받아쓰기 서비스에 대한 HTTP/2를 허용하고 TLS 검사에서 제외하도록 요청하세요."
   },
   "patterns": [
     {
@@ -11373,6 +11478,318 @@
       "pattern": "^Exported ([^a-z\\s].*?|\\S+?) \\((.+?)\\)$",
       "template": "{1} 내보냄 ({2})",
       "sample": "Exported X (X)"
+    },
+    {
+      "id": "w1_______",
+      "pattern": "^Using computer · ([^a-z\\s].*?|\\S+?) · ([^a-z\\s].*?|\\S+?) \\((\\d[\\d,.]*)s\\)$",
+      "template": "컴퓨터 사용 중 · {1} · {2} ({3}초)",
+      "sample": "Using computer · X · X (3s)"
+    },
+    {
+      "id": "w3______",
+      "pattern": "^Expires in ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} 후 만료",
+      "sample": "Expires in X"
+    },
+    {
+      "id": "w4_____",
+      "pattern": "^Using computer \\((\\d[\\d,.]*)s\\)$",
+      "template": "컴퓨터 사용 중 ({1}초)",
+      "sample": "Using computer (3s)"
+    },
+    {
+      "id": "w5_______",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie from Chrome ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "Chrome {2}에서 쿠키 {1}개를 가져왔습니다.",
+      "sample": "Imported 3 cookie from Chrome X."
+    },
+    {
+      "id": "w6_______",
+      "pattern": "^Imported (\\d[\\d,.]*) cookies from Chrome (.+?)\\.$",
+      "template": "Chrome {2}에서 쿠키 {1}개를 가져왔습니다.",
+      "sample": "Imported 3 cookies from Chrome X."
+    },
+    {
+      "id": "w7_______",
+      "pattern": "^(\\d[\\d,.]*) cookie$",
+      "template": "쿠키 {1}개",
+      "sample": "3 cookie"
+    },
+    {
+      "id": "w8______",
+      "pattern": "^(\\d[\\d,.]*) cookies$",
+      "template": "쿠키 {1}개",
+      "sample": "3 cookies"
+    },
+    {
+      "id": "w22____",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie for (.+?) from Chrome (.+?)\\. No cookies found for (.+?) in Chrome\\.$",
+      "template": "Chrome {3}에서 {2}의 쿠키 {1}개를 가져왔습니다. Chrome에서 {4}의 쿠키를 찾을 수 없습니다.",
+      "sample": "Imported 3 cookie for X from Chrome X. No cookies found for X in Chrome."
+    },
+    {
+      "id": "w9____",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie for (.+?) from Chrome (.+?)\\.$",
+      "template": "Chrome {3}에서 {2}의 쿠키 {1}개를 가져왔습니다.",
+      "sample": "Imported 3 cookie for X from Chrome X."
+    },
+    {
+      "id": "w10_____",
+      "pattern": "^Using computer · ([^a-z\\s].*?|\\S+?) · Thinking…$",
+      "template": "컴퓨터 사용 중 · {1} · 생각 중…",
+      "sample": "Using computer · X · Thinking…"
+    },
+    {
+      "id": "w11_____",
+      "pattern": "^Resuming environment to load (.+?)$",
+      "template": "{1}을(를) 로드하기 위해 환경을 다시 시작하는 중",
+      "sample": "Resuming environment to load X"
+    },
+    {
+      "id": "w12_____",
+      "pattern": "^Using computer · ([^a-z\\s].*?|\\S+?) \\((\\d[\\d,.]*)s\\)$",
+      "template": "컴퓨터 사용 중 · {1} ({2}초)",
+      "sample": "Using computer · X (3s)"
+    },
+    {
+      "id": "w13____",
+      "pattern": "^Automatically create a new (.+?) workspace when the conversation starts, and reuse (.+?)$",
+      "template": "대화가 시작될 때 새 {1} 작업 공간을 자동으로 만들고 {2}을(를) 재사용합니다",
+      "sample": "Automatically create a new X workspace when the conversation starts, and reuse X"
+    },
+    {
+      "id": "w14____",
+      "pattern": "^Your network blocked voice dictation\\. Ask your admin to exempt (.+?) from TLS inspection\\.$",
+      "template": "네트워크에서 음성 받아쓰기를 차단했습니다. 관리자에게 {1}을(를) TLS 검사에서 제외하도록 요청하세요.",
+      "sample": "Your network blocked voice dictation. Ask your admin to exempt X from TLS inspection."
+    },
+    {
+      "id": "w15____",
+      "pattern": "^Allow for (\\d[\\d,.]*) minute$",
+      "template": "{1}분 동안 허용",
+      "sample": "Allow for 3 minute"
+    },
+    {
+      "id": "w16____",
+      "pattern": "^Allow for (\\d[\\d,.]*) minutes$",
+      "template": "{1}분 동안 허용",
+      "sample": "Allow for 3 minutes"
+    },
+    {
+      "id": "w17____",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie for (.+?) from Chrome\\.$",
+      "template": "Chrome에서 {2}의 쿠키 {1}개를 가져왔습니다.",
+      "sample": "Imported 3 cookie for X from Chrome."
+    },
+    {
+      "id": "w37___",
+      "pattern": "^Using computer · ([^a-z\\s].*?|\\S+?) · Thinking \\((\\d[\\d,.]*)s\\)…$",
+      "template": "컴퓨터 사용 중 · {1} · 생각 중({2}초)…",
+      "sample": "Using computer · X · Thinking (3s)…"
+    },
+    {
+      "id": "w18_____",
+      "pattern": "^Using computer · ([^a-z\\s].*?|\\S+?) · ([^a-z\\s].*?|\\S+?)$",
+      "template": "컴퓨터 사용 중 · {1} · {2}",
+      "sample": "Using computer · X · X"
+    },
+    {
+      "id": "w19____",
+      "pattern": "^Signed by ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1}에서 서명됨",
+      "sample": "Signed by X"
+    },
+    {
+      "id": "w20____",
+      "pattern": "^Your network's proxy blocked voice dictation\\. Ask your admin to allow connections to (.+?)\\.$",
+      "template": "네트워크의 프록시가 음성 받아쓰기를 차단했습니다. 관리자에게 {1}에 대한 연결을 허용하도록 요청하세요.",
+      "sample": "Your network's proxy blocked voice dictation. Ask your admin to allow connections to X."
+    },
+    {
+      "id": "w21___",
+      "pattern": "^Your network blocked voice dictation\\. Ask your admin to allow HTTP/2 to (.+?) and exempt it from TLS inspection\\.$",
+      "template": "네트워크에서 음성 받아쓰기를 차단했습니다. 관리자에게 {1}에 대한 HTTP/2를 허용하고 TLS 검사에서 제외하도록 요청하세요.",
+      "sample": "Your network blocked voice dictation. Ask your admin to allow HTTP/2 to X and exempt it from TLS inspection."
+    },
+    {
+      "id": "w23___",
+      "pattern": "^Updated (\\d[\\d,.]*) site\\.$",
+      "template": "사이트 {1}개를 업데이트했습니다.",
+      "sample": "Updated 3 site."
+    },
+    {
+      "id": "w24____",
+      "pattern": "^Updated (\\d[\\d,.]*) sites\\.$",
+      "template": "사이트 {1}개를 업데이트했습니다.",
+      "sample": "Updated 3 sites."
+    },
+    {
+      "id": "w25____",
+      "pattern": "^Bring rules, skills, MCP servers, and recent local chats from other coding apps into (.+?)\\.$",
+      "template": "다른 코딩 앱의 규칙, 스킬, MCP 서버 및 최근 로컬 대화를 {1}(으)로 가져옵니다.",
+      "sample": "Bring rules, skills, MCP servers, and recent local chats from other coding apps into X."
+    },
+    {
+      "id": "w26____",
+      "pattern": "^Unpair ([^a-z\\s].*?|\\S+?) \\((.+?)\\)$",
+      "template": "{1}({2}) 페어링 해제",
+      "sample": "Unpair X (X)"
+    },
+    {
+      "id": "w27___",
+      "pattern": "^Configure remote control, network secrets, environment variables, and runtime settings for your local and (.+?) environments\\.$",
+      "template": "로컬 및 {1} 환경의 원격 제어, 네트워크 보안 정보, 환경 변수 및 런타임 설정을 구성합니다.",
+      "sample": "Configure remote control, network secrets, environment variables, and runtime settings for your local and X environments."
+    },
+    {
+      "id": "w28___",
+      "pattern": "^Remote active \\((\\d[\\d,.]*)\\)$",
+      "template": "원격 활성({1})",
+      "sample": "Remote active (3)"
+    },
+    {
+      "id": "w29___",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie\\.$",
+      "template": "쿠키 {1}개를 가져왔습니다.",
+      "sample": "Imported 3 cookie."
+    },
+    {
+      "id": "w30___",
+      "pattern": "^Imported (\\d[\\d,.]*) cookies\\.$",
+      "template": "쿠키 {1}개를 가져왔습니다.",
+      "sample": "Imported 3 cookies."
+    },
+    {
+      "id": "w41___",
+      "pattern": "^Using computer · Thinking \\((\\d[\\d,.]*)s\\)…$",
+      "template": "컴퓨터 사용 중 · 생각 중({1}초)…",
+      "sample": "Using computer · Thinking (3s)…"
+    },
+    {
+      "id": "w31___",
+      "pattern": "^Using computer · ([^a-z\\s].*?|\\S+?)$",
+      "template": "컴퓨터 사용 중 · {1}",
+      "sample": "Using computer · X"
+    },
+    {
+      "id": "w32___",
+      "pattern": "^Resume environment to load ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1}을(를) 로드하려면 환경 재개",
+      "sample": "Resume environment to load X"
+    },
+    {
+      "id": "w33___",
+      "pattern": "^Updated (\\d[\\d,.]*) site; couldn't import ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "사이트 {1}개를 업데이트했습니다. {2}을(를) 가져올 수 없습니다.",
+      "sample": "Updated 3 site; couldn't import X."
+    },
+    {
+      "id": "w34___",
+      "pattern": "^Updated (\\d[\\d,.]*) sites; couldn't import (.+?)\\.$",
+      "template": "사이트 {1}개를 업데이트했습니다. {2}을(를) 가져올 수 없습니다.",
+      "sample": "Updated 3 sites; couldn't import X."
+    },
+    {
+      "id": "w35___",
+      "pattern": "^Your network blocked voice dictation\\. Ask your admin to allow HTTP/2 to (.+?)\\.$",
+      "template": "네트워크에서 음성 받아쓰기를 차단했습니다. 관리자에게 {1}에 대한 HTTP/2를 허용하도록 요청하세요.",
+      "sample": "Your network blocked voice dictation. Ask your admin to allow HTTP/2 to X."
+    },
+    {
+      "id": "w36___",
+      "pattern": "^([^a-z\\s].*?|\\S+?), live$",
+      "template": "{1}, 실시간",
+      "sample": "X, live"
+    },
+    {
+      "id": "w38___",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie for 1 site; couldn't import (.+?)\\.$",
+      "template": "사이트 1개에 대해 쿠키 {1}개를 가져왔습니다. {2}을(를) 가져올 수 없습니다.",
+      "sample": "Imported 3 cookie for 1 site; couldn't import X."
+    },
+    {
+      "id": "w39___",
+      "pattern": "^(\\d[\\d,.]*) app$",
+      "template": "앱 {1}개",
+      "sample": "3 app"
+    },
+    {
+      "id": "w40___",
+      "pattern": "^(\\d[\\d,.]*) apps$",
+      "template": "앱 {1}개",
+      "sample": "3 apps"
+    },
+    {
+      "id": "w42___",
+      "pattern": "^Automatically create new (.+?) and (.+?) workspaces when the conversation starts$",
+      "template": "대화가 시작될 때 새 {1} 및 {2} 작업 공간을 자동으로 만듭니다",
+      "sample": "Automatically create new X and X workspaces when the conversation starts"
+    },
+    {
+      "id": "w43___",
+      "pattern": "^Allow for (\\d[\\d,.]*) hour$",
+      "template": "{1}시간 동안 허용",
+      "sample": "Allow for 3 hour"
+    },
+    {
+      "id": "w44___",
+      "pattern": "^Allow for (\\d[\\d,.]*) hours$",
+      "template": "{1}시간 동안 허용",
+      "sample": "Allow for 3 hours"
+    },
+    {
+      "id": "w45___",
+      "pattern": "^Automatically create new (.+?) and (.+?) workspaces when the conversation starts, and reuse (.+?)$",
+      "template": "대화가 시작될 때 새 {1} 및 {2} 작업 공간을 자동으로 만들고 {3}을(를) 재사용합니다",
+      "sample": "Automatically create new X and X workspaces when the conversation starts, and reuse X"
+    },
+    {
+      "id": "w46___",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie from Chrome\\.$",
+      "template": "Chrome에서 쿠키 {1}개를 가져왔습니다.",
+      "sample": "Imported 3 cookie from Chrome."
+    },
+    {
+      "id": "w47___",
+      "pattern": "^Imported (\\d[\\d,.]*) cookies from Chrome\\.$",
+      "template": "Chrome에서 쿠키 {1}개를 가져왔습니다.",
+      "sample": "Imported 3 cookies from Chrome."
+    },
+    {
+      "id": "w48___",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie for (.+?) from Chrome\\. No cookies found for (.+?) in Chrome\\.$",
+      "template": "Chrome에서 {2}의 쿠키 {1}개를 가져왔습니다. Chrome에서 {3}의 쿠키를 찾을 수 없습니다.",
+      "sample": "Imported 3 cookie for X from Chrome. No cookies found for X in Chrome."
+    },
+    {
+      "id": "w49___",
+      "pattern": "^Unable to load image: (.+?)$",
+      "template": "이미지를 로드할 수 없습니다: {1}",
+      "sample": "Unable to load image: X"
+    },
+    {
+      "id": "w50___",
+      "pattern": "^Updated (\\d[\\d,.]*) site\\. No cookies found for (.+?) in Chrome\\.$",
+      "template": "사이트 {1}개를 업데이트했습니다. Chrome에서 {2}의 쿠키를 찾을 수 없습니다.",
+      "sample": "Updated 3 site. No cookies found for X in Chrome."
+    },
+    {
+      "id": "w51___",
+      "pattern": "^Updated (\\d[\\d,.]*) sites\\. No cookies found for (.+?) in Chrome\\.$",
+      "template": "사이트 {1}개를 업데이트했습니다. Chrome에서 {2}의 쿠키를 찾을 수 없습니다.",
+      "sample": "Updated 3 sites. No cookies found for X in Chrome."
+    },
+    {
+      "id": "w52___",
+      "pattern": "^Include ([^a-z\\s].*?|\\S+?) in bundle$",
+      "template": "번들에 {1} 포함",
+      "sample": "Include X in bundle"
+    },
+    {
+      "id": "w53___",
+      "pattern": "^Always allow '(.+?)'$",
+      "template": "항상 '{1}' 허용",
+      "sample": "Always allow 'X'"
     },
     {
       "id": "s11",

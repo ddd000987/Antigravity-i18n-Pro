@@ -5919,6 +5919,318 @@
       "sample": "Exported X (X)"
     },
     {
+      "id": "w1_______",
+      "pattern": "^Using computer · ([^a-z\\s].*?|\\S+?) · ([^a-z\\s].*?|\\S+?) \\((\\d[\\d,.]*)s\\)$",
+      "template": "正在使用電腦 · {1} · {2}（{3} 秒）",
+      "sample": "Using computer · X · X (3s)"
+    },
+    {
+      "id": "w3______",
+      "pattern": "^Expires in ([^a-z\\s].*?|\\S+?)$",
+      "template": "將於 {1} 後到期",
+      "sample": "Expires in X"
+    },
+    {
+      "id": "w4_____",
+      "pattern": "^Using computer \\((\\d[\\d,.]*)s\\)$",
+      "template": "正在使用電腦（{1} 秒）",
+      "sample": "Using computer (3s)"
+    },
+    {
+      "id": "w5_______",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie from Chrome ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "已從 Chrome {2} 匯入 {1} 個 Cookie。",
+      "sample": "Imported 3 cookie from Chrome X."
+    },
+    {
+      "id": "w6_______",
+      "pattern": "^Imported (\\d[\\d,.]*) cookies from Chrome (.+?)\\.$",
+      "template": "已從 Chrome {2} 匯入 {1} 個 Cookie。",
+      "sample": "Imported 3 cookies from Chrome X."
+    },
+    {
+      "id": "w7_______",
+      "pattern": "^(\\d[\\d,.]*) cookie$",
+      "template": "{1} 個 Cookie",
+      "sample": "3 cookie"
+    },
+    {
+      "id": "w8______",
+      "pattern": "^(\\d[\\d,.]*) cookies$",
+      "template": "{1} 個 Cookie",
+      "sample": "3 cookies"
+    },
+    {
+      "id": "w22____",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie for (.+?) from Chrome (.+?)\\. No cookies found for (.+?) in Chrome\\.$",
+      "template": "已從 Chrome {3} 為 {2} 匯入 {1} 個 Cookie。在 Chrome 中找不到 {4} 的 Cookie。",
+      "sample": "Imported 3 cookie for X from Chrome X. No cookies found for X in Chrome."
+    },
+    {
+      "id": "w9____",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie for (.+?) from Chrome (.+?)\\.$",
+      "template": "已從 Chrome {3} 為 {2} 匯入 {1} 個 Cookie。",
+      "sample": "Imported 3 cookie for X from Chrome X."
+    },
+    {
+      "id": "w10_____",
+      "pattern": "^Using computer · ([^a-z\\s].*?|\\S+?) · Thinking…$",
+      "template": "正在使用電腦 · {1} · 思考中…",
+      "sample": "Using computer · X · Thinking…"
+    },
+    {
+      "id": "w11_____",
+      "pattern": "^Resuming environment to load (.+?)$",
+      "template": "正在繼續環境以載入 {1}",
+      "sample": "Resuming environment to load X"
+    },
+    {
+      "id": "w12_____",
+      "pattern": "^Using computer · ([^a-z\\s].*?|\\S+?) \\((\\d[\\d,.]*)s\\)$",
+      "template": "正在使用電腦 · {1}（{2} 秒）",
+      "sample": "Using computer · X (3s)"
+    },
+    {
+      "id": "w13____",
+      "pattern": "^Automatically create a new (.+?) workspace when the conversation starts, and reuse (.+?)$",
+      "template": "對話開始時自動建立新的 {1} 工作區，並重複使用 {2}",
+      "sample": "Automatically create a new X workspace when the conversation starts, and reuse X"
+    },
+    {
+      "id": "w14____",
+      "pattern": "^Your network blocked voice dictation\\. Ask your admin to exempt (.+?) from TLS inspection\\.$",
+      "template": "您的網路封鎖了語音聽寫功能。請要求管理員將 {1} 排除在 TLS 檢查之外。",
+      "sample": "Your network blocked voice dictation. Ask your admin to exempt X from TLS inspection."
+    },
+    {
+      "id": "w15____",
+      "pattern": "^Allow for (\\d[\\d,.]*) minute$",
+      "template": "允許 {1} 分鐘",
+      "sample": "Allow for 3 minute"
+    },
+    {
+      "id": "w16____",
+      "pattern": "^Allow for (\\d[\\d,.]*) minutes$",
+      "template": "允許 {1} 分鐘",
+      "sample": "Allow for 3 minutes"
+    },
+    {
+      "id": "w17____",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie for (.+?) from Chrome\\.$",
+      "template": "已從 Chrome 為 {2} 匯入 {1} 個 Cookie。",
+      "sample": "Imported 3 cookie for X from Chrome."
+    },
+    {
+      "id": "w37___",
+      "pattern": "^Using computer · ([^a-z\\s].*?|\\S+?) · Thinking \\((\\d[\\d,.]*)s\\)…$",
+      "template": "正在使用電腦 · {1} · 思考中（{2} 秒）…",
+      "sample": "Using computer · X · Thinking (3s)…"
+    },
+    {
+      "id": "w18_____",
+      "pattern": "^Using computer · ([^a-z\\s].*?|\\S+?) · ([^a-z\\s].*?|\\S+?)$",
+      "template": "正在使用電腦 · {1} · {2}",
+      "sample": "Using computer · X · X"
+    },
+    {
+      "id": "w19____",
+      "pattern": "^Signed by ([^a-z\\s].*?|\\S+?)$",
+      "template": "簽署者：{1}",
+      "sample": "Signed by X"
+    },
+    {
+      "id": "w20____",
+      "pattern": "^Your network's proxy blocked voice dictation\\. Ask your admin to allow connections to (.+?)\\.$",
+      "template": "您的網路 Proxy 封鎖了語音聽寫功能。請要求管理員允許連線至 {1}。",
+      "sample": "Your network's proxy blocked voice dictation. Ask your admin to allow connections to X."
+    },
+    {
+      "id": "w21___",
+      "pattern": "^Your network blocked voice dictation\\. Ask your admin to allow HTTP/2 to (.+?) and exempt it from TLS inspection\\.$",
+      "template": "您的網路封鎖了語音聽寫功能。請要求管理員允許連線至 {1} 的 HTTP/2 流量，並將其排除在 TLS 檢查之外。",
+      "sample": "Your network blocked voice dictation. Ask your admin to allow HTTP/2 to X and exempt it from TLS inspection."
+    },
+    {
+      "id": "w23___",
+      "pattern": "^Updated (\\d[\\d,.]*) site\\.$",
+      "template": "已更新 {1} 個網站。",
+      "sample": "Updated 3 site."
+    },
+    {
+      "id": "w24____",
+      "pattern": "^Updated (\\d[\\d,.]*) sites\\.$",
+      "template": "已更新 {1} 個網站。",
+      "sample": "Updated 3 sites."
+    },
+    {
+      "id": "w25____",
+      "pattern": "^Bring rules, skills, MCP servers, and recent local chats from other coding apps into (.+?)\\.$",
+      "template": "將其他程式碼編輯應用程式中的規則、技能、MCP 伺服器與最近的本機對話匯入 {1}。",
+      "sample": "Bring rules, skills, MCP servers, and recent local chats from other coding apps into X."
+    },
+    {
+      "id": "w26____",
+      "pattern": "^Unpair ([^a-z\\s].*?|\\S+?) \\((.+?)\\)$",
+      "template": "取消配對 {1}（{2}）",
+      "sample": "Unpair X (X)"
+    },
+    {
+      "id": "w27___",
+      "pattern": "^Configure remote control, network secrets, environment variables, and runtime settings for your local and (.+?) environments\\.$",
+      "template": "為您的本機與 {1} 環境設定遠端控制、網路密鑰、環境變數與執行階段設定。",
+      "sample": "Configure remote control, network secrets, environment variables, and runtime settings for your local and X environments."
+    },
+    {
+      "id": "w28___",
+      "pattern": "^Remote active \\((\\d[\\d,.]*)\\)$",
+      "template": "遠端連線中（{1}）",
+      "sample": "Remote active (3)"
+    },
+    {
+      "id": "w29___",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie\\.$",
+      "template": "已匯入 {1} 個 Cookie。",
+      "sample": "Imported 3 cookie."
+    },
+    {
+      "id": "w30___",
+      "pattern": "^Imported (\\d[\\d,.]*) cookies\\.$",
+      "template": "已匯入 {1} 個 Cookie。",
+      "sample": "Imported 3 cookies."
+    },
+    {
+      "id": "w41___",
+      "pattern": "^Using computer · Thinking \\((\\d[\\d,.]*)s\\)…$",
+      "template": "正在使用電腦 · 思考中（{1} 秒）…",
+      "sample": "Using computer · Thinking (3s)…"
+    },
+    {
+      "id": "w31___",
+      "pattern": "^Using computer · ([^a-z\\s].*?|\\S+?)$",
+      "template": "正在使用電腦 · {1}",
+      "sample": "Using computer · X"
+    },
+    {
+      "id": "w32___",
+      "pattern": "^Resume environment to load ([^a-z\\s].*?|\\S+?)$",
+      "template": "繼續環境以載入 {1}",
+      "sample": "Resume environment to load X"
+    },
+    {
+      "id": "w33___",
+      "pattern": "^Updated (\\d[\\d,.]*) site; couldn't import ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "已更新 {1} 個網站；無法匯入 {2}。",
+      "sample": "Updated 3 site; couldn't import X."
+    },
+    {
+      "id": "w34___",
+      "pattern": "^Updated (\\d[\\d,.]*) sites; couldn't import (.+?)\\.$",
+      "template": "已更新 {1} 個網站；無法匯入 {2}。",
+      "sample": "Updated 3 sites; couldn't import X."
+    },
+    {
+      "id": "w35___",
+      "pattern": "^Your network blocked voice dictation\\. Ask your admin to allow HTTP/2 to (.+?)\\.$",
+      "template": "您的網路封鎖了語音聽寫功能。請要求管理員允許連線至 {1} 的 HTTP/2 流量。",
+      "sample": "Your network blocked voice dictation. Ask your admin to allow HTTP/2 to X."
+    },
+    {
+      "id": "w36___",
+      "pattern": "^([^a-z\\s].*?|\\S+?), live$",
+      "template": "{1}，即時",
+      "sample": "X, live"
+    },
+    {
+      "id": "w38___",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie for 1 site; couldn't import (.+?)\\.$",
+      "template": "已為 1 個網站匯入 {1} 個 Cookie；無法匯入 {2}。",
+      "sample": "Imported 3 cookie for 1 site; couldn't import X."
+    },
+    {
+      "id": "w39___",
+      "pattern": "^(\\d[\\d,.]*) app$",
+      "template": "{1} 個應用程式",
+      "sample": "3 app"
+    },
+    {
+      "id": "w40___",
+      "pattern": "^(\\d[\\d,.]*) apps$",
+      "template": "{1} 個應用程式",
+      "sample": "3 apps"
+    },
+    {
+      "id": "w42___",
+      "pattern": "^Automatically create new (.+?) and (.+?) workspaces when the conversation starts$",
+      "template": "對話開始時自動建立新的 {1} 與 {2} 工作區",
+      "sample": "Automatically create new X and X workspaces when the conversation starts"
+    },
+    {
+      "id": "w43___",
+      "pattern": "^Allow for (\\d[\\d,.]*) hour$",
+      "template": "允許 {1} 小時",
+      "sample": "Allow for 3 hour"
+    },
+    {
+      "id": "w44___",
+      "pattern": "^Allow for (\\d[\\d,.]*) hours$",
+      "template": "允許 {1} 小時",
+      "sample": "Allow for 3 hours"
+    },
+    {
+      "id": "w45___",
+      "pattern": "^Automatically create new (.+?) and (.+?) workspaces when the conversation starts, and reuse (.+?)$",
+      "template": "對話開始時自動建立新的 {1} 與 {2} 工作區，並重複使用 {3}",
+      "sample": "Automatically create new X and X workspaces when the conversation starts, and reuse X"
+    },
+    {
+      "id": "w46___",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie from Chrome\\.$",
+      "template": "已從 Chrome 匯入 {1} 個 Cookie。",
+      "sample": "Imported 3 cookie from Chrome."
+    },
+    {
+      "id": "w47___",
+      "pattern": "^Imported (\\d[\\d,.]*) cookies from Chrome\\.$",
+      "template": "已從 Chrome 匯入 {1} 個 Cookie。",
+      "sample": "Imported 3 cookies from Chrome."
+    },
+    {
+      "id": "w48___",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie for (.+?) from Chrome\\. No cookies found for (.+?) in Chrome\\.$",
+      "template": "已從 Chrome 為 {2} 匯入 {1} 個 Cookie。在 Chrome 中找不到 {3} 的 Cookie。",
+      "sample": "Imported 3 cookie for X from Chrome. No cookies found for X in Chrome."
+    },
+    {
+      "id": "w49___",
+      "pattern": "^Unable to load image: (.+?)$",
+      "template": "無法載入圖片：{1}",
+      "sample": "Unable to load image: X"
+    },
+    {
+      "id": "w50___",
+      "pattern": "^Updated (\\d[\\d,.]*) site\\. No cookies found for (.+?) in Chrome\\.$",
+      "template": "已更新 {1} 個網站。在 Chrome 中找不到 {2} 的 Cookie。",
+      "sample": "Updated 3 site. No cookies found for X in Chrome."
+    },
+    {
+      "id": "w51___",
+      "pattern": "^Updated (\\d[\\d,.]*) sites\\. No cookies found for (.+?) in Chrome\\.$",
+      "template": "已更新 {1} 個網站。在 Chrome 中找不到 {2} 的 Cookie。",
+      "sample": "Updated 3 sites. No cookies found for X in Chrome."
+    },
+    {
+      "id": "w52___",
+      "pattern": "^Include ([^a-z\\s].*?|\\S+?) in bundle$",
+      "template": "將 {1} 包含在套件組合中",
+      "sample": "Include X in bundle"
+    },
+    {
+      "id": "w53___",
+      "pattern": "^Always allow '(.+?)'$",
+      "template": "一律允許「{1}」",
+      "sample": "Always allow 'X'"
+    },
+    {
       "id": "s173",
       "pattern": "^([^a-z\\s].*?|\\S+?) available$",
       "template": "{1} 可用",
@@ -6633,7 +6945,11 @@
     "{0} · You're in control": "{0} · 由您控制",
     "{0} · Working": "{0} · 處理中",
     "Could not load {0} ({1}).": "無法載入 {0}（{1}）。",
-    "The window stopped unexpectedly ({0}).": "視窗意外停止（{0}）。"
+    "The window stopped unexpectedly ({0}).": "視窗意外停止（{0}）。",
+    "Block": "封鎖",
+    "Clipboard access": "剪貼簿存取權",
+    "{0} wants to read your clipboard.": "{0} 想要讀取您的剪貼簿。",
+    "Only allow clipboard access if you expect this site to paste text or data.": "請只在您預期此網站會貼上文字或資料時，才允許存取剪貼簿。"
   },
   "text": {
     "Run": "執行",
@@ -11946,6 +12262,107 @@
     "About thinking effort": "關於思考強度",
     "Runs a command, always on.": "執行指令，持續開啟。",
     "Could not load earlier posts": "無法載入較早的貼文",
-    "Stuck: no recent progress": "卡住了：最近沒有進展"
+    "Stuck: no recent progress": "卡住了：最近沒有進展",
+    "Create workspace": "建立工作區",
+    "Create a workspace to set the agent and environment for its conversations.": "建立工作區，為其中的對話設定代理程式和環境。",
+    "Browser tools aren't available in this conversation.": "此對話無法使用瀏覽器工具。",
+    "Browser tools are disabled in this conversation.": "此對話中已停用瀏覽器工具。",
+    "Terms and Privacy: <> and <>.": "條款與隱私權：<>和<>。",
+    "Permission denied for sandbox port": "沙箱連接埠的權限遭拒",
+    "Safari Web App": "Safari 網頁應用程式",
+    "Safari Technology Preview Web App": "Safari Technology Preview 網頁應用程式",
+    "Orion Web App": "Orion 網頁應用程式",
+    "Chromium Web App": "Chromium 網頁應用程式",
+    "Antigravity can synthesize scientific literature, build interactive visualizations, and run workflows across biology, chemistry, and more.": "Antigravity 能統整科學文獻、建構互動式視覺化內容，並執行橫跨生物學、化學等領域的工作流程。",
+    "Query research databases for recent papers on a topic": "查詢研究資料庫中特定主題的近期論文",
+    "Explore the proteins behind our 24-hour body clock.": "探索人體 24 小時生理時鐘背後的蛋白質。",
+    "Predict the functional impact of a genomic variant": "預測基因體變異的功能影響",
+    "Explore the synthesis of aspirin.": "探索阿斯匹靈的合成方式。",
+    "This host cannot create a workspace there.": "此主機無法在該處建立工作區。",
+    "Checking Remote Control…": "正在檢查遠端控制…",
+    "Control what the agent can access and run without asking for approval.": "控制代理程式無須徵求核准即可存取及執行的內容。",
+    "In": "位置",
+    "Remote Control is still starting up. Try again in a moment.": "遠端控制仍在啟動中，請稍後再試。",
+    "Couldn't start signing in. Try again.": "無法開始登入，請再試一次。",
+    "Resume it to browse this folder.": "繼續執行即可瀏覽此資料夾。",
+    "Open automation": "開啟自動化",
+    "Stop current turn and send now": "停止目前回合並立即傳送",
+    "This chat's environment is paused. Click to resume and load media.": "此對話的環境已暫停。按一下即可繼續並載入媒體。",
+    "Access denied: couldn't load your conversations. Check that your account has an active Gemini Enterprise license for this project, or contact your organization administrator.": "存取遭拒：無法載入您的對話。請確認您的帳戶擁有此專案的有效 Gemini Enterprise 授權，或聯絡貴機構的管理員。",
+    "One-time Remote Control pairing link": "一次性遠端控制配對連結",
+    "Resume it to load this PDF.": "繼續執行即可載入此 PDF。",
+    "Your browser blocked the sign-in page. Select Sign in on the bundle's page to try again.": "您的瀏覽器已封鎖登入頁面。請在套件組合頁面上選取「登入」以再試一次。",
+    "Resuming…": "正在繼續…",
+    "Creating worktree": "正在建立工作樹",
+    "Resume environment to load media": "繼續環境以載入媒體",
+    "Using computer · Thinking…": "正在使用電腦 · 思考中…",
+    "Unverified signature (may be unsigned or ad-hoc)": "未驗證的簽章（可能未簽署或為臨時簽署）",
+    "Resuming this chat's environment to load media.": "正在繼續此對話的環境以載入媒體。",
+    "This plugin view runs inside a conversation. Start a new conversation, then open it again.": "此外掛程式檢視畫面在對話中執行。請開始新對話，然後重新開啟。",
+    "This chat's environment is paused. Close this preview and click a tile to resume.": "此對話的環境已暫停。請關閉此預覽並按一下圖磚即可繼續。",
+    "Unpair this device? It will be disconnected and will need to pair again to connect.": "要取消配對此裝置嗎？裝置將會中斷連線，且必須重新配對才能連線。",
+    "Settings → Permissions": "設定 → 權限",
+    "Disabled until you review and enable this plugin.": "在您審查並啟用此外掛程式前將維持停用狀態。",
+    "Couldn't unpair the device. Try again, or turn off Remote Control in Settings.": "無法取消配對裝置。請再試一次，或在「設定」中關閉遠端控制。",
+    "Open Plugins": "開啟外掛程式",
+    "Remote devices connected": "遠端裝置已連線",
+    "Keyboard Shortcuts": "鍵盤快速鍵",
+    "Review hooks before enabling": "啟用前先審查掛鉤",
+    "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as Permissions). Browser subagent requires Google Chrome.": "允許、詢問或封鎖代理程式可在瀏覽器中造訪或直接讀取的網站（與「權限」中的清單相同）。瀏覽器子代理程式需要 Google Chrome。",
+    "Voice dictation is busy right now. Try again in a few minutes.": "語音聽寫功能目前忙碌中，請幾分鐘後再試。",
+    "Control": "控制項",
+    "Pair a new device": "配對新裝置",
+    "Couldn't generate a new pairing code. Try again.": "無法產生新的配對碼，請再試一次。",
+    "Configure your interface layout, chat input, application behavior, and workspace defaults.": "設定您的介面版面、對話輸入、應用程式行為與工作區預設值。",
+    "Using browser and computer": "正在使用瀏覽器與電腦",
+    "Your organization's AI spending limit was reached. Ask your admin to raise it.": "已達貴機構的 AI 支出上限。請要求管理員調高上限。",
+    "Single-use for one device; using either the code or QR link expires both. Requests without a valid code or link are automatically denied.": "僅供單一裝置使用一次；使用配對碼或 QR 連結其中任一項後，兩者皆會失效。沒有有效配對碼或連結的要求將自動遭到拒絕。",
+    "Resume to load": "繼續以載入",
+    "Remote device connected": "遠端裝置已連線",
+    "Scan the QR code or enter the one-time code on your other device to pair automatically.": "在另一部裝置上掃描 QR 碼或輸入一次性配對碼，即可自動配對。",
+    "Failed to cancel task": "無法取消工作",
+    "Resume it to load this recording.": "繼續執行即可載入此錄製內容。",
+    "Device unpaired.": "已取消配對裝置。",
+    "Configure voice mode and speech dictation preferences.": "設定語音模式與語音聽寫偏好設定。",
+    "Permissions & domains": "權限與網域",
+    "Unpair": "取消配對",
+    "Marketplace installs aren't available remotely. Open this chat on the paired computer to add this plugin.": "無法從遠端進行市集安裝。請在已配對的電腦上開啟此對話以新增此外掛程式。",
+    "Pairing code expired": "配對碼已過期",
+    "Resume it to load this artifact.": "繼續執行即可載入此 Artifact。",
+    "Back to Permissions": "返回權限",
+    "Voice dictation isn't available for this account. If your organization manages your account, ask your admin to check your license.": "此帳戶無法使用語音聽寫功能。如果您的帳戶由機構管理，請要求管理員檢查您的授權。",
+    "Resume it to load this image.": "繼續執行即可載入此圖片。",
+    "This chat's environment is paused. Click to resume and load this image.": "此對話的環境已暫停。按一下即可繼續並載入此圖片。",
+    "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as Permissions). Browser subagent runs in the built-in browser, so no separate browser install is needed.": "允許、詢問或封鎖代理程式可在瀏覽器中造訪或直接讀取的網站（與「權限」中的清單相同）。瀏覽器子代理程式會在內建瀏覽器中執行，無須另行安裝瀏覽器。",
+    "Start a conversation to open this view": "開始對話以開啟此檢視畫面",
+    "Billing for voice dictation needs attention. Ask your admin to check your organization's billing settings.": "語音聽寫功能的帳單需要處理。請要求管理員檢查貴機構的帳單設定。",
+    "readDir is not supported by the file system provider": "檔案系統提供者不支援 readDir",
+    "Resume it to load this media.": "繼續執行即可載入此媒體。",
+    "Stop & send": "停止並傳送",
+    "One list for all websites the agent can visit or read. Accessible from both Permissions and Browser.": "單一清單涵蓋代理程式可造訪或讀取的所有網站。可從「權限」與「瀏覽器」存取。",
+    "Resume it to load this audio file.": "繼續執行即可載入此音訊檔案。",
+    "Generate a one-time pairing code or QR link to connect another device.": "產生一次性配對碼或 QR 連結以連線另一部裝置。",
+    "Accept suggestion (Tab)": "接受建議（Tab）",
+    "The voice dictation quota for this account is used up. Try again later.": "此帳戶的語音聽寫配額已用完，請稍後再試。",
+    "Input": "輸入",
+    "Resume it to browse workspace files.": "繼續執行即可瀏覽工作區檔案。",
+    "The list of remote devices is not available right now. Devices may still be connected.": "目前無法取得遠端裝置清單，裝置可能仍處於連線狀態。",
+    "Needs review": "需要審查",
+    "One-time link — don't share in chat": "一次性連結 — 請勿在聊天中分享",
+    "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as Permissions). Browser subagent requires <>.": "允許、詢問或封鎖代理程式可在瀏覽器中造訪或直接讀取的網站（與「權限」中的清單相同）。瀏覽器子代理程式需要 <>。",
+    "Preferences": "偏好設定",
+    "Path unavailable": "無法取得路徑",
+    "This plugin may be uninstalled, disabled, or unavailable in your current conversation.": "此外掛程式可能已解除安裝、停用，或在您目前的對話中無法使用。",
+    "Previous 10-digit code was replaced. Earlier unused QR links stay valid until they expire.": "先前的 10 位數配對碼已遭取代。先前未使用的 QR 連結在到期前仍維持有效。",
+    "Resuming environment to load media": "正在繼續環境以載入媒體",
+    "10-digit pairing code": "10 位數配對碼",
+    "Preparing pairing code…": "正在準備配對碼…",
+    "New code": "新配對碼",
+    "Generate new code": "產生新配對碼",
+    "Click to resume": "按一下即可繼續",
+    "Unpairing…": "正在取消配對…",
+    "Plugin view unavailable": "外掛程式檢視畫面無法使用",
+    "Couldn't prepare a pairing code. Try again.": "無法準備配對碼。請再試一次。",
+    "Your network blocked voice dictation. Ask your admin to allow HTTP/2 to the voice dictation service and exempt it from TLS inspection.": "您的網路封鎖了語音聽寫。請要求您的管理員允許連線至語音聽寫服務的 HTTP/2，並將其排除在 TLS 檢查之外。"
   }
 }

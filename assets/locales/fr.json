@@ -182,7 +182,11 @@
     "{0} · You're in control": "{0} · Vous avez le contrôle",
     "{0} · Working": "{0} · En cours",
     "Could not load {0} ({1}).": "Impossible de charger {0} ({1}).",
-    "The window stopped unexpectedly ({0}).": "La fenêtre s'est arrêtée de manière inattendue ({0})."
+    "The window stopped unexpectedly ({0}).": "La fenêtre s'est arrêtée de manière inattendue ({0}).",
+    "Block": "Bloquer",
+    "Clipboard access": "Accès au presse-papiers",
+    "{0} wants to read your clipboard.": "{0} souhaite lire votre presse-papiers.",
+    "Only allow clipboard access if you expect this site to paste text or data.": "N'autorisez l'accès au presse-papiers que si vous vous attendez à ce que ce site colle du texte ou des données."
   },
   "text": {
     "Run": "Exécuter",
@@ -5495,7 +5499,108 @@
     "About thinking effort": "À propos de l'effort de réflexion",
     "Runs a command, always on.": "Exécute une commande, toujours activé.",
     "Could not load earlier posts": "Impossible de charger les publications précédentes",
-    "Stuck: no recent progress": "Bloqué : aucune progression récente"
+    "Stuck: no recent progress": "Bloqué : aucune progression récente",
+    "Create workspace": "Créer un espace de travail",
+    "Create a workspace to set the agent and environment for its conversations.": "Créez un espace de travail pour définir l'agent et l'environnement de ses conversations.",
+    "Browser tools aren't available in this conversation.": "Les outils de navigateur ne sont pas disponibles dans cette conversation.",
+    "Browser tools are disabled in this conversation.": "Les outils de navigateur sont désactivés dans cette conversation.",
+    "Terms and Privacy: <> and <>.": "Conditions et confidentialité: <> et <>.",
+    "Permission denied for sandbox port": "Autorisation refusée pour le port du bac à sable",
+    "Safari Web App": "Application web Safari",
+    "Safari Technology Preview Web App": "Application web Safari Technology Preview",
+    "Orion Web App": "Application web Orion",
+    "Chromium Web App": "Application web Chromium",
+    "Antigravity can synthesize scientific literature, build interactive visualizations, and run workflows across biology, chemistry, and more.": "Antigravity peut synthétiser la littérature scientifique, créer des visualisations interactives et exécuter des flux de travail en biologie, chimie et plus encore.",
+    "Query research databases for recent papers on a topic": "Interroger des bases de données de recherche pour trouver des articles récents sur un sujet",
+    "Explore the proteins behind our 24-hour body clock.": "Explorez les protéines à l'origine de notre horloge biologique de 24 heures.",
+    "Predict the functional impact of a genomic variant": "Prédire l'impact fonctionnel d'une variante génomique",
+    "Explore the synthesis of aspirin.": "Explorez la synthèse de l'aspirine.",
+    "This host cannot create a workspace there.": "Cet hôte ne peut pas créer d'espace de travail à cet emplacement.",
+    "Checking Remote Control…": "Vérification du contrôle à distance…",
+    "Control what the agent can access and run without asking for approval.": "Contrôlez ce à quoi l'agent peut accéder et ce qu'il peut exécuter sans demander d'approbation.",
+    "In": "Dans",
+    "Remote Control is still starting up. Try again in a moment.": "Le contrôle à distance est encore en cours de démarrage. Réessayez dans un instant.",
+    "Couldn't start signing in. Try again.": "Impossible de démarrer la connexion. Réessayez.",
+    "Resume it to browse this folder.": "Reprenez-le pour parcourir ce dossier.",
+    "Open automation": "Ouvrir l'automatisation",
+    "Stop current turn and send now": "Arrêter le tour en cours et envoyer maintenant",
+    "This chat's environment is paused. Click to resume and load media.": "L'environnement de ce chat est en pause. Cliquez pour reprendre et charger le média.",
+    "Access denied: couldn't load your conversations. Check that your account has an active Gemini Enterprise license for this project, or contact your organization administrator.": "Accès refusé: impossible de charger vos conversations. Vérifiez que votre compte dispose d'une licence Gemini Enterprise active pour ce projet ou contactez l'administrateur de votre organisation.",
+    "One-time Remote Control pairing link": "Lien d'appairage de contrôle à distance à usage unique",
+    "Resume it to load this PDF.": "Reprenez-le pour charger ce PDF.",
+    "Your browser blocked the sign-in page. Select Sign in on the bundle's page to try again.": "Votre navigateur a bloqué la page de connexion. Sélectionnez Se connecter sur la page du bundle pour réessayer.",
+    "Resuming…": "Reprise…",
+    "Creating worktree": "Création de l'arbre de travail",
+    "Resume environment to load media": "Reprenez l'environnement pour charger le média",
+    "Using computer · Thinking…": "Utilisation de l'ordinateur · Réflexion…",
+    "Unverified signature (may be unsigned or ad-hoc)": "Signature non vérifiée (peut être non signée ou ad hoc)",
+    "Resuming this chat's environment to load media.": "Reprise de l'environnement de ce chat pour charger le média.",
+    "This plugin view runs inside a conversation. Start a new conversation, then open it again.": "Cette vue de plugin s'exécute dans une conversation. Démarrez une nouvelle conversation, puis rouvrez-la.",
+    "This chat's environment is paused. Close this preview and click a tile to resume.": "L'environnement de ce chat est en pause. Fermez cet aperçu et cliquez sur une vignette pour reprendre.",
+    "Unpair this device? It will be disconnected and will need to pair again to connect.": "Dissocier cet appareil? Il sera déconnecté et devra être appairé à nouveau pour se connecter.",
+    "Settings → Permissions": "Paramètres → Autorisations",
+    "Disabled until you review and enable this plugin.": "Désactivé jusqu'à ce que vous examiniez et activiez ce plugin.",
+    "Couldn't unpair the device. Try again, or turn off Remote Control in Settings.": "Impossible de dissocier l'appareil. Réessayez ou désactivez le Contrôle à distance dans les Paramètres.",
+    "Open Plugins": "Ouvrir les plugins",
+    "Remote devices connected": "Appareils à distance connectés",
+    "Keyboard Shortcuts": "Raccourcis clavier",
+    "Review hooks before enabling": "Examiner les hooks avant l'activation",
+    "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as Permissions). Browser subagent requires Google Chrome.": "Autorisez, demandez confirmation ou bloquez les sites web que l'agent peut consulter dans le navigateur ou lire directement (même liste que dans Autorisations). Le sous-agent du navigateur nécessite Google Chrome.",
+    "Voice dictation is busy right now. Try again in a few minutes.": "La dictée vocale est actuellement occupée. Réessayez dans quelques minutes.",
+    "Control": "Contrôle",
+    "Pair a new device": "Associer un nouvel appareil",
+    "Couldn't generate a new pairing code. Try again.": "Impossible de générer un nouveau code d'association. Réessayez.",
+    "Configure your interface layout, chat input, application behavior, and workspace defaults.": "Configurez la disposition de l'interface, la saisie du chat, le comportement de l'application et les paramètres par défaut de l'espace de travail.",
+    "Using browser and computer": "Utilisation du navigateur et de l'ordinateur",
+    "Your organization's AI spending limit was reached. Ask your admin to raise it.": "La limite de dépenses IA de votre organisation a été atteinte. Demandez à votre administrateur de l'augmenter.",
+    "Single-use for one device; using either the code or QR link expires both. Requests without a valid code or link are automatically denied.": "À usage unique pour un seul appareil ; l'utilisation du code ou du lien QR expire les deux. Les demandes sans code ni lien valide sont automatiquement refusées.",
+    "Resume to load": "Reprendre pour charger",
+    "Remote device connected": "Appareil à distance connecté",
+    "Scan the QR code or enter the one-time code on your other device to pair automatically.": "Scannez le code QR ou saisissez le code à usage unique sur votre autre appareil pour l'associer automatiquement.",
+    "Failed to cancel task": "Échec de l'annulation de la tâche",
+    "Resume it to load this recording.": "Reprenez pour charger cet enregistrement.",
+    "Device unpaired.": "Appareil dissocié.",
+    "Configure voice mode and speech dictation preferences.": "Configurez les préférences du mode vocal et de la dictée vocale.",
+    "Permissions & domains": "Autorisations et domaines",
+    "Unpair": "Dissocier",
+    "Marketplace installs aren't available remotely. Open this chat on the paired computer to add this plugin.": "Les installations depuis le Marché ne sont pas disponibles à distance. Ouvrez cette conversation sur l'ordinateur associé pour ajouter ce plugin.",
+    "Pairing code expired": "Code d'association expiré",
+    "Resume it to load this artifact.": "Reprenez pour charger cet artefact.",
+    "Back to Permissions": "Retour aux Autorisations",
+    "Voice dictation isn't available for this account. If your organization manages your account, ask your admin to check your license.": "La dictée vocale n'est pas disponible pour ce compte. Si votre organisation gère votre compte, demandez à votre administrateur de vérifier votre licence.",
+    "Resume it to load this image.": "Reprenez pour charger cette image.",
+    "This chat's environment is paused. Click to resume and load this image.": "L'environnement de cette conversation est en pause. Cliquez pour reprendre et charger cette image.",
+    "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as Permissions). Browser subagent runs in the built-in browser, so no separate browser install is needed.": "Autorisez, demandez confirmation ou bloquez les sites web que l'agent peut consulter dans le navigateur ou lire directement (même liste que dans Autorisations). Le sous-agent du navigateur s'exécute dans le navigateur intégré, aucune installation de navigateur distincte n'est donc nécessaire.",
+    "Start a conversation to open this view": "Démarrez une conversation pour ouvrir cette vue",
+    "Billing for voice dictation needs attention. Ask your admin to check your organization's billing settings.": "La facturation de la dictée vocale nécessite votre attention. Demandez à votre administrateur de vérifier les paramètres de facturation de votre organisation.",
+    "readDir is not supported by the file system provider": "readDir n'est pas pris en charge par le fournisseur de système de fichiers",
+    "Resume it to load this media.": "Reprenez pour charger ce média.",
+    "Stop & send": "Arrêter et envoyer",
+    "One list for all websites the agent can visit or read. Accessible from both Permissions and Browser.": "Une seule liste pour tous les sites web que l'agent peut consulter ou lire. Accessible depuis Autorisations et Navigateur.",
+    "Resume it to load this audio file.": "Reprenez pour charger ce fichier audio.",
+    "Generate a one-time pairing code or QR link to connect another device.": "Générez un code d'association à usage unique ou un lien QR pour connecter un autre appareil.",
+    "Accept suggestion (Tab)": "Accepter la suggestion (Tab)",
+    "The voice dictation quota for this account is used up. Try again later.": "Le quota de dictée vocale de ce compte est épuisé. Réessayez plus tard.",
+    "Input": "Entrée",
+    "Resume it to browse workspace files.": "Reprenez-le pour parcourir les fichiers de l'espace de travail.",
+    "The list of remote devices is not available right now. Devices may still be connected.": "La liste des appareils à distance n'est pas disponible pour le moment. Des appareils peuvent toujours être connectés.",
+    "Needs review": "Examen requis",
+    "One-time link — don't share in chat": "Lien à usage unique — ne pas partager dans le chat",
+    "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as Permissions). Browser subagent requires <>.": "Autorisez, demandez ou bloquez les sites Web que l'agent peut visiter dans le navigateur ou lire directement (même liste que Autorisations). Le sous-agent du navigateur nécessite <>.",
+    "Preferences": "Préférences",
+    "Path unavailable": "Chemin indisponible",
+    "This plugin may be uninstalled, disabled, or unavailable in your current conversation.": "Ce plugin est peut-être désinstallé, désactivé ou indisponible dans votre conversation actuelle.",
+    "Previous 10-digit code was replaced. Earlier unused QR links stay valid until they expire.": "L'ancien code à 10 chiffres a été remplacé. Les liens QR précédents non utilisés restent valides jusqu'à leur expiration.",
+    "Resuming environment to load media": "Reprise de l'environnement pour charger les médias",
+    "10-digit pairing code": "Code d'association à 10 chiffres",
+    "Preparing pairing code…": "Préparation du code d'association…",
+    "New code": "Nouveau code",
+    "Generate new code": "Générer un nouveau code",
+    "Click to resume": "Cliquer pour reprendre",
+    "Unpairing…": "Dissociation…",
+    "Plugin view unavailable": "Vue du plugin indisponible",
+    "Couldn't prepare a pairing code. Try again.": "Impossible de préparer un code d'association. Réessayez.",
+    "Your network blocked voice dictation. Ask your admin to allow HTTP/2 to the voice dictation service and exempt it from TLS inspection.": "Votre réseau a bloqué la dictée vocale. Demandez à votre administrateur d'autoriser HTTP/2 vers le service de dictée vocale et de l'exclure de l'inspection TLS."
   },
   "patterns": [
     {
@@ -11563,6 +11668,318 @@
       "pattern": "^Exported ([^a-z\\s].*?|\\S+?) \\((.+?)\\)$",
       "template": "{1} exporté ({2})",
       "sample": "Exported X (X)"
+    },
+    {
+      "id": "w1_______",
+      "pattern": "^Using computer · ([^a-z\\s].*?|\\S+?) · ([^a-z\\s].*?|\\S+?) \\((\\d[\\d,.]*)s\\)$",
+      "template": "Utilisation de l'ordinateur · {1} · {2} ({3}s)",
+      "sample": "Using computer · X · X (3s)"
+    },
+    {
+      "id": "w3______",
+      "pattern": "^Expires in ([^a-z\\s].*?|\\S+?)$",
+      "template": "Expire dans {1}",
+      "sample": "Expires in X"
+    },
+    {
+      "id": "w4_____",
+      "pattern": "^Using computer \\((\\d[\\d,.]*)s\\)$",
+      "template": "Utilisation de l'ordinateur ({1}s)",
+      "sample": "Using computer (3s)"
+    },
+    {
+      "id": "w5_______",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie from Chrome ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "{1} cookie importé depuis Chrome {2}.",
+      "sample": "Imported 3 cookie from Chrome X."
+    },
+    {
+      "id": "w6_______",
+      "pattern": "^Imported (\\d[\\d,.]*) cookies from Chrome (.+?)\\.$",
+      "template": "{1} cookies importés depuis Chrome {2}.",
+      "sample": "Imported 3 cookies from Chrome X."
+    },
+    {
+      "id": "w7_______",
+      "pattern": "^(\\d[\\d,.]*) cookie$",
+      "template": "{1} cookie",
+      "sample": "3 cookie"
+    },
+    {
+      "id": "w8______",
+      "pattern": "^(\\d[\\d,.]*) cookies$",
+      "template": "{1} cookies",
+      "sample": "3 cookies"
+    },
+    {
+      "id": "w22____",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie for (.+?) from Chrome (.+?)\\. No cookies found for (.+?) in Chrome\\.$",
+      "template": "{1} cookie importé pour {2} depuis Chrome {3}. Aucun cookie trouvé pour {4} dans Chrome.",
+      "sample": "Imported 3 cookie for X from Chrome X. No cookies found for X in Chrome."
+    },
+    {
+      "id": "w9____",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie for (.+?) from Chrome (.+?)\\.$",
+      "template": "{1} cookie importé pour {2} depuis Chrome {3}.",
+      "sample": "Imported 3 cookie for X from Chrome X."
+    },
+    {
+      "id": "w10_____",
+      "pattern": "^Using computer · ([^a-z\\s].*?|\\S+?) · Thinking…$",
+      "template": "Utilisation de l'ordinateur · {1} · Réflexion…",
+      "sample": "Using computer · X · Thinking…"
+    },
+    {
+      "id": "w11_____",
+      "pattern": "^Resuming environment to load (.+?)$",
+      "template": "Reprise de l'environnement pour charger {1}",
+      "sample": "Resuming environment to load X"
+    },
+    {
+      "id": "w12_____",
+      "pattern": "^Using computer · ([^a-z\\s].*?|\\S+?) \\((\\d[\\d,.]*)s\\)$",
+      "template": "Utilisation de l'ordinateur · {1} ({2}s)",
+      "sample": "Using computer · X (3s)"
+    },
+    {
+      "id": "w13____",
+      "pattern": "^Automatically create a new (.+?) workspace when the conversation starts, and reuse (.+?)$",
+      "template": "Créer automatiquement un nouvel espace de travail {1} au démarrage de la conversation et réutiliser {2}",
+      "sample": "Automatically create a new X workspace when the conversation starts, and reuse X"
+    },
+    {
+      "id": "w14____",
+      "pattern": "^Your network blocked voice dictation\\. Ask your admin to exempt (.+?) from TLS inspection\\.$",
+      "template": "Votre réseau a bloqué la dictée vocale. Demandez à votre administrateur d'exclure {1} de l'inspection TLS.",
+      "sample": "Your network blocked voice dictation. Ask your admin to exempt X from TLS inspection."
+    },
+    {
+      "id": "w15____",
+      "pattern": "^Allow for (\\d[\\d,.]*) minute$",
+      "template": "Autoriser pendant {1} minute",
+      "sample": "Allow for 3 minute"
+    },
+    {
+      "id": "w16____",
+      "pattern": "^Allow for (\\d[\\d,.]*) minutes$",
+      "template": "Autoriser pendant {1} minutes",
+      "sample": "Allow for 3 minutes"
+    },
+    {
+      "id": "w17____",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie for (.+?) from Chrome\\.$",
+      "template": "{1} cookie importé pour {2} depuis Chrome.",
+      "sample": "Imported 3 cookie for X from Chrome."
+    },
+    {
+      "id": "w37___",
+      "pattern": "^Using computer · ([^a-z\\s].*?|\\S+?) · Thinking \\((\\d[\\d,.]*)s\\)…$",
+      "template": "Utilisation de l'ordinateur · {1} · Réflexion ({2} s)…",
+      "sample": "Using computer · X · Thinking (3s)…"
+    },
+    {
+      "id": "w18_____",
+      "pattern": "^Using computer · ([^a-z\\s].*?|\\S+?) · ([^a-z\\s].*?|\\S+?)$",
+      "template": "Utilisation de l'ordinateur · {1} · {2}",
+      "sample": "Using computer · X · X"
+    },
+    {
+      "id": "w19____",
+      "pattern": "^Signed by ([^a-z\\s].*?|\\S+?)$",
+      "template": "Signé par {1}",
+      "sample": "Signed by X"
+    },
+    {
+      "id": "w20____",
+      "pattern": "^Your network's proxy blocked voice dictation\\. Ask your admin to allow connections to (.+?)\\.$",
+      "template": "Le proxy de votre réseau a bloqué la dictée vocale. Demandez à votre administrateur d'autoriser les connexions à {1}.",
+      "sample": "Your network's proxy blocked voice dictation. Ask your admin to allow connections to X."
+    },
+    {
+      "id": "w21___",
+      "pattern": "^Your network blocked voice dictation\\. Ask your admin to allow HTTP/2 to (.+?) and exempt it from TLS inspection\\.$",
+      "template": "Votre réseau a bloqué la dictée vocale. Demandez à votre administrateur d'autoriser HTTP/2 vers {1} et de l'exclure de l'inspection TLS.",
+      "sample": "Your network blocked voice dictation. Ask your admin to allow HTTP/2 to X and exempt it from TLS inspection."
+    },
+    {
+      "id": "w23___",
+      "pattern": "^Updated (\\d[\\d,.]*) site\\.$",
+      "template": "{1} site mis à jour.",
+      "sample": "Updated 3 site."
+    },
+    {
+      "id": "w24____",
+      "pattern": "^Updated (\\d[\\d,.]*) sites\\.$",
+      "template": "{1} sites mis à jour.",
+      "sample": "Updated 3 sites."
+    },
+    {
+      "id": "w25____",
+      "pattern": "^Bring rules, skills, MCP servers, and recent local chats from other coding apps into (.+?)\\.$",
+      "template": "Importez les règles, compétences, serveurs MCP et conversations locales récentes d'autres applications de codage dans {1}.",
+      "sample": "Bring rules, skills, MCP servers, and recent local chats from other coding apps into X."
+    },
+    {
+      "id": "w26____",
+      "pattern": "^Unpair ([^a-z\\s].*?|\\S+?) \\((.+?)\\)$",
+      "template": "Dissocier {1} ({2})",
+      "sample": "Unpair X (X)"
+    },
+    {
+      "id": "w27___",
+      "pattern": "^Configure remote control, network secrets, environment variables, and runtime settings for your local and (.+?) environments\\.$",
+      "template": "Configurez le contrôle à distance, les secrets réseau, les variables d'environnement et les paramètres d'exécution pour vos environnements locaux et {1}.",
+      "sample": "Configure remote control, network secrets, environment variables, and runtime settings for your local and X environments."
+    },
+    {
+      "id": "w28___",
+      "pattern": "^Remote active \\((\\d[\\d,.]*)\\)$",
+      "template": "À distance actif ({1})",
+      "sample": "Remote active (3)"
+    },
+    {
+      "id": "w29___",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie\\.$",
+      "template": "{1} cookie importé.",
+      "sample": "Imported 3 cookie."
+    },
+    {
+      "id": "w30___",
+      "pattern": "^Imported (\\d[\\d,.]*) cookies\\.$",
+      "template": "{1} cookies importés.",
+      "sample": "Imported 3 cookies."
+    },
+    {
+      "id": "w41___",
+      "pattern": "^Using computer · Thinking \\((\\d[\\d,.]*)s\\)…$",
+      "template": "Utilisation de l'ordinateur · Réflexion ({1} s)…",
+      "sample": "Using computer · Thinking (3s)…"
+    },
+    {
+      "id": "w31___",
+      "pattern": "^Using computer · ([^a-z\\s].*?|\\S+?)$",
+      "template": "Utilisation de l'ordinateur · {1}",
+      "sample": "Using computer · X"
+    },
+    {
+      "id": "w32___",
+      "pattern": "^Resume environment to load ([^a-z\\s].*?|\\S+?)$",
+      "template": "Reprendre l'environnement pour charger {1}",
+      "sample": "Resume environment to load X"
+    },
+    {
+      "id": "w33___",
+      "pattern": "^Updated (\\d[\\d,.]*) site; couldn't import ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "{1} site mis à jour ; impossible d'importer {2}.",
+      "sample": "Updated 3 site; couldn't import X."
+    },
+    {
+      "id": "w34___",
+      "pattern": "^Updated (\\d[\\d,.]*) sites; couldn't import (.+?)\\.$",
+      "template": "{1} sites mis à jour ; impossible d'importer {2}.",
+      "sample": "Updated 3 sites; couldn't import X."
+    },
+    {
+      "id": "w35___",
+      "pattern": "^Your network blocked voice dictation\\. Ask your admin to allow HTTP/2 to (.+?)\\.$",
+      "template": "Votre réseau a bloqué la dictée vocale. Demandez à votre administrateur d'autoriser HTTP/2 vers {1}.",
+      "sample": "Your network blocked voice dictation. Ask your admin to allow HTTP/2 to X."
+    },
+    {
+      "id": "w36___",
+      "pattern": "^([^a-z\\s].*?|\\S+?), live$",
+      "template": "{1}, en direct",
+      "sample": "X, live"
+    },
+    {
+      "id": "w38___",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie for 1 site; couldn't import (.+?)\\.$",
+      "template": "{1} cookie importé pour 1 site ; impossible d'importer {2}.",
+      "sample": "Imported 3 cookie for 1 site; couldn't import X."
+    },
+    {
+      "id": "w39___",
+      "pattern": "^(\\d[\\d,.]*) app$",
+      "template": "{1} application",
+      "sample": "3 app"
+    },
+    {
+      "id": "w40___",
+      "pattern": "^(\\d[\\d,.]*) apps$",
+      "template": "{1} applications",
+      "sample": "3 apps"
+    },
+    {
+      "id": "w42___",
+      "pattern": "^Automatically create new (.+?) and (.+?) workspaces when the conversation starts$",
+      "template": "Créer automatiquement de nouveaux espaces de travail {1} et {2} au démarrage de la conversation",
+      "sample": "Automatically create new X and X workspaces when the conversation starts"
+    },
+    {
+      "id": "w43___",
+      "pattern": "^Allow for (\\d[\\d,.]*) hour$",
+      "template": "Autoriser pendant {1} heure",
+      "sample": "Allow for 3 hour"
+    },
+    {
+      "id": "w44___",
+      "pattern": "^Allow for (\\d[\\d,.]*) hours$",
+      "template": "Autoriser pendant {1} heures",
+      "sample": "Allow for 3 hours"
+    },
+    {
+      "id": "w45___",
+      "pattern": "^Automatically create new (.+?) and (.+?) workspaces when the conversation starts, and reuse (.+?)$",
+      "template": "Créer automatiquement de nouveaux espaces de travail {1} et {2} au démarrage de la conversation et réutiliser {3}",
+      "sample": "Automatically create new X and X workspaces when the conversation starts, and reuse X"
+    },
+    {
+      "id": "w46___",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie from Chrome\\.$",
+      "template": "{1} cookie importé depuis Chrome.",
+      "sample": "Imported 3 cookie from Chrome."
+    },
+    {
+      "id": "w47___",
+      "pattern": "^Imported (\\d[\\d,.]*) cookies from Chrome\\.$",
+      "template": "{1} cookies importés depuis Chrome.",
+      "sample": "Imported 3 cookies from Chrome."
+    },
+    {
+      "id": "w48___",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie for (.+?) from Chrome\\. No cookies found for (.+?) in Chrome\\.$",
+      "template": "{1} cookie importé pour {2} depuis Chrome. Aucun cookie trouvé pour {3} dans Chrome.",
+      "sample": "Imported 3 cookie for X from Chrome. No cookies found for X in Chrome."
+    },
+    {
+      "id": "w49___",
+      "pattern": "^Unable to load image: (.+?)$",
+      "template": "Impossible de charger l'image: {1}",
+      "sample": "Unable to load image: X"
+    },
+    {
+      "id": "w50___",
+      "pattern": "^Updated (\\d[\\d,.]*) site\\. No cookies found for (.+?) in Chrome\\.$",
+      "template": "{1} site mis à jour. Aucun cookie trouvé pour {2} dans Chrome.",
+      "sample": "Updated 3 site. No cookies found for X in Chrome."
+    },
+    {
+      "id": "w51___",
+      "pattern": "^Updated (\\d[\\d,.]*) sites\\. No cookies found for (.+?) in Chrome\\.$",
+      "template": "{1} sites mis à jour. Aucun cookie trouvé pour {2} dans Chrome.",
+      "sample": "Updated 3 sites. No cookies found for X in Chrome."
+    },
+    {
+      "id": "w52___",
+      "pattern": "^Include ([^a-z\\s].*?|\\S+?) in bundle$",
+      "template": "Inclure {1} dans le bundle",
+      "sample": "Include X in bundle"
+    },
+    {
+      "id": "w53___",
+      "pattern": "^Always allow '(.+?)'$",
+      "template": "Toujours autoriser '{1}'",
+      "sample": "Always allow 'X'"
     },
     {
       "id": "s11",

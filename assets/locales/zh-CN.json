@@ -5922,6 +5922,318 @@
       "sample": "Exported X (X)"
     },
     {
+      "id": "w1_______",
+      "pattern": "^Using computer · ([^a-z\\s].*?|\\S+?) · ([^a-z\\s].*?|\\S+?) \\((\\d[\\d,.]*)s\\)$",
+      "template": "正在使用电脑 · {1} · {2}（{3}秒）",
+      "sample": "Using computer · X · X (3s)"
+    },
+    {
+      "id": "w3______",
+      "pattern": "^Expires in ([^a-z\\s].*?|\\S+?)$",
+      "template": "{1} 后过期",
+      "sample": "Expires in X"
+    },
+    {
+      "id": "w4_____",
+      "pattern": "^Using computer \\((\\d[\\d,.]*)s\\)$",
+      "template": "正在使用电脑（{1}秒）",
+      "sample": "Using computer (3s)"
+    },
+    {
+      "id": "w5_______",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie from Chrome ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "已从 Chrome {2} 导入 {1} 个 Cookie。",
+      "sample": "Imported 3 cookie from Chrome X."
+    },
+    {
+      "id": "w6_______",
+      "pattern": "^Imported (\\d[\\d,.]*) cookies from Chrome (.+?)\\.$",
+      "template": "已从 Chrome {2} 导入 {1} 个 Cookie。",
+      "sample": "Imported 3 cookies from Chrome X."
+    },
+    {
+      "id": "w7_______",
+      "pattern": "^(\\d[\\d,.]*) cookie$",
+      "template": "{1} 个 Cookie",
+      "sample": "3 cookie"
+    },
+    {
+      "id": "w8______",
+      "pattern": "^(\\d[\\d,.]*) cookies$",
+      "template": "{1} 个 Cookie",
+      "sample": "3 cookies"
+    },
+    {
+      "id": "w22____",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie for (.+?) from Chrome (.+?)\\. No cookies found for (.+?) in Chrome\\.$",
+      "template": "已从 Chrome {3} 为 {2} 导入 {1} 个 Cookie。在 Chrome 中未找到 {4} 的 Cookie。",
+      "sample": "Imported 3 cookie for X from Chrome X. No cookies found for X in Chrome."
+    },
+    {
+      "id": "w9____",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie for (.+?) from Chrome (.+?)\\.$",
+      "template": "已从 Chrome {3} 为 {2} 导入 {1} 个 Cookie。",
+      "sample": "Imported 3 cookie for X from Chrome X."
+    },
+    {
+      "id": "w10_____",
+      "pattern": "^Using computer · ([^a-z\\s].*?|\\S+?) · Thinking…$",
+      "template": "正在使用电脑 · {1} · 正在思考…",
+      "sample": "Using computer · X · Thinking…"
+    },
+    {
+      "id": "w11_____",
+      "pattern": "^Resuming environment to load (.+?)$",
+      "template": "正在恢复环境以加载 {1}",
+      "sample": "Resuming environment to load X"
+    },
+    {
+      "id": "w12_____",
+      "pattern": "^Using computer · ([^a-z\\s].*?|\\S+?) \\((\\d[\\d,.]*)s\\)$",
+      "template": "正在使用电脑 · {1}（{2}秒）",
+      "sample": "Using computer · X (3s)"
+    },
+    {
+      "id": "w13____",
+      "pattern": "^Automatically create a new (.+?) workspace when the conversation starts, and reuse (.+?)$",
+      "template": "对话开始时自动创建一个新的 {1} 工作区，并复用 {2}",
+      "sample": "Automatically create a new X workspace when the conversation starts, and reuse X"
+    },
+    {
+      "id": "w14____",
+      "pattern": "^Your network blocked voice dictation\\. Ask your admin to exempt (.+?) from TLS inspection\\.$",
+      "template": "您的网络阻止了语音听写。请要求管理员将 {1} 从 TLS 检查中豁免。",
+      "sample": "Your network blocked voice dictation. Ask your admin to exempt X from TLS inspection."
+    },
+    {
+      "id": "w15____",
+      "pattern": "^Allow for (\\d[\\d,.]*) minute$",
+      "template": "允许 {1} 分钟",
+      "sample": "Allow for 3 minute"
+    },
+    {
+      "id": "w16____",
+      "pattern": "^Allow for (\\d[\\d,.]*) minutes$",
+      "template": "允许 {1} 分钟",
+      "sample": "Allow for 3 minutes"
+    },
+    {
+      "id": "w17____",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie for (.+?) from Chrome\\.$",
+      "template": "已从 Chrome 导入 {2} 的 {1} 个 Cookie。",
+      "sample": "Imported 3 cookie for X from Chrome."
+    },
+    {
+      "id": "w37___",
+      "pattern": "^Using computer · ([^a-z\\s].*?|\\S+?) · Thinking \\((\\d[\\d,.]*)s\\)…$",
+      "template": "正在使用电脑 · {1} · 正在思考（{2} 秒）…",
+      "sample": "Using computer · X · Thinking (3s)…"
+    },
+    {
+      "id": "w18_____",
+      "pattern": "^Using computer · ([^a-z\\s].*?|\\S+?) · ([^a-z\\s].*?|\\S+?)$",
+      "template": "正在使用电脑 · {1} · {2}",
+      "sample": "Using computer · X · X"
+    },
+    {
+      "id": "w19____",
+      "pattern": "^Signed by ([^a-z\\s].*?|\\S+?)$",
+      "template": "由 {1} 签名",
+      "sample": "Signed by X"
+    },
+    {
+      "id": "w20____",
+      "pattern": "^Your network's proxy blocked voice dictation\\. Ask your admin to allow connections to (.+?)\\.$",
+      "template": "您的网络代理阻止了语音听写。请联系您的管理员以允许连接到 {1}。",
+      "sample": "Your network's proxy blocked voice dictation. Ask your admin to allow connections to X."
+    },
+    {
+      "id": "w21___",
+      "pattern": "^Your network blocked voice dictation\\. Ask your admin to allow HTTP/2 to (.+?) and exempt it from TLS inspection\\.$",
+      "template": "您的网络阻止了语音听写。请联系您的管理员以允许向 {1} 发起 HTTP/2 连接，并将其排除在 TLS 检查之外。",
+      "sample": "Your network blocked voice dictation. Ask your admin to allow HTTP/2 to X and exempt it from TLS inspection."
+    },
+    {
+      "id": "w23___",
+      "pattern": "^Updated (\\d[\\d,.]*) site\\.$",
+      "template": "已更新 {1} 个网站。",
+      "sample": "Updated 3 site."
+    },
+    {
+      "id": "w24____",
+      "pattern": "^Updated (\\d[\\d,.]*) sites\\.$",
+      "template": "已更新 {1} 个网站。",
+      "sample": "Updated 3 sites."
+    },
+    {
+      "id": "w25____",
+      "pattern": "^Bring rules, skills, MCP servers, and recent local chats from other coding apps into (.+?)\\.$",
+      "template": "将其他编程应用中的规则、技能、MCP 服务器和最近的本地对话导入 {1}。",
+      "sample": "Bring rules, skills, MCP servers, and recent local chats from other coding apps into X."
+    },
+    {
+      "id": "w26____",
+      "pattern": "^Unpair ([^a-z\\s].*?|\\S+?) \\((.+?)\\)$",
+      "template": "取消配对 {1}（{2}）",
+      "sample": "Unpair X (X)"
+    },
+    {
+      "id": "w27___",
+      "pattern": "^Configure remote control, network secrets, environment variables, and runtime settings for your local and (.+?) environments\\.$",
+      "template": "为您的本地和 {1} 环境配置远程控制、网络机密、环境变量和运行时设置。",
+      "sample": "Configure remote control, network secrets, environment variables, and runtime settings for your local and X environments."
+    },
+    {
+      "id": "w28___",
+      "pattern": "^Remote active \\((\\d[\\d,.]*)\\)$",
+      "template": "远程已激活（{1}）",
+      "sample": "Remote active (3)"
+    },
+    {
+      "id": "w29___",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie\\.$",
+      "template": "已导入 {1} 个 Cookie。",
+      "sample": "Imported 3 cookie."
+    },
+    {
+      "id": "w30___",
+      "pattern": "^Imported (\\d[\\d,.]*) cookies\\.$",
+      "template": "已导入 {1} 个 Cookie。",
+      "sample": "Imported 3 cookies."
+    },
+    {
+      "id": "w41___",
+      "pattern": "^Using computer · Thinking \\((\\d[\\d,.]*)s\\)…$",
+      "template": "正在使用电脑 · 正在思考（{1} 秒）…",
+      "sample": "Using computer · Thinking (3s)…"
+    },
+    {
+      "id": "w31___",
+      "pattern": "^Using computer · ([^a-z\\s].*?|\\S+?)$",
+      "template": "正在使用电脑 · {1}",
+      "sample": "Using computer · X"
+    },
+    {
+      "id": "w32___",
+      "pattern": "^Resume environment to load ([^a-z\\s].*?|\\S+?)$",
+      "template": "恢复环境以加载 {1}",
+      "sample": "Resume environment to load X"
+    },
+    {
+      "id": "w33___",
+      "pattern": "^Updated (\\d[\\d,.]*) site; couldn't import ([^a-z\\s].*?|\\S+?)\\.$",
+      "template": "已更新 {1} 个网站；无法导入 {2}。",
+      "sample": "Updated 3 site; couldn't import X."
+    },
+    {
+      "id": "w34___",
+      "pattern": "^Updated (\\d[\\d,.]*) sites; couldn't import (.+?)\\.$",
+      "template": "已更新 {1} 个网站；无法导入 {2}。",
+      "sample": "Updated 3 sites; couldn't import X."
+    },
+    {
+      "id": "w35___",
+      "pattern": "^Your network blocked voice dictation\\. Ask your admin to allow HTTP/2 to (.+?)\\.$",
+      "template": "您的网络阻止了语音听写。请联系您的管理员以允许向 {1} 发起 HTTP/2 连接。",
+      "sample": "Your network blocked voice dictation. Ask your admin to allow HTTP/2 to X."
+    },
+    {
+      "id": "w36___",
+      "pattern": "^([^a-z\\s].*?|\\S+?), live$",
+      "template": "{1}，实时",
+      "sample": "X, live"
+    },
+    {
+      "id": "w38___",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie for 1 site; couldn't import (.+?)\\.$",
+      "template": "已为 1 个网站导入 {1} 个 Cookie；无法导入 {2}。",
+      "sample": "Imported 3 cookie for 1 site; couldn't import X."
+    },
+    {
+      "id": "w39___",
+      "pattern": "^(\\d[\\d,.]*) app$",
+      "template": "{1} 个应用",
+      "sample": "3 app"
+    },
+    {
+      "id": "w40___",
+      "pattern": "^(\\d[\\d,.]*) apps$",
+      "template": "{1} 个应用",
+      "sample": "3 apps"
+    },
+    {
+      "id": "w42___",
+      "pattern": "^Automatically create new (.+?) and (.+?) workspaces when the conversation starts$",
+      "template": "对话开始时自动创建新的 {1} 和 {2} 工作区",
+      "sample": "Automatically create new X and X workspaces when the conversation starts"
+    },
+    {
+      "id": "w43___",
+      "pattern": "^Allow for (\\d[\\d,.]*) hour$",
+      "template": "允许 {1} 小时",
+      "sample": "Allow for 3 hour"
+    },
+    {
+      "id": "w44___",
+      "pattern": "^Allow for (\\d[\\d,.]*) hours$",
+      "template": "允许 {1} 小时",
+      "sample": "Allow for 3 hours"
+    },
+    {
+      "id": "w45___",
+      "pattern": "^Automatically create new (.+?) and (.+?) workspaces when the conversation starts, and reuse (.+?)$",
+      "template": "对话开始时自动创建新的 {1} 和 {2} 工作区，并复用 {3}",
+      "sample": "Automatically create new X and X workspaces when the conversation starts, and reuse X"
+    },
+    {
+      "id": "w46___",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie from Chrome\\.$",
+      "template": "已从 Chrome 导入 {1} 个 Cookie。",
+      "sample": "Imported 3 cookie from Chrome."
+    },
+    {
+      "id": "w47___",
+      "pattern": "^Imported (\\d[\\d,.]*) cookies from Chrome\\.$",
+      "template": "已从 Chrome 导入 {1} 个 Cookie。",
+      "sample": "Imported 3 cookies from Chrome."
+    },
+    {
+      "id": "w48___",
+      "pattern": "^Imported (\\d[\\d,.]*) cookie for (.+?) from Chrome\\. No cookies found for (.+?) in Chrome\\.$",
+      "template": "已从 Chrome 导入 {2} 的 {1} 个 Cookie。在 Chrome 中未找到 {3} 的 Cookie。",
+      "sample": "Imported 3 cookie for X from Chrome. No cookies found for X in Chrome."
+    },
+    {
+      "id": "w49___",
+      "pattern": "^Unable to load image: (.+?)$",
+      "template": "无法加载图片：{1}",
+      "sample": "Unable to load image: X"
+    },
+    {
+      "id": "w50___",
+      "pattern": "^Updated (\\d[\\d,.]*) site\\. No cookies found for (.+?) in Chrome\\.$",
+      "template": "已更新 {1} 个网站。在 Chrome 中未找到 {2} 的 Cookie。",
+      "sample": "Updated 3 site. No cookies found for X in Chrome."
+    },
+    {
+      "id": "w51___",
+      "pattern": "^Updated (\\d[\\d,.]*) sites\\. No cookies found for (.+?) in Chrome\\.$",
+      "template": "已更新 {1} 个网站。在 Chrome 中未找到 {2} 的 Cookie。",
+      "sample": "Updated 3 sites. No cookies found for X in Chrome."
+    },
+    {
+      "id": "w52___",
+      "pattern": "^Include ([^a-z\\s].*?|\\S+?) in bundle$",
+      "template": "在捆绑包中包含 {1}",
+      "sample": "Include X in bundle"
+    },
+    {
+      "id": "w53___",
+      "pattern": "^Always allow '(.+?)'$",
+      "template": "始终允许“{1}”",
+      "sample": "Always allow 'X'"
+    },
+    {
       "id": "s11",
       "pattern": "^Clear(\\s*[^A-Za-z\\s].*?)$",
       "template": "清除{1}",
@@ -6636,7 +6948,11 @@
     "{0} · You're in control": "{0} · 由您控制",
     "{0} · Working": "{0} · 正在处理",
     "Could not load {0} ({1}).": "无法加载 {0}（{1}）。",
-    "The window stopped unexpectedly ({0}).": "窗口意外停止（{0}）。"
+    "The window stopped unexpectedly ({0}).": "窗口意外停止（{0}）。",
+    "Block": "阻止",
+    "Clipboard access": "剪贴板访问",
+    "{0} wants to read your clipboard.": "{0} 想要读取您的剪贴板。",
+    "Only allow clipboard access if you expect this site to paste text or data.": "仅当您预期此网站会粘贴文本或数据时，才允许访问剪贴板。"
   },
   "text": {
     "Run": "运行",
@@ -11949,6 +12265,107 @@
     "About thinking effort": "关于思考强度",
     "Runs a command, always on.": "运行命令，始终开启。",
     "Could not load earlier posts": "无法加载更早的帖子",
-    "Stuck: no recent progress": "已停滞：近期无进展"
+    "Stuck: no recent progress": "已停滞：近期无进展",
+    "Create workspace": "创建工作区",
+    "Create a workspace to set the agent and environment for its conversations.": "创建工作区以设置其对话的智能体和环境。",
+    "Browser tools aren't available in this conversation.": "此对话中浏览器工具不可用。",
+    "Browser tools are disabled in this conversation.": "此对话中已禁用浏览器工具。",
+    "Terms and Privacy: <> and <>.": "条款与隐私：<>和<>。",
+    "Permission denied for sandbox port": "沙箱端口权限被拒绝",
+    "Safari Web App": "Safari Web 应用",
+    "Safari Technology Preview Web App": "Safari Technology Preview Web 应用",
+    "Orion Web App": "Orion Web 应用",
+    "Chromium Web App": "Chromium Web 应用",
+    "Antigravity can synthesize scientific literature, build interactive visualizations, and run workflows across biology, chemistry, and more.": "Antigravity 可以综合科学文献、构建交互式可视化图表，并在生物学、化学等领域运行工作流。",
+    "Query research databases for recent papers on a topic": "查询研究数据库以获取某主题的近期论文",
+    "Explore the proteins behind our 24-hour body clock.": "探索控制我们 24 小时生物钟的蛋白质。",
+    "Predict the functional impact of a genomic variant": "预测基因组变异的功能影响",
+    "Explore the synthesis of aspirin.": "探索阿司匹林的合成过程。",
+    "This host cannot create a workspace there.": "此主机无法在该位置创建工作区。",
+    "Checking Remote Control…": "正在检查远程控制…",
+    "Control what the agent can access and run without asking for approval.": "控制智能体无需请求批准即可访问和运行的内容。",
+    "In": "在",
+    "Remote Control is still starting up. Try again in a moment.": "远程控制仍在启动中，请稍后重试。",
+    "Couldn't start signing in. Try again.": "无法开始登录，请重试。",
+    "Resume it to browse this folder.": "恢复它以浏览此文件夹。",
+    "Open automation": "打开自动化",
+    "Stop current turn and send now": "停止当前轮次并立即发送",
+    "This chat's environment is paused. Click to resume and load media.": "此对话的环境已暂停。点击以恢复并加载媒体。",
+    "Access denied: couldn't load your conversations. Check that your account has an active Gemini Enterprise license for this project, or contact your organization administrator.": "访问被拒绝：无法加载您的对话。请检查您的账号是否拥有此项目的有效 Gemini Enterprise 许可证，或联系您的组织管理员。",
+    "One-time Remote Control pairing link": "一次性远程控制配对链接",
+    "Resume it to load this PDF.": "恢复它以加载此 PDF。",
+    "Your browser blocked the sign-in page. Select Sign in on the bundle's page to try again.": "您的浏览器阻止了登录页面。请在捆绑包页面上选择“登录”以重试。",
+    "Resuming…": "正在恢复…",
+    "Creating worktree": "正在创建工作树",
+    "Resume environment to load media": "恢复环境以加载媒体",
+    "Using computer · Thinking…": "正在使用电脑 · 正在思考…",
+    "Unverified signature (may be unsigned or ad-hoc)": "未验证的签名（可能未签名或为临时签名）",
+    "Resuming this chat's environment to load media.": "正在恢复此对话的环境以加载媒体。",
+    "This plugin view runs inside a conversation. Start a new conversation, then open it again.": "此插件视图在对话内运行。请开始新对话，然后重新打开它。",
+    "This chat's environment is paused. Close this preview and click a tile to resume.": "此对话的环境已暂停。请关闭此预览并点击磁贴以恢复。",
+    "Unpair this device? It will be disconnected and will need to pair again to connect.": "要取消配对这台设备吗？它将断开连接，需要重新配对才能连接。",
+    "Settings → Permissions": "设置 → 权限",
+    "Disabled until you review and enable this plugin.": "在您审查并启用此插件之前已禁用。",
+    "Couldn't unpair the device. Try again, or turn off Remote Control in Settings.": "无法取消设备配对。请重试，或在设置中关闭远程控制。",
+    "Open Plugins": "打开插件",
+    "Remote devices connected": "已连接的远程设备",
+    "Keyboard Shortcuts": "键盘快捷键",
+    "Review hooks before enabling": "启用前审查钩子",
+    "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as Permissions). Browser subagent requires Google Chrome.": "允许、询问或阻止智能体可以在浏览器中访问或直接读取的网站（与权限中的列表相同）。浏览器子智能体需要 Google Chrome。",
+    "Voice dictation is busy right now. Try again in a few minutes.": "语音听写当前繁忙。请几分钟后重试。",
+    "Control": "控制",
+    "Pair a new device": "配对新设备",
+    "Couldn't generate a new pairing code. Try again.": "无法生成新的配对码。请重试。",
+    "Configure your interface layout, chat input, application behavior, and workspace defaults.": "配置界面布局、聊天输入、应用行为和工作区默认设置。",
+    "Using browser and computer": "使用浏览器和电脑",
+    "Your organization's AI spending limit was reached. Ask your admin to raise it.": "已达到您组织的 AI 支出限额。请联系管理员提高限额。",
+    "Single-use for one device; using either the code or QR link expires both. Requests without a valid code or link are automatically denied.": "仅限一台设备单次使用；使用配对码或二维码链接中的任一个都会使两者同时失效。没有有效配对码或链接的请求将被自动拒绝。",
+    "Resume to load": "恢复以加载",
+    "Remote device connected": "远程设备已连接",
+    "Scan the QR code or enter the one-time code on your other device to pair automatically.": "扫描二维码或在您的另一台设备上输入一次性配对码以自动配对。",
+    "Failed to cancel task": "无法取消任务",
+    "Resume it to load this recording.": "恢复以加载此录制内容。",
+    "Device unpaired.": "设备已取消配对。",
+    "Configure voice mode and speech dictation preferences.": "配置语音模式和语音听写偏好设置。",
+    "Permissions & domains": "权限与域名",
+    "Unpair": "取消配对",
+    "Marketplace installs aren't available remotely. Open this chat on the paired computer to add this plugin.": "远程环境下无法从市场安装。请在已配对的电脑上打开此对话以添加此插件。",
+    "Pairing code expired": "配对码已过期",
+    "Resume it to load this artifact.": "恢复以加载此 Artifact。",
+    "Back to Permissions": "返回权限",
+    "Voice dictation isn't available for this account. If your organization manages your account, ask your admin to check your license.": "此账号无法使用语音听写。如果您的账号由组织管理，请联系管理员检查您的许可证。",
+    "Resume it to load this image.": "恢复以加载此图片。",
+    "This chat's environment is paused. Click to resume and load this image.": "此聊天的环境已暂停。点击以恢复并加载此图片。",
+    "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as Permissions). Browser subagent runs in the built-in browser, so no separate browser install is needed.": "允许、询问或阻止智能体可以在浏览器中访问或直接读取的网站（与权限中的列表相同）。浏览器子智能体在内置浏览器中运行，因此无需单独安装浏览器。",
+    "Start a conversation to open this view": "开始对话以打开此视图",
+    "Billing for voice dictation needs attention. Ask your admin to check your organization's billing settings.": "语音听写的账单存在问题。请联系管理员检查您组织的账单设置。",
+    "readDir is not supported by the file system provider": "文件系统提供程序不支持 readDir",
+    "Resume it to load this media.": "恢复以加载此媒体。",
+    "Stop & send": "停止并发送",
+    "One list for all websites the agent can visit or read. Accessible from both Permissions and Browser.": "智能体可访问或读取的所有网站的统一列表。可在“权限”和“浏览器”中访问。",
+    "Resume it to load this audio file.": "恢复以加载此音频文件。",
+    "Generate a one-time pairing code or QR link to connect another device.": "生成一次性配对码或二维码链接以连接另一台设备。",
+    "Accept suggestion (Tab)": "接受建议 (Tab)",
+    "The voice dictation quota for this account is used up. Try again later.": "此账号的语音听写配额已用完。请稍后再试。",
+    "Input": "输入",
+    "Resume it to browse workspace files.": "恢复它以浏览工作区文件。",
+    "The list of remote devices is not available right now. Devices may still be connected.": "远程设备列表当前不可用。设备可能仍处于连接状态。",
+    "Needs review": "需要审查",
+    "One-time link — don't share in chat": "一次性链接——请勿在聊天中分享",
+    "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as Permissions). Browser subagent requires <>.": "允许、询问或阻止智能体可在浏览器中访问或直接读取的网站（与“权限”中的列表相同）。浏览器子智能体需要<>。",
+    "Preferences": "偏好设置",
+    "Path unavailable": "路径不可用",
+    "This plugin may be uninstalled, disabled, or unavailable in your current conversation.": "此插件可能已卸载、已禁用，或在当前对话中不可用。",
+    "Previous 10-digit code was replaced. Earlier unused QR links stay valid until they expire.": "之前的 10 位代码已被替换。此前未使用的二维码链接在过期前仍然有效。",
+    "Resuming environment to load media": "正在恢复环境以加载媒体",
+    "10-digit pairing code": "10 位配对码",
+    "Preparing pairing code…": "正在准备配对码…",
+    "New code": "新代码",
+    "Generate new code": "生成新代码",
+    "Click to resume": "点击恢复",
+    "Unpairing…": "正在取消配对…",
+    "Plugin view unavailable": "插件视图不可用",
+    "Couldn't prepare a pairing code. Try again.": "无法准备配对码。请重试。",
+    "Your network blocked voice dictation. Ask your admin to allow HTTP/2 to the voice dictation service and exempt it from TLS inspection.": "您的网络阻止了语音听写。请要求管理员允许访问语音听写服务的 HTTP/2，并将其从 TLS 检查中豁免。"
   }
 }
